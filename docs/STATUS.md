@@ -1,4 +1,4 @@
-# STATUS — Lingbeat_packs (2026-12-05 23:58)
+# STATUS — Lingbeat_packs (2026-12-24 14:58)
 
 ## 지금 창고에 있는 것
 | 폴더 | 누가 읽나 | 내용 |
@@ -6,6 +6,7 @@
 | packs/ | 학생 주소 | 옛 레고풍 50팩 · catalog 2.4.0-app.2 · 조각 음원 v3 |
 | pop-test/packs/ | 폰 시험 주소(?patch=t-pop) | 새 화풍 대표님 OK 35단어 · closeup35-1104 |
 | etym-test/packs/ | 어원 시험 앱 가지 etym-test-1 | pop-test 11-05 고정 복사본(35단어) |
+| p2000-test/packs/ | 시험 주소 (앱 PR 11 미리보기 · ?patch=t-2000) | 우선순위 1~2000 새 화풍 2,001팩 · Day 1~40 · 12-24 (bow 없음) |
 
 ## 제작지도 · 카드
 - 제작지도: docs/map.md (md-map/1) · 카드: docs/cards/01.md ~ 19.md
