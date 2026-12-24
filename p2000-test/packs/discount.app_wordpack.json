@@ -1,0 +1,175 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.discount.core.v1",
+  "word": "discount",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "할인",
+    "accepted_meanings_ko": [
+      "할인",
+      "가격 할인",
+      "값을 깎아 줌",
+      "에누리",
+      "인하"
+    ],
+    "excluded_meanings_ko": [
+      "쿠폰",
+      "환불",
+      "가격",
+      "세일",
+      "영수증"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈdɪskaʊnt",
+    "full_audio_asset_id": "assets/audio_tts/discount/discount.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈdɪs",
+        "cumulative_spelling": "dis",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈdɪskaʊ",
+        "cumulative_spelling": "disco",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈdɪskaʊnt",
+        "cumulative_spelling": "discount",
+        "audio_asset_id": "assets/audio_tts/discount/discount.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/discount/discount.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 서점 계산대: 빨강 · 파랑 책 두 권 · 손님 쪽 작은 화면에 20,000 · 계산대 너머 남색 조끼 점원 → 내 손이 노란 종이 쿠폰을 내밀고 점원이 받아 스캐너에 삑 → 잠깐 그대로 → 화면의 20,000 위에 빨간 가로줄이 천천히 그어지고 아래에 18,000 이 크게 · 옆 막대가 쑥 내려감 (화면으로 다가감 · 작은 노란 집중선) → 내 손이 지갑에서 돈을 꺼내다 멈칫 → 줄 그은 20,000 과 18,000 한 덩이 초록 윤곽 + \"할인\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "clerk",
+          "counter",
+          "books"
+        ],
+        "description_ko": "서점 계산대 · 책 두 권 · 점원",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "clerk",
+          "counter",
+          "books",
+          "screen"
+        ],
+        "description_ko": "손님 쪽 작은 화면",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "clerk",
+          "counter",
+          "books",
+          "screen",
+          "bar",
+          "p_old",
+          "strike",
+          "p_new",
+          "link"
+        ],
+        "description_ko": "줄 그은 20,000 → 18,000 — 깎인 값",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10550,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "20,000 이 18,000 으로 할인!!!",
+    "anchor_group_id": "p_new"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "discount",
+    "spelling_chunks": [
+      "dis",
+      "disco",
+      "discount"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/discount/discount.master.svg",
+    "motionRecipePath": "motion_recipes/discount.motion.json",
+    "audioSpecPath": "assets/audio_tts/discount/discount.full.mp3",
+    "assetStatus": "generated"
+  }
+}

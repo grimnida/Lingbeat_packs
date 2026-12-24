@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.trap.core.v1",
+  "word": "trap",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "trap.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/trap.motion.json",
+    "fallback_svg_path": "assets/images/trap/trap.master.svg",
+    "artboard": "trap",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/trap/trap.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/trap/trap.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/trap/trap.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/trap/trap.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "trap.app_wordpack.json",
+      "bytes": 4715,
+      "sha256": "5e0c219420e73fd43c350f73aa1784219ac5f98ccc31eec829590564a5e5df95"
+    }
+  ]
+}

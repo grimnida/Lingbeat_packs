@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.arrest.core.v1",
+  "word": "arrest",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "arrest.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/arrest.motion.json",
+    "fallback_svg_path": "assets/images/arrest/arrest.master.svg",
+    "artboard": "arrest",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/arrest/arrest.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/arrest/arrest.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/arrest/arrest.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/arrest/arrest.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "arrest.app_wordpack.json",
+      "bytes": 4769,
+      "sha256": "96c1bbd36090f2d13e5300747fe1902073911e1f7258b98ca5e766c1b8aafb47"
+    }
+  ]
+}

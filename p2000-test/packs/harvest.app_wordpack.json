@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.harvest.core.v1",
+  "word": "harvest",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "수확",
+    "accepted_meanings_ko": [
+      "수확",
+      "수확물",
+      "추수",
+      "거둔 작물",
+      "수확량"
+    ],
+    "excluded_meanings_ko": [
+      "작물",
+      "농장",
+      "모으다",
+      "곡물",
+      "더미"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈhɑːrvɪst",
+    "full_audio_asset_id": "assets/audio_tts/harvest/harvest.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈhɑːr",
+        "cumulative_spelling": "har",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈhɑːrv",
+        "cumulative_spelling": "harv",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈhɑːrvɪst",
+        "cumulative_spelling": "harvest",
+        "audio_asset_id": "assets/audio_tts/harvest/harvest.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/harvest/harvest.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 · 텃밭: 시든 감자 줄기 5포기가 선 흙 두둑 · 앞에 빈 나무 바구니 둘 → 주황 장갑 낀 내 두 손이 첫 줄기를 잡고 쑥 당김 → 흙 속에서 감자가 줄줄이 → 감자가 바구니로 톡톡 (첫 바구니 1/3 → 가득 → 둘째 바구니까지 수북) · 두둑 줄기가 하나씩 비어 감 → 수북한 바구니 둘 (빈 두둑 회색) → 맨 위 감자 하나가 데굴 굴러 자리 잡음 → 바구니 둘 초록 윤곽 + \"수확\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "field",
+          "row"
+        ],
+        "description_ko": "시든 줄기가 선 감자 두둑",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "field",
+          "row",
+          "h1"
+        ],
+        "description_ko": "감자가 가득 찬 첫 바구니",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "field",
+          "row",
+          "h1",
+          "b1f",
+          "b2f",
+          "h2",
+          "h3",
+          "link"
+        ],
+        "description_ko": "거둬들인 감자로 수북한 바구니 둘",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "거둬들인 감자, 수확!!!",
+    "anchor_group_id": "b2f"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "harvest",
+    "spelling_chunks": [
+      "har",
+      "harv",
+      "harvest"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/harvest/harvest.master.svg",
+    "motionRecipePath": "motion_recipes/harvest.motion.json",
+    "audioSpecPath": "assets/audio_tts/harvest/harvest.full.mp3",
+    "assetStatus": "generated"
+  }
+}

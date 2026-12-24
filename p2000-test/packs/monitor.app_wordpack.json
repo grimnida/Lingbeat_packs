@@ -1,0 +1,173 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.monitor.core.v1",
+  "word": "monitor",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "관찰하다",
+    "accepted_meanings_ko": [
+      "관찰하다",
+      "감시하다",
+      "지켜보다",
+      "추적 관찰하다",
+      "점검하다"
+    ],
+    "excluded_meanings_ko": [
+      "확인하다",
+      "보다",
+      "알아차리다",
+      "측정하다",
+      "보호하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈmɑːnɪtər",
+    "full_audio_asset_id": "assets/audio_tts/monitor/monitor.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈmɑːn",
+        "cumulative_spelling": "mon",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈmɑːnɪ",
+        "cumulative_spelling": "moni",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈmɑːnɪtər",
+        "cumulative_spelling": "monitor",
+        "audio_asset_id": "assets/audio_tts/monitor/monitor.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/monitor/monitor.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "과학실 탁자 위 새싹 화분과 흙에 꽂힌 바늘 습도계, 옆 의자에 클립보드를 든 학생 → 학생이 의자를 화분 앞으로 당겨 앉음 → 학생 눈 시점: 핑크 점선 시선이 새싹 → 바늘 → 새싹 → 바늘로 왕복하며 머묾, 벽시계 바늘이 빠르게 돌고 새싹이 조금 자람 → 습도계 바늘이 천천히 붉은 칸으로 내려가고 시선이 바늘에 멈춤 → 옆에서 본 화면: 학생 눈과 내려간 바늘이 한 줄 (흰 집중선) → 학생 눈 핑크 → 초록 화살표 + \"관찰하다\" → 화분 · 습도계 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "table"
+        ],
+        "description_ko": "과학실 탁자",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "table",
+          "clock"
+        ],
+        "description_ko": "벽시계가 도는 동안",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "table",
+          "clock",
+          "pot",
+          "gauge",
+          "needle",
+          "stu",
+          "ck0",
+          "ck1",
+          "ck2",
+          "ck3",
+          "link"
+        ],
+        "description_ko": "눈을 떼지 않고 화분과 습도계를 지켜보는 학생",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 15700,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "새싹을 계속 관찰하다!!!",
+    "anchor_group_id": "stu"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "monitor",
+    "spelling_chunks": [
+      "mon",
+      "moni",
+      "monitor"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/monitor/monitor.master.svg",
+    "motionRecipePath": "motion_recipes/monitor.motion.json",
+    "audioSpecPath": "assets/audio_tts/monitor/monitor.full.mp3",
+    "assetStatus": "generated"
+  }
+}

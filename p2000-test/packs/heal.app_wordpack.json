@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.heal.core.v1",
+  "word": "heal",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "치유되다",
+    "accepted_meanings_ko": [
+      "치유되다",
+      "낫다",
+      "아물다",
+      "회복되다",
+      "치료되다"
+    ],
+    "excluded_meanings_ko": [
+      "고치다",
+      "감싸다",
+      "자라다",
+      "씻다",
+      "다치다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "hiːl",
+    "full_audio_asset_id": "assets/audio_tts/heal/heal.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "h",
+        "cumulative_spelling": "h",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "hiː",
+        "cumulative_spelling": "hea",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "hiːl",
+        "cumulative_spelling": "heal",
+        "audio_asset_id": "assets/audio_tts/heal/heal.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/heal/heal.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "소파에 앉아 내려다본 내 무릎, 빨갛게 까진 상처 → 내 손이 살구빛 반창고를 붙이고 무릎 위에서 쉼 · 구석에 탁상 달력 → 달력 한 장 넘김, 반창고를 떼면 딱지 → 한 장, 분홍 새살 → 한 장, 상처 자리가 둘레 살과 같은 빛으로 매끈 (화면이 무릎으로 다가감) → 손가락이 그 자리를 살짝 쓸어 봄 (흰 집중선) → 내 무릎 핑크 → 짧은 초록 화살표 + \"치유되다\" → 매끈해진 자리 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "cal",
+          "k0"
+        ],
+        "description_ko": "소파에서 내려다본 까진 무릎과 탁상 달력",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "cal",
+          "k0",
+          "hand",
+          "band"
+        ],
+        "description_ko": "반창고를 붙이는 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "cal",
+          "knee",
+          "hand",
+          "link"
+        ],
+        "description_ko": "흔적 없이 매끈해진 무릎과 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 15200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "상처가 깨끗이 치유되다!!!",
+    "anchor_group_id": "knee"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "heal",
+    "spelling_chunks": [
+      "h",
+      "hea",
+      "heal"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/heal/heal.master.svg",
+    "motionRecipePath": "motion_recipes/heal.motion.json",
+    "audioSpecPath": "assets/audio_tts/heal/heal.full.mp3",
+    "assetStatus": "generated"
+  }
+}

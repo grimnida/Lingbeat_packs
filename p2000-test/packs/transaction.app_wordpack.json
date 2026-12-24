@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.transaction.core.v1",
+  "word": "transaction",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "거래",
+    "accepted_meanings_ko": [
+      "거래",
+      "매매",
+      "사고팔기",
+      "거래 한 건",
+      "맞바꿈"
+    ],
+    "excluded_meanings_ko": [
+      "선물",
+      "도둑질",
+      "수리",
+      "산책",
+      "경주"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "trænˈzækʃn",
+    "full_audio_asset_id": "assets/audio_tts/transaction/transaction.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "træn",
+        "cumulative_spelling": "trans",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "trænˈzæk",
+        "cumulative_spelling": "transac",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "trænˈzækʃn",
+        "cumulative_spelling": "transaction",
+        "audio_asset_id": "assets/audio_tts/transaction/transaction.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/transaction/transaction.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 보는 공원 벤치 옆, 화면 아래 남색 소매 내 손이 파란 중고 자전거 손잡이를 잡고 있고 맞은편에 회색 운동복 청년이 흰 봉투를 들고 서 있음 → 청년이 봉투를 내밀며 다가옴 → 같은 박자에 봉투는 내 손으로, 자전거는 청년 손으로 엇갈려 넘어감 → 모두 멈춤 (화면이 봉투 쥔 손과 넘어간 자전거로 다가감) → 봉투 쥔 내 손과 청년 손의 자전거 한 덩이에 초록 윤곽 + \"거래\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bench"
+        ],
+        "description_ko": "공원 벤치",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bench",
+          "youth"
+        ],
+        "description_ko": "맞은편 회색 운동복 청년",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "bench",
+          "youth",
+          "bike",
+          "he",
+          "link"
+        ],
+        "description_ko": "서로 맞바꾼 돈 봉투와 자전거",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 9650,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "돈과 물건을 맞바꾸는 거래!!!",
+    "anchor_group_id": "bike"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "transaction",
+    "spelling_chunks": [
+      "trans",
+      "transac",
+      "transaction"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/transaction/transaction.master.svg",
+    "motionRecipePath": "motion_recipes/transaction.motion.json",
+    "audioSpecPath": "assets/audio_tts/transaction/transaction.full.mp3",
+    "assetStatus": "generated"
+  }
+}

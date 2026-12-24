@@ -1,0 +1,164 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.relieve-a-of-b-a.core.v1",
+  "word": "relieve A of B",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "phrase",
+    "core_meaning_ko": "A에게서 B를 덜어 주다",
+    "accepted_meanings_ko": [
+      "A에게서 B를 덜어 주다",
+      "덜어 주다",
+      "부담을 덜어 주다",
+      "A를 B에서 해방시키다"
+    ],
+    "excluded_meanings_ko": [
+      "A에게서 B를 빼앗다",
+      "나르다",
+      "들어 올리다",
+      "A에게 B를 제공하다",
+      "없애다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "rɪˈliːv ə əv biː",
+    "full_audio_asset_id": "assets/audio_tts/relieve-a-of-b-a/relieve-a-of-b-a.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "rɪˈliːv",
+        "cumulative_spelling": "relieve",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "rɪˈliːv ə əv",
+        "cumulative_spelling": "relieve A of",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "rɪˈliːv ə əv biː",
+        "cumulative_spelling": "relieve A of B",
+        "audio_asset_id": "assets/audio_tts/relieve-a-of-b-a/relieve-a-of-b-a.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/relieve-a-of-b-a/relieve-a-of-b-a.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "공항 홀, 겨자색 점퍼 여행객이 큰 가방 둘을 들고 배낭까지 지고 어깨가 처진 채 낑낑 걸어옴 → 수하물 벨트에 가방들을 쿵쿵 올림 → 벨트가 가방을 싣고 멀어지는 박자로 어깨가 올라가고 허리가 펴짐 → 빈 두 팔을 가볍게 든 채 멈춤 (화면이 다가감) → 팔을 흔들며 가볍게 걸어감 → 가방 실은 벨트 핑크 → 가방에서 여행객 어깨로 초록 화살표 + \"A에게서 B를 덜어 주다\" → 여행객 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "공항 홀",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "belt",
+          "bags"
+        ],
+        "description_ko": "가방을 싣고 간 수하물 벨트",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "belt",
+          "bags",
+          "trav",
+          "link"
+        ],
+        "description_ko": "짐을 덜어 허리를 편 빈손 여행객",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12300,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "벨트가 무거운 짐을 덜어 줬어!!!",
+    "anchor_group_id": "trav"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "relieve A of B",
+    "spelling_chunks": [
+      "relieve",
+      "relieve A of",
+      "relieve A of B"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/relieve-a-of-b-a/relieve-a-of-b-a.master.svg",
+    "motionRecipePath": "motion_recipes/relieve-a-of-b-a.motion.json",
+    "audioSpecPath": "assets/audio_tts/relieve-a-of-b-a/relieve-a-of-b-a.full.mp3",
+    "assetStatus": "generated"
+  }
+}

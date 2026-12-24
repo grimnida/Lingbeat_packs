@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.purify.core.v1",
+  "word": "purify",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "정화하다",
+    "accepted_meanings_ko": [
+      "정화하다",
+      "깨끗하게 하다",
+      "맑게 하다",
+      "정제하다",
+      "깨끗이 하다"
+    ],
+    "excluded_meanings_ko": [
+      "거르다",
+      "청소하다",
+      "흡수하다",
+      "붓다",
+      "씻다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈpjʊrɪfaɪ",
+    "full_audio_asset_id": "assets/audio_tts/purify/purify.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈpjʊ",
+        "cumulative_spelling": "pu",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈpjʊrɪ",
+        "cumulative_spelling": "puri",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈpjʊrɪfaɪ",
+        "cumulative_spelling": "purify",
+        "audio_asset_id": "assets/audio_tts/purify/purify.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/purify/purify.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "사람 없는 거실, 회색 뿌연 공기가 방을 가득 채워 파란 소파와 탁자가 흐릿함 · 창가에 넓은 잎 화분 하나 → 잎들이 한꺼번에 방 쪽으로 활짝 펴짐 → 회색 공기가 소용돌이치며 잎 속으로 빨려 들어가고 방이 맑아져 소파와 탁자가 또렷해짐 → 마지막 회색 줄기가 잎 끝에서 사라짐 (화면이 다가감) → 식물 핑크 → 초록 화살표 + \"정화하다\" → 방 가운데 맑아진 공기 자리 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "window",
+          "sofa",
+          "table"
+        ],
+        "description_ko": "거실",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "window",
+          "sofa",
+          "table"
+        ],
+        "description_ko": "거실 (잎을 편 식물)",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "window",
+          "sofa",
+          "table",
+          "plant",
+          "link"
+        ],
+        "description_ko": "회색 공기를 빨아들여 방을 맑게 한 식물",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13300,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "식물이 방 공기를 정화했어!!!",
+    "anchor_group_id": "plant"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "purify",
+    "spelling_chunks": [
+      "pu",
+      "puri",
+      "purify"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/purify/purify.master.svg",
+    "motionRecipePath": "motion_recipes/purify.motion.json",
+    "audioSpecPath": "assets/audio_tts/purify/purify.full.mp3",
+    "assetStatus": "generated"
+  }
+}

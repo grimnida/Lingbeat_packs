@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.dwell.core.v1",
+  "word": "dwell",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "dwell.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/dwell.motion.json",
+    "fallback_svg_path": "assets/images/dwell/dwell.master.svg",
+    "artboard": "dwell",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/dwell/dwell.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/dwell/dwell.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/dwell/dwell.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/dwell/dwell.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "dwell.app_wordpack.json",
+      "bytes": 4762,
+      "sha256": "545ed085281cece9e08c937f7fb26c6b304cf3f2ce74238262aeaeb28727ed6b"
+    }
+  ]
+}

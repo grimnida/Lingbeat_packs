@@ -1,0 +1,199 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.sort.core.v1",
+  "word": "sort",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "종류",
+    "accepted_meanings_ko": [
+      "종류",
+      "유형",
+      "부류",
+      "갈래"
+    ],
+    "excluded_meanings_ko": [
+      "분류",
+      "빵",
+      "선택",
+      "모양",
+      "가게"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "sɔrt",
+    "full_audio_asset_id": "assets/audio_tts/sort/sort.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "s",
+        "cumulative_spelling": "s",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "sɔr",
+        "cumulative_spelling": "sor",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "sɔrt",
+        "cumulative_spelling": "sort",
+        "audio_asset_id": "assets/audio_tts/sort/sort.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/sort/sort.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "빵집 유리 진열대 정면, 가로 네 칸에 식빵 여섯 · 크루아상 여섯 · 도넛 여섯 · 베이글 여섯, 칸마다 같은 빵만 → 화면 왼쪽에서 손님 검지가 들어와 칸을 따라 쓱 훑음 → 지나는 칸마다 칸 테두리가 잠깐 밝아짐, 끝까지 갔다 돌아와 크루아상 칸에서 멈춤 → 크루아상 칸이 다가옴 — 같은 모양 여섯이 한 묶음, 양옆 칸이 반쯤 보임 → 크루아상 칸 묶음 초록 윤곽 + \"종류\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "case"
+        ],
+        "description_ko": "빵집 유리 진열대",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "case",
+          "toast00",
+          "toast01",
+          "toast02",
+          "toast10",
+          "toast11",
+          "toast12",
+          "donut00",
+          "donut01",
+          "donut02",
+          "donut10",
+          "donut11",
+          "donut12",
+          "bagel00",
+          "bagel01",
+          "bagel02",
+          "bagel10",
+          "bagel11",
+          "bagel12"
+        ],
+        "description_ko": "칸마다 같은 빵 여섯 (식빵 · 도넛 · 베이글)",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "case",
+          "toast00",
+          "toast01",
+          "toast02",
+          "toast10",
+          "toast11",
+          "toast12",
+          "donut00",
+          "donut01",
+          "donut02",
+          "donut10",
+          "donut11",
+          "donut12",
+          "bagel00",
+          "bagel01",
+          "bagel02",
+          "bagel10",
+          "bagel11",
+          "bagel12",
+          "cro",
+          "link"
+        ],
+        "description_ko": "같은 모양 크루아상 여섯 한 묶음",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10250,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "같은 것끼리 한 종류!!!",
+    "anchor_group_id": "cro"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "sort",
+    "spelling_chunks": [
+      "s",
+      "sor",
+      "sort"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/sort/sort.master.svg",
+    "motionRecipePath": "motion_recipes/sort.motion.json",
+    "audioSpecPath": "assets/audio_tts/sort/sort.full.mp3",
+    "assetStatus": "generated"
+  }
+}

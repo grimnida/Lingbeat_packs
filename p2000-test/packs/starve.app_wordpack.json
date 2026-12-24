@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.starve.core.v1",
+  "word": "starve",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "굶주리다",
+    "accepted_meanings_ko": [
+      "굶주리다",
+      "굶다",
+      "굶어 죽다",
+      "배를 곯다",
+      "허기지다"
+    ],
+    "excluded_meanings_ko": [
+      "줄어들다",
+      "죽다",
+      "쉬다",
+      "먹다",
+      "약해지다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "stɑːrv",
+    "full_audio_asset_id": "assets/audio_tts/starve/starve.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "st",
+        "cumulative_spelling": "st",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "stɑːr",
+        "cumulative_spelling": "star",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "stɑːrv",
+        "cumulative_spelling": "starve",
+        "audio_asset_id": "assets/audio_tts/starve/starve.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/starve/starve.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "옆에서 본 흉년 농가, 갈라진 밭에 시든 이삭 · 오두막 앞 보통 몸의 농부와 곡식 자루 · 벽에 작은 달력 → 농부가 자루에서 마지막 한 줌을 꺼내자 자루가 납작해짐 → 빈 손바닥 → 달력이 넘어갈 때마다 볼이 패이고 · 허리띠를 조이고 · 무릎이 꺾여 주저앉아 손이 빈 자루 위에 (화면이 어두워지며 다가감) → 농부 핑크 → 빈 자루에서 농부로 초록 화살표 + \"굶주리다\" → 빈 자루 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "field",
+          "cal"
+        ],
+        "description_ko": "흉년 농가의 갈라진 밭과 오두막",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "field",
+          "cal",
+          "sack"
+        ],
+        "description_ko": "납작하게 빈 곡식 자루",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "field",
+          "cal",
+          "sack",
+          "farmer",
+          "link"
+        ],
+        "description_ko": "빈 자루 위에 손을 얹고 주저앉은 마른 농부",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13900,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "먹을 것이 없어 굶주렸어!!!",
+    "anchor_group_id": "farmer"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "starve",
+    "spelling_chunks": [
+      "st",
+      "star",
+      "starve"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/starve/starve.master.svg",
+    "motionRecipePath": "motion_recipes/starve.motion.json",
+    "audioSpecPath": "assets/audio_tts/starve/starve.full.mp3",
+    "assetStatus": "generated"
+  }
+}

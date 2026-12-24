@@ -1,0 +1,171 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.folk-pl.core.v1",
+  "word": "folk",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "민속의",
+    "accepted_meanings_ko": [
+      "민속의",
+      "전통의",
+      "민간의",
+      "전래의",
+      "민속"
+    ],
+    "excluded_meanings_ko": [
+      "춤",
+      "축제",
+      "고대의",
+      "현대의",
+      "리듬"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "foʊk",
+    "full_audio_asset_id": "assets/audio_tts/folk-pl/folk-pl.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "f",
+        "cumulative_spelling": "f",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "foʊ",
+        "cumulative_spelling": "fo",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "foʊk",
+        "cumulative_spelling": "folk",
+        "audio_asset_id": "assets/audio_tts/folk-pl/folk-pl.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/folk-pl/folk-pl.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "기와집 · 초가집이 둘러싼 흙 마당 · 색동 소매 저고리와 넓은 치마의 여섯이 둥글게 섬 · 가운데 북 → 흰 옷 할아버지가 북을 둥 → 여섯이 똑같은 옛 동작으로 둥글게 돌며 소매를 펼침 → 모두 소매를 활짝 편 순간 멈춤 (원 전체로 다가감 · 흰 집중선 · 마을 회색) → 춤 무리 핑크 윤곽 + 아래 초록 막대 + \"민속의\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "village"
+        ],
+        "description_ko": "기와집 · 초가집 마을 마당",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "village",
+          "drummer"
+        ],
+        "description_ko": "북 치는 할아버지",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "village",
+          "drummer",
+          "dp0",
+          "dp1",
+          "dp2",
+          "dp3",
+          "dp4",
+          "dp5",
+          "link"
+        ],
+        "description_ko": "색동 저고리 여섯이 둥글게 추는 옛 춤 — 민속의",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "대대로 내려온 민속의 춤!!!",
+    "anchor_group_id": "dp1"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "folk",
+    "spelling_chunks": [
+      "f",
+      "fo",
+      "folk"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/folk-pl/folk-pl.master.svg",
+    "motionRecipePath": "motion_recipes/folk-pl.motion.json",
+    "audioSpecPath": "assets/audio_tts/folk-pl/folk-pl.full.mp3",
+    "assetStatus": "generated"
+  }
+}

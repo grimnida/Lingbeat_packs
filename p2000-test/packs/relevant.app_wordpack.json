@@ -1,0 +1,181 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.relevant.core.v1",
+  "word": "relevant",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "관련 있는",
+    "accepted_meanings_ko": [
+      "관련 있는",
+      "관련된",
+      "관계있는",
+      "적절한",
+      "연관된",
+      "해당하는"
+    ],
+    "excluded_meanings_ko": [
+      "비슷한",
+      "유용한",
+      "인기 있는",
+      "익숙한",
+      "이용할 수 있는"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈreləvənt",
+    "full_audio_asset_id": "assets/audio_tts/relevant/relevant.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈrel",
+        "cumulative_spelling": "rel",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈrelə",
+        "cumulative_spelling": "rele",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈreləvənt",
+        "cumulative_spelling": "relevant",
+        "audio_asset_id": "assets/audio_tts/relevant/relevant.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/relevant/relevant.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 도서관 책상, 앞에 강아지 그림 숙제 쪽지 · 그 뒤 책장에 표지가 저마다 다른 책들 (자동차 · 별 · 사과 · 강아지 · 배 · 강아지 · 꽃 · 강아지) → 내 검지가 책장을 따라 쭉 훑음 → 강아지 표지 책만 한 권씩 빠져나와 쪽지 옆에 탁 · 탁 · 탁 (다른 책은 그대로) → 화면이 쪽지와 책 세 권으로 다가감 → 책 세 권 핑크 윤곽 → 책에서 쪽지까지 초록 막대 + \"관련 있는\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "ob_car",
+          "ob_star",
+          "ob_apple",
+          "ob_pear",
+          "ob_flower"
+        ],
+        "description_ko": "책장에 꽂힌 여러 표지 책",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "ob_car",
+          "ob_star",
+          "ob_apple",
+          "ob_pear",
+          "ob_flower",
+          "note"
+        ],
+        "description_ko": "책상 위 강아지 숙제 쪽지",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "ob_car",
+          "ob_star",
+          "ob_apple",
+          "ob_pear",
+          "ob_flower",
+          "note",
+          "d0",
+          "d1",
+          "d2",
+          "link"
+        ],
+        "description_ko": "쪽지 옆에 모인 강아지 책 세 권 — 숙제와 이어진 책",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13400,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "숙제와 이어진 책, 관련 있는!!!",
+    "anchor_group_id": "d1"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "relevant",
+    "spelling_chunks": [
+      "rel",
+      "rele",
+      "relevant"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/relevant/relevant.master.svg",
+    "motionRecipePath": "motion_recipes/relevant.motion.json",
+    "audioSpecPath": "assets/audio_tts/relevant/relevant.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.reservation.core.v1",
+  "word": "reservation",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "reservation.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/reservation.motion.json",
+    "fallback_svg_path": "assets/images/reservation/reservation.master.svg",
+    "artboard": "reservation",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/reservation/reservation.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/reservation/reservation.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/reservation/reservation.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/reservation/reservation.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "reservation.app_wordpack.json",
+      "bytes": 4894,
+      "sha256": "21fb5a0a445b52422d08048ca2fcc57e9bae6f6c2c1e0000faa2f3a0ac00cd7a"
+    }
+  ]
+}

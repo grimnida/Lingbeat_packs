@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.aware.core.v1",
+  "word": "aware",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "aware.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/aware.motion.json",
+    "fallback_svg_path": "assets/images/aware/aware.master.svg",
+    "artboard": "aware",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/aware/aware.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/aware/aware.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/aware/aware.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/aware/aware.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "aware.app_wordpack.json",
+      "bytes": 4752,
+      "sha256": "228bb085682d3e5e49554b745b219b6f3328811feaaa14de706d6341d34793f1"
+    }
+  ]
+}

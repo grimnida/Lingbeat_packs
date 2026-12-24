@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.animate.core.v1",
+  "word": "animate",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "animate.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/animate.motion.json",
+    "fallback_svg_path": "assets/images/animate/animate.master.svg",
+    "artboard": "animate",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/animate/animate.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/animate/animate.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/animate/animate.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/animate/animate.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "animate.app_wordpack.json",
+      "bytes": 4746,
+      "sha256": "fefab793886ade64ffab69c00c01d3abc4e5b6cf19ac805fc74459943dba6567"
+    }
+  ]
+}

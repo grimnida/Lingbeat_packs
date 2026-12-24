@@ -1,0 +1,171 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.senior.core.v1",
+  "word": "senior",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "연장자",
+    "accepted_meanings_ko": [
+      "연장자",
+      "어르신",
+      "노인",
+      "손윗사람",
+      "경로 우대 대상",
+      "상급자"
+    ],
+    "excluded_meanings_ko": [
+      "아랫사람",
+      "손님",
+      "학생",
+      "환자",
+      "고객"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈsiːniər",
+    "full_audio_asset_id": "assets/audio_tts/senior/senior.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈsiː",
+        "cumulative_spelling": "se",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈsiːni",
+        "cumulative_spelling": "seni",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈsiːniər",
+        "cumulative_spelling": "senior",
+        "audio_asset_id": "assets/audio_tts/senior/senior.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/senior/senior.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "수영장 매표 창구, 줄에 젊은 남자 · 젊은 여자 · 지팡이를 짚은 흰머리 할아버지 → 앞의 두 젊은이가 파란 표를 받고 빠르게 지나감 → 할아버지가 신분증을 창구에 내밂 → 직원이 파랑이 아닌 금색 표를 건넴 (화면이 할아버지 흰머리 · 주름과 금색 표로 다가감) → 할아버지가 천천히 입구 쪽으로 → 할아버지 전신 초록 윤곽 + 위에 \"연장자\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "floor",
+          "gate"
+        ],
+        "description_ko": "수영장 입구",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "floor",
+          "gate",
+          "booth"
+        ],
+        "description_ko": "매표 창구와 직원",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "floor",
+          "gate",
+          "booth",
+          "gp",
+          "gold",
+          "link"
+        ],
+        "description_ko": "금색 표를 받은 지팡이 흰머리 할아버지",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11250,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "나이 지긋한 연장자!!!",
+    "anchor_group_id": "gp"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "senior",
+    "spelling_chunks": [
+      "se",
+      "seni",
+      "senior"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/senior/senior.master.svg",
+    "motionRecipePath": "motion_recipes/senior.motion.json",
+    "audioSpecPath": "assets/audio_tts/senior/senior.full.mp3",
+    "assetStatus": "generated"
+  }
+}

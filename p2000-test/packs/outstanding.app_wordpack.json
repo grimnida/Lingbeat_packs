@@ -1,0 +1,173 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.outstanding.core.v1",
+  "word": "outstanding",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "뛰어난",
+    "accepted_meanings_ko": [
+      "뛰어난",
+      "눈에 띄는",
+      "탁월한",
+      "두드러진",
+      "훌륭한",
+      "걸출한"
+    ],
+    "excluded_meanings_ko": [
+      "독특한",
+      "아름다운",
+      "유명한",
+      "다른",
+      "운 좋은"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "aʊtˈstændɪŋ",
+    "full_audio_asset_id": "assets/audio_tts/outstanding/outstanding.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "aʊt",
+        "cumulative_spelling": "out",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "aʊtˈstæn",
+        "cumulative_spelling": "outstan",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "aʊtˈstændɪŋ",
+        "cumulative_spelling": "outstanding",
+        "audio_asset_id": "assets/audio_tts/outstanding/outstanding.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/outstanding/outstanding.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 미술실 게시판, 같은 크기 고양이 그림 종이 다섯 장이 뒤집힌 채 붙어 있음 → 내 손이 한 장씩 뒤집음: 동그라미 얼굴 · 막대 다리 · 삐뚤삐뚤 · 반만 색칠한 평범한 고양이 → 마지막 가운데 장을 천천히 뒤집자 털 결 · 반짝이는 눈 · 그림자까지 살아 있는 듯한 고양이 → 넷은 옅어지고 가운데만 또렷 (화면이 그 한 장으로 다가감) → 가운데 그림 핑크 윤곽 → 아래로 옆 그림까지 초록 막대 + \"뛰어난\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "board"
+        ],
+        "description_ko": "미술실 코르크 게시판",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "board",
+          "c0",
+          "c1",
+          "c3",
+          "c4"
+        ],
+        "description_ko": "평범한 고양이 그림 넷",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "board",
+          "c0",
+          "c1",
+          "c3",
+          "c4",
+          "c2",
+          "link"
+        ],
+        "description_ko": "가운데 살아 있는 듯한 고양이 그림 — 혼자 뛰어남",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "다른 그림보다 훨씬 뛰어난!!!",
+    "anchor_group_id": "c2"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "outstanding",
+    "spelling_chunks": [
+      "out",
+      "outstan",
+      "outstanding"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/outstanding/outstanding.master.svg",
+    "motionRecipePath": "motion_recipes/outstanding.motion.json",
+    "audioSpecPath": "assets/audio_tts/outstanding/outstanding.full.mp3",
+    "assetStatus": "generated"
+  }
+}

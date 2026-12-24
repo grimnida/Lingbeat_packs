@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.interest.core.v1",
+  "word": "interest",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "관심",
+    "accepted_meanings_ko": [
+      "관심",
+      "흥미",
+      "호기심",
+      "관심사",
+      "흥미로움"
+    ],
+    "excluded_meanings_ko": [
+      "주의",
+      "매력",
+      "취미",
+      "욕구",
+      "이자"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈɪntrəst",
+    "full_audio_asset_id": "assets/audio_tts/interest/interest.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈɪn",
+        "cumulative_spelling": "in",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈɪntə",
+        "cumulative_spelling": "inte",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈɪntrəst",
+        "cumulative_spelling": "interest",
+        "audio_asset_id": "assets/audio_tts/interest/interest.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/interest/interest.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "과학관 진열실, 유리 진열대 셋에 공룡 뼈 · 로봇 팔 · 놋쇠 망원경 → 노란 셔츠 소년이 무심한 얼굴로 걸어가며 공룡 뼈와 로봇 팔을 지나침 → 망원경 앞에서 발이 멈칫하고 고개가 돌아감 → 천천히 몸이 앞으로 기울고 발뒤꿈치가 들려 얼굴이 망원경 바로 앞까지, 눈에서 망원경까지 흰 점선 (화면이 다가감) → 손가락이 유리에 살짝 닿음 → 소년 · 흰 점선 · 망원경을 감싼 초록 윤곽 + \"관심\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "dino",
+          "robot"
+        ],
+        "description_ko": "진열실의 공룡 뼈 · 로봇 팔 진열대",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "dino",
+          "robot",
+          "tele"
+        ],
+        "description_ko": "놋쇠 망원경 진열대",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "dino",
+          "robot",
+          "tele",
+          "lean",
+          "sight",
+          "link"
+        ],
+        "description_ko": "망원경 쪽으로 몸이 기운 소년과 시선",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "눈을 뗄 수 없는 관심!!!",
+    "anchor_group_id": "tele"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "interest",
+    "spelling_chunks": [
+      "in",
+      "inte",
+      "interest"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/interest/interest.master.svg",
+    "motionRecipePath": "motion_recipes/interest.motion.json",
+    "audioSpecPath": "assets/audio_tts/interest/interest.full.mp3",
+    "assetStatus": "generated"
+  }
+}

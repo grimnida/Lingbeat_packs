@@ -1,0 +1,163 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.odd.core.v1",
+  "word": "odd",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "이상한",
+    "accepted_meanings_ko": [
+      "이상한",
+      "기묘한",
+      "특이한",
+      "괴상한",
+      "별난",
+      "묘한"
+    ],
+    "excluded_meanings_ko": [
+      "웃긴",
+      "무서운",
+      "평범한",
+      "놀란",
+      "짝수의"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ɑːd",
+    "full_audio_asset_id": "assets/audio_tts/odd/odd.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ɑː",
+        "cumulative_spelling": "o",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ɑːd",
+        "cumulative_spelling": "od",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ɑːd",
+        "cumulative_spelling": "odd",
+        "audio_asset_id": "assets/audio_tts/odd/odd.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/odd/odd.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "마른 흙길이 있는 마을, 남색 제복 경찰관이 서서 수첩에 적고 길 저편에 흰 닭 한 마리 → 닭이 날개를 몸에 붙이고 몸을 낮춤 → 발을 하나도 안 움직이고 얼음 위처럼 쭉 미끄러져 와 경찰관 발 앞에서 딱 섬 (화면이 닭과 경찰관 발로 다가감) → 경찰관이 수첩을 내리고 고개를 갸웃하며 닭을 내려다봄 → 닭 핑크 → 닭에서 경찰관 머리까지 초록 막대 + \"이상한\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "마른 흙길 마을",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "마른 흙길 마을",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "police",
+          "chick",
+          "link"
+        ],
+        "description_ko": "미끄러져 와 발 앞에 꼿꼿이 선 닭",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12000,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "닭이 미끄러져 오다니 이상한!!!",
+    "anchor_group_id": "chick"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "odd",
+    "spelling_chunks": [
+      "o",
+      "od",
+      "odd"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/odd/odd.master.svg",
+    "motionRecipePath": "motion_recipes/odd.motion.json",
+    "audioSpecPath": "assets/audio_tts/odd/odd.full.mp3",
+    "assetStatus": "generated"
+  }
+}

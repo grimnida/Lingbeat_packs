@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.playwright.core.v1",
+  "word": "playwright",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "극작가",
+    "accepted_meanings_ko": [
+      "극작가",
+      "희곡 작가",
+      "각본가",
+      "대본 작가"
+    ],
+    "excluded_meanings_ko": [
+      "감독",
+      "소설가",
+      "배우",
+      "시인",
+      "기자"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈpleɪraɪt",
+    "full_audio_asset_id": "assets/audio_tts/playwright/playwright.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈpleɪ",
+        "cumulative_spelling": "play",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈpleɪraɪ",
+        "cumulative_spelling": "playwri",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈpleɪraɪt",
+        "cumulative_spelling": "playwright",
+        "audio_asset_id": "assets/audio_tts/playwright/playwright.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/playwright/playwright.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "극장: 붉은 막이 열린 빈 무대 · 무대 아래 왼쪽 작은 탁자에서 스탠드 불 아래 안경 쓴 사람이 종이에 펜으로 쓰고 있음 · 무대 끝에 옛 무대옷 두 사람이 빈손으로 기다림 → 빠르게 써 내려가 다 쓴 종이 한 장을 무대 위 두 사람에게 건넴 → 두 사람이 종이를 읽고 무대 가운데로 나가 연기 시작 (한 명 무릎 꿇고 한 명 팔 벌림) · 조명이 켜짐 → 화면이 쓰는 손과 종이 뭉치로 다가감 → 탁자의 사람은 계속 씀 → 쓰는 사람 초록 윤곽 + \"극작가\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "stage"
+        ],
+        "description_ko": "극장 무대",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "stage",
+          "light",
+          "kneel",
+          "open"
+        ],
+        "description_ko": "종이대로 연기하는 두 배우와 조명",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "stage",
+          "light",
+          "kneel",
+          "open",
+          "writer",
+          "link"
+        ],
+        "description_ko": "무대 아래 탁자에서 쓰는 사람",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10450,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "대본 쓰는 극작가!!!",
+    "anchor_group_id": "writer"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "playwright",
+    "spelling_chunks": [
+      "play",
+      "playwri",
+      "playwright"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/playwright/playwright.master.svg",
+    "motionRecipePath": "motion_recipes/playwright.motion.json",
+    "audioSpecPath": "assets/audio_tts/playwright/playwright.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.ingredient.core.v1",
+  "word": "ingredient",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "재료",
+    "accepted_meanings_ko": [
+      "재료",
+      "성분",
+      "요소",
+      "구성 요소",
+      "식재료",
+      "원료"
+    ],
+    "excluded_meanings_ko": [
+      "요리법",
+      "식료품",
+      "혼합물",
+      "디저트",
+      "도구"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ɪnˈɡriːdiənt",
+    "full_audio_asset_id": "assets/audio_tts/ingredient/ingredient.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ɪn",
+        "cumulative_spelling": "in",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ɪnˈɡriː",
+        "cumulative_spelling": "ingre",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ɪnˈɡriːdiənt",
+        "cumulative_spelling": "ingredient",
+        "audio_asset_id": "assets/audio_tts/ingredient/ingredient.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/ingredient/ingredient.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 빈 나무 조리대 · 벽에 딸기 케이크 그림 카드 · 빈 그릇 → 내 손가락이 카드 속 케이크를 톡 짚음 → 내 손이 밀가루 봉지 · 버터 · 달걀 두 개 · 우유 팩 · 설탕 그릇을 하나씩 그릇 앞에 일렬로 놓음 → 화면이 나란히 선 다섯으로 다가감 (카드도 모서리에) · 흰 집중선 → 카드 속 케이크에서 점선 다섯 가닥이 하나씩 내려와 재료마다 닿음 → 재료 다섯 초록 윤곽 + 아래 \"재료\" → 멈춤 (섞지 않음)",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bowl"
+        ],
+        "description_ko": "빈 조리대와 빈 그릇",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bowl",
+          "card"
+        ],
+        "description_ko": "벽의 케이크 그림 카드",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "bowl",
+          "card",
+          "dot0",
+          "dot1",
+          "dot2",
+          "dot3",
+          "dot4",
+          "flour",
+          "butter",
+          "eggs",
+          "milk",
+          "sugar",
+          "link"
+        ],
+        "description_ko": "케이크와 점선으로 이어진 재료 다섯 — 재료",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12150,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "케이크를 만드는 재료!!!",
+    "anchor_group_id": "flour"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "ingredient",
+    "spelling_chunks": [
+      "in",
+      "ingre",
+      "ingredient"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/ingredient/ingredient.master.svg",
+    "motionRecipePath": "motion_recipes/ingredient.motion.json",
+    "audioSpecPath": "assets/audio_tts/ingredient/ingredient.full.mp3",
+    "assetStatus": "generated"
+  }
+}

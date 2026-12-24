@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.confidence.core.v1",
+  "word": "confidence",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "자신감",
+    "accepted_meanings_ko": [
+      "자신감",
+      "자신",
+      "확신",
+      "당당함",
+      "자기 확신"
+    ],
+    "excluded_meanings_ko": [
+      "용기",
+      "자부심",
+      "신뢰",
+      "힘",
+      "야망"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈkɑːnfɪdəns",
+    "full_audio_asset_id": "assets/audio_tts/confidence/confidence.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈkɑːn",
+        "cumulative_spelling": "con",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈkɑːnfɪ",
+        "cumulative_spelling": "confi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈkɑːnfɪdəns",
+        "cumulative_spelling": "confidence",
+        "audio_asset_id": "assets/audio_tts/confidence/confidence.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/confidence/confidence.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "교실 앞: 하늘색 티 학생이 종이로 얼굴을 가리고 등을 굽힘 · 무릎이 떨림 · 작은 말풍선 (점 셋) → 앉은 친구들 뒷모습 · 학생이 종이 뒤로 숨음 → 짧은 세 칸: 방 거울 앞 연습 → 다시 연습 → 종이 없이 말함 (달력이 넘어감) → 다시 교실 앞 · 종이를 내려놓고 등이 쭉 펴지고 턱이 들림 · 한 손으로 친구들을 가리키며 말함 · 크고 둥근 말풍선 (화면이 몸으로 다가감) → 학생 몸 초록 윤곽 + \"자신감\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "podium",
+          "paper"
+        ],
+        "description_ko": "교실 앞 교단과 내려놓은 종이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "podium",
+          "paper",
+          "mates"
+        ],
+        "description_ko": "앉은 친구들 뒷모습",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "podium",
+          "paper",
+          "mates",
+          "tall",
+          "link"
+        ],
+        "description_ko": "가슴을 펴고 손을 펼쳐 말하는 학생",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12450,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "가슴을 편 자신감!!!",
+    "anchor_group_id": "tall"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "confidence",
+    "spelling_chunks": [
+      "con",
+      "confi",
+      "confidence"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/confidence/confidence.master.svg",
+    "motionRecipePath": "motion_recipes/confidence.motion.json",
+    "audioSpecPath": "assets/audio_tts/confidence/confidence.full.mp3",
+    "assetStatus": "generated"
+  }
+}

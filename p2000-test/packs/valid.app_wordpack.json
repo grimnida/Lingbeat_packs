@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.valid.core.v1",
+  "word": "valid",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "유효한",
+    "accepted_meanings_ko": [
+      "유효한",
+      "효력 있는",
+      "쓸 수 있는",
+      "기한 안의",
+      "타당한"
+    ],
+    "excluded_meanings_ko": [
+      "만료된",
+      "정확한",
+      "이용 가능한",
+      "공식적인",
+      "무료의"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈvælɪd",
+    "full_audio_asset_id": "assets/audio_tts/valid/valid.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "væ",
+        "cumulative_spelling": "va",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈvælɪ",
+        "cumulative_spelling": "vali",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈvælɪd",
+        "cumulative_spelling": "valid",
+        "audio_asset_id": "assets/audio_tts/valid/valid.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/valid/valid.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭, 놀이공원 개찰구 앞 · 내 두 손에 표 두 장 → 왼손의 색 바래고 줄 그어진 오래된 표를 스캐너에 댐 → 빨간 등 · 회전 막대가 꿈쩍 않고 손이 툭 막힘 → 오른손의 선명한 새 표를 스캐너에 댐 → 파랑 등 · 회전 막대가 돌아 길이 열림 (화면이 새 표와 열린 막대로 다가감) → 오래된 표는 아래로 (회색) → 새 표 핑크 → 새 표 아래 초록 막대 + \"유효한\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "gate"
+        ],
+        "description_ko": "놀이공원 개찰구",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "gate",
+          "old",
+          "hand_l",
+          "hand_r"
+        ],
+        "description_ko": "내 두 손과 오래된 표",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "gate",
+          "old",
+          "hand_l",
+          "hand_r",
+          "new",
+          "link"
+        ],
+        "description_ko": "스캐너에 댄 새 표",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13600,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "새 표는 통과, 유효한!!!",
+    "anchor_group_id": "new"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "valid",
+    "spelling_chunks": [
+      "va",
+      "vali",
+      "valid"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/valid/valid.master.svg",
+    "motionRecipePath": "motion_recipes/valid.motion.json",
+    "audioSpecPath": "assets/audio_tts/valid/valid.full.mp3",
+    "assetStatus": "generated"
+  }
+}

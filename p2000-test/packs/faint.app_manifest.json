@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.faint.core.v1",
+  "word": "faint",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "faint.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/faint.motion.json",
+    "fallback_svg_path": "assets/images/faint/faint.master.svg",
+    "artboard": "faint",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/faint/faint.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/faint/faint.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/faint/faint.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/faint/faint.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "faint.app_wordpack.json",
+      "bytes": 4742,
+      "sha256": "c512d313533a60579dd2345ad74bf8768f36079236841368865d1b1515eec014"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.yawn.core.v1",
+  "word": "yawn",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "yawn.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/yawn.motion.json",
+    "fallback_svg_path": "assets/images/yawn/yawn.master.svg",
+    "artboard": "yawn",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/yawn/yawn.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/yawn/yawn.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/yawn/yawn.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/yawn/yawn.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "yawn.app_wordpack.json",
+      "bytes": 4718,
+      "sha256": "a3dce28620421736d13d8436ba7bd722af8e9711bd95b99a0919ac317d28d8a6"
+    }
+  ]
+}

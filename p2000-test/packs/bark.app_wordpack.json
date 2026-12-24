@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.bark.core.v1",
+  "word": "bark",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "짖다",
+    "accepted_meanings_ko": [
+      "짖다",
+      "멍멍 짖다",
+      "컹컹 짖다"
+    ],
+    "excluded_meanings_ko": [
+      "울부짖다",
+      "소리치다",
+      "으르렁거리다",
+      "포효하다",
+      "소음"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "bɑːrk",
+    "full_audio_asset_id": "assets/audio_tts/bark/bark.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "b",
+        "cumulative_spelling": "b",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "bɑːr",
+        "cumulative_spelling": "bar",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "bɑːrk",
+        "cumulative_spelling": "bark",
+        "audio_asset_id": "assets/audio_tts/bark/bark.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/bark/bark.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "담장 둘린 골목 · 대문 앞에 손바닥만 한 흰 강아지 → 앞발을 버티고 입을 크게 벌림 → \"멍\" 세 번, 한 번마다 몸보다 훨씬 큰 소리 고리가 퍼져 담장을 넘음 (셋째가 가장 큼) → 작은 강아지 입과 큰 고리 (주황 톱니) → 창마다 이웃이 귀를 막음 → 강아지 머리 핑크 + 입에서 가장 큰 고리까지 막대 \"짖다\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "wall"
+        ],
+        "description_ko": "담장 골목",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "wall",
+          "nb0",
+          "nb1",
+          "nb2"
+        ],
+        "description_ko": "창마다 귀를 막는 이웃",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "wall",
+          "nb0",
+          "nb1",
+          "nb2",
+          "pup",
+          "ring2",
+          "link"
+        ],
+        "description_ko": "짖는 강아지와 퍼지는 소리 고리",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12000,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "강아지가 멍멍 짖었어!!!",
+    "anchor_group_id": "pup"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "bark",
+    "spelling_chunks": [
+      "b",
+      "bar",
+      "bark"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/bark/bark.master.svg",
+    "motionRecipePath": "motion_recipes/bark.motion.json",
+    "audioSpecPath": "assets/audio_tts/bark/bark.full.mp3",
+    "assetStatus": "generated"
+  }
+}

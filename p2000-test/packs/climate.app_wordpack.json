@@ -1,0 +1,165 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.climate.core.v1",
+  "word": "climate",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "기후",
+    "accepted_meanings_ko": [
+      "기후",
+      "풍토",
+      "기후대",
+      "지역 기후"
+    ],
+    "excluded_meanings_ko": [
+      "날씨",
+      "계절",
+      "기온",
+      "자연",
+      "환경"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈklaɪmət",
+    "full_audio_asset_id": "assets/audio_tts/climate/climate.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈklaɪ",
+        "cumulative_spelling": "cli",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈklaɪmə",
+        "cumulative_spelling": "clima",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈklaɪmət",
+        "cumulative_spelling": "climate",
+        "audio_asset_id": "assets/audio_tts/climate/climate.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/climate/climate.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "벽에 나란한 두 창 · 가운데 작은 탁상 달력: 왼쪽 창 밖 야자 · 기둥 집 마을엔 소나기, 오른쪽 창 밖 전나무 마을엔 눈 → 달력이 한 장 넘어가며 창 밖이 잠깐 흐려졌다 다시 같은 모습 → 또 한 장 · 반팔 사람 · 털모자 사람이 지나감 → 달력이 빠르게 한 바퀴 → 두 창 밖은 그대로 (흰 집중선) → 왼쪽 비 · 오른쪽 눈 계속 → 두 창 밖 초록 윤곽 + \"기후\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "벽",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "cal"
+        ],
+        "description_ko": "가운데 탁상 달력",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "cal",
+          "win_l",
+          "win_r",
+          "rain",
+          "snow",
+          "link"
+        ],
+        "description_ko": "달력이 넘어가도 늘 비 · 눈인 두 창 밖 마을",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10450,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "늘 같은 날씨, 기후!!!",
+    "anchor_group_id": "rain"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "climate",
+    "spelling_chunks": [
+      "cli",
+      "clima",
+      "climate"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/climate/climate.master.svg",
+    "motionRecipePath": "motion_recipes/climate.motion.json",
+    "audioSpecPath": "assets/audio_tts/climate/climate.full.mp3",
+    "assetStatus": "generated"
+  }
+}

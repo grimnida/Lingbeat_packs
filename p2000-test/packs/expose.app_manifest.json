@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.expose.core.v1",
+  "word": "expose",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "expose.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/expose.motion.json",
+    "fallback_svg_path": "assets/images/expose/expose.master.svg",
+    "artboard": "expose",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/expose/expose.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/expose/expose.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/expose/expose.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/expose/expose.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "expose.app_wordpack.json",
+      "bytes": 5094,
+      "sha256": "47a3c4fff07b80edab357cb65e28ba28d63c0b1fb54f89f235ce0a67dc68f03a"
+    }
+  ]
+}

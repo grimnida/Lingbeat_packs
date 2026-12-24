@@ -1,0 +1,177 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.peer.core.v1",
+  "word": "peer",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "또래",
+    "accepted_meanings_ko": [
+      "또래",
+      "동년배",
+      "같은 나이 아이들",
+      "동료",
+      "또래 집단"
+    ],
+    "excluded_meanings_ko": [
+      "친구",
+      "라이벌",
+      "반 친구",
+      "이웃",
+      "청중"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "pɪr",
+    "full_audio_asset_id": "assets/audio_tts/peer/peer.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "p",
+        "cumulative_spelling": "p",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "pɪ",
+        "cumulative_spelling": "pee",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "pɪr",
+        "cumulative_spelling": "peer",
+        "audio_asset_id": "assets/audio_tts/peer/peer.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/peer/peer.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "놀이터: 의자 열 칸짜리 아주 긴 빨간 시소 · 맨 왼쪽 칸에 나 (무릎 · 손잡이 쥔 두 손) · 시소는 내 쪽으로 기울어 땅에 닿음 → 나와 같은 감색 교복 · 같은 키 아이들이 남은 칸에 하나씩 앉을 때마다 시소가 조금씩 올라옴 → 마지막 아이가 앉자 열 칸 시소가 딱 수평 · 모든 머리 높이가 한 줄 (화면이 한 줄로 다가감 · 흰 집중선) → 수평 그대로 → 시소 위 같은 나이 아이들 아홉 초록 윤곽 + \"또래\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "pivot",
+          "seesaw"
+        ],
+        "description_ko": "놀이터 긴 시소와 나",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "pivot",
+          "seesaw",
+          "me"
+        ],
+        "description_ko": "같은 교복 아이들이 하나씩 앉음",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "pivot",
+          "seesaw",
+          "me",
+          "kid0",
+          "kid1",
+          "kid2",
+          "kid3",
+          "kid4",
+          "kid5",
+          "kid6",
+          "kid7",
+          "kid8",
+          "link"
+        ],
+        "description_ko": "수평 한 줄로 맞은 같은 나이 아이들 (또래)",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10450,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "나와 같은 또래!!!",
+    "anchor_group_id": "kid4"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "peer",
+    "spelling_chunks": [
+      "p",
+      "pee",
+      "peer"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/peer/peer.master.svg",
+    "motionRecipePath": "motion_recipes/peer.motion.json",
+    "audioSpecPath": "assets/audio_tts/peer/peer.full.mp3",
+    "assetStatus": "generated"
+  }
+}

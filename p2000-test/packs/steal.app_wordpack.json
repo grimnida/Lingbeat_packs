@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.steal.core.v1",
+  "word": "steal",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "훔치다",
+    "accepted_meanings_ko": [
+      "훔치다",
+      "도둑질하다",
+      "슬쩍하다",
+      "빼앗다",
+      "가져가다"
+    ],
+    "excluded_meanings_ko": [
+      "빌리다",
+      "숨기다",
+      "줍다",
+      "잃어버리다",
+      "고르다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "stiːl",
+    "full_audio_asset_id": "assets/audio_tts/steal/steal.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "st",
+        "cumulative_spelling": "st",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "stiː",
+        "cumulative_spelling": "stea",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "stiːl",
+        "cumulative_spelling": "steal",
+        "audio_asset_id": "assets/audio_tts/steal/steal.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/steal/steal.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "카페 바깥 둥근 테이블: 노란 옷 청년이 테이블에 빨간 지갑을 두고 등을 돌려 카운터 쪽으로 감 → 오른쪽 아래에서 줄무늬 소매 · 검은 장갑 손이 살금살금 뻗어 나옴 → 장갑 손가락이 지갑을 집음 (청년은 여전히 등) → 지갑이 장갑 손에 쥐인 채 테이블 가장자리 → 아래 → 외투 주머니 입구로 (화면이 손 · 지갑 · 빈 테이블로 다가감) → 청년이 커피를 들고 돌아서 빈 테이블을 보고 놀람 → 장갑 손 핑크 → 초록 화살표 + \"훔치다\" → 빨간 지갑 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "카페 테이블",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "owner",
+          "coat"
+        ],
+        "description_ko": "등을 돌린 청년과 외투",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "owner",
+          "coat",
+          "table",
+          "grip",
+          "link"
+        ],
+        "description_ko": "지갑을 쥐고 주머니로 가져간 장갑 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13700,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "지갑을 몰래 훔쳤어!!!",
+    "anchor_group_id": "grip"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "steal",
+    "spelling_chunks": [
+      "st",
+      "stea",
+      "steal"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/steal/steal.master.svg",
+    "motionRecipePath": "motion_recipes/steal.motion.json",
+    "audioSpecPath": "assets/audio_tts/steal/steal.full.mp3",
+    "assetStatus": "generated"
+  }
+}

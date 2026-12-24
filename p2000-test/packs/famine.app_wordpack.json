@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.famine.core.v1",
+  "word": "famine",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "기근",
+    "accepted_meanings_ko": [
+      "기근",
+      "흉년",
+      "식량 부족",
+      "굶주림",
+      "기아"
+    ],
+    "excluded_meanings_ko": [
+      "가뭄",
+      "가난",
+      "수확",
+      "홍수",
+      "다이어트"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈfæmɪn",
+    "full_audio_asset_id": "assets/audio_tts/famine/famine.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈfæ",
+        "cumulative_spelling": "fa",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈfæm",
+        "cumulative_spelling": "fam",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈfæmɪn",
+        "cumulative_spelling": "famine",
+        "audio_asset_id": "assets/audio_tts/famine/famine.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/famine/famine.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "넓은 밭: 땅이 거북 등처럼 갈라지고 옥수수 줄기가 누렇게 말라 꺾임 → 화면이 오른쪽으로 옮겨 가 문이 활짝 열린 텅 빈 나무 곡식 창고 (바닥에 낟알 몇 개) → 창고 앞에 빈 그릇을 든 마을 사람 여섯이 한 줄로 서 있음 (어깨 처짐) → 빈 창고 문과 빈 그릇 줄이 한 화면에서 멈춤 (주황 톱니 · 밭 회색) → 빈 창고 + 줄 선 사람들 초록 윤곽 + \"기근\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "field"
+        ],
+        "description_ko": "갈라진 밭",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "field",
+          "corn1",
+          "corn2"
+        ],
+        "description_ko": "말라 꺾인 옥수수 줄기",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "field",
+          "corn1",
+          "corn2",
+          "barn",
+          "villagers",
+          "link"
+        ],
+        "description_ko": "텅 빈 곡식 창고 앞 빈 그릇을 든 마을 사람 줄",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10450,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "온 마을의 기근!!!",
+    "anchor_group_id": "villagers"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "famine",
+    "spelling_chunks": [
+      "fa",
+      "fam",
+      "famine"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/famine/famine.master.svg",
+    "motionRecipePath": "motion_recipes/famine.motion.json",
+    "audioSpecPath": "assets/audio_tts/famine/famine.full.mp3",
+    "assetStatus": "generated"
+  }
+}

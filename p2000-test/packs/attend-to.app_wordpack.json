@@ -1,0 +1,177 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.attend-to.core.v1",
+  "word": "attend to",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "~에 주의를 기울이다",
+    "accepted_meanings_ko": [
+      "~에 주의를 기울이다",
+      "주의를 기울이다",
+      "주목하다",
+      "귀 기울이다",
+      "신경 쓰다",
+      "처리하다",
+      "돌보다"
+    ],
+    "excluded_meanings_ko": [
+      "알아채다",
+      "찾다",
+      "무시하다",
+      "우연히 만나다",
+      "구경하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "əˈtɛnd tuː",
+    "full_audio_asset_id": "assets/audio_tts/attend-to/attend-to.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ə",
+        "cumulative_spelling": "at",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "əˈtɛnd",
+        "cumulative_spelling": "attend",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "əˈtɛnd tuː",
+        "cumulative_spelling": "attend to",
+        "audio_asset_id": "assets/audio_tts/attend-to/attend-to.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/attend-to/attend-to.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "캠핑장 큰 나무에 랜턴 · 작은 새집 · 줄에 걸린 수건이 가만히 달려 있고 컵을 든 아이가 멍하니 나무를 봄 → 오른쪽 위 가지 하나만 부르르 흔들리고 잎 두 장이 떨어짐 → 아이가 고개를 들고 눈에서 핑크 점선이 랜턴 · 새집 · 수건을 지나쳐 흔들린 가지 (다람쥐) 에 멈춤 → 모두 멈춤 (화면이 아이 얼굴과 가지로 다가감) → 아이는 차분히 고개를 든 채 그대로 → 아이 얼굴 핑크 → 초록 화살표 + \"~에 주의를 기울이다\" → 가지 위 다람쥐 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "tree",
+          "lantern",
+          "birdh",
+          "towel"
+        ],
+        "description_ko": "캠핑장 큰 나무와 가만히 달린 랜턴 · 새집 · 수건",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "tree",
+          "lantern",
+          "birdh",
+          "towel",
+          "kid"
+        ],
+        "description_ko": "고개를 든 컵 든 아이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "tree",
+          "lantern",
+          "birdh",
+          "towel",
+          "kid",
+          "branch",
+          "link"
+        ],
+        "description_ko": "흔들린 가지 위 다람쥐",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12700,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "움직이는 것에 주의를 기울여!!!",
+    "anchor_group_id": "branch"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "attend to",
+    "spelling_chunks": [
+      "at",
+      "attend",
+      "attend to"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/attend-to/attend-to.master.svg",
+    "motionRecipePath": "motion_recipes/attend-to.motion.json",
+    "audioSpecPath": "assets/audio_tts/attend-to/attend-to.full.mp3",
+    "assetStatus": "generated"
+  }
+}

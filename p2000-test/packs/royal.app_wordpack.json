@@ -1,0 +1,164 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.royal.core.v1",
+  "word": "royal",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "왕의",
+    "accepted_meanings_ko": [
+      "왕의",
+      "왕실의",
+      "국왕의",
+      "왕족의",
+      "임금의"
+    ],
+    "excluded_meanings_ko": [
+      "고대의",
+      "금으로 된",
+      "부유한",
+      "유명한",
+      "귀족의"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈrɔɪəl",
+    "full_audio_asset_id": "assets/audio_tts/royal/royal.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈrɔɪ",
+        "cumulative_spelling": "ro",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈrɔɪə",
+        "cumulative_spelling": "roy",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈrɔɪəl",
+        "cumulative_spelling": "royal",
+        "audio_asset_id": "assets/audio_tts/royal/royal.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/royal/royal.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 · 오래된 궁 전시실, 앞에 천을 덮은 유리 진열장 · 위 벽에 천을 덮은 금테 액자 → 안내원 손이 진열장 천을 걷자 금관과 접힌 붉은 망토 → 위 액자 천도 걷자 그림 속 사람이 바로 그 금관과 붉은 망토를 쓰고 의자에 앉아 있음 · 핑크 시선 점선이 진열장 금관 → 그림 속 금관 → 두 금관으로 다가감 (흰 집중선) → 금관 · 망토 핑크 → 위로 그림 속 사람 쪽 초록 막대 + \"왕의\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "궁 전시실 벽",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "case"
+        ],
+        "description_ko": "금관과 망토를 쓴 그림 속 사람",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "case",
+          "portrait",
+          "treas",
+          "link"
+        ],
+        "description_ko": "진열장 속 금관과 붉은 망토",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12400,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "왕이 쓰던 금관, 왕의!!!",
+    "anchor_group_id": "treas"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "royal",
+    "spelling_chunks": [
+      "ro",
+      "roy",
+      "royal"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/royal/royal.master.svg",
+    "motionRecipePath": "motion_recipes/royal.motion.json",
+    "audioSpecPath": "assets/audio_tts/royal/royal.full.mp3",
+    "assetStatus": "generated"
+  }
+}

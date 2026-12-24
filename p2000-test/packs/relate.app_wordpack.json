@@ -1,0 +1,173 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.relate.core.v1",
+  "word": "relate",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "관련되다",
+    "accepted_meanings_ko": [
+      "관련되다",
+      "관련 있다",
+      "연관되다",
+      "관련시키다",
+      "관계가 있다"
+    ],
+    "excluded_meanings_ko": [
+      "붙이다",
+      "추천하다",
+      "닮다",
+      "모으다",
+      "따라가다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "rɪˈleɪt",
+    "full_audio_asset_id": "assets/audio_tts/relate/relate.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "rɪ",
+        "cumulative_spelling": "re",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "rɪˈleɪ",
+        "cumulative_spelling": "rela",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "rɪˈleɪt",
+        "cumulative_spelling": "relate",
+        "audio_asset_id": "assets/audio_tts/relate/relate.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/relate/relate.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 휴대폰: 딸기 케이크 · 펭귄 · 축구공 영상 칸 셋 → 엄지로 펭귄 칸을 누르자 펭귄 영상이 커지고 케이크 · 축구공은 밀려 나감 → 아래 빈 자리에 아기 펭귄 · 펭귄 인형 · 펭귄 무리 칸이 하나씩 올라와 붙고 그때마다 큰 영상의 펭귄과 흰 빛줄로 이어짐 → 빛줄 셋이 함께 굵어짐 (화면이 다가감) → 펭귄이 까딱할 때마다 빛줄이 함께 출렁 → 세 칸 핑크 → 초록 막대 + \"관련되다\" → 큰 펭귄 영상 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "phone"
+        ],
+        "description_ko": "내가 든 휴대폰",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "phone",
+          "vid"
+        ],
+        "description_ko": "화면 위 큰 펭귄 영상",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "phone",
+          "vid",
+          "peng",
+          "t0",
+          "t1",
+          "t2",
+          "k0",
+          "k1",
+          "k2",
+          "topic",
+          "link"
+        ],
+        "description_ko": "펭귄 영상과 빛줄로 이어진 세 칸",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12800,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "서로 이어져 관련되다!!!",
+    "anchor_group_id": "t1"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "relate",
+    "spelling_chunks": [
+      "re",
+      "rela",
+      "relate"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/relate/relate.master.svg",
+    "motionRecipePath": "motion_recipes/relate.motion.json",
+    "audioSpecPath": "assets/audio_tts/relate/relate.full.mp3",
+    "assetStatus": "generated"
+  }
+}

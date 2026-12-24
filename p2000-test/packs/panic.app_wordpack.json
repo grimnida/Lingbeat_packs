@@ -1,0 +1,183 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.panic.core.v1",
+  "word": "panic",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "겁에 질리다",
+    "accepted_meanings_ko": [
+      "겁에 질리다",
+      "당황하다",
+      "공황 상태가 되다",
+      "어쩔 줄 모르다",
+      "허둥대다"
+    ],
+    "excluded_meanings_ko": [
+      "서두르다",
+      "놀라게 하다",
+      "탈출하다",
+      "애쓰다",
+      "불평하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈpænɪk",
+    "full_audio_asset_id": "assets/audio_tts/panic/panic.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈpæ",
+        "cumulative_spelling": "pa",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈpæn",
+        "cumulative_spelling": "pan",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈpænɪk",
+        "cumulative_spelling": "panic",
+        "audio_asset_id": "assets/audio_tts/panic/panic.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/panic/panic.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "부엌: 흰 옷 요리사가 한 손으로 프라이팬을 차분히 흔듦 · 조리대에 물컵 · 뚜껑과 국자 · 소금통과 행주 · 전화기 → 팬에서 불기둥이 확 솟음 → 요리사가 뒤로 물러나 굳음 (눈 커짐 · 입 벌림) → 팔이 둘 · 넷 · 여섯으로 늘며 허공을 휘젓고 물건들을 집었다 놓침 · 물건이 공중에 흩어짐 → 엉킨 여섯 팔과 놀란 얼굴로 화면이 다가감 (주황 톱니) → 물건을 다 떨어뜨리고 덜덜 (불은 그대로) → 요리사 핑크 + 얼굴에서 불기둥까지 초록 막대 + \"겁에 질리다\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "counter",
+          "it0",
+          "it1",
+          "it2",
+          "it3"
+        ],
+        "description_ko": "부엌 조리대와 물건들",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "counter",
+          "it0",
+          "it1",
+          "it2",
+          "it3"
+        ],
+        "description_ko": "조리대 위 물건들",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "counter",
+          "it0",
+          "it1",
+          "it2",
+          "it3",
+          "fire",
+          "body",
+          "arm0",
+          "arm1",
+          "arm2",
+          "arm3",
+          "arm4",
+          "arm5",
+          "link"
+        ],
+        "description_ko": "불기둥과 여섯 팔로 허둥대는 요리사",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14300,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "불기둥에 겁에 질렸어!!!",
+    "anchor_group_id": "body"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "panic",
+    "spelling_chunks": [
+      "pa",
+      "pan",
+      "panic"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/panic/panic.master.svg",
+    "motionRecipePath": "motion_recipes/panic.motion.json",
+    "audioSpecPath": "assets/audio_tts/panic/panic.full.mp3",
+    "assetStatus": "generated"
+  }
+}

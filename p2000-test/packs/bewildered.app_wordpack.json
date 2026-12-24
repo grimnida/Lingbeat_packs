@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.bewildered.core.v1",
+  "word": "bewildered",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "당황한",
+    "accepted_meanings_ko": [
+      "당황한",
+      "어리둥절한",
+      "어쩔 줄 모르는",
+      "얼떨떨한",
+      "갈피를 못 잡는"
+    ],
+    "excluded_meanings_ko": [
+      "창피한",
+      "궁금한",
+      "몹시 화난",
+      "기쁜",
+      "지친"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "bɪˈwɪldərd",
+    "full_audio_asset_id": "assets/audio_tts/bewildered/bewildered.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "bɪ",
+        "cumulative_spelling": "be",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "bɪˈwɪl",
+        "cumulative_spelling": "bewil",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "bɪˈwɪldərd",
+        "cumulative_spelling": "bewildered",
+        "audio_asset_id": "assets/audio_tts/bewildered/bewildered.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/bewildered/bewildered.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "아파트 현관: 장바구니 든 집주인이 편한 얼굴로 열쇠를 꽂음 (문 옆 자기 얼굴 문패) → 문이 열리자 거실 소파에 펭귄 셋이 귤을 들고 태연히 고개만 돌림 → 집주인 눈이 동그래짐 → 한 걸음 물러나 문패를 봄 → 뒷머리를 긁적이며 고개가 기욺 → 얼굴 위 보라 물음표 셋 (멈춤 · 확대) → 문패 · 펭귄 소파 · 굳은 집주인이 한 화면 → 집주인 핑크 윤곽 + 아래 초록 막대 + \"당황한\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "door"
+        ],
+        "description_ko": "현관문과 문패",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "door",
+          "sofa",
+          "tv"
+        ],
+        "description_ko": "열린 문 안 소파의 펭귄 셋",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "door",
+          "sofa",
+          "tv",
+          "own",
+          "qm",
+          "link"
+        ],
+        "description_ko": "머리를 긁으며 굳은 집주인",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12600,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "내 집에 펭귄이? 너무 당황한!!!",
+    "anchor_group_id": "own"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "bewildered",
+    "spelling_chunks": [
+      "be",
+      "bewil",
+      "bewildered"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/bewildered/bewildered.master.svg",
+    "motionRecipePath": "motion_recipes/bewildered.motion.json",
+    "audioSpecPath": "assets/audio_tts/bewildered/bewildered.full.mp3",
+    "assetStatus": "generated"
+  }
+}

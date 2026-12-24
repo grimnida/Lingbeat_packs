@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.disorder.core.v1",
+  "word": "disorder",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "disorder.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/disorder.motion.json",
+    "fallback_svg_path": "assets/images/disorder/disorder.master.svg",
+    "artboard": "disorder",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/disorder/disorder.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/disorder/disorder.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/disorder/disorder.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/disorder/disorder.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "disorder.app_wordpack.json",
+      "bytes": 4750,
+      "sha256": "4f2e85d0771ac3b9c641951eb7ac8a67859a5dddef16387fa3d6c08c4dfe0d46"
+    }
+  ]
+}

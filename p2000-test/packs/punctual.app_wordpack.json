@@ -1,0 +1,189 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.punctual.core.v1",
+  "word": "punctual",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "시간을 엄수하는",
+    "accepted_meanings_ko": [
+      "시간을 엄수하는",
+      "시간을 잘 지키는",
+      "시간 약속을 지키는",
+      "정각에 오는",
+      "시간을 지키는"
+    ],
+    "excluded_meanings_ko": [
+      "이른",
+      "빠른",
+      "늦은",
+      "규칙적인",
+      "참을성 있는"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈpʌŋktʃuəl",
+    "full_audio_asset_id": "assets/audio_tts/punctual/punctual.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈpʌŋk",
+        "cumulative_spelling": "punc",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈpʌŋktʃu",
+        "cumulative_spelling": "punctu",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈpʌŋktʃuəl",
+        "cumulative_spelling": "punctual",
+        "audio_asset_id": "assets/audio_tts/punctual/punctual.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/punctual/punctual.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 서점 앞 약속 자리, 왼쪽 아래 내 손목시계 2시 59분 50초 · 위에 달력 띠 (월 · 수 · 금) → 월: 노랑 후드 친구가 고른 걸음으로 걸어와 초침이 12 에 닿는 순간 발이 착, 3시 · 동그라미 → 수: 파랑 점퍼로 같은 일 → 금: 화면이 시계와 친구 발로 다가가고 초침이 57 · 58 · 59 · 12 에 닿는 순간 발이 착 → 친구가 차분히 손 인사 · 동그라미 셋 → 친구 핑크 윤곽 → 아래 초록 막대 + \"시간을 엄수하는\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "shop",
+          "cal",
+          "calday",
+          "cm0",
+          "cm1",
+          "cm2"
+        ],
+        "description_ko": "서점 앞과 달력 띠의 동그라미 셋",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "shop",
+          "cal",
+          "calday",
+          "cm0",
+          "cm1",
+          "cm2",
+          "watch",
+          "hh",
+          "mh",
+          "sh",
+          "hub"
+        ],
+        "description_ko": "정각을 가리키는 내 손목시계",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "shop",
+          "cal",
+          "calday",
+          "cm0",
+          "cm1",
+          "cm2",
+          "watch",
+          "hh",
+          "mh",
+          "sh",
+          "hub",
+          "friend",
+          "link"
+        ],
+        "description_ko": "정각에 딱 도착한 친구",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 16000,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "정각에 딱, 시간을 엄수하는!!!",
+    "anchor_group_id": "friend"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "punctual",
+    "spelling_chunks": [
+      "punc",
+      "punctu",
+      "punctual"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/punctual/punctual.master.svg",
+    "motionRecipePath": "motion_recipes/punctual.motion.json",
+    "audioSpecPath": "assets/audio_tts/punctual/punctual.full.mp3",
+    "assetStatus": "generated"
+  }
+}

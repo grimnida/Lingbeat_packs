@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.defect.core.v1",
+  "word": "defect",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "defect.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/defect.motion.json",
+    "fallback_svg_path": "assets/images/defect/defect.master.svg",
+    "artboard": "defect",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/defect/defect.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/defect/defect.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/defect/defect.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/defect/defect.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "defect.app_wordpack.json",
+      "bytes": 4676,
+      "sha256": "a26841ef8a1c4ae9bb348352744045ca3f86ed080ea0b13f6d5b28b924403735"
+    }
+  ]
+}

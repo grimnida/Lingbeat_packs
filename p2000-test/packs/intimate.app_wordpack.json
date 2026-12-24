@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.intimate.core.v1",
+  "word": "intimate",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "친밀한",
+    "accepted_meanings_ko": [
+      "친밀한",
+      "아주 가까운",
+      "절친한",
+      "친한",
+      "속을 터놓는"
+    ],
+    "excluded_meanings_ko": [
+      "시끄러운",
+      "따뜻한",
+      "비좁은",
+      "비밀의",
+      "졸린"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈɪntɪmət",
+    "full_audio_asset_id": "assets/audio_tts/intimate/intimate.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ɪn",
+        "cumulative_spelling": "in",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈɪntɪ",
+        "cumulative_spelling": "inti",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈɪntɪmət",
+        "cumulative_spelling": "intimate",
+        "audio_asset_id": "assets/audio_tts/intimate/intimate.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/intimate/intimate.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "밤의 텐트 안, 손전등 하나가 켜져 있고 단발 친구와 곱슬 친구가 각자 침낭에 한 뼘 떨어져 앉아 있음 → 단발 친구가 보라색 일기장을 가슴에 안고 손가락을 입에 대며 \"쉿\" → 곱슬 친구가 침낭째 옆으로 붙어 옴 → 둘이 체크 담요 한 장을 함께 두르고, 단발 친구가 일기장을 펼쳐 귀에 대고 속삭임 → 둘이 이마를 맞대고 웃음 → 모두 멈춤 (화면이 두 친구로 다가감) → 붙어 앉은 두 친구에 핑크 윤곽 하나 → 머리 위 천장 쪽 초록 막대 + \"친밀한\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "tent"
+        ],
+        "description_ko": "밤의 텐트 안",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "tent",
+          "glow",
+          "torch"
+        ],
+        "description_ko": "켜진 손전등과 둘을 감싼 빛",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "tent",
+          "glow",
+          "torch",
+          "pair",
+          "link"
+        ],
+        "description_ko": "담요 한 장을 함께 두르고 이마를 맞댄 두 친구",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11700,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "비밀도 나누는 아주 가까운 사이, 친밀한!!!",
+    "anchor_group_id": "pair"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "intimate",
+    "spelling_chunks": [
+      "in",
+      "inti",
+      "intimate"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/intimate/intimate.master.svg",
+    "motionRecipePath": "motion_recipes/intimate.motion.json",
+    "audioSpecPath": "assets/audio_tts/intimate/intimate.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.slope.core.v1",
+  "word": "slope",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "경사",
+    "accepted_meanings_ko": [
+      "경사",
+      "비탈",
+      "경사면",
+      "비탈길",
+      "기울기",
+      "비탈면"
+    ],
+    "excluded_meanings_ko": [
+      "언덕",
+      "계단",
+      "절벽",
+      "바닥",
+      "다리"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "sloʊp",
+    "full_audio_asset_id": "assets/audio_tts/slope/slope.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "s",
+        "cumulative_spelling": "s",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "sloʊ",
+        "cumulative_spelling": "slo",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "sloʊp",
+        "cumulative_spelling": "slope",
+        "audio_asset_id": "assets/audio_tts/slope/slope.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/slope/slope.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "옆에서 본 고정 화면: 왼쪽 위 언덕 꼭대기에서 오른쪽 아래 평지까지 누런 흙 면이 길게 기움 · 꼭대기에 아이가 빨간 공을 안고 섬 → 공을 발 앞에 가만히 내려놓고 손을 뗌 (밀지 않음) → 공이 저절로 처음엔 느리게 점점 빠르게 끝까지 굴러 내려가며 흙먼지 선이 남음 → 공이 맨 아래에 닿은 순간 멈춤 (흰 집중선 · 하늘 · 평지 · 아이 · 공 회색) → 기운 면 전체 초록 윤곽 + \"경사\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "하늘 · 평지",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "kid_r",
+          "ball"
+        ],
+        "description_ko": "꼭대기의 아이와 아래 끝의 공",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "kid_r",
+          "ball",
+          "hill",
+          "link"
+        ],
+        "description_ko": "꼭대기에서 아래까지 기운 흙 면",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10250,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "공이 굴러가는 경사!!!",
+    "anchor_group_id": "hill"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "slope",
+    "spelling_chunks": [
+      "s",
+      "slo",
+      "slope"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/slope/slope.master.svg",
+    "motionRecipePath": "motion_recipes/slope.motion.json",
+    "audioSpecPath": "assets/audio_tts/slope/slope.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.continue.core.v1",
+  "word": "continue",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "계속하다",
+    "accepted_meanings_ko": [
+      "계속하다",
+      "이어서 하다",
+      "계속 해 나가다",
+      "다시 이어 가다",
+      "지속하다"
+    ],
+    "excluded_meanings_ko": [
+      "멈추다",
+      "되풀이하다",
+      "끝내다",
+      "처음부터 다시 하다",
+      "그리다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "kənˈtɪnjuː",
+    "full_audio_asset_id": "assets/audio_tts/continue/continue.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "kən",
+        "cumulative_spelling": "con",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "kənˈtɪ",
+        "cumulative_spelling": "conti",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "kənˈtɪnjuː",
+        "cumulative_spelling": "continue",
+        "audio_asset_id": "assets/audio_tts/continue/continue.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/continue/continue.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 책상 위 긴 흰 도화지, 노란 소매의 내 오른손이 하늘색 색연필로 띠 한 줄을 칠해 옴 → 심이 똑 부러져 띠가 뚝 끊김 → 부러진 색연필을 내려놓고 같은 색 새 색연필을 집음 → 새 색연필이 끊긴 그 자리에 닿자마자 같은 띠가 같은 굵기로 이어져 오른쪽으로 나아감 (화면이 이음매로 다가감) → 띠가 더 길게 이어짐 (손은 아직 칠하는 중) → 내 손 핑크 → 초록 화살표 + \"계속하다\" → 이어진 띠 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "paper"
+        ],
+        "description_ko": "책상 위 긴 도화지",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "paper",
+          "stripe_a",
+          "pbroken",
+          "hand"
+        ],
+        "description_ko": "끊긴 하늘색 띠와 부러진 색연필",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "paper",
+          "stripe_a",
+          "pbroken",
+          "hand",
+          "stripe_b",
+          "link"
+        ],
+        "description_ko": "끊긴 자리에서 이어 칠해 나아가는 띠와 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14500,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "끊긴 데서 계속했어!!!",
+    "anchor_group_id": "stripe_b"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "continue",
+    "spelling_chunks": [
+      "con",
+      "conti",
+      "continue"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/continue/continue.master.svg",
+    "motionRecipePath": "motion_recipes/continue.motion.json",
+    "audioSpecPath": "assets/audio_tts/continue/continue.full.mp3",
+    "assetStatus": "generated"
+  }
+}

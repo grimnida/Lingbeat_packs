@@ -1,0 +1,176 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.system.core.v1",
+  "word": "system",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "시스템",
+    "accepted_meanings_ko": [
+      "시스템",
+      "체계",
+      "제도",
+      "장치",
+      "계통",
+      "체제"
+    ],
+    "excluded_meanings_ko": [
+      "연결망",
+      "기계",
+      "관",
+      "규칙",
+      "기기"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈsɪstəm",
+    "full_audio_asset_id": "assets/audio_tts/system/system.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈsɪs",
+        "cumulative_spelling": "sys",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈsɪstə",
+        "cumulative_spelling": "syste",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈsɪstəm",
+        "cumulative_spelling": "system",
+        "audio_asset_id": "assets/audio_tts/system/system.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/system/system.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "벽이 투명한 2층 집 — 지붕 밑 심장 모양 물탱크 · 방마다 수도꼭지 · 벽 속 회색 관이 핏줄처럼 뻗음 → 부엌에서 아이가 컵을 들고 꼭지 앞에 섬 (물 안 나옴) → 심장 탱크가 두근 → 파란 물이 관을 타고 온 집으로 퍼짐 → 다섯 꼭지에서 동시에 물 · 아이 컵이 참 (집 전체가 화면 가득) → 두근 두근 박자에 관 전체가 맥박 → 탱크 · 관 · 꼭지 다섯 한 덩어리 초록 윤곽 + 위에 \"시스템\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "house"
+        ],
+        "description_ko": "벽이 투명한 2층 집 (회색 관)",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "house",
+          "k1"
+        ],
+        "description_ko": "컵에 물을 받은 아이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "house",
+          "k1",
+          "pipe1",
+          "pipe2",
+          "pipe3",
+          "pipe4",
+          "ht",
+          "w0",
+          "w1",
+          "w2",
+          "w3",
+          "w4",
+          "link"
+        ],
+        "description_ko": "심장 탱크에서 온 집으로 이어진 파란 관과 꼭지 다섯",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11250,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "온 집이 하나로 도는 시스템!!!",
+    "anchor_group_id": "pipe1"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "system",
+    "spelling_chunks": [
+      "sys",
+      "syste",
+      "system"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/system/system.master.svg",
+    "motionRecipePath": "motion_recipes/system.motion.json",
+    "audioSpecPath": "assets/audio_tts/system/system.full.mp3",
+    "assetStatus": "generated"
+  }
+}

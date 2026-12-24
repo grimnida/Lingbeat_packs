@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.gender.core.v1",
+  "word": "gender",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "gender.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/gender.motion.json",
+    "fallback_svg_path": "assets/images/gender/gender.master.svg",
+    "artboard": "gender",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/gender/gender.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/gender/gender.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/gender/gender.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/gender/gender.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "gender.app_wordpack.json",
+      "bytes": 5040,
+      "sha256": "7cab78e5e4e73d8f0de556f1394f4a9d499027e4d58bda29bb6d97e8c7d32528"
+    }
+  ]
+}

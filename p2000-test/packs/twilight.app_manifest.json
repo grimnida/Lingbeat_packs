@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.twilight.core.v1",
+  "word": "twilight",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "twilight.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/twilight.motion.json",
+    "fallback_svg_path": "assets/images/twilight/twilight.master.svg",
+    "artboard": "twilight",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/twilight/twilight.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/twilight/twilight.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/twilight/twilight.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/twilight/twilight.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "twilight.app_wordpack.json",
+      "bytes": 4670,
+      "sha256": "b9030ef7774305a16477e3e304975c2b6f3e454fc3233c64065e80824ec4ce61"
+    }
+  ]
+}

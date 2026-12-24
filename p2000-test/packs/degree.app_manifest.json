@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.degree.core.v1",
+  "word": "degree",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "degree.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/degree.motion.json",
+    "fallback_svg_path": "assets/images/degree/degree.master.svg",
+    "artboard": "degree",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/degree/degree.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/degree/degree.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/degree/degree.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/degree/degree.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "degree.app_wordpack.json",
+      "bytes": 4644,
+      "sha256": "7c98bbefce5c57993c89f8eddc0b6f298d1512239f63d3023bdf0ffd33b6f621"
+    }
+  ]
+}

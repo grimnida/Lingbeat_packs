@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.molecule.core.v1",
+  "word": "molecule",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "molecule.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/molecule.motion.json",
+    "fallback_svg_path": "assets/images/molecule/molecule.master.svg",
+    "artboard": "molecule",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/molecule/molecule.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/molecule/molecule.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/molecule/molecule.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/molecule/molecule.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "molecule.app_wordpack.json",
+      "bytes": 4748,
+      "sha256": "2ca87f4884002e15aac2c0ccac23ea7e0384620c97d9e6391e029cef3881249b"
+    }
+  ]
+}

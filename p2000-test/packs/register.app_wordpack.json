@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.register.core.v1",
+  "word": "register",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "등록하다",
+    "accepted_meanings_ko": [
+      "등록하다",
+      "신청하다",
+      "가입하다",
+      "이름을 올리다",
+      "접수하다"
+    ],
+    "excluded_meanings_ko": [
+      "참가하다",
+      "서명하다",
+      "스캔하다",
+      "결제하다",
+      "입장하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈredʒɪstər",
+    "full_audio_asset_id": "assets/audio_tts/register/register.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈre",
+        "cumulative_spelling": "re",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈredʒɪs",
+        "cumulative_spelling": "regis",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈredʒɪstər",
+        "cumulative_spelling": "register",
+        "audio_asset_id": "assets/audio_tts/register/register.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/register/register.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 복도 벽: 요리 수업 포스터 (냄비 그림 · 오른쪽 아래 QR) · 옆에 사람 모양 칸 명단판 (빈 칸이 남음) · 그 너머 유리문 안 빈 요리 교실 → 화면 아래에서 내 손 (하늘색 소매) 이 폰을 QR 에 대고 삑 · 폰 화면에 빈 칸 → 폰에서 작은 내 얼굴 카드가 날아가 명단판 빈 칸에 착 끼워짐 (화면이 내 칸으로 다가감) → 교실은 아직 빔 → 내 손 + 폰 핑크 → 초록 화살표 + \"등록하다\" → 명단판 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "door"
+        ],
+        "description_ko": "복도 포스터와 빈 교실",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "door",
+          "poster"
+        ],
+        "description_ko": "빈 칸이 남은 명단판",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "door",
+          "poster",
+          "roster",
+          "card",
+          "hand",
+          "link"
+        ],
+        "description_ko": "내 얼굴 카드가 막 끼워진 명단판과 폰을 든 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12400,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "수업에 등록하다!!!",
+    "anchor_group_id": "card"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "register",
+    "spelling_chunks": [
+      "re",
+      "regis",
+      "register"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/register/register.master.svg",
+    "motionRecipePath": "motion_recipes/register.motion.json",
+    "audioSpecPath": "assets/audio_tts/register/register.full.mp3",
+    "assetStatus": "generated"
+  }
+}

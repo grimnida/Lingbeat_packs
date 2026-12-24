@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.strict.core.v1",
+  "word": "strict",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "엄격한",
+    "accepted_meanings_ko": [
+      "엄격한",
+      "엄한",
+      "철저한",
+      "까다로운",
+      "봐주지 않는"
+    ],
+    "excluded_meanings_ko": [
+      "무거운",
+      "짧은",
+      "정확한",
+      "불공평한",
+      "위험한"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "strɪkt",
+    "full_audio_asset_id": "assets/audio_tts/strict/strict.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "st",
+        "cumulative_spelling": "st",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "strɪ",
+        "cumulative_spelling": "stri",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "strɪkt",
+        "cumulative_spelling": "strict",
+        "audio_asset_id": "assets/audio_tts/strict/strict.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/strict/strict.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "공항 수하물 저울 위에 큰 남색 여행 가방, 저울 위 동그란 등은 하양 → 위에서 작은 흰 깃털 하나가 흔들흔들 내려와 가방 위에 앉음 → 잠깐 그대로 → 저울 등이 빨강으로 번쩍, 옆 컨베이어 입구 문이 쿵 닫히고 가방이 한 뼘 뒤로 밀려남 → 빨간 등 · 닫힌 문 · 깃털 하나에서 멈춤 → 저울 핑크 윤곽 → 저울에서 깃털까지 초록 막대 + \"엄격한\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "door"
+        ],
+        "description_ko": "닫힌 컨베이어 입구",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "door",
+          "bag",
+          "feather"
+        ],
+        "description_ko": "가방 위 깃털 하나",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "door",
+          "bag",
+          "feather",
+          "scale",
+          "link"
+        ],
+        "description_ko": "깃털 하나에도 빨간 등을 켠 저울",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "깃털 하나도 안 봐줘, 엄격한!!!",
+    "anchor_group_id": "scale"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "strict",
+    "spelling_chunks": [
+      "st",
+      "stri",
+      "strict"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/strict/strict.master.svg",
+    "motionRecipePath": "motion_recipes/strict.motion.json",
+    "audioSpecPath": "assets/audio_tts/strict/strict.full.mp3",
+    "assetStatus": "generated"
+  }
+}

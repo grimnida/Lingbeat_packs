@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.stock.core.v1",
+  "word": "stock",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "재고(품)",
+    "accepted_meanings_ko": [
+      "재고(품)",
+      "재고",
+      "재고품",
+      "비축품",
+      "물량",
+      "쌓아 둔 물건"
+    ],
+    "excluded_meanings_ko": [
+      "창고",
+      "진열",
+      "포장",
+      "배달",
+      "선반"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "stɑːk",
+    "full_audio_asset_id": "assets/audio_tts/stock/stock.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "s",
+        "cumulative_spelling": "s",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "stɑː",
+        "cumulative_spelling": "sto",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "stɑːk",
+        "cumulative_spelling": "stock",
+        "audio_asset_id": "assets/audio_tts/stock/stock.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/stock/stock.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 손님 · 신발 가게 나무 진열대에 파란 운동화 한 켤레, 내 손이 가리킴 → 남색 앞치마 점원이 끄덕이고 뒤돌아 진열대 뒤 문 손잡이를 잡음 → 문이 열리며 안쪽 선반에 파란 운동화 그림 상자 12개가 4단으로 (화면이 다가감) → 점원이 맨 위 상자 하나를 들고 나옴 (한 칸 빈자리, 나머지 11개 그대로) → 선반의 상자 더미 초록 윤곽 + \"재고(품)\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "shop",
+          "table"
+        ],
+        "description_ko": "신발 가게 진열대와 닫힌 문",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "shop",
+          "table",
+          "clerkx"
+        ],
+        "description_ko": "상자를 든 점원",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "shop",
+          "table",
+          "clerkx",
+          "shelfg",
+          "link"
+        ],
+        "description_ko": "문 뒤 선반에 쌓인 같은 상자 더미",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11250,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "가게 뒤에 쌓아 둔 재고!!!",
+    "anchor_group_id": "shelfg"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "stock",
+    "spelling_chunks": [
+      "s",
+      "sto",
+      "stock"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/stock/stock.master.svg",
+    "motionRecipePath": "motion_recipes/stock.motion.json",
+    "audioSpecPath": "assets/audio_tts/stock/stock.full.mp3",
+    "assetStatus": "generated"
+  }
+}

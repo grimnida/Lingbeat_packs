@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.bully.core.v1",
+  "word": "bully",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "bully.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/bully.motion.json",
+    "fallback_svg_path": "assets/images/bully/bully.master.svg",
+    "artboard": "bully",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/bully/bully.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/bully/bully.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/bully/bully.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/bully/bully.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "bully.app_wordpack.json",
+      "bytes": 4775,
+      "sha256": "bfc260c81ad9950b2025257b54bbc2e18d5c34999117c578e18bac2b72f66fb0"
+    }
+  ]
+}

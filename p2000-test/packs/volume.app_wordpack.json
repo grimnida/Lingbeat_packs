@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.volume.core.v1",
+  "word": "volume",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "양",
+    "accepted_meanings_ko": [
+      "양",
+      "물량",
+      "분량",
+      "부피",
+      "용량",
+      "음량"
+    ],
+    "excluded_meanings_ko": [
+      "더미",
+      "증가",
+      "소포",
+      "넘침",
+      "짐"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈvɑːljuːm",
+    "full_audio_asset_id": "assets/audio_tts/volume/volume.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈvɑːl",
+        "cumulative_spelling": "vol",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈvɑːlju",
+        "cumulative_spelling": "volu",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈvɑːljuːm",
+        "cumulative_spelling": "volume",
+        "audio_asset_id": "assets/audio_tts/volume/volume.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/volume/volume.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 물류 창고 책상: 빈 책상 옆에 키 큰 선반 → 상자 하나가 컨베이어로 와서 책상에 툭 · 내 두 손이 그 상자를 듦 → 상자가 줄줄이 쏟아져 무릎 → 가슴 → 선반 꼭대기까지 점점 빠르게 쌓임 → 무더기가 선반 꼭대기에 닿아 모두 멈춤 (흰 집중선 · 나머지 회색) → 손에는 상자 하나뿐 → 상자 무더기 초록 윤곽 + \"양\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "shelf",
+          "desk"
+        ],
+        "description_ko": "물류 창고 빈 책상 · 키 큰 선반",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "shelf",
+          "desk",
+          "hands"
+        ],
+        "description_ko": "상자 하나를 든 내 두 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "shelf",
+          "desk",
+          "hands",
+          "pile",
+          "link"
+        ],
+        "description_ko": "선반 꼭대기까지 쌓인 상자 무더기",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10450,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "어마어마한 양!!!",
+    "anchor_group_id": "pile"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "volume",
+    "spelling_chunks": [
+      "vol",
+      "volu",
+      "volume"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/volume/volume.master.svg",
+    "motionRecipePath": "motion_recipes/volume.motion.json",
+    "audioSpecPath": "assets/audio_tts/volume/volume.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.colleague.core.v1",
+  "word": "colleague",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "동료",
+    "accepted_meanings_ko": [
+      "동료",
+      "직장 동료",
+      "같이 일하는 사람",
+      "함께 일하는 사람",
+      "동업자"
+    ],
+    "excluded_meanings_ko": [
+      "동반자",
+      "친구",
+      "조수",
+      "이웃",
+      "경쟁자"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈkɑːliːɡ",
+    "full_audio_asset_id": "assets/audio_tts/colleague/colleague.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈkɑːl",
+        "cumulative_spelling": "col",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈkɑːliː",
+        "cumulative_spelling": "colle",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈkɑːliːɡ",
+        "cumulative_spelling": "colleague",
+        "audio_asset_id": "assets/audio_tts/colleague/colleague.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/colleague/colleague.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 실험실: 흰 가운 소매의 내 두 손이 긴 유리관 한쪽 끝을 들어 받침에 끼우려 함 → 반대쪽 끝이 처져 흔들려 안 끼워짐 → 나와 같은 흰 가운 · 파란 이름표의 연구원이 걸어옴 → 그가 반대쪽 끝을 잡고 둘이 함께 들어 받침에 딸깍 끼움 (화면이 함께 받친 두 사람 쪽으로 다가감) → 둘이 담담히 장치를 봄 → 맞은편 연구원 초록 윤곽 + \"동료\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "clip",
+          "tube",
+          "bench",
+          "board"
+        ],
+        "description_ko": "실험대 · 받침 · 유리관",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "clip",
+          "tube",
+          "bench",
+          "board",
+          "hands"
+        ],
+        "description_ko": "유리관을 든 내 두 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "clip",
+          "tube",
+          "bench",
+          "board",
+          "hands",
+          "res",
+          "link"
+        ],
+        "description_ko": "반대쪽 끝을 함께 받친 같은 가운의 연구원",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11650,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "함께 일하는 동료!!!",
+    "anchor_group_id": "res"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "colleague",
+    "spelling_chunks": [
+      "col",
+      "colle",
+      "colleague"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/colleague/colleague.master.svg",
+    "motionRecipePath": "motion_recipes/colleague.motion.json",
+    "audioSpecPath": "assets/audio_tts/colleague/colleague.full.mp3",
+    "assetStatus": "generated"
+  }
+}

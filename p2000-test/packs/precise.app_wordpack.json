@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.precise.core.v1",
+  "word": "precise",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "정확한",
+    "accepted_meanings_ko": [
+      "정확한",
+      "정밀한",
+      "딱 맞는",
+      "꼭 맞는",
+      "틀림없는"
+    ],
+    "excluded_meanings_ko": [
+      "조심스러운",
+      "무거운",
+      "똑같은",
+      "올바른",
+      "대략의"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "prɪˈsaɪs",
+    "full_audio_asset_id": "assets/audio_tts/precise/precise.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "prɪ",
+        "cumulative_spelling": "pre",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "prɪˈsaɪ",
+        "cumulative_spelling": "preci",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "prɪˈsaɪs",
+        "cumulative_spelling": "precise",
+        "audio_asset_id": "assets/audio_tts/precise/precise.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/precise/precise.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 부엌 식탁: 바늘 저울 위 빈 흰 그릇, 둥근 눈금판 한 줄에만 빨간 목표 표시 → 내 손이 숟가락으로 하얀 가루를 수북이 붓자 바늘이 목표를 훌쩍 지나감 → 조금 덜어 내자 바늘이 목표 조금 아래로 → 숟가락 끝을 톡톡 두드려 몇 알만 떨어뜨림 → 화면이 눈금판으로 다가가고 바늘이 아주 천천히 움직여 빨간 목표 줄과 한 선으로 딱 겹침 → 바늘 끝 핑크 윤곽 → 바늘 끝 높이에서 목표 눈금까지 짧고 굵은 초록 막대 + \"정확한\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "scale",
+          "flour",
+          "bowl"
+        ],
+        "description_ko": "부엌 저울과 가루 담긴 그릇",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "scale",
+          "flour",
+          "bowl",
+          "face"
+        ],
+        "description_ko": "확대된 눈금판 — 빨간 목표 한 줄",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "scale",
+          "flour",
+          "bowl",
+          "face",
+          "nbig",
+          "link"
+        ],
+        "description_ko": "빨간 목표 줄과 한 선으로 딱 겹친 바늘",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14000,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "바늘이 목표와 한 줄로, 정확한!!!",
+    "anchor_group_id": "nbig"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "precise",
+    "spelling_chunks": [
+      "pre",
+      "preci",
+      "precise"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/precise/precise.master.svg",
+    "motionRecipePath": "motion_recipes/precise.motion.json",
+    "audioSpecPath": "assets/audio_tts/precise/precise.full.mp3",
+    "assetStatus": "generated"
+  }
+}

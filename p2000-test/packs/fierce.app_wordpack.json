@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.fierce.core.v1",
+  "word": "fierce",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "격렬한",
+    "accepted_meanings_ko": [
+      "격렬한",
+      "치열한",
+      "맹렬한",
+      "사나운",
+      "거센"
+    ],
+    "excluded_meanings_ko": [
+      "온화한",
+      "동등한",
+      "다정한",
+      "끝없는",
+      "조심스러운"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "fɪrs",
+    "full_audio_asset_id": "assets/audio_tts/fierce/fierce.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "fɪ",
+        "cumulative_spelling": "fi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "fɪr",
+        "cumulative_spelling": "fier",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "fɪrs",
+        "cumulative_spelling": "fierce",
+        "audio_asset_id": "assets/audio_tts/fierce/fierce.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/fierce/fierce.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "위에서 본 식탁, 빈 접시들 가운데 큰 접시에 만두가 딱 하나, 양쪽에서 파란 소매 손 · 노란 소매 손이 젓가락을 듦 → 두 젓가락이 동시에 만두로 뻗다 바로 위에서 탁 부딪힘 → 젓가락 칼싸움 세 합 (막고 · 밀고 · 비틀고), 부딪힐 때마다 주황 불꽃 · 접시가 덜덜 → X 자로 맞물린 두 젓가락과 불꽃 (화면이 다가감) → 맞물린 채 부들부들, 아무도 못 먹음 → 모두 멈춤 → 맞물린 두 젓가락과 만두 핑크 윤곽 → 그 아래 초록 막대 + \"격렬한\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "table"
+        ],
+        "description_ko": "빈 접시가 놓인 식탁",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "table",
+          "plate"
+        ],
+        "description_ko": "만두 하나 남은 큰 접시",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "table",
+          "plate",
+          "blue",
+          "yellow",
+          "link"
+        ],
+        "description_ko": "만두 위에서 맞부딪힌 두 젓가락",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12800,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "만두 하나에 젓가락 싸움이 격렬한!!!",
+    "anchor_group_id": "blue"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "fierce",
+    "spelling_chunks": [
+      "fi",
+      "fier",
+      "fierce"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/fierce/fierce.master.svg",
+    "motionRecipePath": "motion_recipes/fierce.motion.json",
+    "audioSpecPath": "assets/audio_tts/fierce/fierce.full.mp3",
+    "assetStatus": "generated"
+  }
+}

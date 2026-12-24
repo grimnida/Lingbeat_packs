@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.failure.core.v1",
+  "word": "failure",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "failure.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/failure.motion.json",
+    "fallback_svg_path": "assets/images/failure/failure.master.svg",
+    "artboard": "failure",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/failure/failure.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/failure/failure.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/failure/failure.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/failure/failure.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "failure.app_wordpack.json",
+      "bytes": 4632,
+      "sha256": "f90f6bd04540142b9776f722c712d5a45200a1fd913004a4e45891de88f3df06"
+    }
+  ]
+}

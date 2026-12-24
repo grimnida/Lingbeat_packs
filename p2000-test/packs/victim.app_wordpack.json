@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.victim.core.v1",
+  "word": "victim",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "피해자",
+    "accepted_meanings_ko": [
+      "피해자",
+      "희생자",
+      "희생양",
+      "당한 사람"
+    ],
+    "excluded_meanings_ko": [
+      "도둑",
+      "패자",
+      "환자",
+      "목격자",
+      "낯선 사람"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈvɪktɪm",
+    "full_audio_asset_id": "assets/audio_tts/victim/victim.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈvɪk",
+        "cumulative_spelling": "vic",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈvɪkt",
+        "cumulative_spelling": "vict",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈvɪktɪm",
+        "cumulative_spelling": "victim",
+        "audio_asset_id": "assets/audio_tts/victim/victim.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/victim/victim.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "카페 창가 자리: 연보라 스웨터 여자가 이어폰을 끼고 책을 읽음 · 의자에 걸린 열린 갈색 가방 위로 빨간 지갑 → 뒤에서 진회색 소매 손이 쓱 들어와 지갑을 집어 문밖으로 사라짐 → 여자는 모른 채 책장을 넘김 → 가방에 손을 넣자 비어 있음 · 눈이 커짐 (화면이 놀란 얼굴과 빈 가방으로 다가감) → 어깨가 처지고 빈 가방을 내려다봄 → 여자 초록 윤곽 + \"피해자\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "room",
+          "wallet",
+          "bag",
+          "w_read"
+        ],
+        "description_ko": "카페 창가 · 책 읽는 여자 · 지갑이 보이는 가방",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "room",
+          "bag",
+          "w_read"
+        ],
+        "description_ko": "지갑이 사라진 가방",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "room",
+          "w_slump",
+          "link"
+        ],
+        "description_ko": "빈 가방을 내려다보며 어깨가 처진 여자",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11450,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "지갑을 털린 피해자!!!",
+    "anchor_group_id": "w_slump"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "victim",
+    "spelling_chunks": [
+      "vic",
+      "vict",
+      "victim"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/victim/victim.master.svg",
+    "motionRecipePath": "motion_recipes/victim.motion.json",
+    "audioSpecPath": "assets/audio_tts/victim/victim.full.mp3",
+    "assetStatus": "generated"
+  }
+}

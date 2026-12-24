@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.income.core.v1",
+  "word": "income",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "income.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/income.motion.json",
+    "fallback_svg_path": "assets/images/income/income.master.svg",
+    "artboard": "income",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/income/income.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/income/income.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/income/income.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/income/income.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "income.app_wordpack.json",
+      "bytes": 4900,
+      "sha256": "3218f5ccbbdb48c1aab4598bb5492b43fe9dad1e34a7d1032ca492c0c56d2a72"
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.expression.core.v1",
+  "word": "expression",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "표현",
+    "accepted_meanings_ko": [
+      "표현",
+      "자기표현",
+      "감정 표현",
+      "나타냄"
+    ],
+    "excluded_meanings_ko": [
+      "감정",
+      "그림",
+      "창의력",
+      "느낌",
+      "상상력"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ɪkˈspreʃən",
+    "full_audio_asset_id": "assets/audio_tts/expression/expression.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ɪk",
+        "cumulative_spelling": "ex",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ɪkˈspreʃ",
+        "cumulative_spelling": "expres",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ɪkˈspreʃən",
+        "cumulative_spelling": "expression",
+        "audio_asset_id": "assets/audio_tts/expression/expression.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/expression/expression.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "음악실 피아노 옆 · 소년이 두 손을 가슴에 모으고 섬 (가슴께 작은 노란 빛) → 고개를 들고 입을 크게 열어 노래 → 입에서 나온 음표들이 웃는 해바라기 · 달리는 강아지 · 손잡은 두 사람 모양이 되어 커지며 교실을 채움 · 가슴 빛은 작아짐 → 교실을 채운 모양들 (화면이 다가가고 흰 집중선) → 모양들이 천천히 떠 있음 → 소년 + 공중 모양 초록 윤곽 + \"표현\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "piano"
+        ],
+        "description_ko": "음악실 · 피아노",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "piano",
+          "boy1"
+        ],
+        "description_ko": "노래하는 소년",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "piano",
+          "boy1",
+          "sf",
+          "dg",
+          "hd",
+          "link"
+        ],
+        "description_ko": "입에서 나와 교실을 채운 마음 모양들",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11450,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "노래로 마음을 표현!!!",
+    "anchor_group_id": "dg"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "expression",
+    "spelling_chunks": [
+      "ex",
+      "expres",
+      "expression"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/expression/expression.master.svg",
+    "motionRecipePath": "motion_recipes/expression.motion.json",
+    "audioSpecPath": "assets/audio_tts/expression/expression.full.mp3",
+    "assetStatus": "generated"
+  }
+}

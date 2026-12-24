@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.jealous.core.v1",
+  "word": "jealous",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "질투하는",
+    "accepted_meanings_ko": [
+      "질투하는",
+      "샘내는",
+      "시기하는",
+      "질투가 난",
+      "부러워하는",
+      "질투심이 많은"
+    ],
+    "excluded_meanings_ko": [
+      "외로운",
+      "화난",
+      "슬픈",
+      "실망한",
+      "자랑스러운"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈdʒeləs",
+    "full_audio_asset_id": "assets/audio_tts/jealous/jealous.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈdʒe",
+        "cumulative_spelling": "jea",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈdʒel",
+        "cumulative_spelling": "jeal",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈdʒeləs",
+        "cumulative_spelling": "jealous",
+        "audio_asset_id": "assets/audio_tts/jealous/jealous.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/jealous/jealous.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "공원 잔디, 소년이 쪼그려 뼈다귀 간식을 흔들며 두 팔을 벌림 · 멀리서 강아지가 달려옴 · 뒤 오른쪽에 여동생 → 강아지가 소년 팔 옆을 휙 지나 여동생 품으로 뛰어들어 얼굴을 핥고 여동생이 깔깔 → 소년이 굳었다가 일어나 팔짱 · 입 삐죽 · 곁눈으로 흘김, 간식이 툭 떨어짐 → 흘기는 소년과 강아지 안은 여동생으로 다가감 (주황 톱니) → 발끝으로 잔디 툭툭 → 소년 핑크 → 가슴에서 동생 품 강아지 쪽 초록 막대 + \"질투하는\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "treat"
+        ],
+        "description_ko": "공원 잔디와 떨어진 간식",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "treat",
+          "sister",
+          "dog"
+        ],
+        "description_ko": "강아지를 안고 웃는 여동생",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "treat",
+          "sister",
+          "dog",
+          "boy",
+          "link"
+        ],
+        "description_ko": "팔짱 끼고 흘기는 소년",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12600,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "강아지가 동생한테 가서 질투하는!!!",
+    "anchor_group_id": "boy"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "jealous",
+    "spelling_chunks": [
+      "jea",
+      "jeal",
+      "jealous"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/jealous/jealous.master.svg",
+    "motionRecipePath": "motion_recipes/jealous.motion.json",
+    "audioSpecPath": "assets/audio_tts/jealous/jealous.full.mp3",
+    "assetStatus": "generated"
+  }
+}

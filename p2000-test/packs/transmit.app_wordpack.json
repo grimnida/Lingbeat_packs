@@ -1,0 +1,173 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.transmit.core.v1",
+  "word": "transmit",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "전달하다",
+    "accepted_meanings_ko": [
+      "전달하다",
+      "전송하다",
+      "보내다",
+      "전하다",
+      "송신하다"
+    ],
+    "excluded_meanings_ko": [
+      "전화하다",
+      "받다",
+      "연결하다",
+      "방송하다",
+      "퍼뜨리다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "trænsˈmɪt",
+    "full_audio_asset_id": "assets/audio_tts/transmit/transmit.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "træns",
+        "cumulative_spelling": "trans",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "trænsˈmɪ",
+        "cumulative_spelling": "transmi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "trænsˈmɪt",
+        "cumulative_spelling": "transmit",
+        "audio_asset_id": "assets/audio_tts/transmit/transmit.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/transmit/transmit.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 캠핑장, 내 오른손에 노란 무전기 · 건너편 언덕에 빨간 바람막이 친구 (무전기 불 꺼짐) → 내 엄지가 버튼을 꾹, 안테나 끝이 깜빡 → 안테나에서 둥근 물결 고리가 하나씩 생겨 두 언덕 사이 하늘을 건너 친구 쪽으로 차례로 날아감 → 첫 물결이 닿자 친구 무전기 불이 주황으로 켜짐 (화면이 다가감 · 흰 집중선) → 친구가 무전기를 귀에 댐 → 내 손 핑크 → 물결 줄을 따르는 초록 화살표 + \"전달하다\" → 물결 줄 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "캠핑장 두 언덕",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "blink"
+        ],
+        "description_ko": "무전기를 쥔 내 손과 건너편 친구",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "blink",
+          "friend",
+          "lit",
+          "hand",
+          "w0",
+          "w1",
+          "w2",
+          "w3",
+          "w4",
+          "w5",
+          "w6",
+          "w7",
+          "link"
+        ],
+        "description_ko": "두 무전기 사이를 건너간 물결 줄",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "신호를 멀리 전달하다!!!",
+    "anchor_group_id": "w0"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "transmit",
+    "spelling_chunks": [
+      "trans",
+      "transmi",
+      "transmit"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/transmit/transmit.master.svg",
+    "motionRecipePath": "motion_recipes/transmit.motion.json",
+    "audioSpecPath": "assets/audio_tts/transmit/transmit.full.mp3",
+    "assetStatus": "generated"
+  }
+}

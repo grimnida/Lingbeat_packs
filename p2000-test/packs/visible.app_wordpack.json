@@ -1,0 +1,165 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.visible.core.v1",
+  "word": "visible",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "보이는",
+    "accepted_meanings_ko": [
+      "보이는",
+      "눈에 보이는",
+      "눈에 띄는",
+      "볼 수 있는",
+      "뚜렷한"
+    ],
+    "excluded_meanings_ko": [
+      "투명한",
+      "숨은",
+      "미끄러운",
+      "높은",
+      "깨진"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈvɪzəbl",
+    "full_audio_asset_id": "assets/audio_tts/visible/visible.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "vɪ",
+        "cumulative_spelling": "vi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈvɪzə",
+        "cumulative_spelling": "visi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈvɪzəbl",
+        "cumulative_spelling": "visible",
+        "audio_asset_id": "assets/audio_tts/visible/visible.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/visible/visible.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "거실, 회색 고양이 한 마리가 허공을 한 칸씩 걸어 올라감, 발밑에는 아무것도 보이지 않음, 아이가 밀가루 봉지를 들고 봄 → 아이가 고양이 발밑 허공에 밀가루를 확 뿌림 → 가루가 내려앉자 투명 유리 계단의 테두리와 디딤판이 하얗게 드러남, 여섯 칸이 모두 보임 → 모두 멈춤 (화면이 드러난 계단으로 다가감) → 고양이가 계단 맨 위에 앉음 → 드러난 계단에 핑크 윤곽 → 계단 아래 초록 막대 + \"보이는\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "거실 벽과 바닥",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "child",
+          "cat"
+        ],
+        "description_ko": "밀가루 봉지를 든 아이와 고양이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "child",
+          "cat",
+          "stairs",
+          "link"
+        ],
+        "description_ko": "밀가루가 내려앉아 눈에 보이게 된 유리 계단",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11900,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "이제 눈에 보이는!!!",
+    "anchor_group_id": "stairs"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "visible",
+    "spelling_chunks": [
+      "vi",
+      "visi",
+      "visible"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/visible/visible.master.svg",
+    "motionRecipePath": "motion_recipes/visible.motion.json",
+    "audioSpecPath": "assets/audio_tts/visible/visible.full.mp3",
+    "assetStatus": "generated"
+  }
+}

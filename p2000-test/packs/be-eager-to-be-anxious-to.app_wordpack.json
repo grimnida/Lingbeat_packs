@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.be-eager-to-be-anxious-to.core.v1",
+  "word": "be eager to",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "하고 싶어 하다",
+    "accepted_meanings_ko": [
+      "하고 싶어 하다",
+      "몹시 ~하고 싶어 하다",
+      "열망하다",
+      "간절히 바라다",
+      "안달하다"
+    ],
+    "excluded_meanings_ko": [
+      "~할 준비가 되다",
+      "~하기를 두려워하다",
+      "막 ~하려 하다",
+      "~할 수 없다",
+      "~할 것 같다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "bi ˈiːɡər tuː",
+    "full_audio_asset_id": "assets/audio_tts/be-eager-to-be-anxious-to/be-eager-to-be-anxious-to.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "bi",
+        "cumulative_spelling": "be",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "bi ˈiːɡər",
+        "cumulative_spelling": "be eager",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "bi ˈiːɡər tuː",
+        "cumulative_spelling": "be eager to",
+        "audio_asset_id": "assets/audio_tts/be-eager-to-be-anxious-to/be-eager-to-be-anxious-to.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/be-eager-to-be-anxious-to/be-eager-to-be-anxious-to.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "옆에서 본 운동장 달리기 길, 흰 출발선 뒤에 소녀 (하늘색 체육복) · 왼쪽 위 깃발을 높이 든 팔 (아직 안 내림) · 오른쪽 멀리 결승 띠 → 소녀가 제자리에서 통통 뜀 (눈은 결승 띠) → 몸을 숙이고 두 팔을 흔듦 → 윗몸이 선 너머로 쑥 쏠려 넘어질 듯 · 두 발은 선 뒤 (화면이 다가감 · 노랑 집중선 · 반짝임) → 전체: 쏠린 소녀 · 흰 선 · 텅 빈 길 · 결승 띠 → 소녀 핑크 → 가슴에서 결승 띠로 초록 화살표 + \"하고 싶어 하다\" → 결승 띠 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "flag",
+          "line"
+        ],
+        "description_ko": "운동장 출발선과 깃발",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "flag",
+          "line",
+          "tape"
+        ],
+        "description_ko": "멀리 결승 띠",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "flag",
+          "line",
+          "tape",
+          "girl",
+          "link"
+        ],
+        "description_ko": "선 너머로 쏠린 소녀",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13500,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "빨리 달리고 싶어 했어!!!",
+    "anchor_group_id": "girl"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "be eager to",
+    "spelling_chunks": [
+      "be",
+      "be eager",
+      "be eager to"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/be-eager-to-be-anxious-to/be-eager-to-be-anxious-to.master.svg",
+    "motionRecipePath": "motion_recipes/be-eager-to-be-anxious-to.motion.json",
+    "audioSpecPath": "assets/audio_tts/be-eager-to-be-anxious-to/be-eager-to-be-anxious-to.full.mp3",
+    "assetStatus": "generated"
+  }
+}

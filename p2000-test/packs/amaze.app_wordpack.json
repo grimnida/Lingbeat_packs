@@ -1,0 +1,165 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.amaze.core.v1",
+  "word": "amaze",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "놀라게 하다",
+    "accepted_meanings_ko": [
+      "놀라게 하다",
+      "깜짝 놀라게 하다",
+      "경탄하게 하다",
+      "감탄하게 하다",
+      "놀라다"
+    ],
+    "excluded_meanings_ko": [
+      "겁주다",
+      "지켜보다",
+      "끌어당기다",
+      "지루하게 하다",
+      "헷갈리게 하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "əˈmeɪz",
+    "full_audio_asset_id": "assets/audio_tts/amaze/amaze.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ə",
+        "cumulative_spelling": "a",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "əˈmeɪ",
+        "cumulative_spelling": "ama",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "əˈmeɪz",
+        "cumulative_spelling": "amaze",
+        "audio_asset_id": "assets/audio_tts/amaze/amaze.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/amaze/amaze.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "수족관 큰 유리 벽 앞 · 노랑 티 꼬마가 심드렁한 얼굴로 슬러시 빨대를 물고 섬 · 유리 너머 파랑 물속에 작은 주황 물고기 → 왼쪽 깊은 물속에서 흰 점무늬 고래상어 머리가 쑥 → 고래상어가 꼬마 앞으로 천천히 다가옴 → 꼬마 눈이 동그래지고 입이 떡 · 컵이 기울어짐 (화면이 상어 눈과 꼬마 얼굴로 다가감) → 꼬마가 입을 벌린 채 두 손바닥을 유리에 착 · 컵은 발밑 → 고래상어 핑크 → 초록 화살표 + \"놀라게 하다\" → 꼬마 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "glass"
+        ],
+        "description_ko": "수족관 유리 벽",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "glass"
+        ],
+        "description_ko": "유리 앞 꼬마",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "glass",
+          "kid",
+          "shark",
+          "link"
+        ],
+        "description_ko": "꼬마 앞에 나타난 거대한 고래상어",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13000,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "고래상어가 꼬마를 놀라게 했어!!!",
+    "anchor_group_id": "shark"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "amaze",
+    "spelling_chunks": [
+      "a",
+      "ama",
+      "amaze"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/amaze/amaze.master.svg",
+    "motionRecipePath": "motion_recipes/amaze.motion.json",
+    "audioSpecPath": "assets/audio_tts/amaze/amaze.full.mp3",
+    "assetStatus": "generated"
+  }
+}

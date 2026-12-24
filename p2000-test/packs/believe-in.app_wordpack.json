@@ -1,0 +1,176 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.believe-in.core.v1",
+  "word": "believe in",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "믿다",
+    "accepted_meanings_ko": [
+      "믿다",
+      "믿어 주다",
+      "굳게 믿다",
+      "신뢰하다",
+      "있다고 믿다",
+      "좋다고 생각하다"
+    ],
+    "excluded_meanings_ko": [
+      "기다리다",
+      "의지하다",
+      "바라보다",
+      "돌보다",
+      "부탁하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "bɪˈliːv ɪn",
+    "full_audio_asset_id": "assets/audio_tts/believe-in/believe-in.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "bɪ",
+        "cumulative_spelling": "be",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "bɪˈliːv",
+        "cumulative_spelling": "believe",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "bɪˈliːv ɪn",
+        "cumulative_spelling": "believe in",
+        "audio_asset_id": "assets/audio_tts/believe-in/believe-in.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/believe-in/believe-in.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "옆에서 본 육상 트랙 출발선, 치타 · 토끼 · 거북이가 출발 자세 · 거북이 옆에 코치 · 떨어져 심판 → 심판이 치타 · 토끼에 끄덕이다 거북이에게는 고개를 저음 → 코치가 쪼그려 앉아 \"넌 해낼 거야\" → 코치가 거북이 등딱지에 번호표를 붙여 줌 → 한 손은 가슴, 한 손은 등딱지에 얹고 거북이를 똑바로 바라봄, 심판이 또 저어도 눈을 안 돌림 (화면이 다가감) → 거북이가 고개를 들어 앞을 봄, 출발은 안 함 → 코치 핑크 → 가슴의 손에서 거북이로 초록 화살표 + \"믿다\" → 거북이 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "track",
+          "cheetah",
+          "hare",
+          "ref"
+        ],
+        "description_ko": "트랙 출발선의 치타 · 토끼 · 심판",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "track",
+          "cheetah",
+          "hare",
+          "ref",
+          "cs"
+        ],
+        "description_ko": "쪼그려 앉은 코치",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "track",
+          "cheetah",
+          "hare",
+          "ref",
+          "coach",
+          "turtle",
+          "link"
+        ],
+        "description_ko": "코치가 흔들림 없이 믿는 거북이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 15300,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "거북이를 믿어!!!",
+    "anchor_group_id": "turtle"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "believe in",
+    "spelling_chunks": [
+      "be",
+      "believe",
+      "believe in"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/believe-in/believe-in.master.svg",
+    "motionRecipePath": "motion_recipes/believe-in.motion.json",
+    "audioSpecPath": "assets/audio_tts/believe-in/believe-in.full.mp3",
+    "assetStatus": "generated"
+  }
+}

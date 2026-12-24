@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.invest.core.v1",
+  "word": "invest",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "투자하다",
+    "accepted_meanings_ko": [
+      "투자하다",
+      "돈을 대다",
+      "출자하다",
+      "자금을 대다"
+    ],
+    "excluded_meanings_ko": [
+      "빌려주다",
+      "저축하다",
+      "쓰다",
+      "기부하다",
+      "심다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ɪnˈvest",
+    "full_audio_asset_id": "assets/audio_tts/invest/invest.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ɪn",
+        "cumulative_spelling": "in",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ɪnˈves",
+        "cumulative_spelling": "inves",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ɪnˈvest",
+        "cumulative_spelling": "invest",
+        "audio_asset_id": "assets/audio_tts/invest/invest.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/invest/invest.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 친구네 차고: 탁자에 빈 컵케이크 틀 한 판 · 친구가 빈 지갑을 뒤집어 보임 · 내 손 (회색 소매) 에 지폐 두 장 → 내 손이 지폐 두 장을 친구에게 건네고 친구가 쥠 → 식힘대가 단계마다 커지며 컵케이크가 층층이 가득 → 손님이 컵케이크 상자를 들고 지나가고 탁자에 돈이 가득한 돈통 → 친구가 내 손에 지폐 네 장을 얹음 (화면이 손과 식힘대로 다가감) → 내 손 핑크 → 초록 화살표 + \"투자하다\" → 굽기 판 (탁자 · 식힘대 · 돈통) 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "door"
+        ],
+        "description_ko": "친구네 차고",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "door",
+          "friend",
+          "tray"
+        ],
+        "description_ko": "빈 지갑 친구와 컵케이크 틀",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "door",
+          "friend",
+          "tray",
+          "rack",
+          "cash",
+          "hand",
+          "link"
+        ],
+        "description_ko": "커진 굽기 판과 지폐 네 장을 받은 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14500,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "친구 가게에 투자했어!!!",
+    "anchor_group_id": "rack"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "invest",
+    "spelling_chunks": [
+      "in",
+      "inves",
+      "invest"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/invest/invest.master.svg",
+    "motionRecipePath": "motion_recipes/invest.motion.json",
+    "audioSpecPath": "assets/audio_tts/invest/invest.full.mp3",
+    "assetStatus": "generated"
+  }
+}

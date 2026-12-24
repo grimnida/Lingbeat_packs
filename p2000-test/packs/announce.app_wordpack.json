@@ -1,0 +1,174 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.announce.core.v1",
+  "word": "announce",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "발표하다",
+    "accepted_meanings_ko": [
+      "발표하다",
+      "알리다",
+      "공표하다",
+      "공식적으로 알리다",
+      "선언하다"
+    ],
+    "excluded_meanings_ko": [
+      "보여 주다",
+      "읽다",
+      "환호하다",
+      "드러내다",
+      "상을 주다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "əˈnaʊns",
+    "full_audio_asset_id": "assets/audio_tts/announce/announce.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ə",
+        "cumulative_spelling": "a",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "əˈnaʊn",
+        "cumulative_spelling": "announ",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "əˈnaʊns",
+        "cumulative_spelling": "announce",
+        "audio_asset_id": "assets/audio_tts/announce/announce.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/announce/announce.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "강당: 마이크 앞 정장 사회자가 흰 봉투를 뜯어 카드를 혼자 봄 → 말풍선 \"이번 우승 팀은…!\" → 사회자가 마이크에 말하자 마이크에서 하얀 종이비행기 떼가 강당 모든 자리로 날아감 → 객석 사람마다 한 장씩 내려앉아 펼쳐지고 모두 같은 파랑 고래 그림 (화면이 종이들로 다가감) → 사회자 핑크 → 초록 화살표 + \"발표하다\" → 손의 카드와 객석 종이들 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "mic",
+          "aud"
+        ],
+        "description_ko": "강당 객석과 마이크",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "mic",
+          "aud",
+          "mc"
+        ],
+        "description_ko": "봉투를 뜯은 사회자",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "mic",
+          "aud",
+          "mc",
+          "card",
+          "po0",
+          "po1",
+          "po2",
+          "po3",
+          "po4",
+          "link"
+        ],
+        "description_ko": "사회자의 카드와 객석 모두에게 펼쳐진 같은 그림",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 15600,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "우승 팀을 발표했어!!!",
+    "anchor_group_id": "card"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "announce",
+    "spelling_chunks": [
+      "a",
+      "announ",
+      "announce"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/announce/announce.master.svg",
+    "motionRecipePath": "motion_recipes/announce.motion.json",
+    "audioSpecPath": "assets/audio_tts/announce/announce.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.signal.core.v1",
+  "word": "signal",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "신호",
+    "accepted_meanings_ko": [
+      "신호",
+      "신호를 보냄",
+      "알림",
+      "표시",
+      "경고 신호",
+      "낌새"
+    ],
+    "excluded_meanings_ko": [
+      "손 흔들기",
+      "메시지",
+      "깃발",
+      "빛",
+      "구조"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈsɪɡnəl",
+    "full_audio_asset_id": "assets/audio_tts/signal/signal.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈsɪɡ",
+        "cumulative_spelling": "sig",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈsɪɡn",
+        "cumulative_spelling": "sign",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈsɪɡnəl",
+        "cumulative_spelling": "signal",
+        "audio_asset_id": "assets/audio_tts/signal/signal.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/signal/signal.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "어두운 남색 물속, 왼쪽에 갈색 물고기 · 오른쪽 멀리 등을 돌린 같은 물고기 · 물풀 → 왼쪽 물고기가 한 번 움찔 → 몸에서 밝은 빛 고리가 퉁 퉁 퉁 세 번 퍼져 물을 건너 오른쪽으로, 갈수록 커짐 → 고리가 오른쪽 물고기에 닿자 몸을 휙 돌려 왼쪽을 봄 (화면이 다가감) → 고리가 남고 두 물고기가 마주 봄 → 빛 고리 초록 윤곽 + \"신호\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "weed1",
+          "weed2"
+        ],
+        "description_ko": "어두운 물속 · 물풀",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "weed1",
+          "weed2",
+          "fa",
+          "fb"
+        ],
+        "description_ko": "두 물고기",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "weed1",
+          "weed2",
+          "fa",
+          "fb",
+          "ring0",
+          "ring1",
+          "ring2",
+          "link"
+        ],
+        "description_ko": "두 물고기 사이를 잇는 빛 고리",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11950,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "물고기가 보낸 신호!!!",
+    "anchor_group_id": "ring0"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "signal",
+    "spelling_chunks": [
+      "sig",
+      "sign",
+      "signal"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/signal/signal.master.svg",
+    "motionRecipePath": "motion_recipes/signal.motion.json",
+    "audioSpecPath": "assets/audio_tts/signal/signal.full.mp3",
+    "assetStatus": "generated"
+  }
+}

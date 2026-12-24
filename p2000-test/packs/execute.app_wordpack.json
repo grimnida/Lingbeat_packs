@@ -1,0 +1,178 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.execute.core.v1",
+  "word": "execute",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "실행하다",
+    "accepted_meanings_ko": [
+      "실행하다",
+      "실천하다",
+      "수행하다",
+      "실시하다",
+      "옮기다",
+      "이행하다"
+    ],
+    "excluded_meanings_ko": [
+      "계획하다",
+      "따라가다",
+      "득점하다",
+      "짓다",
+      "연습하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈɛksɪkjuːt",
+    "full_audio_asset_id": "assets/audio_tts/execute/execute.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈɛk",
+        "cumulative_spelling": "ex",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈɛksɪ",
+        "cumulative_spelling": "exe",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈɛksɪkjuːt",
+        "cumulative_spelling": "execute",
+        "audio_asset_id": "assets/audio_tts/execute/execute.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/execute/execute.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "농구 코트 가장자리, 내 손이 작은 흰 작전판에 파란 마커로 꺾인 화살표 하나를 그림 (오른쪽으로 가다 왼쪽으로 꺾여 골대로) → 작전판이 위로 작게 물러나고 같은 모양 점선이 코트 바닥에 깔림 → 내 두 손이 공을 튕기며 출발 → 첫 마디를 따라가다 꺾는 곳에서 정확히 왼쪽으로 돌아 마지막 마디까지, 지나온 마디마다 점선이 진해짐 → 슛 직전 멈춤 (화면이 다가감) → 공이 골망을 지남 (작게) → 내 두 손 핑크 → 초록 화살표 + \"실행하다\" → 바닥 점선 전체 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "lines",
+          "hoop"
+        ],
+        "description_ko": "농구 코트와 골대",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "lines",
+          "hoop",
+          "board",
+          "ba1",
+          "ba2",
+          "route_lt"
+        ],
+        "description_ko": "작전판의 화살표와 바닥에 깔린 같은 모양 점선",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "lines",
+          "hoop",
+          "board",
+          "ba1",
+          "ba2",
+          "route_lt",
+          "r1",
+          "r2",
+          "he",
+          "link"
+        ],
+        "description_ko": "점선을 그대로 다 지나온 내 두 손과 진해진 점선",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14500,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "세운 작전을 그대로 실행하다!!!",
+    "anchor_group_id": "r2"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "execute",
+    "spelling_chunks": [
+      "ex",
+      "exe",
+      "execute"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/execute/execute.master.svg",
+    "motionRecipePath": "motion_recipes/execute.motion.json",
+    "audioSpecPath": "assets/audio_tts/execute/execute.full.mp3",
+    "assetStatus": "generated"
+  }
+}

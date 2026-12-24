@@ -1,0 +1,165 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.keep-a-from-ing-a.core.v1",
+  "word": "keep A from -ing",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "못하게 막다",
+    "accepted_meanings_ko": [
+      "못하게 막다",
+      "~하지 못하게 하다",
+      "못하게 하다",
+      "막다",
+      "막아 주다",
+      "방지하다"
+    ],
+    "excluded_meanings_ko": [
+      "보호하다",
+      "덮다",
+      "멈추다",
+      "잡다",
+      "피하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "kiːp eɪ frəm ɪŋ",
+    "full_audio_asset_id": "assets/audio_tts/keep-a-from-ing-a/keep-a-from-ing-a.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "kiːp",
+        "cumulative_spelling": "keep",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "kiːp eɪ frəm",
+        "cumulative_spelling": "keep A from",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "kiːp eɪ frəm ɪŋ",
+        "cumulative_spelling": "keep A from -ing",
+        "audio_asset_id": "assets/audio_tts/keep-a-from-ing-a/keep-a-from-ing-a.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/keep-a-from-ing-a/keep-a-from-ing-a.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 가스레인지, 검은 프라이팬에 황금빛 기름이 끓고 작은 방울이 팬 밖 레인지 바닥으로 톡톡 튐 · 내 손 (하늘색 소매) 이 둥근 유리 뚜껑을 듦 → 뚜껑을 팬 위에 덮고 손이 빠짐 → 기름 방울이 또 튀어 오르지만 뚜껑 안쪽에 탁 부딪혀 납작해지고 다시 팬 안으로 떨어짐 (세 번 · 갈수록 큰 방울) → 가장 큰 방울이 뚜껑 안쪽에 막힌 채 멈춤 (화면이 뚜껑으로 다가감) → 팬 밖 바닥은 깨끗 · 방울은 뚜껑 안에서만 → 유리 뚜껑 핑크 → 손잡이에서 아래로 초록 화살표 + \"못하게 막다\" → 팬 속 기름 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "가스레인지 바닥",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "pan"
+        ],
+        "description_ko": "기름이 끓는 프라이팬",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "pan",
+          "lid",
+          "d3",
+          "link"
+        ],
+        "description_ko": "덮인 유리 뚜껑과 그 안쪽에 막혀 맺힌 기름 방울",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12400,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "뚜껑이 기름이 튀지 못하게 막았어!!!",
+    "anchor_group_id": "lid"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "keep A from -ing",
+    "spelling_chunks": [
+      "keep",
+      "keep A from",
+      "keep A from -ing"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/keep-a-from-ing-a/keep-a-from-ing-a.master.svg",
+    "motionRecipePath": "motion_recipes/keep-a-from-ing-a.motion.json",
+    "audioSpecPath": "assets/audio_tts/keep-a-from-ing-a/keep-a-from-ing-a.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.opponent.core.v1",
+  "word": "opponent",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "상대",
+    "accepted_meanings_ko": [
+      "상대",
+      "상대방",
+      "적수",
+      "맞수",
+      "상대 선수"
+    ],
+    "excluded_meanings_ko": [
+      "친구",
+      "심판",
+      "코치",
+      "관중",
+      "동료"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "əˈpoʊnənt",
+    "full_audio_asset_id": "assets/audio_tts/opponent/opponent.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ə",
+        "cumulative_spelling": "op",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "əˈpoʊ",
+        "cumulative_spelling": "oppo",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "əˈpoʊnənt",
+        "cumulative_spelling": "opponent",
+        "audio_asset_id": "assets/audio_tts/opponent/opponent.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/opponent/opponent.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 체육관, 가운데 흰 선이 있는 파란 매트, 화면 아래에서 흰 도복 소매의 내 두 손이 올라와 겨루기 자세를 잡음, 맞은편은 비어 있음 → 맞은편에서 감색 도복 남자가 걸어 들어와 흰 선 앞에서 고개 숙여 인사 → 고개를 들어 나를 똑바로 보며 같은 겨루기 자세를 잡음, 내 손과 그의 손이 서로를 향함 (화면이 다가감) → 맞은편 감색 도복 남자에 초록 윤곽 + \"상대\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "mat"
+        ],
+        "description_ko": "체육관 벽과 파란 매트",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "mat",
+          "hl",
+          "hr",
+          "bow"
+        ],
+        "description_ko": "겨루기 자세를 잡은 내 두 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "mat",
+          "hl",
+          "hr",
+          "bow",
+          "man",
+          "link"
+        ],
+        "description_ko": "맞은편에서 나와 겨루려고 선 감색 도복 남자",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10050,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "나와 맞서는 상대!!!",
+    "anchor_group_id": "man"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "opponent",
+    "spelling_chunks": [
+      "op",
+      "oppo",
+      "opponent"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/opponent/opponent.master.svg",
+    "motionRecipePath": "motion_recipes/opponent.motion.json",
+    "audioSpecPath": "assets/audio_tts/opponent/opponent.full.mp3",
+    "assetStatus": "generated"
+  }
+}

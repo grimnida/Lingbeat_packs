@@ -1,0 +1,176 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.innovate.core.v1",
+  "word": "innovate",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "혁신하다",
+    "accepted_meanings_ko": [
+      "혁신하다",
+      "새롭게 하다",
+      "새 방법을 도입하다",
+      "쇄신하다",
+      "새로운 방식을 쓰다"
+    ],
+    "excluded_meanings_ko": [
+      "발명하다",
+      "수확하다",
+      "개선하다",
+      "흔들다",
+      "모으다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈɪnəveɪt",
+    "full_audio_asset_id": "assets/audio_tts/innovate/innovate.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈɪn",
+        "cumulative_spelling": "in",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈɪnə",
+        "cumulative_spelling": "inno",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈɪnəveɪt",
+        "cumulative_spelling": "innovate",
+        "audio_asset_id": "assets/audio_tts/innovate/innovate.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/innovate/innovate.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 사과 과수원: 왼쪽 이웃 둘이 사다리에 올라 사과를 한 알씩 천천히 따서 바구니에 · 내 손에도 사과 한 알 → 모두 멈추고 내 손 쪽 말풍선 \"다른 방법으로!\" → 내 손이 내려가고 뒤집어 편 노란 우산이 내 나무 아래 놓임 → 두 손이 줄기를 잡고 흔듦 → 사과가 우수수 떨어져 우산에 수북 · 이웃은 아직 한 알 (화면이 다가감) → 내 두 손 핑크 → 손에서 우산까지 초록 막대 + \"혁신하다\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "ntree",
+          "nbA",
+          "nbB"
+        ],
+        "description_ko": "사과 과수원 — 사다리에서 한 알씩 따는 이웃 둘",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "ntree",
+          "nbA",
+          "nbB",
+          "mytree",
+          "gl",
+          "gr"
+        ],
+        "description_ko": "내 나무 줄기를 움켜쥔 내 두 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "ntree",
+          "nbA",
+          "nbB",
+          "mytree",
+          "gl",
+          "gr",
+          "umb",
+          "link"
+        ],
+        "description_ko": "사과가 수북한 뒤집은 우산",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 15000,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "새 방법으로 혁신했어!!!",
+    "anchor_group_id": "umb"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "innovate",
+    "spelling_chunks": [
+      "in",
+      "inno",
+      "innovate"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/innovate/innovate.master.svg",
+    "motionRecipePath": "motion_recipes/innovate.motion.json",
+    "audioSpecPath": "assets/audio_tts/innovate/innovate.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.wear-out.core.v1",
+  "word": "wear out",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "닳다",
+    "accepted_meanings_ko": [
+      "닳다",
+      "닳아 없어지다",
+      "해지다",
+      "낡다",
+      "닳아 떨어지다"
+    ],
+    "excluded_meanings_ko": [
+      "찢다",
+      "다 떨어지다",
+      "고장 나다",
+      "신다",
+      "벗다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "wɛr aʊt",
+    "full_audio_asset_id": "assets/audio_tts/wear-out/wear-out.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "wɛr",
+        "cumulative_spelling": "wear",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "wɛr aʊ",
+        "cumulative_spelling": "wear ou",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "wɛr aʊt",
+        "cumulative_spelling": "wear out",
+        "audio_asset_id": "assets/audio_tts/wear-out/wear-out.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/wear-out/wear-out.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "옆에서 본 보도, 발목 아래만 보이는 새 흰 운동화 (밑창 두툼 · 무늬 또렷) · 뒤 벽에 달력 1 → 발이 걷기 시작, 바닥이 뒤로 흐르고 고무 가루가 날림 → 달력 4 · 밑창 무늬가 지워짐 → 달력 8 · 밑창이 종이처럼 얇아지고 앞에 구멍이 뚫려 노란 양말 발가락이 보임 (가장 천천히) → 멈춤 · 앞발이 들려 구멍 난 밑창 (화면이 다가감 · 주황 톱니 약하게) → 처음 새 신발 윤곽이 연회색 점선으로 겹침 → 닳은 운동화 핑크 → 밑창을 따라 초록 막대 + \"닳다\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "tiles",
+          "cal",
+          "num8"
+        ],
+        "description_ko": "보도와 달력",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "tiles",
+          "cal",
+          "num8",
+          "ghost"
+        ],
+        "description_ko": "처음 새 신발 윤곽 (점선)",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "tiles",
+          "cal",
+          "num8",
+          "ghost",
+          "shoe",
+          "link"
+        ],
+        "description_ko": "밑창이 얇아지고 구멍 난 운동화",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "운동화가 닳았어!!!",
+    "anchor_group_id": "shoe"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "wear out",
+    "spelling_chunks": [
+      "wear",
+      "wear ou",
+      "wear out"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/wear-out/wear-out.master.svg",
+    "motionRecipePath": "motion_recipes/wear-out.motion.json",
+    "audioSpecPath": "assets/audio_tts/wear-out/wear-out.full.mp3",
+    "assetStatus": "generated"
+  }
+}

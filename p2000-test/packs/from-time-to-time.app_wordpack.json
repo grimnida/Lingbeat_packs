@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.from-time-to-time.core.v1",
+  "word": "from time to time",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adverb",
+    "core_meaning_ko": "때때로",
+    "accepted_meanings_ko": [
+      "때때로",
+      "가끔",
+      "이따금",
+      "종종",
+      "가끔씩",
+      "이따금씩"
+    ],
+    "excluded_meanings_ko": [
+      "매일",
+      "항상",
+      "즉시",
+      "오랫동안",
+      "제시간에"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "frʌm taɪm tə taɪm",
+    "full_audio_asset_id": "assets/audio_tts/from-time-to-time/from-time-to-time.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "frʌm",
+        "cumulative_spelling": "from",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "frʌm taɪm",
+        "cumulative_spelling": "from time",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "frʌm taɪm tə taɪm",
+        "cumulative_spelling": "from time to time",
+        "audio_asset_id": "assets/audio_tts/from-time-to-time/from-time-to-time.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/from-time-to-time/from-time-to-time.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 책상, 숫자 없는 빈 달력 (7칸 × 5줄) · 책 스티커 판 · 읽던 책 · 내 손가락이 첫 칸 → 손가락이 칸을 하루씩 톡톡 짚어 넷째 칸에서 멈추고 책을 펼쳤다 덮은 뒤 책 스티커를 붙임 → 빈칸 9개를 빠르게 지나 한 칸에 스티커 → 빈칸 7개를 지나 또 스티커 → 손이 빠지고 달력 전체에 스티커 3개만 띄엄띄엄 (화면이 달력으로 다가감) → 첫 스티커 핑크 → 첫 스티커에서 다음 스티커까지 초록 막대 + \"때때로\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "sheet",
+          "book"
+        ],
+        "description_ko": "책상 위 책과 스티커 판",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "sheet",
+          "book",
+          "cal"
+        ],
+        "description_ko": "숫자 없는 빈 달력",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "sheet",
+          "book",
+          "cal",
+          "st0",
+          "st1",
+          "st2",
+          "link"
+        ],
+        "description_ko": "빈칸 사이 띄엄띄엄 붙은 책 스티커 셋",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13400,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "책은 때때로 읽어!!!",
+    "anchor_group_id": "st0"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "from time to time",
+    "spelling_chunks": [
+      "from",
+      "from time",
+      "from time to time"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/from-time-to-time/from-time-to-time.master.svg",
+    "motionRecipePath": "motion_recipes/from-time-to-time.motion.json",
+    "audioSpecPath": "assets/audio_tts/from-time-to-time/from-time-to-time.full.mp3",
+    "assetStatus": "generated"
+  }
+}

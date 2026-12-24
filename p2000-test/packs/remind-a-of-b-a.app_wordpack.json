@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.remind-a-of-b-a.core.v1",
+  "word": "remind A of B",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "생각나게 하다",
+    "accepted_meanings_ko": [
+      "생각나게 하다",
+      "떠올리게 하다",
+      "상기시키다",
+      "생각나게 해 주다",
+      "추억을 떠올리게 하다"
+    ],
+    "excluded_meanings_ko": [
+      "기억하다",
+      "상상하다",
+      "닮다",
+      "알아보다",
+      "알아차리다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "rɪˈmaɪnd ə əv bi",
+    "full_audio_asset_id": "assets/audio_tts/remind-a-of-b-a/remind-a-of-b-a.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "rɪˈmaɪnd",
+        "cumulative_spelling": "remind",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "rɪˈmaɪnd ə əv",
+        "cumulative_spelling": "remind A of",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "rɪˈmaɪnd ə əv bi",
+        "cumulative_spelling": "remind A of B",
+        "audio_asset_id": "assets/audio_tts/remind-a-of-b-a/remind-a-of-b-a.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/remind-a-of-b-a/remind-a-of-b-a.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 방, 열린 나무 서랍 안에 낡은 갈색 야구 글러브 → 화면 아래 내 두 손이 글러브를 꺼내 손바닥을 나에게 돌림 → 손바닥이 둥근 창처럼 밝아지고 창 안에 흙 운동장 · 아빠 · 작은 아이 장면이 커지며 열림 → 아빠가 던진 공이 작은 글러브에 팍 들어감 (화면이 다가감) → 지금 글러브 핑크 → 초록 화살표 + \"생각나게 하다\" → 창 속 어릴 적 장면 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "drawer"
+        ],
+        "description_ko": "방과 열린 서랍",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "drawer"
+        ],
+        "description_ko": "방과 열린 서랍",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "drawer",
+          "hands",
+          "scene",
+          "ball",
+          "link"
+        ],
+        "description_ko": "낡은 글러브를 든 내 두 손과 손바닥에서 열린 어릴 적 공 던지기 장면",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12700,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "낡은 글러브가 어릴 적을 생각나게 해!!!",
+    "anchor_group_id": "scene"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "remind A of B",
+    "spelling_chunks": [
+      "remind",
+      "remind A of",
+      "remind A of B"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/remind-a-of-b-a/remind-a-of-b-a.master.svg",
+    "motionRecipePath": "motion_recipes/remind-a-of-b-a.motion.json",
+    "audioSpecPath": "assets/audio_tts/remind-a-of-b-a/remind-a-of-b-a.full.mp3",
+    "assetStatus": "generated"
+  }
+}

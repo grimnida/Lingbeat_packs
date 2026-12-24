@@ -1,0 +1,171 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.verbal.core.v1",
+  "word": "verbal",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "언어의",
+    "accepted_meanings_ko": [
+      "언어의",
+      "말의",
+      "말로 하는",
+      "구두의",
+      "언어적인"
+    ],
+    "excluded_meanings_ko": [
+      "시각의",
+      "조용한",
+      "시끄러운",
+      "신체의",
+      "공손한"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈvɜːrbəl",
+    "full_audio_asset_id": "assets/audio_tts/verbal/verbal.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈvɜːr",
+        "cumulative_spelling": "ver",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈvɜːrb",
+        "cumulative_spelling": "verb",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈvɜːrbəl",
+        "cumulative_spelling": "verbal",
+        "audio_asset_id": "assets/audio_tts/verbal/verbal.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/verbal/verbal.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 공원 두 갈래 길 앞: 할머니 한 분, 화면 아래 내 손에 접힌 종이 지도 → 할머니가 입을 다문 채 두 손으로 이쪽저쪽을 빙빙 가리킴 → 내 지도가 살짝 갸웃 기욺 → 할머니 손이 내려가고 입이 열림 → 입에서 말풍선이 커지며 나옴 (안에 글자 모양 물결줄 세 줄), 말풍선이 내 쪽에 닿자 지도 위 길 하나가 칠해짐 → 화면이 입과 말풍선으로 다가감 → 말풍선 핑크 윤곽 → 말풍선에서 입까지 초록 막대 + \"언어의\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "fork",
+          "map"
+        ],
+        "description_ko": "공원 갈림길과 내 손의 지도",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "fork",
+          "map",
+          "gtalk",
+          "mpath"
+        ],
+        "description_ko": "손을 내리고 입을 연 할머니 · 칠해진 길",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "fork",
+          "map",
+          "gtalk",
+          "mpath",
+          "bubble",
+          "link"
+        ],
+        "description_ko": "입에서 나온 말풍선 — 말로 전한 것",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13600,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "손짓 말고 말로, 언어의!!!",
+    "anchor_group_id": "bubble"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "verbal",
+    "spelling_chunks": [
+      "ver",
+      "verb",
+      "verbal"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/verbal/verbal.master.svg",
+    "motionRecipePath": "motion_recipes/verbal.motion.json",
+    "audioSpecPath": "assets/audio_tts/verbal/verbal.full.mp3",
+    "assetStatus": "generated"
+  }
+}

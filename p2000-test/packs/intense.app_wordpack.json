@@ -1,0 +1,173 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.intense.core.v1",
+  "word": "intense",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "격렬한",
+    "accepted_meanings_ko": [
+      "격렬한",
+      "강렬한",
+      "맹렬한",
+      "극심한",
+      "치열한",
+      "강도 높은"
+    ],
+    "excluded_meanings_ko": [
+      "강한",
+      "피곤한",
+      "빠른",
+      "화난",
+      "무거운"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ɪnˈtɛns",
+    "full_audio_asset_id": "assets/audio_tts/intense/intense.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ɪn",
+        "cumulative_spelling": "in",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ɪnˈtɛn",
+        "cumulative_spelling": "inten",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ɪnˈtɛns",
+        "cumulative_spelling": "intense",
+        "audio_asset_id": "assets/audio_tts/intense/intense.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/intense/intense.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "권투 체육관 옆모습, 빨간 장갑 선수가 매달린 샌드백을 가볍게 툭툭 침 (거의 안 흔들림) → 자세를 낮추고 이를 악묾 → 연타가 점점 빨라지고 세져 샌드백이 크게 흔들리고 땀방울이 사방으로 튐 → 마지막 한 방에 샌드백이 사슬 끝까지 비스듬히 밀려 오름 → 주먹과 샌드백으로 다가가 멈춤 (땀방울이 공중에 · 흰 집중선 · 둘레 회색) → 물러나 땀에 젖은 선수가 어깨로 숨을 몰아쉬고 샌드백은 아직 흔들림 → 멈춤 → 선수 + 샌드백 핑크 윤곽 → 주먹에서 샌드백 맞은 곳까지 초록 막대 + \"격렬한\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "권투 체육관",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "beam"
+        ],
+        "description_ko": "매달린 샌드백",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "beam",
+          "bag",
+          "bxw",
+          "dr0",
+          "dr1",
+          "dr2",
+          "dr3",
+          "dr4",
+          "dr5",
+          "dr6",
+          "dr7",
+          "link"
+        ],
+        "description_ko": "격렬하게 친 선수와 흔들리는 샌드백",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13000,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "땀이 쏟아지는 격렬한 운동!!!",
+    "anchor_group_id": "bxw"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "intense",
+    "spelling_chunks": [
+      "in",
+      "inten",
+      "intense"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/intense/intense.master.svg",
+    "motionRecipePath": "motion_recipes/intense.motion.json",
+    "audioSpecPath": "assets/audio_tts/intense/intense.full.mp3",
+    "assetStatus": "generated"
+  }
+}

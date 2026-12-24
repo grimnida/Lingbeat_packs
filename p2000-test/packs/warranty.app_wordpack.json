@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.warranty.core.v1",
+  "word": "warranty",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "품질 보증",
+    "accepted_meanings_ko": [
+      "품질 보증",
+      "보증",
+      "보증서",
+      "보증 기간",
+      "품질 보증서"
+    ],
+    "excluded_meanings_ko": [
+      "영수증",
+      "보험",
+      "환불",
+      "할인",
+      "계약"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈwɔːrənti",
+    "full_audio_asset_id": "assets/audio_tts/warranty/warranty.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "wɔːr",
+        "cumulative_spelling": "war",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈwɔːrən",
+        "cumulative_spelling": "warran",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈwɔːrənti",
+        "cumulative_spelling": "warranty",
+        "audio_asset_id": "assets/audio_tts/warranty/warranty.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/warranty/warranty.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "부엌 조리대: 새 빨간 토스터를 연파랑 방패 돔이 감쌈 · 옆에 노란 칸이 꽉 찬 세로 막대 → 탁상 달력이 넘어갈 때마다 막대가 한 칸씩 줄어듦 → 토스터가 펑 · 검은 연기 · 그을림 → 돔이 연기를 안에 가둠 → 돔 안의 그을린 토스터가 그대로 새 토스터로 바뀜 (화면이 다가감) → 달력이 다시 넘어가 칸이 다 줄자 돔이 톡 사라지고 토스터만 남음 → 돔이 사라지기 전 모습 (돔 + 남은 칸) 이 다시 보이고 초록 윤곽 + \"품질 보증\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "counter"
+        ],
+        "description_ko": "부엌 조리대",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "counter",
+          "cal"
+        ],
+        "description_ko": "한 장씩 넘어가는 탁상 달력",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "counter",
+          "cal",
+          "dome",
+          "toaster",
+          "bar",
+          "cov",
+          "link"
+        ],
+        "description_ko": "토스터를 감싼 방패 돔과 남은 칸 막대",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11950,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "기간 안엔 새것으로, 품질 보증!!!",
+    "anchor_group_id": "dome"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "warranty",
+    "spelling_chunks": [
+      "war",
+      "warran",
+      "warranty"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/warranty/warranty.master.svg",
+    "motionRecipePath": "motion_recipes/warranty.motion.json",
+    "audioSpecPath": "assets/audio_tts/warranty/warranty.full.mp3",
+    "assetStatus": "generated"
+  }
+}

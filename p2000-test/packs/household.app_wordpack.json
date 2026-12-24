@@ -1,0 +1,182 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.household.core.v1",
+  "word": "household",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "가정",
+    "accepted_meanings_ko": [
+      "가정",
+      "가구",
+      "세대",
+      "한 집",
+      "집안",
+      "식구"
+    ],
+    "excluded_meanings_ko": [
+      "가족",
+      "집",
+      "이웃",
+      "공동체",
+      "피난처"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈhaʊsˌhoʊld",
+    "full_audio_asset_id": "assets/audio_tts/household/household.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈhaʊs",
+        "cumulative_spelling": "house",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈhaʊsˌhoʊ",
+        "cumulative_spelling": "househo",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈhaʊsˌhoʊld",
+        "cumulative_spelling": "household",
+        "audio_asset_id": "assets/audio_tts/household/household.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/household/household.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "골목 · 앞면이 열린 집 세 채 (왼쪽 1명 · 가운데 4명 + 강아지 · 오른쪽 2명 · 집마다 소파 · 식탁) → 작은 손수레가 지나며 집 문 앞마다 묘목 화분을 딱 하나씩 → 가운데 집 넷 + 강아지가 한꺼번에 문 앞으로 나와 화분 하나를 함께 들고 지붕 아래로 → 가운데 집으로 다가감 (흰 집중선 · 양옆 집 회색) → 지붕 아래 한 무리 · 화분 · 살림 → 가운데 집 한 채 초록 윤곽 + \"가정\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "house_l",
+          "house_r",
+          "single",
+          "couple",
+          "sap0",
+          "sap2"
+        ],
+        "description_ko": "양옆 집과 사람들 · 문 앞 화분",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "house_l",
+          "house_r",
+          "single",
+          "couple",
+          "sap0",
+          "sap2",
+          "house_m"
+        ],
+        "description_ko": "가운데 집 (소파 · 식탁)",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "house_l",
+          "house_r",
+          "single",
+          "couple",
+          "sap0",
+          "sap2",
+          "house_m",
+          "famc",
+          "link"
+        ],
+        "description_ko": "화분 하나를 함께 든 지붕 아래 넷 + 강아지 — 가정",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10350,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "한 지붕 아래 한 가정!!!",
+    "anchor_group_id": "house_m"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "household",
+    "spelling_chunks": [
+      "house",
+      "househo",
+      "household"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/household/household.master.svg",
+    "motionRecipePath": "motion_recipes/household.motion.json",
+    "audioSpecPath": "assets/audio_tts/household/household.full.mp3",
+    "assetStatus": "generated"
+  }
+}

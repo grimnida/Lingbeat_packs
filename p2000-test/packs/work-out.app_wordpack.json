@@ -1,0 +1,164 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.work-out.core.v1",
+  "word": "work out",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "운동하다",
+    "accepted_meanings_ko": [
+      "운동하다",
+      "운동을 하다",
+      "단련하다",
+      "훈련하다",
+      "몸을 단련하다"
+    ],
+    "excluded_meanings_ko": [
+      "들다",
+      "나르다",
+      "연습하다",
+      "스트레칭하다",
+      "훈련시키다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "wɜːrk aʊt",
+    "full_audio_asset_id": "assets/audio_tts/work-out/work-out.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "wɜːr",
+        "cumulative_spelling": "wor",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "wɜːrk",
+        "cumulative_spelling": "work",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "wɜːrk aʊt",
+        "cumulative_spelling": "work out",
+        "audio_asset_id": "assets/audio_tts/work-out/work-out.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/work-out/work-out.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "거실 바닥 보라색 매트 위에 주황 체육복 소녀가 쪼그려 있고 앞에 덤벨 두 개 → 소녀가 덤벨 두 개를 쥐고 일어섬 → 덤벨을 어깨에서 머리 위로 밀어 올렸다 내리기를 네 번 되풀이, 번마다 땀이 늘고 네 번째가 가장 느리고 팔이 떨림 → 두 팔을 다 뻗어 덤벨이 머리 위에 있는 순간 멈춤 (화면이 다가감) → 소녀 몸 핑크 → 몸 옆에서 머리 위 덤벨까지 초록 막대 + \"운동하다\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "mat"
+        ],
+        "description_ko": "거실 매트",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "mat"
+        ],
+        "description_ko": "거실 매트",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "mat",
+          "up",
+          "link"
+        ],
+        "description_ko": "덤벨을 머리 위로 다 들어 올린 소녀",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "땀 흘리며 운동하다!!!",
+    "anchor_group_id": "up"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "work out",
+    "spelling_chunks": [
+      "wor",
+      "work",
+      "work out"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/work-out/work-out.master.svg",
+    "motionRecipePath": "motion_recipes/work-out.motion.json",
+    "audioSpecPath": "assets/audio_tts/work-out/work-out.full.mp3",
+    "assetStatus": "generated"
+  }
+}

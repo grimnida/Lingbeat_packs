@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.in-return-for.core.v1",
+  "word": "in return (for)",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adverb",
+    "core_meaning_ko": "~의 답례로",
+    "accepted_meanings_ko": [
+      "~의 답례로",
+      "~의 보답으로",
+      "~에 대한 보답으로",
+      "~ 대가로",
+      "~의 대가로",
+      "답례로"
+    ],
+    "excluded_meanings_ko": [
+      "~ 대신에",
+      "~ 덕분에",
+      "~에도 불구하고",
+      "~에 더하여",
+      "~을 대표하여"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ɪn rɪˈtɜːrn fər",
+    "full_audio_asset_id": "assets/audio_tts/in-return-for/in-return-for.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ɪn",
+        "cumulative_spelling": "in",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ɪn rɪˈtɜːrn",
+        "cumulative_spelling": "in return",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ɪn rɪˈtɜːrn fər",
+        "cumulative_spelling": "in return (for)",
+        "audio_asset_id": "assets/audio_tts/in-return-for/in-return-for.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/in-return-for/in-return-for.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 아파트 계단 앞: 할머니가 채소 가득한 무거운 장바구니를 내려놓고 허리에 손을 대고 숨을 고름 → 내 두 손이 장바구니를 들어 계단 위 할머니 집 문 앞에 놓음 → 빈손이 돌아섬 → 할머니가 귤이 든 빨간 그물 봉지를 내 쪽으로 내밀어 내 손바닥에 놓음 (손이 살짝 내려감) → 모두 멈춤 (화면이 다가감 · 흰 선) → 문 앞 장바구니 핑크 → 귤 봉지 쪽에서 장바구니까지 초록 막대 + \"~의 답례로\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "stairs"
+        ],
+        "description_ko": "아파트 계단과 할머니 집 문",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "stairs",
+          "gma"
+        ],
+        "description_ko": "숨을 고르던 할머니",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "stairs",
+          "gma",
+          "basket",
+          "bag",
+          "recv",
+          "link"
+        ],
+        "description_ko": "내가 들어다 준 장바구니와 답례로 받은 귤 봉지",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12300,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "도와준 것의 답례로 귤을 받았어!!!",
+    "anchor_group_id": "basket"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "in return (for)",
+    "spelling_chunks": [
+      "in",
+      "in return",
+      "in return (for)"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/in-return-for/in-return-for.master.svg",
+    "motionRecipePath": "motion_recipes/in-return-for.motion.json",
+    "audioSpecPath": "assets/audio_tts/in-return-for/in-return-for.full.mp3",
+    "assetStatus": "generated"
+  }
+}

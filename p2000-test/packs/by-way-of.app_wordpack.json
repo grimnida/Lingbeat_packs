@@ -1,0 +1,177 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.by-way-of.core.v1",
+  "word": "by way of",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adverb",
+    "core_meaning_ko": "경유해서",
+    "accepted_meanings_ko": [
+      "경유해서",
+      "거쳐서",
+      "~을 거쳐",
+      "~을 통해",
+      "들러서",
+      "지나서"
+    ],
+    "excluded_meanings_ko": [
+      "배달하다",
+      "돌아서",
+      "대신에",
+      "가는 길에",
+      "통과하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "baɪ ˈweɪ əv",
+    "full_audio_asset_id": "assets/audio_tts/by-way-of/by-way-of.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "baɪ",
+        "cumulative_spelling": "by",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "baɪ ˈweɪ",
+        "cumulative_spelling": "by way",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "baɪ ˈweɪ əv",
+        "cumulative_spelling": "by way of",
+        "audio_asset_id": "assets/audio_tts/by-way-of/by-way-of.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/by-way-of/by-way-of.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "비스듬히 위에서 본 미니어처 마을, 왼쪽 파란 지붕 집 · 오른쪽 주황 지붕 집 · 두 집 사이는 회색 점선 · 아래 가운데 넓은 창고 → 파란 집 앞에서 상자를 실은 흰 트럭이 출발 → 갈림길에서 점선 대신 창고 쪽으로 꺾음 → 창고 앞 셔터 문으로 들어감 → 상자를 실은 트럭이 창고 뒷문을 나서는 순간 멈춤 (화면이 창고로 다가감) → 주황 집 앞에 상자를 내려놓음, 지나온 길이 V 자로 남음 → 상자 핑크 → 창고 구간 초록 막대 + \"경유해서\" → 창고 초록 윤곽 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "dots",
+          "myh",
+          "gmh"
+        ],
+        "description_ko": "미니어처 마을의 두 집과 곧은 점선",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "dots",
+          "myh",
+          "gmh",
+          "road",
+          "truck"
+        ],
+        "description_ko": "상자를 싣고 달리는 트럭과 지나온 길",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "dots",
+          "myh",
+          "gmh",
+          "road",
+          "truck",
+          "wh",
+          "box",
+          "link",
+          "omk"
+        ],
+        "description_ko": "창고를 거쳐 간 상자",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13000,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "창고를 경유해서!!!",
+    "anchor_group_id": "wh"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "by way of",
+    "spelling_chunks": [
+      "by",
+      "by way",
+      "by way of"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/by-way-of/by-way-of.master.svg",
+    "motionRecipePath": "motion_recipes/by-way-of.motion.json",
+    "audioSpecPath": "assets/audio_tts/by-way-of/by-way-of.full.mp3",
+    "assetStatus": "generated"
+  }
+}

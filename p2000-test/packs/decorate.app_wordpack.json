@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.decorate.core.v1",
+  "word": "decorate",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "장식하다",
+    "accepted_meanings_ko": [
+      "장식하다",
+      "꾸미다",
+      "치장하다",
+      "장식을 달다"
+    ],
+    "excluded_meanings_ko": [
+      "축하하다",
+      "청소하다",
+      "칠하다",
+      "짓다",
+      "걸다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈdekəreɪt",
+    "full_audio_asset_id": "assets/audio_tts/decorate/decorate.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈdek",
+        "cumulative_spelling": "dec",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈdekə",
+        "cumulative_spelling": "deco",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈdekəreɪt",
+        "cumulative_spelling": "decorate",
+        "audio_asset_id": "assets/audio_tts/decorate/decorate.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/decorate/decorate.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 흰 맨벽 거실: 낮은 탁자 위 닫힌 케이크 상자 · 바닥에 풍선 · 깃발 줄 · 리본꽃이 담긴 바구니 → 내 손이 풍선 다발을 벽 왼쪽 위에 붙임 → 삼각 깃발 줄을 벽 위쪽에 쭉 걸침 → 큰 리본꽃을 벽 한가운데에 꾹 붙임 (화면이 물러나 벽 전체) → 밋밋했던 벽이 꽉 차게 꾸며짐 → 내 손 핑크 → 초록 화살표 + \"장식하다\" → 꾸며진 벽 전체 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "table",
+          "basket"
+        ],
+        "description_ko": "흰 맨벽 거실과 장식 바구니",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "table",
+          "basket"
+        ],
+        "description_ko": "흰 맨벽 거실",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "table",
+          "basket",
+          "balloons",
+          "garland",
+          "ribbon",
+          "hand",
+          "link"
+        ],
+        "description_ko": "풍선 · 깃발 줄 · 리본꽃으로 꾸며진 벽과 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14100,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "내 손이 벽을 장식했어!!!",
+    "anchor_group_id": "ribbon"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "decorate",
+    "spelling_chunks": [
+      "dec",
+      "deco",
+      "decorate"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/decorate/decorate.master.svg",
+    "motionRecipePath": "motion_recipes/decorate.motion.json",
+    "audioSpecPath": "assets/audio_tts/decorate/decorate.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.notify.core.v1",
+  "word": "notify",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "notify.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/notify.motion.json",
+    "fallback_svg_path": "assets/images/notify/notify.master.svg",
+    "artboard": "notify",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/notify/notify.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/notify/notify.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/notify/notify.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/notify/notify.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "notify.app_wordpack.json",
+      "bytes": 4598,
+      "sha256": "28fe2d17e7c79c2797d5060e723f9e1d0661670a8a127e836a6c72f30ae17404"
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.specific.core.v1",
+  "word": "specific",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "특정한",
+    "accepted_meanings_ko": [
+      "특정한",
+      "정해진",
+      "구체적인",
+      "바로 그",
+      "특정의"
+    ],
+    "excluded_meanings_ko": [
+      "지역의",
+      "특별한",
+      "분리된",
+      "일반적인",
+      "제한된"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "spəˈsɪfɪk",
+    "full_audio_asset_id": "assets/audio_tts/specific/specific.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "spə",
+        "cumulative_spelling": "spe",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "spəˈsɪ",
+        "cumulative_spelling": "speci",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "spəˈsɪfɪk",
+        "cumulative_spelling": "specific",
+        "audio_asset_id": "assets/audio_tts/specific/specific.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/specific/specific.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 여름 동물원 흙마당: 가운데 흰 분필 네모 안에 축 처진 펭귄 다섯 · 네모 밖 낙타 둘 · 거북 · 내 손의 줄 끝에 작은 회색 구름 → 줄을 당겨 구름을 네모 바로 위로 → 눈이 펑펑, 분필 선 안에만 내리고 선에서 끊김 · 네모 안이 하얗게 · 펭귄 등에 눈 · 선 밖은 마른 흙 그대로 (화면이 경계로 다가감) → 네모 구역 핑크 윤곽 + 구름 → 네모 초록 막대 + \"특정한\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "yard",
+          "chalk",
+          "camels",
+          "turtle"
+        ],
+        "description_ko": "흙마당 · 분필 네모 · 낙타와 거북",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "yard",
+          "chalk",
+          "camels",
+          "turtle",
+          "cloud",
+          "string",
+          "hand"
+        ],
+        "description_ko": "줄에 매단 구름",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "yard",
+          "chalk",
+          "camels",
+          "turtle",
+          "cloud",
+          "string",
+          "hand",
+          "snowsq",
+          "pen_s",
+          "link"
+        ],
+        "description_ko": "눈이 쌓인 펭귄 네모 구역",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12700,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "정해 둔 특정한 구역에만!!!",
+    "anchor_group_id": "snowsq"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "specific",
+    "spelling_chunks": [
+      "spe",
+      "speci",
+      "specific"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/specific/specific.master.svg",
+    "motionRecipePath": "motion_recipes/specific.motion.json",
+    "audioSpecPath": "assets/audio_tts/specific/specific.full.mp3",
+    "assetStatus": "generated"
+  }
+}

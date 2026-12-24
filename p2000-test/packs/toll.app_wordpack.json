@@ -1,0 +1,171 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.toll.core.v1",
+  "word": "toll",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "통행료",
+    "accepted_meanings_ko": [
+      "통행료",
+      "도로 통행료",
+      "요금",
+      "다리 통행료",
+      "통과 요금"
+    ],
+    "excluded_meanings_ko": [
+      "운임",
+      "동전",
+      "세금",
+      "표",
+      "출입문"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "toʊl",
+    "full_audio_asset_id": "assets/audio_tts/toll/toll.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "t",
+        "cumulative_spelling": "t",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "toʊ",
+        "cumulative_spelling": "to",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "toʊl",
+        "cumulative_spelling": "toll",
+        "audio_asset_id": "assets/audio_tts/toll/toll.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/toll/toll.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 운전석, 앞에 빨강 · 흰 줄무늬 차단기가 내려와 길을 막고 왼쪽 창 옆에 금속 깔때기 동전 바구니 → 차가 차단기 앞에서 멈춤 → 내 왼손이 나가 금빛 동전 세 개를 바구니에 하나씩 떨어뜨림 → 바구니 속 동전 세 개가 크게 보이고 동시에 차단기가 올라감 (화면이 다가감) → 열린 길로 차가 천천히 나아감 → 바구니 속 동전 세 개 초록 윤곽 + \"통행료\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "barrier",
+          "dash"
+        ],
+        "description_ko": "운전석과 차단기",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "barrier",
+          "dash",
+          "basket"
+        ],
+        "description_ko": "요금소 동전 바구니",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "barrier",
+          "dash",
+          "basket",
+          "coin0",
+          "coin1",
+          "coin2",
+          "link"
+        ],
+        "description_ko": "바구니에 넣은 동전 세 개 — 지나가려고 낸 돈",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10550,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "지나가려고 내는 돈, 통행료!!!",
+    "anchor_group_id": "coin1"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "toll",
+    "spelling_chunks": [
+      "t",
+      "to",
+      "toll"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/toll/toll.master.svg",
+    "motionRecipePath": "motion_recipes/toll.motion.json",
+    "audioSpecPath": "assets/audio_tts/toll/toll.full.mp3",
+    "assetStatus": "generated"
+  }
+}

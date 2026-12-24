@@ -1,0 +1,165 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.set-off.core.v1",
+  "word": "set off",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "출발하다",
+    "accepted_meanings_ko": [
+      "출발하다",
+      "길을 나서다",
+      "떠나다",
+      "나서다",
+      "출발"
+    ],
+    "excluded_meanings_ko": [
+      "도착하다",
+      "세우다",
+      "미루다",
+      "머무르다",
+      "돌아오다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "sɛt ɔːf",
+    "full_audio_asset_id": "assets/audio_tts/set-off/set-off.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "sɛt",
+        "cumulative_spelling": "set",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "sɛt ɔ",
+        "cumulative_spelling": "set o",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "sɛt ɔːf",
+        "cumulative_spelling": "set off",
+        "audio_asset_id": "assets/audio_tts/set-off/set-off.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/set-off/set-off.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "산길 입구, 통나무 기둥 나무 문 앞에서 배낭 멘 아이가 쪼그려 신발 끈을 묶음 → 일어나 배낭 어깨끈을 조이고 문 너머 길을 바라봄 → 첫 발을 크게 내딛어 문을 지나 길로 걸어 나감 (화면이 다가감) → 두세 걸음 더 나아감 → 아이 핑크 → 아이 등에서 나무 문까지 초록 막대 + \"출발하다\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "path"
+        ],
+        "description_ko": "산길 입구의 나무 문",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "path"
+        ],
+        "description_ko": "신발 끈을 묶고 일어선 아이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "path",
+          "gate",
+          "kid",
+          "link"
+        ],
+        "description_ko": "문을 지나 길로 걸어 나가는 배낭 멘 아이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12700,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "배낭 메고 길을 출발하다!!!",
+    "anchor_group_id": "kid"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "set off",
+    "spelling_chunks": [
+      "set",
+      "set o",
+      "set off"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/set-off/set-off.master.svg",
+    "motionRecipePath": "motion_recipes/set-off.motion.json",
+    "audioSpecPath": "assets/audio_tts/set-off/set-off.full.mp3",
+    "assetStatus": "generated"
+  }
+}

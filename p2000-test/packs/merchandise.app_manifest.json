@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.merchandise.core.v1",
+  "word": "merchandise",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "merchandise.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/merchandise.motion.json",
+    "fallback_svg_path": "assets/images/merchandise/merchandise.master.svg",
+    "artboard": "merchandise",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/merchandise/merchandise.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/merchandise/merchandise.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/merchandise/merchandise.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/merchandise/merchandise.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "merchandise.app_wordpack.json",
+      "bytes": 4968,
+      "sha256": "8d5a2b7e1d1e2ec1dac5df1168d41d582c0954a1c8152fedea5d6b8091c0a799"
+    }
+  ]
+}

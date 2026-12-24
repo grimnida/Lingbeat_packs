@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.region.core.v1",
+  "word": "region",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "region.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/region.motion.json",
+    "fallback_svg_path": "assets/images/region/region.master.svg",
+    "artboard": "region",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/region/region.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/region/region.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/region/region.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/region/region.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "region.app_wordpack.json",
+      "bytes": 4607,
+      "sha256": "7b450e3c02fe1290fd4173b7e96e27e1f38cabba0083ddaf297c927e22edb5fa"
+    }
+  ]
+}

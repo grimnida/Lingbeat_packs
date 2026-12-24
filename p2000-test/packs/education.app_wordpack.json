@@ -1,0 +1,183 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.education.core.v1",
+  "word": "education",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "교육",
+    "accepted_meanings_ko": [
+      "교육",
+      "가르침",
+      "학교 교육",
+      "배움",
+      "교육 과정"
+    ],
+    "excluded_meanings_ko": [
+      "학교",
+      "자라다",
+      "공부",
+      "지식",
+      "졸업하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˌedʒuˈkeɪʃn",
+    "full_audio_asset_id": "assets/audio_tts/education/education.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˌedʒ",
+        "cumulative_spelling": "ed",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˌedʒuˈkeɪ",
+        "cumulative_spelling": "educa",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˌedʒuˈkeɪʃn",
+        "cumulative_spelling": "education",
+        "audio_asset_id": "assets/audio_tts/education/education.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/education/education.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "교실: 창가 책상에 일곱 살 아이 · 칠판 앞 선생님 · 벽 달력 → 선생님이 칠판에 사과를 그리고 아이가 따라 그림 · 공책 1권 → 달력이 넘어가며 아이가 자라고 칠판엔 피자 · 지구본 · 행성 길, 공책이 쌓여 책상 높이 → 남색 교복의 다 자란 학생이 칠판으로 나가 마지막 행성을 그려 넣고 선생님이 끄덕 (화면이 다가감) → 선생님 + 학생 + 공책 더미 초록 윤곽 + \"교육\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "board",
+          "ch_apple",
+          "ch_pizza",
+          "ch_globe",
+          "ch_solar"
+        ],
+        "description_ko": "교실 칠판과 분필 그림",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "board",
+          "ch_apple",
+          "ch_pizza",
+          "ch_globe",
+          "ch_solar",
+          "desk"
+        ],
+        "description_ko": "같은 책상",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "board",
+          "ch_apple",
+          "ch_pizza",
+          "ch_globe",
+          "ch_solar",
+          "desk",
+          "teacher",
+          "student",
+          "planet",
+          "bk1",
+          "bk6",
+          "bkT",
+          "link"
+        ],
+        "description_ko": "선생님 · 다 자란 학생 · 쌓인 공책",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "자라게 한 교육!!!",
+    "anchor_group_id": "student"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "education",
+    "spelling_chunks": [
+      "ed",
+      "educa",
+      "education"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/education/education.master.svg",
+    "motionRecipePath": "motion_recipes/education.motion.json",
+    "audioSpecPath": "assets/audio_tts/education/education.full.mp3",
+    "assetStatus": "generated"
+  }
+}

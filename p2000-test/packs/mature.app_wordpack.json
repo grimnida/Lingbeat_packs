@@ -1,0 +1,171 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.mature.core.v1",
+  "word": "mature",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "성숙하다",
+    "accepted_meanings_ko": [
+      "성숙하다",
+      "어른스러워지다",
+      "철이 들다",
+      "원숙해지다",
+      "다 자라다"
+    ],
+    "excluded_meanings_ko": [
+      "자라다",
+      "발달하다",
+      "돕다",
+      "변하다",
+      "생각하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "məˈtʃʊr",
+    "full_audio_asset_id": "assets/audio_tts/mature/mature.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "mə",
+        "cumulative_spelling": "ma",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "məˈtʃʊ",
+        "cumulative_spelling": "matu",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "məˈtʃʊr",
+        "cumulative_spelling": "mature",
+        "audio_asset_id": "assets/audio_tts/mature/mature.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/mature/mature.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "거실 바닥: 5살 아이의 블록탑이 무너지자 드러누워 팔다리를 버둥거리며 욺 → 벽 달력이 휙 넘어가 14살 → 탑이 또 무너지자 한숨 쉬고 혼자 다시 쌓음 → 달력이 한 번 더 넘어가 20살 청년 → 옆에서 4살 동생의 탑이 무너져 동생이 울려 하자 청년이 차분히 옆에 앉아 어깨에 손을 얹고 함께 다시 쌓음 (화면이 청년으로 다가감) → 왼쪽에 5살 연회색 실루엣 · 청년 핑크 윤곽 → 실루엣에서 청년까지 초록 막대 + \"성숙하다\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "cal",
+          "tower"
+        ],
+        "description_ko": "거실 바닥의 블록탑과 벽 달력",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "cal",
+          "tower",
+          "sib",
+          "sil"
+        ],
+        "description_ko": "울려는 동생과 어린 시절 실루엣",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "cal",
+          "tower",
+          "sib",
+          "sil",
+          "man",
+          "link"
+        ],
+        "description_ko": "동생 어깨에 손 얹은 20살 청년",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14600,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "떼쓰던 아이가 성숙했어!!!",
+    "anchor_group_id": "man"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "mature",
+    "spelling_chunks": [
+      "ma",
+      "matu",
+      "mature"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/mature/mature.master.svg",
+    "motionRecipePath": "motion_recipes/mature.motion.json",
+    "audioSpecPath": "assets/audio_tts/mature/mature.full.mp3",
+    "assetStatus": "generated"
+  }
+}

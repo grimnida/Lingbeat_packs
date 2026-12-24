@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.arrest.core.v1",
+  "word": "arrest",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "체포하다",
+    "accepted_meanings_ko": [
+      "체포하다",
+      "붙잡다",
+      "검거하다",
+      "수갑을 채우다",
+      "구속하다"
+    ],
+    "excluded_meanings_ko": [
+      "잡다",
+      "벌주다",
+      "구조하다",
+      "훔치다",
+      "풀어주다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "əˈrest",
+    "full_audio_asset_id": "assets/audio_tts/arrest/arrest.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ə",
+        "cumulative_spelling": "a",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "əˈre",
+        "cumulative_spelling": "arre",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "əˈrest",
+        "cumulative_spelling": "arrest",
+        "audio_asset_id": "assets/audio_tts/arrest/arrest.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/arrest/arrest.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "밝은 보석 가게, 검은 옷 도둑이 유리 진열장 앞에서 목걸이를 검은 가방에 넣는 중 → 남색 제복 경찰이 뒤에서 걸어와 도둑 손목을 잡음 → 두 손목이 등 뒤로 모이고 은색 수갑이 감싸 \"철컥\" 잠김 · 가방이 바닥에 툭 → 수갑 찬 손목 (화면이 다가감) → 도둑 어깨가 축 처짐 → 경찰 핑크 → 초록 화살표 + \"체포하다\" → 수갑 찬 도둑 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "case",
+          "bag"
+        ],
+        "description_ko": "보석 가게 진열장과 떨어진 가방",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "case",
+          "bag",
+          "police"
+        ],
+        "description_ko": "손목을 잡은 경찰",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "case",
+          "bag",
+          "police",
+          "thief",
+          "cuffs",
+          "link"
+        ],
+        "description_ko": "등 뒤로 수갑이 채워진 도둑",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12700,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "도둑을 체포했어!!!",
+    "anchor_group_id": "thief"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "arrest",
+    "spelling_chunks": [
+      "a",
+      "arre",
+      "arrest"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/arrest/arrest.master.svg",
+    "motionRecipePath": "motion_recipes/arrest.motion.json",
+    "audioSpecPath": "assets/audio_tts/arrest/arrest.full.mp3",
+    "assetStatus": "generated"
+  }
+}

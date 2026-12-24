@@ -1,0 +1,162 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.graduate.core.v1",
+  "word": "graduate",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "졸업하다",
+    "accepted_meanings_ko": [
+      "졸업하다",
+      "학교를 마치다",
+      "졸업",
+      "마치다"
+    ],
+    "excluded_meanings_ko": [
+      "떠나다",
+      "입학하다",
+      "축하하다",
+      "받다",
+      "돌아오다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈɡrædʒueɪt",
+    "full_audio_asset_id": "assets/audio_tts/graduate/graduate.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈɡræ",
+        "cumulative_spelling": "gra",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈɡrædʒu",
+        "cumulative_spelling": "gradu",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈɡrædʒueɪt",
+        "cumulative_spelling": "graduate",
+        "audio_asset_id": "assets/audio_tts/graduate/graduate.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/graduate/graduate.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "붉은 벽돌 학교 · 쇠 정문, 검은 가운에 학사모를 쓴 청년이 빈손으로 계단에 섬 → 정문 쪽으로 걸어가 문턱을 넘음 → 그 순간 뒤의 학교와 정문이 책장처럼 접히며 작아지고 날아와 청년 손에서 리본 묶은 증서 한 장이 됨 (화면이 빈 땅과 손으로 다가감) → 빈 땅을 뒤에 두고 길 위에 선 청년 → 청년 핑크 → 학교가 있던 빈 땅까지 초록 막대 + \"졸업하다\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "학교가 있던 빈 땅",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "man"
+        ],
+        "description_ko": "길 위에 선 가운 · 학사모 청년",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "man",
+          "dip",
+          "link"
+        ],
+        "description_ko": "학교가 접혀 된 증서를 쥔 청년",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12400,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "학교를 졸업했어!!!",
+    "anchor_group_id": "man"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "graduate",
+    "spelling_chunks": [
+      "gra",
+      "gradu",
+      "graduate"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/graduate/graduate.master.svg",
+    "motionRecipePath": "motion_recipes/graduate.motion.json",
+    "audioSpecPath": "assets/audio_tts/graduate/graduate.full.mp3",
+    "assetStatus": "generated"
+  }
+}

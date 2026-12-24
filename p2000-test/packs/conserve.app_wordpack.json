@@ -1,0 +1,197 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.conserve.core.v1",
+  "word": "conserve",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "아껴 쓰다",
+    "accepted_meanings_ko": [
+      "아껴 쓰다",
+      "절약하다",
+      "아끼다",
+      "보존하다",
+      "아껴 두다"
+    ],
+    "excluded_meanings_ko": [
+      "충전하다",
+      "낭비하다",
+      "저장하다",
+      "보호하다",
+      "마시다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "kənˈsɜːrv",
+    "full_audio_asset_id": "assets/audio_tts/conserve/conserve.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "kən",
+        "cumulative_spelling": "con",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "kənˈsɜːr",
+        "cumulative_spelling": "conser",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "kənˈsɜːrv",
+        "cumulative_spelling": "conserve",
+        "audio_asset_id": "assets/audio_tts/conserve/conserve.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/conserve/conserve.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 기차 좌석: 내 손에 폰 · 위에 큰 배터리 그림 (5칸 중 4칸) · 옆자리 친구 폰도 4칸, 게임 화면이 번쩍 → 내 손이 화면을 쓱쓱 (앱 닫기) 하고 폰을 주머니에 넣음 → 노선 띠의 역 불이 하나씩 넘어감 · 친구 배터리는 3칸 · 2칸 · 빨간 1칸으로 뚝뚝 · 나는 딱 한 번 꺼내 짧게 보고 다시 넣음 · 내 배터리는 4칸 그대로, 끝에 반 칸만 줆 → 마지막 역 불 (화면이 다가감) → 내 손 핑크 → 초록 화살표 + \"아껴 쓰다\" → 남은 배터리 칸 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "seat",
+          "route",
+          "lamp0",
+          "lamp1",
+          "lamp2",
+          "lamp3",
+          "lamp4",
+          "lamp5"
+        ],
+        "description_ko": "기차 좌석과 노선 띠",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "seat",
+          "route",
+          "lamp0",
+          "lamp1",
+          "lamp2",
+          "lamp3",
+          "lamp4",
+          "lamp5",
+          "fbat",
+          "fred",
+          "fhand",
+          "mbat"
+        ],
+        "description_ko": "친구의 빨간 한 칸 배터리와 내 배터리 테",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "seat",
+          "route",
+          "lamp0",
+          "lamp1",
+          "lamp2",
+          "lamp3",
+          "lamp4",
+          "lamp5",
+          "fbat",
+          "fred",
+          "fhand",
+          "mbat",
+          "mc0",
+          "mc1",
+          "mc2",
+          "mc3h",
+          "mhand",
+          "link"
+        ],
+        "description_ko": "거의 가득 남은 내 배터리 칸과 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13700,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "배터리를 아껴 썼어!!!",
+    "anchor_group_id": "mc0"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "conserve",
+    "spelling_chunks": [
+      "con",
+      "conser",
+      "conserve"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/conserve/conserve.master.svg",
+    "motionRecipePath": "motion_recipes/conserve.motion.json",
+    "audioSpecPath": "assets/audio_tts/conserve/conserve.full.mp3",
+    "assetStatus": "generated"
+  }
+}

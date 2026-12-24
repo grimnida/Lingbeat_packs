@@ -1,0 +1,182 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.volcano.core.v1",
+  "word": "volcano",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "화산",
+    "accepted_meanings_ko": [
+      "화산",
+      "화산섬",
+      "분화구",
+      "분화"
+    ],
+    "excluded_meanings_ko": [
+      "산",
+      "불",
+      "연기",
+      "섬",
+      "지진"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "vɑːlˈkeɪnoʊ",
+    "full_audio_asset_id": "assets/audio_tts/volcano/volcano.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "vɑːl",
+        "cumulative_spelling": "vol",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "vɑːlˈkeɪ",
+        "cumulative_spelling": "volca",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "vɑːlˈkeɪnoʊ",
+        "cumulative_spelling": "volcano",
+        "audio_asset_id": "assets/audio_tts/volcano/volcano.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/volcano/volcano.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "바닷가 마을 언덕: 두 사람이 뒷모습으로 바다 건너 원뿔 산 섬을 바라봄 → 산꼭대기에서 가는 회색 연기가 오르며 굵어짐 → 꼭대기가 붉게 빛나고 화면이 살짝 흔들림 → 붉은 용암이 비탈로 흘러내림 (화면이 다가감) → 용암은 바다 앞에서 멈춤 → 원뿔 산 초록 윤곽 + \"화산\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "mtn",
+          "hill",
+          "man",
+          "woman"
+        ],
+        "description_ko": "바다 건너 원뿔 산 섬과 바라보는 두 사람",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "mtn",
+          "hill",
+          "man",
+          "woman",
+          "sm0",
+          "sm1",
+          "sm2",
+          "sm3",
+          "sm4"
+        ],
+        "description_ko": "꼭대기에서 오르는 연기",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "hill",
+          "man",
+          "woman",
+          "sm0",
+          "sm1",
+          "sm2",
+          "sm3",
+          "sm4",
+          "lava",
+          "glow",
+          "link"
+        ],
+        "description_ko": "용암이 흘러내린 산",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "연기와 용암을 뿜는 화산!!!",
+    "anchor_group_id": "lava"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "volcano",
+    "spelling_chunks": [
+      "vol",
+      "volca",
+      "volcano"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/volcano/volcano.master.svg",
+    "motionRecipePath": "motion_recipes/volcano.motion.json",
+    "audioSpecPath": "assets/audio_tts/volcano/volcano.full.mp3",
+    "assetStatus": "generated"
+  }
+}

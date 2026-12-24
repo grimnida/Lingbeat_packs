@@ -1,0 +1,174 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.definite.core.v1",
+  "word": "definite",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "분명한",
+    "accepted_meanings_ko": [
+      "분명한",
+      "확실한",
+      "뚜렷한",
+      "명확한",
+      "확정된"
+    ],
+    "excluded_meanings_ko": [
+      "곧은",
+      "막연한",
+      "마지막의",
+      "짧은",
+      "운 좋은"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈdɛfɪnət",
+    "full_audio_asset_id": "assets/audio_tts/definite/definite.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈdɛ",
+        "cumulative_spelling": "de",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈdɛfɪ",
+        "cumulative_spelling": "defi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈdɛfɪnət",
+        "cumulative_spelling": "definite",
+        "audio_asset_id": "assets/audio_tts/definite/definite.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/definite/definite.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "흐린 낮 바다 작은 돛단배, 갑판 위 돛대만 한 나침반의 바늘이 바람개비처럼 빙빙 돌고 선원이 키를 이리저리 돌림 → 선원이 나침반 옆 손잡이를 철컥 돌려 맞춤 → 바늘이 한 방향에 쾅 박혀 멈추고 파도에 배가 기울어도 꿈쩍 않음, 바늘 끝 수평선에 섬이 또렷이 드러남 (화면이 바늘과 섬으로 다가감) → 바늘 핑크 → 바늘 끝에서 섬까지 초록 막대 + \"분명한\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "island",
+          "boat",
+          "sea_front"
+        ],
+        "description_ko": "흐린 바다와 수평선의 섬",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "island",
+          "boat",
+          "sea_front",
+          "compass",
+          "s_crank"
+        ],
+        "description_ko": "돛단배 위 큰 나침반과 선원",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "island",
+          "boat",
+          "sea_front",
+          "compass",
+          "s_crank",
+          "needle",
+          "link"
+        ],
+        "description_ko": "한 방향에 박힌 바늘",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12400,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "바늘이 가리키는 곳이 분명한!!!",
+    "anchor_group_id": "needle"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "definite",
+    "spelling_chunks": [
+      "de",
+      "defi",
+      "definite"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/definite/definite.master.svg",
+    "motionRecipePath": "motion_recipes/definite.motion.json",
+    "audioSpecPath": "assets/audio_tts/definite/definite.full.mp3",
+    "assetStatus": "generated"
+  }
+}

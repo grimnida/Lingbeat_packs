@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.sew.core.v1",
+  "word": "sew",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "sew.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/sew.motion.json",
+    "fallback_svg_path": "assets/images/sew/sew.master.svg",
+    "artboard": "sew",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/sew/sew.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/sew/sew.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/sew/sew.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/sew/sew.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "sew.app_wordpack.json",
+      "bytes": 4695,
+      "sha256": "5cbe2603c895c99f8458236d2b4127d84de964c4291da0d7e1177979d270d5b8"
+    }
+  ]
+}

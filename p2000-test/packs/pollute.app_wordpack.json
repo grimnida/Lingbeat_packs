@@ -1,0 +1,182 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.pollute.core.v1",
+  "word": "pollute",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "오염시키다",
+    "accepted_meanings_ko": [
+      "오염시키다",
+      "더럽히다",
+      "공기를 더럽히다",
+      "오염하다"
+    ],
+    "excluded_meanings_ko": [
+      "안개가 끼다",
+      "파괴하다",
+      "손상시키다",
+      "내뿜다",
+      "채우다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "pəˈluːt",
+    "full_audio_asset_id": "assets/audio_tts/pollute/pollute.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "pə",
+        "cumulative_spelling": "po",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "pəˈluː",
+        "cumulative_spelling": "pollu",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "pəˈluːt",
+        "cumulative_spelling": "pollute",
+        "audio_asset_id": "assets/audio_tts/pollute/pollute.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/pollute/pollute.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "책상 위 둥근 유리 눈 구슬 안의 작은 도시 — 길 양옆 3층 건물, 길 끝 초록 언덕, 파란 하늘이 또렷함 → 길가의 낡은 회색 승합차가 덜덜 떨며 배기관에서 시커먼 매연을 뿜음 → 구슬 바닥에서 1층 창 높이, 유리 천장까지 공기가 잿빛 갈색으로 차오르고 언덕이 사라짐 (화면이 다가감) → 매연이 끊기지 않고 구슬 안 전체가 뿌연 채 → 승합차 핑크 → 초록 화살표 + \"오염시키다\" → 구슬 안 공기 전체 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "sky",
+          "road",
+          "bl",
+          "br",
+          "room",
+          "globe"
+        ],
+        "description_ko": "유리 구슬 속 맑은 작은 도시",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "sky",
+          "road",
+          "bl",
+          "br",
+          "room",
+          "globe",
+          "sky2",
+          "airb",
+          "airf"
+        ],
+        "description_ko": "잿빛 갈색이 된 구슬 안 공기",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "sky",
+          "road",
+          "bl",
+          "br",
+          "room",
+          "globe",
+          "sky2",
+          "airb",
+          "airf",
+          "van",
+          "stream",
+          "link"
+        ],
+        "description_ko": "매연을 뿜어 공기를 더럽히는 낡은 승합차",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13900,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "맑은 공기를 오염시키다!!!",
+    "anchor_group_id": "van"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "pollute",
+    "spelling_chunks": [
+      "po",
+      "pollu",
+      "pollute"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/pollute/pollute.master.svg",
+    "motionRecipePath": "motion_recipes/pollute.motion.json",
+    "audioSpecPath": "assets/audio_tts/pollute/pollute.full.mp3",
+    "assetStatus": "generated"
+  }
+}

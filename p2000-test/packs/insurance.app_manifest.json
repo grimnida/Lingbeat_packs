@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.insurance.core.v1",
+  "word": "insurance",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "insurance.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/insurance.motion.json",
+    "fallback_svg_path": "assets/images/insurance/insurance.master.svg",
+    "artboard": "insurance",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/insurance/insurance.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/insurance/insurance.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/insurance/insurance.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/insurance/insurance.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "insurance.app_wordpack.json",
+      "bytes": 5015,
+      "sha256": "2e86da98eb36782eb339f3a857bf0e330d4f3124d10b9f81c493b88e996d2ae4"
+    }
+  ]
+}

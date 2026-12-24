@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.tissue.core.v1",
+  "word": "tissue",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "조직",
+    "accepted_meanings_ko": [
+      "조직",
+      "세포 조직",
+      "근육 조직",
+      "생체 조직"
+    ],
+    "excluded_meanings_ko": [
+      "세포",
+      "기관",
+      "피부",
+      "뼈",
+      "세균"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈtɪʃuː",
+    "full_audio_asset_id": "assets/audio_tts/tissue/tissue.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈtɪ",
+        "cumulative_spelling": "ti",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈtɪʃ",
+        "cumulative_spelling": "tiss",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈtɪʃuː",
+        "cumulative_spelling": "tissue",
+        "audio_asset_id": "assets/audio_tts/tissue/tissue.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/tissue/tissue.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "반소매 학생이 한 팔을 굽혀 알통을 만들고 다른 손에 큰 돋보기 → 화면이 알통으로 다가가 돋보기 안으로 → 똑같이 생긴 붉은 주황 알 (세포) 들이 어깨동무하고 줄 맞춰 빽빽 · 빈자리 하나 → 같은 알 하나가 쏙 끼어들어 양옆과 어깨동무 (한 판이 빈틈없이) → 멈춤 (흰 집중선) → 힘을 주자 판 전체가 한 몸처럼 함께 불룩 → 알 무리 전체 초록 윤곽 + \"조직\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "student"
+        ],
+        "description_ko": "알통을 만든 학생과 돋보기",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "inbg",
+          "lens"
+        ],
+        "description_ko": "돋보기 안 살빛 바탕",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "inbg",
+          "lens",
+          "row0",
+          "row1",
+          "row2",
+          "row3",
+          "cell_new",
+          "link"
+        ],
+        "description_ko": "어깨동무한 똑같은 알 (세포) 들의 판",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "세포가 뭉친 조직!!!",
+    "anchor_group_id": "row0"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "tissue",
+    "spelling_chunks": [
+      "ti",
+      "tiss",
+      "tissue"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/tissue/tissue.master.svg",
+    "motionRecipePath": "motion_recipes/tissue.motion.json",
+    "audioSpecPath": "assets/audio_tts/tissue/tissue.full.mp3",
+    "assetStatus": "generated"
+  }
+}

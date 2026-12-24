@@ -1,0 +1,178 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.release.core.v1",
+  "word": "release",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "방출하다",
+    "accepted_meanings_ko": [
+      "방출하다",
+      "내보내다",
+      "뿜어내다",
+      "분비하다",
+      "배출하다"
+    ],
+    "excluded_meanings_ko": [
+      "뿌리다",
+      "껍질을 벗기다",
+      "보호하다",
+      "냄새 맡다",
+      "흡수하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "rɪˈliːs",
+    "full_audio_asset_id": "assets/audio_tts/release/release.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "rɪ",
+        "cumulative_spelling": "re",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "rɪˈliː",
+        "cumulative_spelling": "relea",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "rɪˈliːs",
+        "cumulative_spelling": "release",
+        "audio_asset_id": "assets/audio_tts/release/release.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/release/release.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "텃밭: 지지대에 묶인 토마토 한 그루 (빨간 열매 셋) · 잎 위로 애벌레가 기어 옴 → 애벌레가 잎 가장자리를 앙 깨묾 → 그 순간 줄기와 잎의 작은 구멍들에서 짙은 보라 구름이 푸왁 쏟아져 그루보다 두 배 크게 감쌈 (화면이 다가감) → 구름 속 애벌레가 입을 떼고 물러남 → 토마토 그루 핑크 → 잎에서 구름 한가운데로 초록 화살표 + \"방출하다\" → 보라 구름 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "plant"
+        ],
+        "description_ko": "텃밭의 토마토 그루",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "plant",
+          "cat"
+        ],
+        "description_ko": "잎을 깨문 애벌레",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "plant",
+          "cat",
+          "pf0",
+          "pf1",
+          "pf2",
+          "pf3",
+          "pf4",
+          "pf5",
+          "pf6",
+          "pf7",
+          "pf8",
+          "pf9",
+          "pf10",
+          "pf11",
+          "pf12",
+          "link"
+        ],
+        "description_ko": "잎에서 쏟아져 그루를 감싼 보라 구름",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12900,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "잎이 보라 구름을 방출하다!!!",
+    "anchor_group_id": "pf0"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "release",
+    "spelling_chunks": [
+      "re",
+      "relea",
+      "release"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/release/release.master.svg",
+    "motionRecipePath": "motion_recipes/release.motion.json",
+    "audioSpecPath": "assets/audio_tts/release/release.full.mp3",
+    "assetStatus": "generated"
+  }
+}

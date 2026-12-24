@@ -1,0 +1,163 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.split.core.v1",
+  "word": "split",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "나누다",
+    "accepted_meanings_ko": [
+      "나누다",
+      "쪼개다",
+      "가르다",
+      "분리하다",
+      "둘로 나누다"
+    ],
+    "excluded_meanings_ko": [
+      "밀다",
+      "분류하다",
+      "자르다",
+      "모으다",
+      "펼치다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "splɪt",
+    "full_audio_asset_id": "assets/audio_tts/split/split.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "s",
+        "cumulative_spelling": "s",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "splɪ",
+        "cumulative_spelling": "spli",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "splɪt",
+        "cumulative_spelling": "split",
+        "audio_asset_id": "assets/audio_tts/split/split.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/split/split.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 텅 빈 하얀 방, 눈앞 공중에 투명한 큰 물방울 하나가 둥실 떠서 출렁임 → 내 손날이 물방울 위에서 아래로 한 번 쓱 그음 → 물방울 가운데가 잘록해지더니 같은 크기 두 방울이 되어 양옆으로 천천히 떠가고 사이 빈 공간이 넓어짐 (물은 튀지 않음) → 두 방울과 빈 공간 (흰 집중선) → 내 손 핑크 → 초록 화살표 + \"나누다\" → 두 방울 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "하얀 방",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "내 손날",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "dl",
+          "dr",
+          "hand",
+          "link"
+        ],
+        "description_ko": "둘로 나뉜 물방울과 사이 빈 공간",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13700,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "물방울을 둘로 나누다!!!",
+    "anchor_group_id": "hand"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "split",
+    "spelling_chunks": [
+      "s",
+      "spli",
+      "split"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/split/split.master.svg",
+    "motionRecipePath": "motion_recipes/split.motion.json",
+    "audioSpecPath": "assets/audio_tts/split/split.full.mp3",
+    "assetStatus": "generated"
+  }
+}

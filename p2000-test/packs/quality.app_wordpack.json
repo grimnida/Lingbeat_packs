@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.quality.core.v1",
+  "word": "quality",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "질",
+    "accepted_meanings_ko": [
+      "질",
+      "품질",
+      "양질",
+      "자질",
+      "특성"
+    ],
+    "excluded_meanings_ko": [
+      "양",
+      "맛",
+      "가격",
+      "힘",
+      "차이"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈkwɑːləti",
+    "full_audio_asset_id": "assets/audio_tts/quality/quality.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈkwɑː",
+        "cumulative_spelling": "qua",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈkwɑːlə",
+        "cumulative_spelling": "quali",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈkwɑːləti",
+        "cumulative_spelling": "quality",
+        "audio_asset_id": "assets/audio_tts/quality/quality.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/quality/quality.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 식탁: 하얀 접시 위 겉이 똑같은 크루아상 둘 → 내 두 손이 왼쪽 빵을 반으로 가름 (속이 떡처럼 납작) → 오른쪽 빵을 가름 (속이 겹겹 결 · 공기 구멍) → 두 단면을 나란히 들어 올림 (화면이 두 단면으로 다가감) → 단면 위에 회색 막대가 솟음 (왼쪽 짧게 · 오른쪽 길게) → 두 단면 + 막대 초록 윤곽 + \"질\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "plate_l",
+          "plate_r"
+        ],
+        "description_ko": "식탁 위 하얀 접시 둘",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "plate_l",
+          "plate_r",
+          "cut_l",
+          "bar_s"
+        ],
+        "description_ko": "떡처럼 납작한 단면 + 짧은 막대",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "plate_l",
+          "plate_r",
+          "cut_l",
+          "bar_s",
+          "cut_r",
+          "bar_l",
+          "link"
+        ],
+        "description_ko": "겹겹 결 단면 + 긴 막대 — 같은 빵의 질 차이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "같은 빵, 다른 질!!!",
+    "anchor_group_id": "cut_r"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "quality",
+    "spelling_chunks": [
+      "qua",
+      "quali",
+      "quality"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/quality/quality.master.svg",
+    "motionRecipePath": "motion_recipes/quality.motion.json",
+    "audioSpecPath": "assets/audio_tts/quality/quality.full.mp3",
+    "assetStatus": "generated"
+  }
+}

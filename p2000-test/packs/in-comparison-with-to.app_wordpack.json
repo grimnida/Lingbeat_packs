@@ -1,0 +1,173 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.in-comparison-with-to.core.v1",
+  "word": "in comparison with[to]",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "preposition",
+    "core_meaning_ko": "~에 비해",
+    "accepted_meanings_ko": [
+      "~에 비해",
+      "~와 비교하여",
+      "~에 비하면",
+      "~에 견주어",
+      "~와 견주면"
+    ],
+    "excluded_meanings_ko": [
+      "~ 대신에",
+      "~에 더하여",
+      "~ 때문에",
+      "~ 앞에",
+      "~에도 불구하고"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ɪn kəmˈpærɪsən wɪð",
+    "full_audio_asset_id": "assets/audio_tts/in-comparison-with-to/in-comparison-with-to.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ɪn kəm",
+        "cumulative_spelling": "in com",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ɪn kəmˈpærɪsən",
+        "cumulative_spelling": "in comparison",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ɪn kəmˈpærɪsən wɪð",
+        "cumulative_spelling": "in comparison with",
+        "audio_asset_id": "assets/audio_tts/in-comparison-with-to/in-comparison-with-to.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/in-comparison-with-to/in-comparison-with-to.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "빨강 체크 천을 씌운 품평회 탁자, 10살 아이가 수박만 한 주황 호박을 낑낑 올려놓음 (호박이 화면에 크게) → 허리에 손을 얹고 뿌듯하게 바라봄 → 어른이 손수레로 어른 허리 높이의 거대한 호박을 싣고 들어옴 → 거대한 호박이 탁자 바로 옆 받침에 쿵, 같은 높이에 나란히 → 화면이 물러나 두 호박이 한 화면에, 아이 호박은 그대로인데 옆 호박 꼭지만 해 보임 (멈춤) → 아이가 번갈아 보며 눈이 동그래짐 → 작은 호박 핑크 → 두 호박 사이 초록 막대 + \"~에 비해\" → 거대한 호박 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "table",
+          "stand",
+          "kid"
+        ],
+        "description_ko": "품평회 탁자와 받침, 아이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "table",
+          "stand",
+          "kid",
+          "ps"
+        ],
+        "description_ko": "탁자 위 아이의 호박",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "table",
+          "stand",
+          "kid",
+          "ps",
+          "pg",
+          "link",
+          "omk"
+        ],
+        "description_ko": "옆에 놓인 거대한 호박",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13400,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "거대한 호박에 비해 작아!!!",
+    "anchor_group_id": "pg"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "in comparison with[to]",
+    "spelling_chunks": [
+      "in com",
+      "in comparison",
+      "in comparison with"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/in-comparison-with-to/in-comparison-with-to.master.svg",
+    "motionRecipePath": "motion_recipes/in-comparison-with-to.motion.json",
+    "audioSpecPath": "assets/audio_tts/in-comparison-with-to/in-comparison-with-to.full.mp3",
+    "assetStatus": "generated"
+  }
+}

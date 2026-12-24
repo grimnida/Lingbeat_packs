@@ -1,0 +1,175 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.element.core.v1",
+  "word": "element",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "요소",
+    "accepted_meanings_ko": [
+      "요소",
+      "구성 요소",
+      "성분",
+      "부분",
+      "원소"
+    ],
+    "excluded_meanings_ko": [
+      "조각",
+      "만들다",
+      "장식하다",
+      "전체",
+      "재료"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈelɪmənt",
+    "full_audio_asset_id": "assets/audio_tts/element/element.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈel",
+        "cumulative_spelling": "el",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈelɪ",
+        "cumulative_spelling": "ele",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈelɪmənt",
+        "cumulative_spelling": "element",
+        "audio_asset_id": "assets/audio_tts/element/element.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/element/element.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 눈 마당: 굴려 쌓은 눈덩이 둘 · 옆 바구니에 당근 · 검은 돌 둘 · 나뭇가지 둘 · 빨간 목도리 · 파란 모자 → 보라 장갑 손이 돌 눈 · 당근 코 · 나뭇가지 팔 · 목도리 · 모자를 하나씩 붙임 → 마지막 모자가 얹혀 하나의 눈사람 (화면이 다가감) → 붙인 것들이 바구니 자리와 흰 점선으로 이어짐 → 다섯 가지 초록 윤곽 + \"요소\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "body",
+          "basket"
+        ],
+        "description_ko": "눈덩이 몸과 바구니",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "body",
+          "basket",
+          "s0",
+          "s1"
+        ],
+        "description_ko": "돌 눈이 붙은 눈덩이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "body",
+          "basket",
+          "s0",
+          "s1",
+          "car",
+          "arR",
+          "arL",
+          "scf",
+          "hat",
+          "link"
+        ],
+        "description_ko": "다섯 가지가 붙어 완성된 눈사람",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 9850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "눈사람을 이루는 요소!!!",
+    "anchor_group_id": "hat"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "element",
+    "spelling_chunks": [
+      "el",
+      "ele",
+      "element"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/element/element.master.svg",
+    "motionRecipePath": "motion_recipes/element.motion.json",
+    "audioSpecPath": "assets/audio_tts/element/element.full.mp3",
+    "assetStatus": "generated"
+  }
+}

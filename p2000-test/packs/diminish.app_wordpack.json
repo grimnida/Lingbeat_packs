@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.diminish.core.v1",
+  "word": "diminish",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "줄어들다",
+    "accepted_meanings_ko": [
+      "줄어들다",
+      "감소하다",
+      "약해지다",
+      "작아지다",
+      "줄다"
+    ],
+    "excluded_meanings_ko": [
+      "떠나다",
+      "흩어지다",
+      "사라지다",
+      "무시하다",
+      "나누다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "dɪˈmɪnɪʃ",
+    "full_audio_asset_id": "assets/audio_tts/diminish/diminish.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "dɪ",
+        "cumulative_spelling": "di",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "dɪˈmɪn",
+        "cumulative_spelling": "dimin",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "dɪˈmɪnɪʃ",
+        "cumulative_spelling": "diminish",
+        "audio_asset_id": "assets/audio_tts/diminish/diminish.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/diminish/diminish.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "버스 정류장 벤치에 친구 셋 · 화면 아래 내 검지에 작은 곰 손가락 인형 → 인형이 꾸벅 인사하자 친구들 입에서 벤치만 한 노란 웃음 풍선이 부풀어 떠오름 → 첫 풍선 자리에 회색 점선 윤곽이 남음 → 똑같이 인사하자 둘째 풍선은 의자만 하게 → 또 인사하자 셋째 풍선은 콩알만 하게 나오고 바람이 빠지며 픽 처져 내려앉음 (화면이 다가감) → 콩알 풍선 핑크 → 점선 윤곽 가장자리에서 콩알 풍선까지 초록 막대 + \"줄어들다\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bench",
+          "puppet"
+        ],
+        "description_ko": "정류장 벤치의 친구 셋과 곰 손가락 인형",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bench",
+          "puppet"
+        ],
+        "description_ko": "첫 웃음 풍선 크기의 점선 윤곽",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "bench",
+          "puppet",
+          "outline",
+          "pea",
+          "link"
+        ],
+        "description_ko": "점선 윤곽 안에 콩알만 하게 줄어든 웃음 풍선",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 18100,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "웃음이 줄어들었어!!!",
+    "anchor_group_id": "pea"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "diminish",
+    "spelling_chunks": [
+      "di",
+      "dimin",
+      "diminish"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/diminish/diminish.master.svg",
+    "motionRecipePath": "motion_recipes/diminish.motion.json",
+    "audioSpecPath": "assets/audio_tts/diminish/diminish.full.mp3",
+    "assetStatus": "generated"
+  }
+}

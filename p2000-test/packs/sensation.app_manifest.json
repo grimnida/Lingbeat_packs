@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.sensation.core.v1",
+  "word": "sensation",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "sensation.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/sensation.motion.json",
+    "fallback_svg_path": "assets/images/sensation/sensation.master.svg",
+    "artboard": "sensation",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/sensation/sensation.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/sensation/sensation.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/sensation/sensation.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/sensation/sensation.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "sensation.app_wordpack.json",
+      "bytes": 4995,
+      "sha256": "075faba3f26589122cb52426ae573c08222c9e671646b4b1be586badff37fb06"
+    }
+  ]
+}

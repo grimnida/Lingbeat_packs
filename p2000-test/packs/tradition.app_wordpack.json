@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.tradition.core.v1",
+  "word": "tradition",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "전통",
+    "accepted_meanings_ko": [
+      "전통",
+      "관습",
+      "풍습",
+      "전해 내려오는 것",
+      "유산",
+      "관례"
+    ],
+    "excluded_meanings_ko": [
+      "가족",
+      "명절",
+      "요리법",
+      "역사",
+      "추억"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "trəˈdɪʃn",
+    "full_audio_asset_id": "assets/audio_tts/tradition/tradition.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "trə",
+        "cumulative_spelling": "tra",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "trəˈdɪ",
+        "cumulative_spelling": "tradi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "trəˈdɪʃn",
+        "cumulative_spelling": "tradition",
+        "audio_asset_id": "assets/audio_tts/tradition/tradition.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/tradition/tradition.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "흑백 옛 부엌: 쪽진 머리 젊은 여인이 꽃무늬 나무 쟁반에 반달 송편을 빚어 놓고 아이가 봄 → 쟁반으로 다가갔다 돌아오면 누렇게 바랜 색: 어른이 된 딸이 같은 쟁반에 같은 송편을 빚고 흰머리 여인 · 턱 괸 아이가 봄 → 다시 쟁반 → 지금 색 · 내 눈으로 본 식탁: 내 두 손과 맞은편 엄마 · 할머니가 한 쟁반에 함께 송편을 빚어 올림 (화면이 다가감) → 쟁반 위 세 줄의 똑같은 송편 → 세 쌍의 손과 쟁반 초록 윤곽 + \"전통\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "e1"
+        ],
+        "description_ko": "흑백 옛 부엌의 쟁반과 송편",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "e3"
+        ],
+        "description_ko": "바랜 색 부엌의 같은 쟁반",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "e3",
+          "tray3",
+          "hands",
+          "sp20",
+          "sp21",
+          "sp22",
+          "sp23",
+          "link"
+        ],
+        "description_ko": "지금 세 세대의 손이 함께 빚는 같은 쟁반",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13150,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "세 세대가 이어 온 전통!!!",
+    "anchor_group_id": "tray3"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "tradition",
+    "spelling_chunks": [
+      "tra",
+      "tradi",
+      "tradition"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/tradition/tradition.master.svg",
+    "motionRecipePath": "motion_recipes/tradition.motion.json",
+    "audioSpecPath": "assets/audio_tts/tradition/tradition.full.mp3",
+    "assetStatus": "generated"
+  }
+}

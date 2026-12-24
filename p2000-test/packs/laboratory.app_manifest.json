@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.laboratory.core.v1",
+  "word": "laboratory",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "laboratory.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/laboratory.motion.json",
+    "fallback_svg_path": "assets/images/laboratory/laboratory.master.svg",
+    "artboard": "laboratory",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/laboratory/laboratory.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/laboratory/laboratory.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/laboratory/laboratory.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/laboratory/laboratory.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "laboratory.app_wordpack.json",
+      "bytes": 4943,
+      "sha256": "0d9b8ca86e6f8b28372e0d57f4339e87190a0655be042e06cbbccb41335ba8d7"
+    }
+  ]
+}

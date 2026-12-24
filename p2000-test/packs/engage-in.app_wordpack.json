@@ -1,0 +1,175 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.engage-in.core.v1",
+  "word": "engage in",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "참여하다",
+    "accepted_meanings_ko": [
+      "참여하다",
+      "참가하다",
+      "관여하다",
+      "종사하다",
+      "하다",
+      "함께하다"
+    ],
+    "excluded_meanings_ko": [
+      "합류하다",
+      "구경하다",
+      "놀다",
+      "협력하다",
+      "속하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ɪnˈɡeɪdʒ ɪn",
+    "full_audio_asset_id": "assets/audio_tts/engage-in/engage-in.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ɪn",
+        "cumulative_spelling": "en",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ɪnˈɡeɪdʒ",
+        "cumulative_spelling": "engage",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ɪnˈɡeɪdʒ ɪn",
+        "cumulative_spelling": "engage in",
+        "audio_asset_id": "assets/audio_tts/engage-in/engage-in.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/engage-in/engage-in.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "운동장, 두 아이가 양 끝에서 긴 흰 줄을 돌리고 가운데 아이 둘이 박자에 맞춰 뜀 · 줄 바깥에 빨간 가방을 멘 주황 옷 소년이 지켜봄 → 소년이 가방을 바닥에 내려놓고 박자에 맞춰 고개를 두 번 끄덕임 → 줄이 위로 올라간 순간 줄 안으로 뛰어듦 → 두 아이와 같은 박자로 한 번 · 두 번 · 세 번 (가장 높이) 뜀 → 셋이 함께 공중에 뜬 순간 멈춤 (화면이 줄 전체로 다가감) → 두 번 더 작게 뛰고 멈춤 → 소년 핑크 → 초록 화살표 + \"참여하다\" → 줄과 줄 안 아이들 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "tl",
+          "tr",
+          "rope"
+        ],
+        "description_ko": "운동장과 줄 돌리는 두 아이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "tl",
+          "tr",
+          "rope",
+          "kids",
+          "bag"
+        ],
+        "description_ko": "줄 안에서 뛰는 아이 둘과 내려놓은 가방",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "tl",
+          "tr",
+          "rope",
+          "kids",
+          "bag",
+          "boy",
+          "link"
+        ],
+        "description_ko": "줄 안으로 들어가 함께 뛰는 소년",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13500,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "줄넘기에 참여했어!!!",
+    "anchor_group_id": "kids"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "engage in",
+    "spelling_chunks": [
+      "en",
+      "engage",
+      "engage in"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/engage-in/engage-in.master.svg",
+    "motionRecipePath": "motion_recipes/engage-in.motion.json",
+    "audioSpecPath": "assets/audio_tts/engage-in/engage-in.full.mp3",
+    "assetStatus": "generated"
+  }
+}

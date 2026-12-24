@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.compound.core.v1",
+  "word": "compound",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "compound.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/compound.motion.json",
+    "fallback_svg_path": "assets/images/compound/compound.master.svg",
+    "artboard": "compound",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/compound/compound.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/compound/compound.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/compound/compound.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/compound/compound.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "compound.app_wordpack.json",
+      "bytes": 4770,
+      "sha256": "bb4ba96320cd8b6016483a32c03c8b83b64ca347d4619f12a16d4ad1b3a40825"
+    }
+  ]
+}

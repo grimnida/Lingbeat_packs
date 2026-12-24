@@ -1,0 +1,180 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.origin.core.v1",
+  "word": "origin",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "기원",
+    "accepted_meanings_ko": [
+      "기원",
+      "근원",
+      "출처",
+      "유래",
+      "원산지",
+      "시작"
+    ],
+    "excluded_meanings_ko": [
+      "역사",
+      "재료",
+      "여행",
+      "자연",
+      "전통"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈɔːrɪdʒɪn",
+    "full_audio_asset_id": "assets/audio_tts/origin/origin.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈɔː",
+        "cumulative_spelling": "o",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈɔːrɪ",
+        "cumulative_spelling": "ori",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈɔːrɪdʒɪn",
+        "cumulative_spelling": "origin",
+        "audio_asset_id": "assets/audio_tts/origin/origin.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/origin/origin.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭: 내 손이 초콜릿을 똑 부러뜨림 → 단면으로 다가감 → 화면이 갈색 점선 길을 거꾸로 거슬러 감 (가게 선반 → 초콜릿 공장 → 콩 자루 화물선 → 열대 나무) → 길 끝 나무의 큰 카카오 열매가 반으로 갈라져 하얀 속과 콩이 보임 (화면이 다가감) → 화면이 물러나 길 전체 → 열매 초록 윤곽 + \"기원\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "sea",
+          "road",
+          "hand",
+          "shelf"
+        ],
+        "description_ko": "내 손 초콜릿 · 가게 · 공장 · 화물선 · 길",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "sea",
+          "road",
+          "hand",
+          "shelf",
+          "factory",
+          "ship"
+        ],
+        "description_ko": "열대 카카오 나무",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "sea",
+          "road",
+          "hand",
+          "shelf",
+          "factory",
+          "ship",
+          "tree",
+          "pod_l",
+          "pod_r",
+          "link"
+        ],
+        "description_ko": "갈라진 카카오 열매 — 초콜릿의 처음",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "초콜릿의 기원!!!",
+    "anchor_group_id": "pod_r"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "origin",
+    "spelling_chunks": [
+      "o",
+      "ori",
+      "origin"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/origin/origin.master.svg",
+    "motionRecipePath": "motion_recipes/origin.motion.json",
+    "audioSpecPath": "assets/audio_tts/origin/origin.full.mp3",
+    "assetStatus": "generated"
+  }
+}

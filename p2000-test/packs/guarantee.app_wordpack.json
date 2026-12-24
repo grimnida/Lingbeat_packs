@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.guarantee.core.v1",
+  "word": "guarantee",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "보장하다",
+    "accepted_meanings_ko": [
+      "보장하다",
+      "보증하다",
+      "확실하게 하다",
+      "지켜 주다",
+      "책임지다"
+    ],
+    "excluded_meanings_ko": [
+      "보호하다",
+      "잠그다",
+      "튀다",
+      "도장을 찍다",
+      "살아남다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˌɡærənˈtiː",
+    "full_audio_asset_id": "assets/audio_tts/guarantee/guarantee.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˌɡær",
+        "cumulative_spelling": "gua",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˌɡærən",
+        "cumulative_spelling": "guaran",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˌɡærənˈtiː",
+        "cumulative_spelling": "guarantee",
+        "audio_asset_id": "assets/audio_tts/guarantee/guarantee.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/guarantee/guarantee.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 롤러코스터 앞자리: 무릎과 두 손 · 무릎 위는 빔 · 앞에 고리 레일 → 노란 안전바가 위에서 내려와 무릎 위에 딸깍 잠김 → 차가 고리를 돌아 하늘이 아래 · 땅이 위로 완전히 거꾸로 → 그래도 안전바 아래 내 무릎 · 손은 자리에 그대로 (화면이 다가감) → 다시 평지 → 안전바 핑크 → 초록 화살표 + \"보장하다\" → 내 몸 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "sky",
+          "loop"
+        ],
+        "description_ko": "롤러코스터 고리 레일과 하늘",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "sky",
+          "loop",
+          "seat"
+        ],
+        "description_ko": "1인칭 롤러코스터 앞자리의 내 무릎 · 두 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "sky",
+          "loop",
+          "seat",
+          "bar",
+          "link"
+        ],
+        "description_ko": "무릎 위에 잠긴 노란 안전바",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14000,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "거꾸로 돌아도 안전을 보장해!!!",
+    "anchor_group_id": "bar"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "guarantee",
+    "spelling_chunks": [
+      "gua",
+      "guaran",
+      "guarantee"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/guarantee/guarantee.master.svg",
+    "motionRecipePath": "motion_recipes/guarantee.motion.json",
+    "audioSpecPath": "assets/audio_tts/guarantee/guarantee.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.pierce.core.v1",
+  "word": "pierce",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "뚫다",
+    "accepted_meanings_ko": [
+      "뚫다",
+      "관통하다",
+      "꿰뚫다",
+      "구멍을 내다",
+      "뚫고 나가다"
+    ],
+    "excluded_meanings_ko": [
+      "꽂다",
+      "찌르다",
+      "열다",
+      "자르다",
+      "누르다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "pɪrs",
+    "full_audio_asset_id": "assets/audio_tts/pierce/pierce.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "p",
+        "cumulative_spelling": "p",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "pɪr",
+        "cumulative_spelling": "pier",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "pɪrs",
+        "cumulative_spelling": "pierce",
+        "audio_asset_id": "assets/audio_tts/pierce/pierce.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/pierce/pierce.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 운동장 스탠드, 계단 위에 수박 한 통 · 내 오른손 (빨간 소매) 에 끝을 비스듬히 자른 흰 빨대 → 빨대 끝을 수박 껍질에 대고 꾹 누름 (껍질이 버팀) → 빨대가 껍질을 뚫고 들어가 건너편 껍질로 끝이 쏙 나옴 (화면 강조) → 수박 한 통을 꿰뚫은 빨대 · 양쪽 구멍 · 수박은 그대로 → 내 손 핑크 → 초록 화살표 + \"뚫다\" → 수박 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "운동장 스탠드 계단",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "step"
+        ],
+        "description_ko": "빨대를 쥔 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "step",
+          "hand",
+          "melon",
+          "link"
+        ],
+        "description_ko": "빨대가 꿰뚫고 나온 수박 한 통",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12100,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "빨대로 수박을 뚫다!!!",
+    "anchor_group_id": "melon"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "pierce",
+    "spelling_chunks": [
+      "p",
+      "pier",
+      "pierce"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/pierce/pierce.master.svg",
+    "motionRecipePath": "motion_recipes/pierce.motion.json",
+    "audioSpecPath": "assets/audio_tts/pierce/pierce.full.mp3",
+    "assetStatus": "generated"
+  }
+}

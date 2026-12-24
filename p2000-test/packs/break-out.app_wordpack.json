@@ -1,0 +1,164 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.break-out.core.v1",
+  "word": "break out",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "발생하다",
+    "accepted_meanings_ko": [
+      "발생하다",
+      "일어나다",
+      "터지다",
+      "갑자기 일어나다",
+      "발발하다"
+    ],
+    "excluded_meanings_ko": [
+      "침입하다",
+      "끄다",
+      "사라지다",
+      "진정되다",
+      "계속되다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "breɪk aʊt",
+    "full_audio_asset_id": "assets/audio_tts/break-out/break-out.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "breɪk",
+        "cumulative_spelling": "break",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "breɪk aʊ",
+        "cumulative_spelling": "break ou",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "breɪk aʊt",
+        "cumulative_spelling": "break out",
+        "audio_asset_id": "assets/audio_tts/break-out/break-out.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/break-out/break-out.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "체스판, 눈 달린 흰 졸들과 검은 졸들이 두 줄로 조용히 마주 섬 → 흰 졸 하나가 한 칸 나가 검은 졸의 발을 밟고 검은 졸 눈썹이 치켜 올라감 → 잠깐 틈 → 판 가운데서 펑 만화 먼지구름이 솟음 → 말들이 구름 속으로 휘말리고 구름이 판 전체로 번짐, 말 머리 · 별 · 작은 팔이 삐죽 (화면이 다가감) → 먼지구름 핑크 → 판 가운데에서 구름 꼭대기까지 초록 막대 + \"발생하다\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "board"
+        ],
+        "description_ko": "체스판",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "board"
+        ],
+        "description_ko": "마주 선 흰 졸과 검은 졸",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "board",
+          "cloud",
+          "link"
+        ],
+        "description_ko": "판 전체를 덮으며 갑자기 일어난 싸움 먼지구름",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12950,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "싸움이 갑자기 발생하다!!!",
+    "anchor_group_id": "cloud"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "break out",
+    "spelling_chunks": [
+      "break",
+      "break ou",
+      "break out"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/break-out/break-out.master.svg",
+    "motionRecipePath": "motion_recipes/break-out.motion.json",
+    "audioSpecPath": "assets/audio_tts/break-out/break-out.full.mp3",
+    "assetStatus": "generated"
+  }
+}

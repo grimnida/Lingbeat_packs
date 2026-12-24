@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.peninsula.core.v1",
+  "word": "peninsula",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "반도",
+    "accepted_meanings_ko": [
+      "반도",
+      "곶",
+      "갑",
+      "바다로 뻗은 땅"
+    ],
+    "excluded_meanings_ko": [
+      "섬",
+      "해안",
+      "대륙",
+      "만",
+      "항구"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "pəˈnɪnsələ",
+    "full_audio_asset_id": "assets/audio_tts/peninsula/peninsula.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "pə",
+        "cumulative_spelling": "pe",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "pəˈnɪn",
+        "cumulative_spelling": "penin",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "pəˈnɪnsələ",
+        "cumulative_spelling": "peninsula",
+        "audio_asset_id": "assets/audio_tts/peninsula/peninsula.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/peninsula/peninsula.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 · 비행기 창가: 창 밖은 하얀 구름 · 내 손이 창 가리개를 밀어 올림 → 구름이 옆으로 흩어지며 아래가 보임 → 넓은 육지에서 땅 한 줄기가 파란 바다로 길게 뻗어 세 면에 하얀 파도 · 위 한 면만 육지에 붙음 → 화면이 땅 줄기로 다가감 (흰 집중선 · 비행기 안 회색) → 땅 줄기 초록 윤곽 + \"반도\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "win",
+          "wall"
+        ],
+        "description_ko": "비행기 창",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "win",
+          "wall",
+          "land"
+        ],
+        "description_ko": "비행기 안 벽과 창",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "win",
+          "wall",
+          "land",
+          "strip",
+          "link"
+        ],
+        "description_ko": "바다로 길게 뻗어 세 면이 물에 둘러싸인 땅",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10250,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "세 면이 바다인 반도!!!",
+    "anchor_group_id": "strip"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "peninsula",
+    "spelling_chunks": [
+      "pe",
+      "penin",
+      "peninsula"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/peninsula/peninsula.master.svg",
+    "motionRecipePath": "motion_recipes/peninsula.motion.json",
+    "audioSpecPath": "assets/audio_tts/peninsula/peninsula.full.mp3",
+    "assetStatus": "generated"
+  }
+}

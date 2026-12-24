@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.thermometer.core.v1",
+  "word": "thermometer",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "온도계",
+    "accepted_meanings_ko": [
+      "온도계",
+      "체온계",
+      "한란계",
+      "기온계"
+    ],
+    "excluded_meanings_ko": [
+      "온도",
+      "저울",
+      "주사기",
+      "시계",
+      "빨대"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "θərˈmɑːmɪtər",
+    "full_audio_asset_id": "assets/audio_tts/thermometer/thermometer.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "θər",
+        "cumulative_spelling": "ther",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "θərˈmɑːm",
+        "cumulative_spelling": "thermom",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "θərˈmɑːmɪtər",
+        "cumulative_spelling": "thermometer",
+        "audio_asset_id": "assets/audio_tts/thermometer/thermometer.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/thermometer/thermometer.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "옆에서 본 눈 덮인 마당 한가운데 어른 키 두 배만 한 눈금 유리 막대 (아래 빨간 알 · 빨간 줄은 가운데) · 왼쪽 주황 아기 용 · 오른쪽 펭귄 → 용이 빨간 알에 작은 불을 뿜음 → 빨간 줄이 쭈욱 꼭대기까지 (화면이 따라 올라감) → 용이 물러나고 펭귄이 뒤뚱뒤뚱 와서 알을 껴안음 → 빨간 줄이 맨 아래까지 → 막대 전체 (흰 집중선) → 펭귄이 떨어지자 줄이 가운데로, 둘이 올려다봄 → 막대 초록 윤곽 + \"온도계\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "dlook",
+          "plook"
+        ],
+        "description_ko": "용과 펭귄",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "dlook",
+          "plook"
+        ],
+        "description_ko": "용과 펭귄",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "dlook",
+          "plook",
+          "tube",
+          "rline",
+          "link"
+        ],
+        "description_ko": "빨간 줄이 오르내리는 눈금 유리 막대",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13750,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "오르내리는 빨간 줄, 온도계!!!",
+    "anchor_group_id": "tube"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "thermometer",
+    "spelling_chunks": [
+      "ther",
+      "thermom",
+      "thermometer"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/thermometer/thermometer.master.svg",
+    "motionRecipePath": "motion_recipes/thermometer.motion.json",
+    "audioSpecPath": "assets/audio_tts/thermometer/thermometer.full.mp3",
+    "assetStatus": "generated"
+  }
+}

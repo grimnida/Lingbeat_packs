@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.sound.core.v1",
+  "word": "sound",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "~하게 들리다",
+    "accepted_meanings_ko": [
+      "~하게 들리다",
+      "~처럼 들리다",
+      "들리다",
+      "~인 것 같다"
+    ],
+    "excluded_meanings_ko": [
+      "듣다",
+      "~처럼 보이다",
+      "동의하다",
+      "귀 기울이다",
+      "소리"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "saʊnd",
+    "full_audio_asset_id": "assets/audio_tts/sound/sound.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "s",
+        "cumulative_spelling": "s",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "saʊ",
+        "cumulative_spelling": "sou",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "saʊnd",
+        "cumulative_spelling": "sound",
+        "audio_asset_id": "assets/audio_tts/sound/sound.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/sound/sound.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "학교 복도 · 학생 둘이 마주 섬 → A 입에서 글자 없는 말풍선 (롤러코스터 그림) → 그림이 음표 줄이 되어 B 귀로 쏙 → B 귀가 나팔꽃처럼 피고 그 안에서 노란 엄지 척이 솟음 · B 얼굴이 환해짐 → 핀 귀와 엄지 척 (노랑 집중선) → 말풍선 핑크 + 말풍선에서 B 귀까지 막대 \"~하게 들리다\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "kid_a"
+        ],
+        "description_ko": "복도의 두 학생",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "kid_a",
+          "kid_b"
+        ],
+        "description_ko": "A 의 말풍선",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "kid_a",
+          "kid_b",
+          "bubble",
+          "ear",
+          "thumbs",
+          "link"
+        ],
+        "description_ko": "B 의 핀 귀와 엄지 척",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14000,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "그 말, 좋게 들려!!!",
+    "anchor_group_id": "ear"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "sound",
+    "spelling_chunks": [
+      "s",
+      "sou",
+      "sound"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/sound/sound.master.svg",
+    "motionRecipePath": "motion_recipes/sound.motion.json",
+    "audioSpecPath": "assets/audio_tts/sound/sound.full.mp3",
+    "assetStatus": "generated"
+  }
+}

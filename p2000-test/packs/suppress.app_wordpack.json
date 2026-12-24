@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.suppress.core.v1",
+  "word": "suppress",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "억누르다",
+    "accepted_meanings_ko": [
+      "억누르다",
+      "참다",
+      "억제하다",
+      "꾹 참다",
+      "감정을 누르다"
+    ],
+    "excluded_meanings_ko": [
+      "견디다",
+      "진정시키다",
+      "숨기다",
+      "풀어 주다",
+      "긴장을 풀다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "səˈpres",
+    "full_audio_asset_id": "assets/audio_tts/suppress/suppress.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "sə",
+        "cumulative_spelling": "sup",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "səˈpre",
+        "cumulative_spelling": "suppre",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "səˈpres",
+        "cumulative_spelling": "suppress",
+        "audio_asset_id": "assets/audio_tts/suppress/suppress.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/suppress/suppress.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "카페 계산대, 앞치마 직원 상반신 정면 → 손님 팔이 종이컵을 계산대에 탁 내려놓고 커피가 튐 → 직원 가슴에서 목 · 입 쪽으로 반투명 빨간 기운이 솟음 → 직원이 입을 꽉 다물고 오른손을 가슴에 대어 지그시 누름 → 빨간 기운이 손 아래로 눌려 내려가 가슴 속 덩어리로 뭉침, 사라지지 않음 (화면이 다가감) → 굳은 미소로 끄덕임 → 가슴 누른 손 핑크 → 초록 화살표 + \"억누르다\" → 가슴 속 빨간 덩어리 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "counter"
+        ],
+        "description_ko": "카페 계산대",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "counter",
+          "arm",
+          "clerk"
+        ],
+        "description_ko": "컵을 탁 내려놓은 손님 팔",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "counter",
+          "arm",
+          "clerk",
+          "mass",
+          "link"
+        ],
+        "description_ko": "가슴을 누른 손과 가슴 속에 눌려 갇힌 빨간 덩어리",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14000,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "화를 꾹 억누르다!!!",
+    "anchor_group_id": "mass"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "suppress",
+    "spelling_chunks": [
+      "sup",
+      "suppre",
+      "suppress"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/suppress/suppress.master.svg",
+    "motionRecipePath": "motion_recipes/suppress.motion.json",
+    "audioSpecPath": "assets/audio_tts/suppress/suppress.full.mp3",
+    "assetStatus": "generated"
+  }
+}

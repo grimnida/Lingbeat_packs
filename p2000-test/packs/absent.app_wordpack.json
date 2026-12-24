@@ -1,0 +1,177 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.absent.core.v1",
+  "word": "absent",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "결석한",
+    "accepted_meanings_ko": [
+      "결석한",
+      "자리에 없는",
+      "빠진",
+      "부재의",
+      "불참한"
+    ],
+    "excluded_meanings_ko": [
+      "지각한",
+      "조는",
+      "출석한",
+      "전학 온",
+      "시끄러운"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈæbsənt",
+    "full_audio_asset_id": "assets/audio_tts/absent/absent.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "æb",
+        "cumulative_spelling": "ab",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈæbsə",
+        "cumulative_spelling": "abse",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈæbsənt",
+        "cumulative_spelling": "absent",
+        "audio_asset_id": "assets/audio_tts/absent/absent.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/absent/absent.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "아침 교실, 학생들이 책상에 앉아 있고 앞줄 가운데 한 자리만 의자가 책상 안으로 밀려 있고 책상 위가 비어 있음 → 선생님이 출석부를 펴고 그 자리 쪽을 봄 → 대답이 없음, 양옆 학생이 고개를 돌려 그 자리를 봄 → 모두 멈춤 (화면이 빈 책상으로 다가감) → 빈 의자 위에 학생 모양 핑크 윤곽 → 빈 책상 아래 초록 막대 + \"결석한\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "room",
+          "teacher"
+        ],
+        "description_ko": "교실과 출석부를 든 선생님",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "room",
+          "teacher",
+          "b0",
+          "b1",
+          "b2",
+          "fl",
+          "fr"
+        ],
+        "description_ko": "자리에 앉은 학생들",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "room",
+          "teacher",
+          "b0",
+          "b1",
+          "b2",
+          "fl",
+          "fr",
+          "desk",
+          "link"
+        ],
+        "description_ko": "아무도 앉지 않은 빈 책상과 의자",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "와야 할 자리에 없는, 결석한!!!",
+    "anchor_group_id": "desk"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "absent",
+    "spelling_chunks": [
+      "ab",
+      "abse",
+      "absent"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/absent/absent.master.svg",
+    "motionRecipePath": "motion_recipes/absent.motion.json",
+    "audioSpecPath": "assets/audio_tts/absent/absent.full.mp3",
+    "assetStatus": "generated"
+  }
+}

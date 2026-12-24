@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.rage.core.v1",
+  "word": "rage",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "격노",
+    "accepted_meanings_ko": [
+      "격노",
+      "분노",
+      "격분",
+      "격한 화",
+      "울화",
+      "노여움"
+    ],
+    "excluded_meanings_ko": [
+      "공포",
+      "스트레스",
+      "슬픔",
+      "질투",
+      "부끄러움"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "reɪdʒ",
+    "full_audio_asset_id": "assets/audio_tts/rage/rage.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "r",
+        "cumulative_spelling": "r",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "reɪ",
+        "cumulative_spelling": "ra",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "reɪdʒ",
+        "cumulative_spelling": "rage",
+        "audio_asset_id": "assets/audio_tts/rage/rage.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/rage/rage.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "빵집 계산대 앞, 쟁반을 든 여자가 줄 맨 앞에 편한 얼굴로 서 있음 → 모자 쓴 사람이 쓱 들어와 여자 바로 앞에 섬 → 여자가 잠깐 멈춤 → 여자 몸속에 빨간 물이 발끝 · 무릎 · 허리 · 가슴 · 목 · 정수리까지 온도계처럼 차오름 (눈썹이 치켜 섬) → 정수리가 주전자 뚜껑처럼 달그락 들리고 흰 김이 치솟음 (화면이 다가감) → 뚜껑이 계속 들썩이고 쟁반 쥔 손이 부들부들 → 빨갛게 찬 여자와 들린 뚜껑 초록 윤곽 + \"격노\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "counter"
+        ],
+        "description_ko": "빵집 계산대",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "counter",
+          "cutter"
+        ],
+        "description_ko": "새치기한 모자 쓴 사람",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "counter",
+          "cutter",
+          "woman",
+          "lid",
+          "link"
+        ],
+        "description_ko": "빨간 물이 정수리까지 차고 뚜껑이 들린 여자",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11550,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "뚜껑이 열리는 격노!!!",
+    "anchor_group_id": "woman"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "rage",
+    "spelling_chunks": [
+      "r",
+      "ra",
+      "rage"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/rage/rage.master.svg",
+    "motionRecipePath": "motion_recipes/rage.motion.json",
+    "audioSpecPath": "assets/audio_tts/rage/rage.full.mp3",
+    "assetStatus": "generated"
+  }
+}

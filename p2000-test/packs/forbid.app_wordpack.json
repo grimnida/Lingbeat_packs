@@ -1,0 +1,165 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.forbid.core.v1",
+  "word": "forbid",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "금지하다",
+    "accepted_meanings_ko": [
+      "금지하다",
+      "금하다",
+      "못 하게 하다",
+      "허락하지 않다"
+    ],
+    "excluded_meanings_ko": [
+      "막다",
+      "경고하다",
+      "거절하다",
+      "보호하다",
+      "허락하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "fərˈbɪd",
+    "full_audio_asset_id": "assets/audio_tts/forbid/forbid.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "fər",
+        "cumulative_spelling": "for",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "fərˈb",
+        "cumulative_spelling": "forb",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "fərˈbɪd",
+        "cumulative_spelling": "forbid",
+        "audio_asset_id": "assets/audio_tts/forbid/forbid.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/forbid/forbid.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "옆에서 본 미술관: 벽에 금빛 액자의 큰 풍경 그림 · 그 앞에 아이 · 세 걸음 떨어진 자리에 남색 제복 지킴이 → 아이가 신기한 얼굴로 그림 쪽으로 손을 뻗음 → 모두 멈추고 지킴이가 제자리에서 두 팔 X · \"만지면 안 됩니다!\" → 아이 손이 그림 한 뼘 앞에서 딱 멈추고 어깨를 움츠리며 뒷짐 (화면이 아이와 그림 사이 빈 틈으로 다가감) → 아이가 한 걸음 물러나 눈으로만 봄 → 지킴이 핑크 → 초록 화살표 + \"금지하다\" → 뒷짐 진 아이 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "paint"
+        ],
+        "description_ko": "미술관 벽의 풍경 그림",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "paint",
+          "guard"
+        ],
+        "description_ko": "두 팔을 X 로 엇갈린 지킴이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "paint",
+          "guard",
+          "kid",
+          "link"
+        ],
+        "description_ko": "손을 거둬 뒷짐 진 아이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14600,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "그림 만지는 것을 금지했어!!!",
+    "anchor_group_id": "kid"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "forbid",
+    "spelling_chunks": [
+      "for",
+      "forb",
+      "forbid"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/forbid/forbid.master.svg",
+    "motionRecipePath": "motion_recipes/forbid.motion.json",
+    "audioSpecPath": "assets/audio_tts/forbid/forbid.full.mp3",
+    "assetStatus": "generated"
+  }
+}

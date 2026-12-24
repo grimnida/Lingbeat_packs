@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.sacred.core.v1",
+  "word": "sacred",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "sacred.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/sacred.motion.json",
+    "fallback_svg_path": "assets/images/sacred/sacred.master.svg",
+    "artboard": "sacred",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/sacred/sacred.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/sacred/sacred.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/sacred/sacred.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/sacred/sacred.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "sacred.app_wordpack.json",
+      "bytes": 4900,
+      "sha256": "747e6089db8704d88f1b7f8e6cacb5432fe24db6f84bef252ed42a1704480160"
+    }
+  ]
+}

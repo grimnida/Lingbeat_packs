@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.ambition.core.v1",
+  "word": "ambition",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "야망",
+    "accepted_meanings_ko": [
+      "야망",
+      "야심",
+      "포부",
+      "큰 꿈",
+      "성공하려는 열망",
+      "출세욕"
+    ],
+    "excluded_meanings_ko": [
+      "꿈",
+      "목표",
+      "질투",
+      "자부심",
+      "희망"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "æmˈbɪʃən",
+    "full_audio_asset_id": "assets/audio_tts/ambition/ambition.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "æm",
+        "cumulative_spelling": "am",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "æmˈbɪ",
+        "cumulative_spelling": "ambi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "æmˈbɪʃən",
+        "cumulative_spelling": "ambition",
+        "audio_asset_id": "assets/audio_tts/ambition/ambition.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/ambition/ambition.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "흙바닥 동네 운동장 · 주황 티셔츠의 작은 아이 발밑에 짧은 그림자 · 뒤 벽 아주 높이 포스터 속 금빛 트로피 → 아이가 트로피를 올려다보며 두 주먹을 꽉 쥠 → 아이 몸은 그대로인데 그림자만 벽을 타고 쭉쭉 늘어나 몸의 다섯 배가 되어 한 손으로 트로피를 덥석 쥠 (작은 아이와 거대한 그림자로 화면이 다가감 · 흰 집중선 · 나머지 회색) → 머묾 → 벽 위 큰 그림자에 초록 윤곽 + \"야망\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "wall",
+          "poster"
+        ],
+        "description_ko": "운동장 벽 높이 걸린 트로피 포스터",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "wall",
+          "poster",
+          "kid_l"
+        ],
+        "description_ko": "트로피를 올려다보며 주먹 쥔 작은 아이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "wall",
+          "poster",
+          "kid_l",
+          "shadow",
+          "link"
+        ],
+        "description_ko": "벽을 타고 트로피를 쥔 거대한 그림자 — 야망",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10650,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "높은 곳을 향한 야망!!!",
+    "anchor_group_id": "shadow"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "ambition",
+    "spelling_chunks": [
+      "am",
+      "ambi",
+      "ambition"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/ambition/ambition.master.svg",
+    "motionRecipePath": "motion_recipes/ambition.motion.json",
+    "audioSpecPath": "assets/audio_tts/ambition/ambition.full.mp3",
+    "assetStatus": "generated"
+  }
+}

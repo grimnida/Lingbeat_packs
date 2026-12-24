@@ -1,0 +1,177 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.by-the-way.core.v1",
+  "word": "by the way",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adverb",
+    "core_meaning_ko": "그런데",
+    "accepted_meanings_ko": [
+      "그런데",
+      "그건 그렇고",
+      "참",
+      "그나저나",
+      "덧붙여",
+      "말이 나온 김에"
+    ],
+    "excluded_meanings_ko": [
+      "하지만",
+      "게다가",
+      "대신에",
+      "예를 들어",
+      "그 결과"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "baɪ ðə ˈweɪ",
+    "full_audio_asset_id": "assets/audio_tts/by-the-way/by-the-way.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "baɪ",
+        "cumulative_spelling": "by",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "baɪ ðə",
+        "cumulative_spelling": "by the",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "baɪ ðə ˈweɪ",
+        "cumulative_spelling": "by the way",
+        "audio_asset_id": "assets/audio_tts/by-the-way/by-the-way.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/by-the-way/by-the-way.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "거실 바닥, 가운데 주황 텐트 가방과 남색 배낭 · 왼쪽 파란 옷 아이 · 오른쪽 노란 옷 아이 · 오른쪽 뒤 선반 위 빨간 과자 봉지 → 파란 옷 아이가 텐트 가방을 가리키며 말풍선 (텐트 + 체크) → 그 말풍선이 작아져 왼쪽 위로 밀려나 연회색으로 남음 → 아이가 고개와 손가락을 선반 쪽으로 휙 돌림 → 새 말풍선 (과자 봉지 + 물음표) 이 오른쪽 위에 크게 뜸 (화면이 두 말풍선으로 다가감) → 노란 옷 아이도 선반 쪽으로 고개를 돌림 → 앞 말풍선 핑크 → 두 말풍선 사이 초록 막대 + \"그런데\" → 새 말풍선 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "shelf",
+          "bag",
+          "kb"
+        ],
+        "description_ko": "거실 바닥의 캠핑 짐과 친구",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "shelf",
+          "bag",
+          "kb",
+          "ka"
+        ],
+        "description_ko": "텐트 이야기를 한 아이와 작아진 앞 말풍선",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "shelf",
+          "bag",
+          "kb",
+          "ka",
+          "bub1",
+          "t1c",
+          "bub2",
+          "t2",
+          "link",
+          "omk"
+        ],
+        "description_ko": "화제를 바꿔 뜬 새 말풍선 (과자 봉지)",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14400,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "그런데, 과자는?!!!",
+    "anchor_group_id": "bub2"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "by the way",
+    "spelling_chunks": [
+      "by",
+      "by the",
+      "by the way"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/by-the-way/by-the-way.master.svg",
+    "motionRecipePath": "motion_recipes/by-the-way.motion.json",
+    "audioSpecPath": "assets/audio_tts/by-the-way/by-the-way.full.mp3",
+    "assetStatus": "generated"
+  }
+}

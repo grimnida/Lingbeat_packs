@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.rare.core.v1",
+  "word": "rare",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "rare.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/rare.motion.json",
+    "fallback_svg_path": "assets/images/rare/rare.master.svg",
+    "artboard": "rare",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/rare/rare.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/rare/rare.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/rare/rare.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/rare/rare.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "rare.app_wordpack.json",
+      "bytes": 4908,
+      "sha256": "2f45b0292ddac6c6a5e2af0bd9ec93dfce23b0e8b416c6635d82b17a165b8f16"
+    }
+  ]
+}

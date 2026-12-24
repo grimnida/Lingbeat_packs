@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.aim.core.v1",
+  "word": "aim",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "목표로 하다",
+    "accepted_meanings_ko": [
+      "목표로 하다",
+      "목표하다",
+      "겨누다",
+      "노리다",
+      "조준하다",
+      "지향하다"
+    ],
+    "excluded_meanings_ko": [
+      "던지다",
+      "맞히다",
+      "가리키다",
+      "쏘다",
+      "집중하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "eɪm",
+    "full_audio_asset_id": "assets/audio_tts/aim/aim.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "eɪ",
+        "cumulative_spelling": "a",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "eɪ",
+        "cumulative_spelling": "ai",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "eɪm",
+        "cumulative_spelling": "aim",
+        "audio_asset_id": "assets/audio_tts/aim/aim.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/aim/aim.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 학교 축제 다트 부스, 나무 벽에 둥근 과녁 하나 (흰 · 파랑 · 빨간 정중앙) → 하늘색 소매의 내 손이 다트를 눈높이로 들어 끝이 과녁 바깥쪽을 향함 → 다트 끝이 조금씩 천천히 움직여 정중앙에 맞춰지고 핑크 점선이 끝 → 정중앙으로 이어짐 → 한 줄로 딱 맞는 순간 화면이 다가감 (던지지 않음) → 내 손 + 다트 핑크 → 초록 화살표 + \"목표로 하다\" → 과녁 정중앙 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "wall"
+        ],
+        "description_ko": "축제 다트 부스 나무 벽",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "wall",
+          "target"
+        ],
+        "description_ko": "벽에 걸린 둥근 과녁",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "wall",
+          "target",
+          "hand",
+          "link"
+        ],
+        "description_ko": "다트 끝을 과녁 정중앙에 맞춘 내 손 (던지기 전)",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11900,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "정중앙을 목표로 했어!!!",
+    "anchor_group_id": "target"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "aim",
+    "spelling_chunks": [
+      "a",
+      "ai",
+      "aim"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/aim/aim.master.svg",
+    "motionRecipePath": "motion_recipes/aim.motion.json",
+    "audioSpecPath": "assets/audio_tts/aim/aim.full.mp3",
+    "assetStatus": "generated"
+  }
+}

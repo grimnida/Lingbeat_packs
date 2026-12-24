@@ -1,0 +1,173 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.spot.core.v1",
+  "word": "spot",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "장소",
+    "accepted_meanings_ko": [
+      "장소",
+      "자리",
+      "지점",
+      "곳",
+      "위치"
+    ],
+    "excluded_meanings_ko": [
+      "풍경",
+      "점",
+      "무대",
+      "좌석",
+      "경치"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "spɑːt",
+    "full_audio_asset_id": "assets/audio_tts/spot/spot.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "sp",
+        "cumulative_spelling": "sp",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "spɑː",
+        "cumulative_spelling": "spo",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "spɑːt",
+        "cumulative_spelling": "spot",
+        "audio_asset_id": "assets/audio_tts/spot/spot.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/spot/spot.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 공원 언덕, 내 손 (하늘색 소매) 이 휴대폰을 세로로 듦 · 화면 속 먼 돌 분수가 주황빛 나무에 반쯤 가림 · 앞에 노란 옷 친구 → 친구가 몇 걸음 옆 바닥 한 군데를 검지로 콕 가리킴 → 내가 그 자리로 걸어가 서고 내려다보니 두 운동화가 그 자리에 딱 → 나무가 옆으로 비켜나고 화면 속 분수가 한가운데 꽉 참 (화면이 다가감) → 찰칵 → 발밑 그 자리 초록 윤곽 + \"장소\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "fount",
+          "tree"
+        ],
+        "description_ko": "공원 언덕의 분수와 나무",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "fount",
+          "tree",
+          "phone",
+          "mfount"
+        ],
+        "description_ko": "내 두 발과 휴대폰 화면 속 분수",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "fount",
+          "tree",
+          "phone",
+          "mfount",
+          "spot",
+          "fl",
+          "fr",
+          "link"
+        ],
+        "description_ko": "내 발밑 그 한 자리",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11250,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "사진이 딱 맞는 그 장소!!!",
+    "anchor_group_id": "spot"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "spot",
+    "spelling_chunks": [
+      "sp",
+      "spo",
+      "spot"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/spot/spot.master.svg",
+    "motionRecipePath": "motion_recipes/spot.motion.json",
+    "audioSpecPath": "assets/audio_tts/spot/spot.full.mp3",
+    "assetStatus": "generated"
+  }
+}

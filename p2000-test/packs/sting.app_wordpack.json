@@ -1,0 +1,164 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.sting.core.v1",
+  "word": "sting",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "쏘다",
+    "accepted_meanings_ko": [
+      "쏘다",
+      "침으로 쏘다",
+      "찌르다",
+      "따끔하게 하다",
+      "쏘이다"
+    ],
+    "excluded_meanings_ko": [
+      "물다",
+      "쿡 찌르다",
+      "긁다",
+      "붓다",
+      "바늘로 찌르다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "stɪŋ",
+    "full_audio_asset_id": "assets/audio_tts/sting/sting.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "s",
+        "cumulative_spelling": "s",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "stɪ",
+        "cumulative_spelling": "sti",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "stɪŋ",
+        "cumulative_spelling": "sting",
+        "audio_asset_id": "assets/audio_tts/sting/sting.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/sting/sting.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "숲, 큰 갈색 곰이 배를 깔고 엎드려 졸고 있음 · 아주 작은 꿀벌 하나가 날아옴 → 벌이 곰 엉덩이에 앉아 꼬리 침을 콕 → 찔린 점이 빨갛게 동그랗게 부풀고 곰이 눈을 질끈 감으며 펄쩍 공중으로 → 공중의 곰 · 작은 벌 · 빨간 부기가 한 화면에 (화면이 다가감) → 곰이 내려와 주저앉아 두 앞발로 엉덩이를 감싸 쥠, 벌은 그 위에 떠 있음 → 벌 핑크 → 침에서 부기로 초록 화살표 + \"쏘다\" → 곰 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "숲",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bee"
+        ],
+        "description_ko": "작은 꿀벌",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "bee",
+          "bear",
+          "bump",
+          "link"
+        ],
+        "description_ko": "벌침에 쏘여 엉덩이가 부은 곰",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12500,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "벌이 곰을 쏘았어!!!",
+    "anchor_group_id": "bear"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "sting",
+    "spelling_chunks": [
+      "s",
+      "sti",
+      "sting"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/sting/sting.master.svg",
+    "motionRecipePath": "motion_recipes/sting.motion.json",
+    "audioSpecPath": "assets/audio_tts/sting/sting.full.mp3",
+    "assetStatus": "generated"
+  }
+}

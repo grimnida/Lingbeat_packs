@@ -1,0 +1,174 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.divine.core.v1",
+  "word": "divine",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "신의",
+    "accepted_meanings_ko": [
+      "신의",
+      "신성한",
+      "신에게서 온",
+      "하늘의",
+      "거룩한",
+      "성스러운"
+    ],
+    "excluded_meanings_ko": [
+      "마법의",
+      "밝은",
+      "고대의",
+      "인간의",
+      "운 좋은"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "dɪˈvaɪn",
+    "full_audio_asset_id": "assets/audio_tts/divine/divine.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "dɪ",
+        "cumulative_spelling": "di",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "dɪˈvaɪ",
+        "cumulative_spelling": "divi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "dɪˈvaɪn",
+        "cumulative_spelling": "divine",
+        "audio_asset_id": "assets/audio_tts/divine/divine.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/divine/divine.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "옛 그리스 신전 안, 흰 옷 사람이 돌 제단 앞에 무릎 꿇고 손을 모음, 제단 위 기름 등불은 꺼져 있음 → 위의 구름이 갈라지며 금빛 빛줄기 하나가 곧게 내려옴 → 빛줄기가 등불에 닿자마자 불꽃이 화르륵 크게 켜짐 (화면이 빛줄기 끝과 불꽃으로 다가감, 흰 집중선) → 사람이 고개를 더 깊이 숙임 → 빛줄기에 핑크 윤곽 → 구름 틈에서 등불까지 초록 막대 + \"신의\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "temple",
+          "cloud_l",
+          "cloud_r"
+        ],
+        "description_ko": "옛 신전과 무릎 꿇은 사람",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "temple",
+          "cloud_l",
+          "cloud_r",
+          "w_bow"
+        ],
+        "description_ko": "제단 위 등불",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "temple",
+          "cloud_l",
+          "cloud_r",
+          "w_bow",
+          "lamp",
+          "beam",
+          "link"
+        ],
+        "description_ko": "구름 사이에서 내려와 불을 켠 금빛 빛줄기",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11600,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "하늘에서 내려온 신의 힘!!!",
+    "anchor_group_id": "beam"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "divine",
+    "spelling_chunks": [
+      "di",
+      "divi",
+      "divine"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/divine/divine.master.svg",
+    "motionRecipePath": "motion_recipes/divine.motion.json",
+    "audioSpecPath": "assets/audio_tts/divine/divine.full.mp3",
+    "assetStatus": "generated"
+  }
+}

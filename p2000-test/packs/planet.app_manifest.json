@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.planet.core.v1",
+  "word": "planet",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "planet.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/planet.motion.json",
+    "fallback_svg_path": "assets/images/planet/planet.master.svg",
+    "artboard": "planet",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/planet/planet.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/planet/planet.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/planet/planet.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/planet/planet.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "planet.app_wordpack.json",
+      "bytes": 4587,
+      "sha256": "f4479a0716cd469c6435c1a736bcd090b8628cc616dec6282d9c68c1d4a16ba4"
+    }
+  ]
+}

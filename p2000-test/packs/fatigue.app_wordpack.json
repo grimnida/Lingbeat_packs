@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.fatigue.core.v1",
+  "word": "fatigue",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "피로",
+    "accepted_meanings_ko": [
+      "피로",
+      "피곤",
+      "피로감",
+      "지침",
+      "극도의 피로",
+      "고단함"
+    ],
+    "excluded_meanings_ko": [
+      "스트레스",
+      "잠",
+      "부담",
+      "두통",
+      "지루함"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "fəˈtiːɡ",
+    "full_audio_asset_id": "assets/audio_tts/fatigue/fatigue.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "fə",
+        "cumulative_spelling": "fa",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "fəˈtiː",
+        "cumulative_spelling": "fati",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "fəˈtiːɡ",
+        "cumulative_spelling": "fatigue",
+        "audio_asset_id": "assets/audio_tts/fatigue/fatigue.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/fatigue/fatigue.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "정면 책상 · 남색 후드티 학생이 허리를 펴고 또렷한 눈으로 문제집을 풂 → 다 푼 더미가 1 → 3 → 5권으로 탁탁 쌓임 → 눈꺼풀이 반쯤 내려오고 어깨가 처지고 등이 굽음 → 두 손으로 눈을 비빔 · 눈 밑 그늘 → 얼굴과 처진 어깨로 다가감 (주황 톱니) → 턱을 괴고 느리게 한숨 → 학생 상반신 초록 윤곽 + \"피로\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "desk"
+        ],
+        "description_ko": "책상",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "desk",
+          "bk5"
+        ],
+        "description_ko": "다섯 권 문제집 더미",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "desk",
+          "bk5",
+          "s_ch",
+          "link"
+        ],
+        "description_ko": "턱 괴고 한숨 쉬는 지친 학생",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12250,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "공부 끝에 쌓인 피로!!!",
+    "anchor_group_id": "s_ch"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "fatigue",
+    "spelling_chunks": [
+      "fa",
+      "fati",
+      "fatigue"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/fatigue/fatigue.master.svg",
+    "motionRecipePath": "motion_recipes/fatigue.motion.json",
+    "audioSpecPath": "assets/audio_tts/fatigue/fatigue.full.mp3",
+    "assetStatus": "generated"
+  }
+}

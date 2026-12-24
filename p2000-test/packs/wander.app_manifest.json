@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.wander.core.v1",
+  "word": "wander",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "wander.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/wander.motion.json",
+    "fallback_svg_path": "assets/images/wander/wander.master.svg",
+    "artboard": "wander",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/wander/wander.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/wander/wander.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/wander/wander.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/wander/wander.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "wander.app_wordpack.json",
+      "bytes": 6364,
+      "sha256": "02d73fd4401e054f4d9b7f225b83bc95f5fb92466afe7b6522757c5dae8ac507"
+    }
+  ]
+}

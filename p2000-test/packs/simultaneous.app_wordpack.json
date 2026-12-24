@@ -1,0 +1,163 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.simultaneous.core.v1",
+  "word": "simultaneous",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "동시의",
+    "accepted_meanings_ko": [
+      "동시의",
+      "동시에 일어나는",
+      "같은 때의",
+      "동시적인",
+      "한꺼번의"
+    ],
+    "excluded_meanings_ko": [
+      "똑같은",
+      "빠른",
+      "서로의",
+      "점진적인",
+      "계속되는"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˌsaɪmlˈteɪniəs",
+    "full_audio_asset_id": "assets/audio_tts/simultaneous/simultaneous.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "saɪ",
+        "cumulative_spelling": "si",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˌsaɪml",
+        "cumulative_spelling": "simul",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˌsaɪmlˈteɪniəs",
+        "cumulative_spelling": "simultaneous",
+        "audio_asset_id": "assets/audio_tts/simultaneous/simultaneous.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/simultaneous/simultaneous.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "수족관 안 주황 문어, 여덟 다리 끝에 작은 악기 → 다리들이 제각각 다른 때 두드려 소리 원 8개가 엇갈려 뜸 → 여덟 다리를 모두 높이 듦 → 여덟 다리가 한 번에 내려침, 소리 원 8개가 한 점으로 모여 하나의 큰 원 (화면이 다가감 · 흰 집중선) → 다리 여덟이 같은 높이에 멈춤 → 문어 핑크 + 아래 막대 + \"동시의\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "수족관 물과 모래 바닥",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "big"
+        ],
+        "description_ko": "하나로 겹친 큰 소리 원",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "big",
+          "oct",
+          "link"
+        ],
+        "description_ko": "한 번에 내려친 여덟 다리",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11400,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "여덟 다리가 한 번에! 동시의!!!",
+    "anchor_group_id": "oct"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "simultaneous",
+    "spelling_chunks": [
+      "si",
+      "simul",
+      "simultaneous"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/simultaneous/simultaneous.master.svg",
+    "motionRecipePath": "motion_recipes/simultaneous.motion.json",
+    "audioSpecPath": "assets/audio_tts/simultaneous/simultaneous.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.equipment.core.v1",
+  "word": "equipment",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "equipment.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/equipment.motion.json",
+    "fallback_svg_path": "assets/images/equipment/equipment.master.svg",
+    "artboard": "equipment",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/equipment/equipment.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/equipment/equipment.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/equipment/equipment.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/equipment/equipment.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "equipment.app_wordpack.json",
+      "bytes": 4663,
+      "sha256": "f73ad511c7a383fbfa46b84bb438f3aec2ef2d74e4df683f5399855fc8005ed5"
+    }
+  ]
+}

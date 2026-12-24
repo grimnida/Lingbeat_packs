@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.cope-with.core.v1",
+  "word": "cope with",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "에 대처하다",
+    "accepted_meanings_ko": [
+      "에 대처하다",
+      "대처하다",
+      "다루다",
+      "감당하다",
+      "처리하다",
+      "이겨 내다"
+    ],
+    "excluded_meanings_ko": [
+      "굴복하다",
+      "도망치다",
+      "없애다",
+      "시달리다",
+      "불평하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "koʊp wɪð",
+    "full_audio_asset_id": "assets/audio_tts/cope-with/cope-with.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "koʊp",
+        "cumulative_spelling": "cope",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "koʊp wɪ",
+        "cumulative_spelling": "cope wi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "koʊp wɪð",
+        "cumulative_spelling": "cope with",
+        "audio_asset_id": "assets/audio_tts/cope-with/cope-with.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/cope-with/cope-with.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 내 방, 천장 얼룩에서 물방울이 똑 똑 떨어져 바닥에 물이 고이고 책 더미 쪽으로 번짐 → 화면 아래에서 내 두 손이 파란 양동이를 들고 와 물방울 아래 탁 놓음 → 물방울이 양동이로 통 통 통 · 걸레 쥔 손이 책 더미를 옆으로 밀고 고인 물을 쓱 닦음 → 천장 얼룩에서 양동이까지 물방울 줄 (흰 집중선) → 물방울은 여전히 떨어지고 바닥은 마름 · 두 손이 다시 양동이를 잡음 → 내 손 핑크 → 초록 화살표 + \"에 대처하다\" → 천장 얼룩과 물방울 줄 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "books"
+        ],
+        "description_ko": "내 방과 책 더미",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "books",
+          "stain"
+        ],
+        "description_ko": "천장의 물 얼룩",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "books",
+          "stain",
+          "drip",
+          "bucket",
+          "hl",
+          "hr",
+          "link"
+        ],
+        "description_ko": "물방울 아래 놓은 양동이와 그것을 잡은 내 두 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12600,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "새는 물에 대처했어!!!",
+    "anchor_group_id": "bucket"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "cope with",
+    "spelling_chunks": [
+      "cope",
+      "cope wi",
+      "cope with"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/cope-with/cope-with.master.svg",
+    "motionRecipePath": "motion_recipes/cope-with.motion.json",
+    "audioSpecPath": "assets/audio_tts/cope-with/cope-with.full.mp3",
+    "assetStatus": "generated"
+  }
+}

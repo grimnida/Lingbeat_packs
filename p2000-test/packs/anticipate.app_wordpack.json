@@ -1,0 +1,193 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.anticipate.core.v1",
+  "word": "anticipate",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "예상하다",
+    "accepted_meanings_ko": [
+      "예상하다",
+      "예측하다",
+      "내다보다",
+      "기대하다",
+      "미리 알다"
+    ],
+    "excluded_meanings_ko": [
+      "잡다",
+      "막다",
+      "떨어뜨리다",
+      "기억하다",
+      "무시하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ænˈtɪsɪpeɪt",
+    "full_audio_asset_id": "assets/audio_tts/anticipate/anticipate.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "æn",
+        "cumulative_spelling": "an",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ænˈtɪsɪ",
+        "cumulative_spelling": "antici",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ænˈtɪsɪpeɪt",
+        "cumulative_spelling": "anticipate",
+        "audio_asset_id": "assets/audio_tts/anticipate/anticipate.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/anticipate/anticipate.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 2층 창가, 아래 마당에서 옆집 아이가 배트를 뒤로 젖히고 공은 받침대 위 · 화면 아래 내 맨손과 창턱의 갈색 글러브 → 핑크 점선 눈길이 배트 · 공 · 내 창으로 → 아직 안 친 공에서 반투명 공이 빠져나와 흰 점선 길을 남기며 날아와 내 창 가운데 떠서 멈춤 → 내 손이 글러브를 끼고 그 자리에 댐 → 진짜 공은 아직 받침대 위, 글러브는 이미 점선 끝 (화면이 다가감) → 딱! 진짜 공이 점선 길 그대로 날아와 글러브에 퍽 → 글러브 낀 내 손 핑크 → 살짝 휜 초록 화살표 + \"예상하다\" → 공과 점선 길 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "sill",
+          "tee",
+          "batter"
+        ],
+        "description_ko": "2층 창가에서 본 마당",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "sill",
+          "tee",
+          "batter",
+          "dot0",
+          "dot1",
+          "dot2",
+          "dot3",
+          "dot4",
+          "dot5",
+          "dot6",
+          "dot7",
+          "dot8",
+          "dot9",
+          "dot10"
+        ],
+        "description_ko": "공이 올 길 (흰 점선)",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "sill",
+          "tee",
+          "batter",
+          "dot0",
+          "dot1",
+          "dot2",
+          "dot3",
+          "dot4",
+          "dot5",
+          "dot6",
+          "dot7",
+          "dot8",
+          "dot9",
+          "dot10",
+          "ball",
+          "hand",
+          "link"
+        ],
+        "description_ko": "공이 오기 전에 점선 끝에 글러브를 댄 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13700,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "공이 올 곳을 예상했어!!!",
+    "anchor_group_id": "ball"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "anticipate",
+    "spelling_chunks": [
+      "an",
+      "antici",
+      "anticipate"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/anticipate/anticipate.master.svg",
+    "motionRecipePath": "motion_recipes/anticipate.motion.json",
+    "audioSpecPath": "assets/audio_tts/anticipate/anticipate.full.mp3",
+    "assetStatus": "generated"
+  }
+}

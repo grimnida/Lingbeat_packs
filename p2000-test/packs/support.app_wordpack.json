@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.support.core.v1",
+  "word": "support",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "지원하다",
+    "accepted_meanings_ko": [
+      "지원하다",
+      "지지하다",
+      "받치다",
+      "돕다",
+      "뒷받침하다",
+      "후원하다"
+    ],
+    "excluded_meanings_ko": [
+      "잡다",
+      "이끌다",
+      "가르치다",
+      "밀다",
+      "쥐다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "səˈpɔːrt",
+    "full_audio_asset_id": "assets/audio_tts/support/support.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "sə",
+        "cumulative_spelling": "sup",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "səˈpɔː",
+        "cumulative_spelling": "suppo",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "səˈpɔːrt",
+        "cumulative_spelling": "support",
+        "audio_asset_id": "assets/audio_tts/support/support.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/support/support.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈높이 텃밭 흙 화분: 손가락만 한 새싹이 제 몸보다 훨씬 큰 줄무늬 수박을 머리에 이고 있음 → 줄기가 수박 무게에 휘어 꺾이기 직전 → 내 손이 끝에 고리 달린 막대를 흙에 꽂고 고리로 수박 아래를 받침 (화면이 다가감) → 휘었던 줄기가 곧게 펴지고 새 잎 두 장이 돋음 → 막대를 쥔 내 손 핑크 → 초록 화살표 + \"지원하다\" → 새싹 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "pot"
+        ],
+        "description_ko": "텃밭의 흙 화분",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "pot"
+        ],
+        "description_ko": "새싹이 이고 있는 큰 수박",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "pot",
+          "melon",
+          "sprout",
+          "hand",
+          "link"
+        ],
+        "description_ko": "곧게 선 새싹과 고리 막대를 쥔 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14100,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "새싹을 지원했어!!!",
+    "anchor_group_id": "sprout"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "support",
+    "spelling_chunks": [
+      "sup",
+      "suppo",
+      "support"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/support/support.master.svg",
+    "motionRecipePath": "motion_recipes/support.motion.json",
+    "audioSpecPath": "assets/audio_tts/support/support.full.mp3",
+    "assetStatus": "generated"
+  }
+}

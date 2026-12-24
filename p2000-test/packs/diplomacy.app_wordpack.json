@@ -1,0 +1,175 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.diplomacy.core.v1",
+  "word": "diplomacy",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "외교",
+    "accepted_meanings_ko": [
+      "외교",
+      "외교 관계",
+      "국가 간 교섭",
+      "외교술",
+      "외교 활동"
+    ],
+    "excluded_meanings_ko": [
+      "악수",
+      "협상",
+      "평화",
+      "정치",
+      "대화"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "dɪˈploʊməsi",
+    "full_audio_asset_id": "assets/audio_tts/diplomacy/diplomacy.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "dɪ",
+        "cumulative_spelling": "di",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "dɪˈploʊ",
+        "cumulative_spelling": "diplo",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "dɪˈploʊməsi",
+        "cumulative_spelling": "diplomacy",
+        "audio_asset_id": "assets/audio_tts/diplomacy/diplomacy.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/diplomacy/diplomacy.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "깊은 골짜기 양쪽에 두 나라 성벽 끝 (노랑 해바라기 깃발 · 파랑 물결 깃발) · 정장 대표가 한 명씩 → 왼쪽 대표가 말하자 악수 그림 말풍선이 골짜기 위로 날아가 돌 벽돌로 바뀌어 척 놓임 → 오른쪽 대표가 답하자 또 한 장 · 다시 한 장 → 다리가 이어짐 → 두 대표가 다리 가운데로 걸어와 악수 (다가감 · 흰 집중선) → 벽돌 다리 + 악수하는 두 대표 초록 윤곽 + \"외교\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "cliff",
+          "castle_l",
+          "castle_r"
+        ],
+        "description_ko": "골짜기 양쪽 두 나라 성벽",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "cliff",
+          "castle_l",
+          "castle_r",
+          "b0",
+          "b1"
+        ],
+        "description_ko": "말이 바뀐 벽돌 두 장",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "cliff",
+          "castle_l",
+          "castle_r",
+          "b0",
+          "b1",
+          "b2",
+          "shake",
+          "link"
+        ],
+        "description_ko": "마지막 벽돌로 이어진 다리 위에서 악수하는 두 대표 — 외교",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "말로 다리를 놓는 외교!!!",
+    "anchor_group_id": "shake"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "diplomacy",
+    "spelling_chunks": [
+      "di",
+      "diplo",
+      "diplomacy"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/diplomacy/diplomacy.master.svg",
+    "motionRecipePath": "motion_recipes/diplomacy.motion.json",
+    "audioSpecPath": "assets/audio_tts/diplomacy/diplomacy.full.mp3",
+    "assetStatus": "generated"
+  }
+}

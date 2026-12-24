@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.acknowledge.core.v1",
+  "word": "acknowledge",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "인정하다",
+    "accepted_meanings_ko": [
+      "인정하다",
+      "시인하다",
+      "받아들이다",
+      "사실로 인정하다",
+      "자인하다"
+    ],
+    "excluded_meanings_ko": [
+      "고백하다",
+      "사과하다",
+      "가리키다",
+      "무시하다",
+      "부인하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "əkˈnɑːlɪdʒ",
+    "full_audio_asset_id": "assets/audio_tts/acknowledge/acknowledge.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ək",
+        "cumulative_spelling": "ac",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "əkˈnɑː",
+        "cumulative_spelling": "ackno",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "əkˈnɑːlɪdʒ",
+        "cumulative_spelling": "acknowledge",
+        "audio_asset_id": "assets/audio_tts/acknowledge/acknowledge.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/acknowledge/acknowledge.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 동네 농구장, 친구 둘과 공놀이 → 굴러온 공이 내 손끝을 살짝 스치고 흰 선 밖으로 굴러 나감 (느리게) → 친구 둘이 서로 보며 어깨를 으쓱 (아무도 못 봄) → 내 손 (남색 소매) 이 높이 올라가 손끝을 가리킴 → 내 고개가 크게 끄덕 · 그림 말풍선 (공이 손끝을 스침 + 체크) · 친구들 \"아!\" 했다가 함께 끄덕 (화면이 다가감) → 든 손 핑크 → 초록 화살표 + \"인정하다\" → 선 밖 공 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "동네 농구장",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "red_nod",
+          "yel_nod"
+        ],
+        "description_ko": "서로 보며 끄덕이는 친구 둘",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "red_nod",
+          "yel_nod",
+          "ball",
+          "hand",
+          "link"
+        ],
+        "description_ko": "높이 든 내 손과 흰 선 밖의 공",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14100,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "내 손에 맞고 나간 걸 인정했어!!!",
+    "anchor_group_id": "ball"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "acknowledge",
+    "spelling_chunks": [
+      "ac",
+      "ackno",
+      "acknowledge"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/acknowledge/acknowledge.master.svg",
+    "motionRecipePath": "motion_recipes/acknowledge.motion.json",
+    "audioSpecPath": "assets/audio_tts/acknowledge/acknowledge.full.mp3",
+    "assetStatus": "generated"
+  }
+}

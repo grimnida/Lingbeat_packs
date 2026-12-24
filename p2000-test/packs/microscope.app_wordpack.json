@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.microscope.core.v1",
+  "word": "microscope",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "현미경",
+    "accepted_meanings_ko": [
+      "현미경",
+      "광학 현미경",
+      "관찰 도구"
+    ],
+    "excluded_meanings_ko": [
+      "망원경",
+      "돋보기",
+      "카메라",
+      "세포",
+      "렌즈"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈmaɪkrəskoʊp",
+    "full_audio_asset_id": "assets/audio_tts/microscope/microscope.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈmaɪ",
+        "cumulative_spelling": "mi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈmaɪkrə",
+        "cumulative_spelling": "micro",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈmaɪkrəskoʊp",
+        "cumulative_spelling": "microscope",
+        "audio_asset_id": "assets/audio_tts/microscope/microscope.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/microscope/microscope.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 부엌 식탁 · 흰 학생용 관찰 도구와 브로콜리 접시 · 내 손이 브로콜리 조각을 올린 유리판을 도구 받침에 끼움 → 화면이 위쪽 눈 대는 통으로 다가가 둘레가 까매지고 동그란 시야 → 흐릿한 청록 얼룩이 또렷해지며 네모 세포가 벽돌처럼 빼곡 · 칸마다 점 (흰 집중선) → 시야가 작은 원으로 오른쪽 위에 남고 도구가 다시 보임 · 눈 대는 통에서 원까지 점선 → 도구 본체 초록 윤곽 + \"현미경\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "plate"
+        ],
+        "description_ko": "부엌 식탁과 브로콜리 접시",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "plate",
+          "cells",
+          "sight"
+        ],
+        "description_ko": "작은 원 속 세포 격자",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "plate",
+          "cells",
+          "sight",
+          "scope",
+          "link"
+        ],
+        "description_ko": "그 세포를 보여 준 흰 관찰 도구 — 현미경",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11250,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "작은 것을 크게 보는 현미경!!!",
+    "anchor_group_id": "scope"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "microscope",
+    "spelling_chunks": [
+      "mi",
+      "micro",
+      "microscope"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/microscope/microscope.master.svg",
+    "motionRecipePath": "motion_recipes/microscope.motion.json",
+    "audioSpecPath": "assets/audio_tts/microscope/microscope.full.mp3",
+    "assetStatus": "generated"
+  }
+}

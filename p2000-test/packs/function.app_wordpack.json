@@ -1,0 +1,171 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.function.core.v1",
+  "word": "function",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "기능",
+    "accepted_meanings_ko": [
+      "기능",
+      "역할",
+      "작용",
+      "쓰임",
+      "용도"
+    ],
+    "excluded_meanings_ko": [
+      "도구",
+      "사용",
+      "단추",
+      "기계",
+      "기술"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈfʌŋkʃən",
+    "full_audio_asset_id": "assets/audio_tts/function/function.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈfʌŋ",
+        "cumulative_spelling": "fun",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈfʌŋk",
+        "cumulative_spelling": "func",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈfʌŋkʃən",
+        "cumulative_spelling": "function",
+        "audio_asset_id": "assets/audio_tts/function/function.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/function/function.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "버스 정류장: 남자가 단추 셋 달린 접힌 우산을 듦 → 비가 쏟아지자 첫 단추에 우산이 펴져 비를 막음 → 비가 그치고 햇볕 쨍 → 둘째 단추에 우산 살이 빙글 돌아 선풍기 · 바람 → 지붕 밑이 어두워짐 → 셋째 단추에 꼭지가 손전등처럼 켜져 시간표 판을 비춤 (멈춤) → 버스가 들어와 섬 → 뻗은 우산 초록 윤곽 + \"기능\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "stop",
+          "bus"
+        ],
+        "description_ko": "버스 정류장 · 버스",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "stop",
+          "bus",
+          "shade",
+          "beam"
+        ],
+        "description_ko": "지붕 밑 그늘과 비춰진 시간표 판",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "stop",
+          "bus",
+          "shade",
+          "beam",
+          "m_l",
+          "link"
+        ],
+        "description_ko": "단추 셋 달린 우산 — 꼭지 빛",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10950,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "단추마다 다른 기능!!!",
+    "anchor_group_id": "m_l"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "function",
+    "spelling_chunks": [
+      "fun",
+      "func",
+      "function"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/function/function.master.svg",
+    "motionRecipePath": "motion_recipes/function.motion.json",
+    "audioSpecPath": "assets/audio_tts/function/function.full.mp3",
+    "assetStatus": "generated"
+  }
+}

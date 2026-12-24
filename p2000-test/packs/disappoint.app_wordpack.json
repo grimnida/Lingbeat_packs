@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.disappoint.core.v1",
+  "word": "disappoint",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "실망하다",
+    "accepted_meanings_ko": [
+      "실망하다",
+      "실망하게 되다",
+      "기대가 어긋나다",
+      "낙담하다",
+      "서운하다"
+    ],
+    "excluded_meanings_ko": [
+      "후회하다",
+      "좌절시키다",
+      "슬프게 하다",
+      "그리워하다",
+      "불평하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˌdɪsəˈpɔɪnt",
+    "full_audio_asset_id": "assets/audio_tts/disappoint/disappoint.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˌdɪs",
+        "cumulative_spelling": "dis",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˌdɪsəˈp",
+        "cumulative_spelling": "disap",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˌdɪsəˈpɔɪnt",
+        "cumulative_spelling": "disappoint",
+        "audio_asset_id": "assets/audio_tts/disappoint/disappoint.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/disappoint/disappoint.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "아이스크림 가게 계산대: 벽에 소녀 키만 한 5단 아이스크림 광고판 · 하늘색 옷 소녀가 눈을 반짝이며 두 팔을 벌림 → 점원 손이 콘 하나를 계산대에 놓음 → 소녀가 받으려다 — 콘 위에 콩알만 한 분홍 아이스크림 한 숟갈뿐 → 두 팔이 천천히 내려가고 어깨 · 고개가 축 처짐 (화면이 처진 소녀와 콩알 아이스크림으로 다가감) → 콘을 든 채 처져 있음 → 소녀 핑크 → 가슴에서 콘까지 초록 막대 + \"실망하다\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "poster",
+          "counter"
+        ],
+        "description_ko": "아이스크림 가게 광고판과 계산대",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "poster",
+          "counter",
+          "cone"
+        ],
+        "description_ko": "콩알만 한 아이스크림 콘",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "poster",
+          "counter",
+          "cone",
+          "girl",
+          "link"
+        ],
+        "description_ko": "콘을 든 채 어깨가 처진 소녀",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12900,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "기대보다 작아서 실망했어!!!",
+    "anchor_group_id": "girl"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "disappoint",
+    "spelling_chunks": [
+      "dis",
+      "disap",
+      "disappoint"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/disappoint/disappoint.master.svg",
+    "motionRecipePath": "motion_recipes/disappoint.motion.json",
+    "audioSpecPath": "assets/audio_tts/disappoint/disappoint.full.mp3",
+    "assetStatus": "generated"
+  }
+}

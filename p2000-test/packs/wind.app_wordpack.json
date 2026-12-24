@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.wind.core.v1",
+  "word": "wind",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "바람",
+    "accepted_meanings_ko": [
+      "바람",
+      "강풍",
+      "돌풍",
+      "산들바람"
+    ],
+    "excluded_meanings_ko": [
+      "리본",
+      "폭풍",
+      "연기",
+      "유령",
+      "태풍"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "wɪnd",
+    "full_audio_asset_id": "assets/audio_tts/wind/wind.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "w",
+        "cumulative_spelling": "w",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "wɪn",
+        "cumulative_spelling": "win",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "wɪnd",
+        "cumulative_spelling": "wind",
+        "audio_asset_id": "assets/audio_tts/wind/wind.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/wind/wind.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "마을 골목, 두 집 사이 빨랫줄에 빨래가 곧게 걸려 있고 빨간 우산을 쓴 아저씨와 밀짚모자 할머니가 가만히 서 있음 → 골목 끝에서 반투명 흰 리본 묶음이 휘돌며 들어옴 → 리본이 지나는 자리마다 빨래가 한쪽으로 펄럭 → 아저씨 우산이 위로 뒤집힘 → 할머니 모자가 떠오름 → 리본 묶음이 골목 한가운데를 꽉 채움 (화면이 다가감) → 리본이 천천히 출렁임 → 흰 리본 묶음 초록 윤곽 + \"바람\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "alley_e",
+          "laundry"
+        ],
+        "description_ko": "마을 골목과 빨랫줄",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "alley_e",
+          "laundry",
+          "gma1"
+        ],
+        "description_ko": "뒤집힌 우산 아저씨와 모자가 뜬 할머니",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "alley_e",
+          "laundry",
+          "gma1",
+          "man1",
+          "hat",
+          "ribbon",
+          "link"
+        ],
+        "description_ko": "골목을 꽉 채운 흰 리본 묶음",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "모든 것을 흔드는 바람!!!",
+    "anchor_group_id": "ribbon"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "wind",
+    "spelling_chunks": [
+      "w",
+      "win",
+      "wind"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/wind/wind.master.svg",
+    "motionRecipePath": "motion_recipes/wind.motion.json",
+    "audioSpecPath": "assets/audio_tts/wind/wind.full.mp3",
+    "assetStatus": "generated"
+  }
+}

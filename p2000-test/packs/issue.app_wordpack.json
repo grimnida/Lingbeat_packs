@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.issue.core.v1",
+  "word": "issue",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "문제",
+    "accepted_meanings_ko": [
+      "문제",
+      "쟁점",
+      "사안",
+      "골칫거리",
+      "현안"
+    ],
+    "excluded_meanings_ko": [
+      "토론",
+      "회의",
+      "엉킴",
+      "누수",
+      "공지"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈɪʃuː",
+    "full_audio_asset_id": "assets/audio_tts/issue/issue.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈɪ",
+        "cumulative_spelling": "is",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈɪʃ",
+        "cumulative_spelling": "iss",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈɪʃuː",
+        "cumulative_spelling": "issue",
+        "audio_asset_id": "assets/audio_tts/issue/issue.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/issue/issue.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "교복 학생 넷이 둘러앉은 탁자 가운데 주먹만 한 회갈색 엉킨 실뭉치 → 한 학생이 손으로 실뭉치를 옆으로 밀어 둠, 실뭉치가 꿀렁 → 실뭉치가 숨 쉬듯 부풀어 탁자를 덮을 만큼 커지고 실 끝 네 가닥이 네 학생 앞으로 뻗음 → 네 학생이 동시에 자기 앞 실 끝을 잡음 (화면이 다가감) → 네 손이 실 끝을 쥔 채 실뭉치를 바라봄 → 큰 실뭉치 초록 윤곽 + \"문제\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "tbl",
+          "front"
+        ],
+        "description_ko": "탁자에 둘러앉은 학생 넷",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "tbl",
+          "front",
+          "ys"
+        ],
+        "description_ko": "탁자 가운데 작은 엉킨 실뭉치",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "tbl",
+          "front",
+          "yb",
+          "h0",
+          "h1",
+          "h2",
+          "h3",
+          "link"
+        ],
+        "description_ko": "탁자를 덮은 큰 실뭉치와 실 끝을 하나씩 쥔 네 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10650,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "모두가 함께 풀어야 할 문제!!!",
+    "anchor_group_id": "yb"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "issue",
+    "spelling_chunks": [
+      "is",
+      "iss",
+      "issue"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/issue/issue.master.svg",
+    "motionRecipePath": "motion_recipes/issue.motion.json",
+    "audioSpecPath": "assets/audio_tts/issue/issue.full.mp3",
+    "assetStatus": "generated"
+  }
+}

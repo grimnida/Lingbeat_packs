@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.escape.core.v1",
+  "word": "escape",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "탈출하다",
+    "accepted_meanings_ko": [
+      "탈출하다",
+      "달아나다",
+      "도망치다",
+      "빠져나가다",
+      "벗어나다"
+    ],
+    "excluded_meanings_ko": [
+      "달리다",
+      "숨다",
+      "끼어들다",
+      "떠나다",
+      "쫓다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ɪˈskeɪp",
+    "full_audio_asset_id": "assets/audio_tts/escape/escape.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ɪs",
+        "cumulative_spelling": "es",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ɪˈskeɪ",
+        "cumulative_spelling": "esca",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ɪˈskeɪp",
+        "cumulative_spelling": "escape",
+        "audio_asset_id": "assets/audio_tts/escape/escape.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/escape/escape.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "바닥 높이에서 본 내 방 · 왼쪽 선반 위 문 닫힌 철창 케이지 (주황 쳇바퀴 · 톱밥) · 햄스터가 뒷발로 서서 창살을 잡고 열린 방문 쪽을 봄 → 창살 틈에 머리를 쏙 → 통통한 몸통이 끼어 버둥 → 엉덩이까지 쏙 빠져나옴 (화면이 창살과 햄스터로 다가감) → 선반에서 바닥으로 톡, 바닥을 가로질러 문턱까지 → 문턱에서 멈춰 뒤를 돌아봄 · 빈 케이지 → 햄스터 핑크 → 케이지 쪽으로 초록 막대 + \"탈출하다\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "room"
+        ],
+        "description_ko": "방",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "room",
+          "cage"
+        ],
+        "description_ko": "선반 위 철창 케이지",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "room",
+          "cage",
+          "ham",
+          "link"
+        ],
+        "description_ko": "케이지를 빠져나와 문턱에 선 햄스터",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11800,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "햄스터가 케이지를 탈출했어!!!",
+    "anchor_group_id": "ham"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "escape",
+    "spelling_chunks": [
+      "es",
+      "esca",
+      "escape"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/escape/escape.master.svg",
+    "motionRecipePath": "motion_recipes/escape.motion.json",
+    "audioSpecPath": "assets/audio_tts/escape/escape.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.obesity.core.v1",
+  "word": "obesity",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "비만",
+    "accepted_meanings_ko": [
+      "비만",
+      "비만증",
+      "과체중",
+      "살찜",
+      "지나친 살"
+    ],
+    "excluded_meanings_ko": [
+      "운동",
+      "키",
+      "감기",
+      "식사",
+      "체중계"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "oʊˈbiːsəti",
+    "full_audio_asset_id": "assets/audio_tts/obesity/obesity.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "oʊ",
+        "cumulative_spelling": "o",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "oʊˈbiː",
+        "cumulative_spelling": "obe",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "oʊˈbiːsəti",
+        "cumulative_spelling": "obesity",
+        "audio_asset_id": "assets/audio_tts/obesity/obesity.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/obesity/obesity.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "욕실, 보통 몸의 청년이 바늘 체중계에 올라섬, 바늘은 초록 칸 → 밤마다 식탁에 단 탄산음료 빈 캔이 한 개씩 늘고 달력이 한 장씩 넘어감 → 다시 체중계 위, 청년의 배와 허리가 세 번 불어나고 바늘이 노랑을 지나 빨간 칸 끝으로 감 → 불어난 몸과 빨간 칸 끝 바늘 (화면이 다가감) → 청년의 몸과 체중계에 초록 윤곽 + \"비만\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "table"
+        ],
+        "description_ko": "욕실 바닥과 식탁",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "table",
+          "cal",
+          "chips",
+          "can0",
+          "can1",
+          "can2",
+          "y1",
+          "y2",
+          "y3"
+        ],
+        "description_ko": "늘어나는 탄산음료 캔 · 과자 · 달력",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "table",
+          "cal",
+          "chips",
+          "can0",
+          "can1",
+          "can2",
+          "y1",
+          "y2",
+          "y3",
+          "dial",
+          "needle",
+          "y4",
+          "link"
+        ],
+        "description_ko": "지나치게 불어난 몸과 빨간 칸을 가리키는 체중계",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12950,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "건강을 위협하는 비만!!!",
+    "anchor_group_id": "y4"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "obesity",
+    "spelling_chunks": [
+      "o",
+      "obe",
+      "obesity"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/obesity/obesity.master.svg",
+    "motionRecipePath": "motion_recipes/obesity.motion.json",
+    "audioSpecPath": "assets/audio_tts/obesity/obesity.full.mp3",
+    "assetStatus": "generated"
+  }
+}

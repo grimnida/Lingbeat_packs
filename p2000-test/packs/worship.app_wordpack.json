@@ -1,0 +1,176 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.worship.core.v1",
+  "word": "worship",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "숭배하다",
+    "accepted_meanings_ko": [
+      "숭배하다",
+      "섬기다",
+      "받들다",
+      "경배하다",
+      "예배하다"
+    ],
+    "excluded_meanings_ko": [
+      "기도하다",
+      "절하다",
+      "방문하다",
+      "감탄하다",
+      "보호하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈwɜːrʃɪp",
+    "full_audio_asset_id": "assets/audio_tts/worship/worship.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈwɜːr",
+        "cumulative_spelling": "wor",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈwɜːrʃ",
+        "cumulative_spelling": "wors",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈwɜːrʃɪp",
+        "cumulative_spelling": "worship",
+        "audio_asset_id": "assets/audio_tts/worship/worship.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/worship/worship.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "옛 돌 신전 앞 넓은 마당, 높은 돌 단 위에 두 손을 모은 돌 조각상 · 마당은 비어 있음 → 긴 옛 옷의 사람 여섯이 지팡이를 짚고 줄지어 들어옴 → ① 모두 조각상을 올려다봄 ② 두 손을 모음 ③ 한꺼번에 이마를 땅에 대고 엎드림 (흰 집중선) → 엎드린 무리 핑크 → 위로 곧은 초록 화살표 + \"숭배하다\" → 조각상 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "temple"
+        ],
+        "description_ko": "옛 돌 신전 앞 마당",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "temple",
+          "pw0",
+          "pw1",
+          "pw2",
+          "pw3",
+          "pw4",
+          "pw5"
+        ],
+        "description_ko": "줄지어 들어온 여섯 사람",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "temple",
+          "pb0",
+          "pb1",
+          "pb2",
+          "pb3",
+          "pb4",
+          "pb5",
+          "statue",
+          "link"
+        ],
+        "description_ko": "땅에 엎드린 무리와 높이 솟은 조각상",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "사람들이 조각상을 숭배하다!!!",
+    "anchor_group_id": "statue"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "worship",
+    "spelling_chunks": [
+      "wor",
+      "wors",
+      "worship"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/worship/worship.master.svg",
+    "motionRecipePath": "motion_recipes/worship.motion.json",
+    "audioSpecPath": "assets/audio_tts/worship/worship.full.mp3",
+    "assetStatus": "generated"
+  }
+}

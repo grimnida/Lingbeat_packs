@@ -1,0 +1,174 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.satisfaction.core.v1",
+  "word": "satisfaction",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "만족",
+    "accepted_meanings_ko": [
+      "만족",
+      "만족감",
+      "흐뭇함",
+      "충족"
+    ],
+    "excluded_meanings_ko": [
+      "자부심",
+      "안도",
+      "성취",
+      "흥분",
+      "인내"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˌsætɪsˈfækʃən",
+    "full_audio_asset_id": "assets/audio_tts/satisfaction/satisfaction.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˌsætɪs",
+        "cumulative_spelling": "satis",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˌsætɪsˈfæk",
+        "cumulative_spelling": "satisfac",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˌsætɪsˈfækʃən",
+        "cumulative_spelling": "satisfaction",
+        "audio_asset_id": "assets/audio_tts/satisfaction/satisfaction.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/satisfaction/satisfaction.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "방: 빈 상자와 나무 조각이 널린 바닥, 주황 티셔츠 중학생이 무릎 꿇고 나무 책꽂이의 마지막 나사를 조임 → 일어나 책꽂이를 툭툭 쳐 봄 (흔들리지 않음) → 두 걸음 물러서 허리에 두 손, 눈이 가늘어지고 입꼬리가 올라가며 끄덕끄덕 (화면이 얼굴과 윗몸으로 다가감) → 한 번 더 끄덕 → 학생 얼굴 · 윗몸 초록 윤곽 + \"만족\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "cbox",
+          "planka",
+          "plankb",
+          "driver"
+        ],
+        "description_ko": "빈 상자 · 나무 조각 · 드라이버가 널린 방바닥",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "cbox",
+          "planka",
+          "plankb",
+          "driver",
+          "shelf"
+        ],
+        "description_ko": "다 조립된 나무 책꽂이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "cbox",
+          "planka",
+          "plankb",
+          "driver",
+          "shelf",
+          "kidc",
+          "link"
+        ],
+        "description_ko": "허리에 손 얹고 흐뭇하게 끄덕이는 학생 — 만족",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11050,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "다 만들고 만족!!!",
+    "anchor_group_id": "kidc"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "satisfaction",
+    "spelling_chunks": [
+      "satis",
+      "satisfac",
+      "satisfaction"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/satisfaction/satisfaction.master.svg",
+    "motionRecipePath": "motion_recipes/satisfaction.motion.json",
+    "audioSpecPath": "assets/audio_tts/satisfaction/satisfaction.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.be-equal-to.core.v1",
+  "word": "be equal to",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "~와 같다",
+    "accepted_meanings_ko": [
+      "~와 같다",
+      "~와 똑같다",
+      "~와 맞먹다",
+      "~에 해당하다",
+      "~와 동등하다"
+    ],
+    "excluded_meanings_ko": [
+      "~와 비슷하다",
+      "~와 다르다",
+      "~로 가득하다",
+      "~로 만들어지다",
+      "~의 가치가 있다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "bi ˈiːkwəl tə",
+    "full_audio_asset_id": "assets/audio_tts/be-equal-to/be-equal-to.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "bi",
+        "cumulative_spelling": "be",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "bi ˈiːkwəl",
+        "cumulative_spelling": "be equal",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "bi ˈiːkwəl tə",
+        "cumulative_spelling": "be equal to",
+        "audio_asset_id": "assets/audio_tts/be-equal-to/be-equal-to.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/be-equal-to/be-equal-to.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈높이 책상 위 양팔저울, 왼 접시에 큰 초콜릿 한 판이 올려져 왼쪽으로 기울고 오른 접시는 비어 떠 있음, 옆에 작은 조각 4개 → 내 손이 조각을 하나씩 오른 접시에 (하나 · 둘 · 셋, 놓을 때마다 덜 기움) → 넷째 조각을 접시 위에서 잠깐 멈췄다 놓음 → 저울대가 스르르 딱 수평에서 멈춤, 두 접시 사이 흰 \"=\" (화면이 다가감) → 조각 4개 핑크 → 두 접시 사이 수평 초록 막대 + \"~와 같다\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "책상 위 양팔저울",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "cbar"
+        ],
+        "description_ko": "왼 접시의 초콜릿 한 판",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "cbar",
+          "base",
+          "bar",
+          "panl",
+          "panr",
+          "pc0",
+          "pc1",
+          "pc2",
+          "pc3",
+          "link"
+        ],
+        "description_ko": "수평을 맞춘 오른 접시의 조각 4개",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14800,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "조각 넷이 한 판과 같다!!!",
+    "anchor_group_id": "pc3"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "be equal to",
+    "spelling_chunks": [
+      "be",
+      "be equal",
+      "be equal to"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/be-equal-to/be-equal-to.master.svg",
+    "motionRecipePath": "motion_recipes/be-equal-to.motion.json",
+    "audioSpecPath": "assets/audio_tts/be-equal-to/be-equal-to.full.mp3",
+    "assetStatus": "generated"
+  }
+}

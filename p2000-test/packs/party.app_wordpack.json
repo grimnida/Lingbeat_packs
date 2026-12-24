@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.party.core.v1",
+  "word": "party",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "파티",
+    "accepted_meanings_ko": [
+      "파티",
+      "잔치",
+      "모임",
+      "생일 파티",
+      "축하 모임"
+    ],
+    "excluded_meanings_ko": [
+      "생일",
+      "축제",
+      "축하하다",
+      "손님",
+      "선물"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈpɑːrti",
+    "full_audio_asset_id": "assets/audio_tts/party/party.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈpɑːr",
+        "cumulative_spelling": "par",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈpɑːrt",
+        "cumulative_spelling": "part",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈpɑːrti",
+        "cumulative_spelling": "party",
+        "audio_asset_id": "assets/audio_tts/party/party.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/party/party.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "식탁 위 크고 둥근 흰 케이크 (장식 없음 · 가운데 초 하나) 를 위에서 비스듬히 봄 → 초에 불이 톡 켜짐 → 케이크 윗면에서 고깔모자를 쓴 손가락만 한 사람 6명이 튀어나와 춤 · 작은 풍선이 떠오르고 꽃가루가 흩날림 (화면이 윗면으로 다가감) → 작은 사람들이 손을 잡고 빙글 돎 → 작은 사람들 + 풍선 한 덩어리 초록 윤곽 + \"파티\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "cake",
+          "flame"
+        ],
+        "description_ko": "식탁 위 흰 케이크와 촛불",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "cake",
+          "flame",
+          "conf"
+        ],
+        "description_ko": "흩날리는 꽃가루",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "cake",
+          "flame",
+          "conf",
+          "ring",
+          "balloons",
+          "link"
+        ],
+        "description_ko": "케이크 위 고깔모자 쓴 작은 사람들과 풍선",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10050,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "케이크 위의 신나는 파티!!!",
+    "anchor_group_id": "ring"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "party",
+    "spelling_chunks": [
+      "par",
+      "part",
+      "party"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/party/party.master.svg",
+    "motionRecipePath": "motion_recipes/party.motion.json",
+    "audioSpecPath": "assets/audio_tts/party/party.full.mp3",
+    "assetStatus": "generated"
+  }
+}

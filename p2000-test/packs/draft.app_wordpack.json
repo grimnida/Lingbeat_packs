@@ -1,0 +1,181 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.draft.core.v1",
+  "word": "draft",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "초안",
+    "accepted_meanings_ko": [
+      "초안",
+      "원고",
+      "초고",
+      "밑그림",
+      "첫 판"
+    ],
+    "excluded_meanings_ko": [
+      "메모",
+      "편지",
+      "편집",
+      "수필",
+      "사본"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "dræft",
+    "full_audio_asset_id": "assets/audio_tts/draft/draft.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "dr",
+        "cumulative_spelling": "dr",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "dræ",
+        "cumulative_spelling": "dra",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "dræft",
+        "cumulative_spelling": "draft",
+        "audio_asset_id": "assets/audio_tts/draft/draft.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/draft/draft.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 책상, 빈 줄 종이와 노란 연필을 쥔 내 손 → 꼬불꼬불한 글줄을 위에서 아래까지 단숨에 채움 → 한 줄을 죽 긋고 ∨ 로 끼워 쓰고 한 덩어리를 동그라미 쳐 위로 옮기고 지우개 자국이 번짐 → 고친 표시로 가득한 종이 한 장 (흰 집중선) → 내 손이 종이를 집어 앞으로 살짝 내밂 → 종이 초록 윤곽 + \"초안\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "desk"
+        ],
+        "description_ko": "책상",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "desk",
+          "hh"
+        ],
+        "description_ko": "종이를 집은 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "desk",
+          "hh",
+          "paper",
+          "strip0",
+          "strip1",
+          "strip2",
+          "strip3",
+          "strip4",
+          "mk_strike",
+          "mk_v1",
+          "mk_v2",
+          "mk_v3",
+          "mk_circ",
+          "mk_hat",
+          "mk_sm1",
+          "mk_sm2",
+          "mk_sm3",
+          "mk_sm4",
+          "link"
+        ],
+        "description_ko": "고친 표시로 가득한 첫 판 종이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11650,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "고칠 곳투성이 첫 판, 초안!!!",
+    "anchor_group_id": "paper"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "draft",
+    "spelling_chunks": [
+      "dr",
+      "dra",
+      "draft"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/draft/draft.master.svg",
+    "motionRecipePath": "motion_recipes/draft.motion.json",
+    "audioSpecPath": "assets/audio_tts/draft/draft.full.mp3",
+    "assetStatus": "generated"
+  }
+}

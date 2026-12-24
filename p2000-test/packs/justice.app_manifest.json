@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.justice.core.v1",
+  "word": "justice",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "justice.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/justice.motion.json",
+    "fallback_svg_path": "assets/images/justice/justice.master.svg",
+    "artboard": "justice",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/justice/justice.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/justice/justice.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/justice/justice.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/justice/justice.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "justice.app_wordpack.json",
+      "bytes": 5088,
+      "sha256": "2fd885c2c3b861d7a66d6bc06790ad58bc1236f59cdb466929ccfba8748bd66c"
+    }
+  ]
+}

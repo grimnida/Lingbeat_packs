@@ -1,0 +1,171 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.have-an-effect-on.core.v1",
+  "word": "have an effect on",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "영향을 미치다",
+    "accepted_meanings_ko": [
+      "영향을 미치다",
+      "영향을 주다",
+      "작용하다",
+      "효과를 내다",
+      "달라지게 하다"
+    ],
+    "excluded_meanings_ko": [
+      "바꾸다",
+      "나누다",
+      "막다",
+      "던지다",
+      "퍼뜨리다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "hæv ən ɪˈfɛkt ɑːn",
+    "full_audio_asset_id": "assets/audio_tts/have-an-effect-on/have-an-effect-on.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "hæv",
+        "cumulative_spelling": "have",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "hæv ən ɪˈfɛkt",
+        "cumulative_spelling": "have an effect",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "hæv ən ɪˈfɛkt ɑːn",
+        "cumulative_spelling": "have an effect on",
+        "audio_asset_id": "assets/audio_tts/have-an-effect-on/have-an-effect-on.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/have-an-effect-on/have-an-effect-on.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "위에서 본 잔잔한 연못, 흰 종이배 다섯 척이 제각각 다른 쪽을 향해 떠 있고 가운데는 빔 · 화면 위쪽 내 손끝이 작은 흰 조약돌을 쥠 → 조약돌이 연못 가운데에 퐁 떨어지고 손은 빠짐 → 돌보다 훨씬 큰 물결 고리 세 겹이 퍼지고 닿는 배마다 빙 돌아 다섯 척 모두 같은 쪽을 보며 밀려남 (화면이 다가감) → 물결이 잦아듦 → 돌 자리 핑크 → 초록 화살표 + \"영향을 미치다\" → 배 다섯 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "pond"
+        ],
+        "description_ko": "연못",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "pond",
+          "ripple"
+        ],
+        "description_ko": "물결 고리",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "pond",
+          "ripple",
+          "pebble",
+          "boat0",
+          "boat1",
+          "boat2",
+          "boat3",
+          "boat4",
+          "link"
+        ],
+        "description_ko": "조약돌 하나에 모두 같은 쪽으로 돌아선 종이배 다섯",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13100,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "배 모두에게 영향을 미쳤어!!!",
+    "anchor_group_id": "boat1"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "have an effect on",
+    "spelling_chunks": [
+      "have",
+      "have an effect",
+      "have an effect on"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/have-an-effect-on/have-an-effect-on.master.svg",
+    "motionRecipePath": "motion_recipes/have-an-effect-on.motion.json",
+    "audioSpecPath": "assets/audio_tts/have-an-effect-on/have-an-effect-on.full.mp3",
+    "assetStatus": "generated"
+  }
+}

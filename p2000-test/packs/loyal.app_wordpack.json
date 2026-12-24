@@ -1,0 +1,173 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.loyal.core.v1",
+  "word": "loyal",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "충성스러운",
+    "accepted_meanings_ko": [
+      "충성스러운",
+      "충실한",
+      "변함없는",
+      "의리 있는",
+      "한결같은"
+    ],
+    "excluded_meanings_ko": [
+      "배고픈",
+      "늙은",
+      "따라가다",
+      "바쁜",
+      "친절한"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈlɔɪəl",
+    "full_audio_asset_id": "assets/audio_tts/loyal/loyal.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈlɔɪ",
+        "cumulative_spelling": "lo",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈlɔɪə",
+        "cumulative_spelling": "loy",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈlɔɪəl",
+        "cumulative_spelling": "loyal",
+        "audio_asset_id": "assets/audio_tts/loyal/loyal.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/loyal/loyal.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "골목의 작은 낡은 국숫집: 창가 자리에서 반팔 할아버지가 국수를 먹고 주인 할머니가 웃으며 그릇을 내밂 → 옆에 새 가게가 문을 열고 사람들이 그쪽으로 우르르 → 코트 차림 할아버지가 새 가게 앞을 지나쳐 국숫집으로 → 새 가게가 하나 더 → 목도리 차림 할아버지가 또 지나쳐 같은 자리에 앉아 같은 그릇 → 모두 멈춤 (창가의 할아버지 쪽이 크게, 노랑 집중선) → 주인이 국수를 한 국자 더 → 할아버지 핑크 → 할아버지에서 간판 쪽 초록 막대 + \"충성스러운\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "shop",
+          "owner"
+        ],
+        "description_ko": "골목의 낡은 국숫집과 주인 할머니",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "shop",
+          "owner",
+          "shopa",
+          "shopb",
+          "crowd"
+        ],
+        "description_ko": "새 가게들과 몰려가는 사람들",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "shop",
+          "owner",
+          "shopa",
+          "shopb",
+          "crowd",
+          "gp",
+          "link"
+        ],
+        "description_ko": "철이 바뀌어도 같은 자리에 오는 할아버지",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "새 가게가 생겨도 늘 이 집, 충성스러운 단골!!!",
+    "anchor_group_id": "gp"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "loyal",
+    "spelling_chunks": [
+      "lo",
+      "loy",
+      "loyal"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/loyal/loyal.master.svg",
+    "motionRecipePath": "motion_recipes/loyal.motion.json",
+    "audioSpecPath": "assets/audio_tts/loyal/loyal.full.mp3",
+    "assetStatus": "generated"
+  }
+}

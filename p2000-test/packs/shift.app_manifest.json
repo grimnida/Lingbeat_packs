@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.shift.core.v1",
+  "word": "shift",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "shift.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/shift.motion.json",
+    "fallback_svg_path": "assets/images/shift/shift.master.svg",
+    "artboard": "shift",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/shift/shift.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/shift/shift.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/shift/shift.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/shift/shift.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "shift.app_wordpack.json",
+      "bytes": 4896,
+      "sha256": "5f0dc60b5485e0def9e357290770cb44fd6db2f44300b10b785fd8e40a539d94"
+    }
+  ]
+}

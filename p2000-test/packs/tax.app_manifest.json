@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.tax.core.v1",
+  "word": "tax",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "tax.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/tax.motion.json",
+    "fallback_svg_path": "assets/images/tax/tax.master.svg",
+    "artboard": "tax",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/tax/tax.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/tax/tax.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/tax/tax.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/tax/tax.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "tax.app_wordpack.json",
+      "bytes": 4662,
+      "sha256": "43ac3a7d93cf359202f0bc1dbcb71ac117a3816e12971ab35a9537645d59abe5"
+    }
+  ]
+}

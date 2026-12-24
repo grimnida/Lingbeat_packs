@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.experiment.core.v1",
+  "word": "experiment",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "실험",
+    "accepted_meanings_ko": [
+      "실험",
+      "시험",
+      "테스트",
+      "실험하다"
+    ],
+    "excluded_meanings_ko": [
+      "식물",
+      "비교하다",
+      "과학",
+      "녹다",
+      "수업"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ɪkˈsperɪmənt",
+    "full_audio_asset_id": "assets/audio_tts/experiment/experiment.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ɪk",
+        "cumulative_spelling": "ex",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ɪkˈsperɪ",
+        "cumulative_spelling": "experi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ɪkˈsperɪmənt",
+        "cumulative_spelling": "experiment",
+        "audio_asset_id": "assets/audio_tts/experiment/experiment.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/experiment/experiment.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 과학실 탁자: 똑같은 콩 새싹 화분 둘 · 내 손에 보안경 → 왼쪽 화분은 창가 쪽으로, 오른쪽 화분엔 검은 상자를 덮음 → 두 화분 사이에 빈 칸 둘 기록판 · 탁상 달력이 한 장 넘어감 → 검은 상자를 들어 올림 → 왼쪽은 잎 많이 곧게, 오른쪽은 노랗고 가늘게 웃자람 (화면이 두 화분으로 다가감) → 내 손이 기록판 두 칸에 두 모습을 그려 넣음 → 두 화분과 기록판 초록 윤곽 + \"실험\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "cal"
+        ],
+        "description_ko": "과학실 탁자와 달력",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "cal",
+          "board"
+        ],
+        "description_ko": "두 칸 기록판",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "cal",
+          "board",
+          "potL",
+          "potR",
+          "link"
+        ],
+        "description_ko": "다르게 자란 두 화분",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "조건을 바꿔 본 실험!!!",
+    "anchor_group_id": "potL"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "experiment",
+    "spelling_chunks": [
+      "ex",
+      "experi",
+      "experiment"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/experiment/experiment.master.svg",
+    "motionRecipePath": "motion_recipes/experiment.motion.json",
+    "audioSpecPath": "assets/audio_tts/experiment/experiment.full.mp3",
+    "assetStatus": "generated"
+  }
+}

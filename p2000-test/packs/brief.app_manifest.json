@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.brief.core.v1",
+  "word": "brief",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "brief.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/brief.motion.json",
+    "fallback_svg_path": "assets/images/brief/brief.master.svg",
+    "artboard": "brief",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/brief/brief.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/brief/brief.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/brief/brief.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/brief/brief.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "brief.app_wordpack.json",
+      "bytes": 4763,
+      "sha256": "74ae28bdd9d01561b6c4d4766dd9741ce51379cd75e03f982cf04575997b16c8"
+    }
+  ]
+}

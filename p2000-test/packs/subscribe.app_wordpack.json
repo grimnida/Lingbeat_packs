@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.subscribe.core.v1",
+  "word": "subscribe",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "구독하다",
+    "accepted_meanings_ko": [
+      "구독하다",
+      "정기 구독하다",
+      "가입하다",
+      "신청하다",
+      "구독 신청하다"
+    ],
+    "excluded_meanings_ko": [
+      "등록하다",
+      "좋아요를 누르다",
+      "내려받다",
+      "따라가다",
+      "주문하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "səbˈskraɪb",
+    "full_audio_asset_id": "assets/audio_tts/subscribe/subscribe.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "səb",
+        "cumulative_spelling": "sub",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "səbˈskr",
+        "cumulative_spelling": "subscr",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "səbˈskraɪb",
+        "cumulative_spelling": "subscribe",
+        "audio_asset_id": "assets/audio_tts/subscribe/subscribe.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/subscribe/subscribe.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 책상 위 태블릿, 요리 영상이 막 끝남 · 아래에 프라이팬 그림 채널 얼굴과 흰 종 그려진 빨간 버튼 · 오른쪽 위 탁상 달력 → 아래에서 올라온 내 검지가 빨간 버튼을 꾹 · 버튼이 회색 · 종이 흔들림 → 달력이 한 장 넘어갈 때마다 채널 아래 줄에 새 영상 칸이 저절로 하나씩 들어옴 (셋째가 가장 크게 · 화면이 채널과 칸 셋으로 다가감) → 내 손은 쉼 → 내 손 핑크 → 검지에서 위로 채널 얼굴로 초록 화살표 + \"구독하다\" → 채널 얼굴과 영상 칸 줄 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "tablet"
+        ],
+        "description_ko": "책상 위 태블릿",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "tablet",
+          "cal",
+          "bellg"
+        ],
+        "description_ko": "탁상 달력과 회색이 된 종 버튼",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "tablet",
+          "cal",
+          "bellg",
+          "channel",
+          "tile0",
+          "tile1",
+          "tile2",
+          "hand",
+          "link"
+        ],
+        "description_ko": "저절로 새 영상이 쌓이는 채널과 내 검지",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 15400,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "요리 채널을 구독했어!!!",
+    "anchor_group_id": "channel"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "subscribe",
+    "spelling_chunks": [
+      "sub",
+      "subscr",
+      "subscribe"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/subscribe/subscribe.master.svg",
+    "motionRecipePath": "motion_recipes/subscribe.motion.json",
+    "audioSpecPath": "assets/audio_tts/subscribe/subscribe.full.mp3",
+    "assetStatus": "generated"
+  }
+}

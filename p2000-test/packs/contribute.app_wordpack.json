@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.contribute.core.v1",
+  "word": "contribute",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "기여하다",
+    "accepted_meanings_ko": [
+      "기여하다",
+      "이바지하다",
+      "공헌하다",
+      "한몫하다",
+      "도움이 되다"
+    ],
+    "excluded_meanings_ko": [
+      "짓다",
+      "더하다",
+      "완성하다",
+      "들어 올리다",
+      "가입하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "kənˈtrɪbjuːt",
+    "full_audio_asset_id": "assets/audio_tts/contribute/contribute.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "kən",
+        "cumulative_spelling": "con",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "kənˈtrɪ",
+        "cumulative_spelling": "contri",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "kənˈtrɪbjuːt",
+        "cumulative_spelling": "contribute",
+        "audio_asset_id": "assets/audio_tts/contribute/contribute.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/contribute/contribute.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 바닷가 모래밭: 낮은 성벽과 탑 둘인 모래성, 양옆 친구 둘이 제 탑을 다독임 · 내 두 손에 젖은 모래가 가득한 파란 양동이 → 양동이를 성벽 가운데 위에 엎음 → 바닥을 톡톡 두 번 → 곧게 들어 올리자 새 탑이 성벽 위에 섬 (화면이 다가감) → 화면이 물러나 탑 셋이 선 모래성 전체가 크게 → 내 손과 빈 양동이 핑크 → 초록 화살표 + \"기여하다\" → 모래성 전체 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "바닷가 모래밭",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "fl",
+          "fr"
+        ],
+        "description_ko": "제 탑을 다독이는 두 친구",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "fl",
+          "fr",
+          "castle",
+          "tower",
+          "hands",
+          "link"
+        ],
+        "description_ko": "내 양동이로 세운 새 탑까지 셋이 선 모래성과 내 두 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11400,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "다 함께 쌓는 성에 기여하다!!!",
+    "anchor_group_id": "tower"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "contribute",
+    "spelling_chunks": [
+      "con",
+      "contri",
+      "contribute"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/contribute/contribute.master.svg",
+    "motionRecipePath": "motion_recipes/contribute.motion.json",
+    "audioSpecPath": "assets/audio_tts/contribute/contribute.full.mp3",
+    "assetStatus": "generated"
+  }
+}

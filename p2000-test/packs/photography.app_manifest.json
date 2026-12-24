@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.photography.core.v1",
+  "word": "photography",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "photography.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/photography.motion.json",
+    "fallback_svg_path": "assets/images/photography/photography.master.svg",
+    "artboard": "photography",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/photography/photography.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/photography/photography.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/photography/photography.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/photography/photography.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "photography.app_wordpack.json",
+      "bytes": 4929,
+      "sha256": "58be4b2b598909e40e00f52506f8aa5c4b67dd47fa17e079865f00733289f84f"
+    }
+  ]
+}

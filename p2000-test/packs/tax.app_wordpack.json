@@ -1,0 +1,176 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.tax.core.v1",
+  "word": "tax",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "세금",
+    "accepted_meanings_ko": [
+      "세금",
+      "세",
+      "조세",
+      "과세",
+      "부담금"
+    ],
+    "excluded_meanings_ko": [
+      "가격",
+      "벌금",
+      "요금",
+      "기부금",
+      "거스름돈"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "tæks",
+    "full_audio_asset_id": "assets/audio_tts/tax/tax.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "t",
+        "cumulative_spelling": "t",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "tæ",
+        "cumulative_spelling": "ta",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "tæks",
+        "cumulative_spelling": "tax",
+        "audio_asset_id": "assets/audio_tts/tax/tax.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/tax/tax.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 · 문구점 계산대: 내 손이 공책을 올리고 동전 열 개를 한 줄로 놓음 → 끝의 한 개가 미끄러져 관청 모양 통에 쏙 · 아홉 개는 점원 서랍으로 (흰 집중선) → 다음 손님들 동전에서도 한 개씩 같은 통으로 · 통에 동전이 쌓임 → 통 속 동전 몫 초록 윤곽 + \"세금\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "clerk",
+          "drawer",
+          "note"
+        ],
+        "description_ko": "계산대 · 점원 · 공책",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "clerk",
+          "drawer",
+          "note",
+          "jar"
+        ],
+        "description_ko": "관청 모양 통",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "clerk",
+          "drawer",
+          "note",
+          "jar",
+          "cin0",
+          "cin1",
+          "cin2",
+          "cin3",
+          "cin4",
+          "link"
+        ],
+        "description_ko": "내 돈에서 떼어 나라로 간 몫 — 세금",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11050,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "나라로 가는 세금!!!",
+    "anchor_group_id": "cin0"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "tax",
+    "spelling_chunks": [
+      "t",
+      "ta",
+      "tax"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/tax/tax.master.svg",
+    "motionRecipePath": "motion_recipes/tax.motion.json",
+    "audioSpecPath": "assets/audio_tts/tax/tax.full.mp3",
+    "assetStatus": "generated"
+  }
+}

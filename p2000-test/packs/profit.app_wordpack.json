@@ -1,0 +1,175 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.profit.core.v1",
+  "word": "profit",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "이익",
+    "accepted_meanings_ko": [
+      "이익",
+      "수익",
+      "이윤",
+      "남은 돈",
+      "순이익",
+      "벌이"
+    ],
+    "excluded_meanings_ko": [
+      "돈",
+      "가격",
+      "판매",
+      "비용",
+      "기부"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈprɑːfɪt",
+    "full_audio_asset_id": "assets/audio_tts/profit/profit.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈprɑː",
+        "cumulative_spelling": "pro",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈprɑːf",
+        "cumulative_spelling": "prof",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈprɑːfɪt",
+        "cumulative_spelling": "profit",
+        "audio_asset_id": "assets/audio_tts/profit/profit.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/profit/profit.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 학교 바자회 판매대: 쿠키 가득한 쟁반 · 빈 돈 상자 · 옆에 재료 영수증과 동전 한 줌이 그려진 봉투 → 손님 손 셋이 차례로 쿠키를 집고 동전을 상자에 넣음 · 쟁반이 빔 → 내 두 손이 상자를 뒤집어 동전을 판에 쏟음 → 내 손이 영수증만큼의 동전을 쓸어 봉투에 넣음 → 그래도 판 위에 동전 더미가 남음 (화면이 다가감) → 남은 동전 더미 초록 윤곽 + \"이익\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "tray",
+          "env",
+          "box"
+        ],
+        "description_ko": "바자회 판매대 · 쟁반 · 돈 상자 · 재료값 봉투",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "tray",
+          "env",
+          "box",
+          "hl",
+          "hr"
+        ],
+        "description_ko": "내 두 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "tray",
+          "env",
+          "box",
+          "hl",
+          "hr",
+          "coins",
+          "link"
+        ],
+        "description_ko": "재료값을 떼고도 남은 동전 더미",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11050,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "재료값을 빼고 남은 이익!!!",
+    "anchor_group_id": "coins"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "profit",
+    "spelling_chunks": [
+      "pro",
+      "prof",
+      "profit"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/profit/profit.master.svg",
+    "motionRecipePath": "motion_recipes/profit.motion.json",
+    "audioSpecPath": "assets/audio_tts/profit/profit.full.mp3",
+    "assetStatus": "generated"
+  }
+}

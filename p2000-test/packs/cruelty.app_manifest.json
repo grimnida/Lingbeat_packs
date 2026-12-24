@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.cruelty.core.v1",
+  "word": "cruelty",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "cruelty.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/cruelty.motion.json",
+    "fallback_svg_path": "assets/images/cruelty/cruelty.master.svg",
+    "artboard": "cruelty",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/cruelty/cruelty.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/cruelty/cruelty.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/cruelty/cruelty.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/cruelty/cruelty.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "cruelty.app_wordpack.json",
+      "bytes": 4725,
+      "sha256": "486731475a59273c4a4fbb810edd53c4198856efcad103f751f7af7db9c27f12"
+    }
+  ]
+}

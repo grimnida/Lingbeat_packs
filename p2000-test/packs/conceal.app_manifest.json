@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.conceal.core.v1",
+  "word": "conceal",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "conceal.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/conceal.motion.json",
+    "fallback_svg_path": "assets/images/conceal/conceal.master.svg",
+    "artboard": "conceal",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/conceal/conceal.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/conceal/conceal.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/conceal/conceal.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/conceal/conceal.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "conceal.app_wordpack.json",
+      "bytes": 4985,
+      "sha256": "47a74a94413f731d749ebbcd7cd5eed9218a5ef23840e75fe45753d25816ae38"
+    }
+  ]
+}

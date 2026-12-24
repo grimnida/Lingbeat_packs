@@ -1,0 +1,213 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.narrow.core.v1",
+  "word": "narrow",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "좁히다",
+    "accepted_meanings_ko": [
+      "좁히다",
+      "범위를 좁히다",
+      "추리다",
+      "좁게 하다",
+      "한정하다"
+    ],
+    "excluded_meanings_ko": [
+      "줄이다",
+      "고르다",
+      "짜내다",
+      "없애다",
+      "닫다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈnæroʊ",
+    "full_audio_asset_id": "assets/audio_tts/narrow/narrow.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈnæ",
+        "cumulative_spelling": "na",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈnær",
+        "cumulative_spelling": "nar",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈnæroʊ",
+        "cumulative_spelling": "narrow",
+        "audio_asset_id": "assets/audio_tts/narrow/narrow.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/narrow/narrow.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈높이, 신발 가게 긴 선반 위에 색이 다른 운동화 열 켤레, 양 끝에 투명 판 두 장, 왼손엔 빈 쇼핑백 → 내 두 손이 양 끝 판을 하나씩 잡음 → 판을 안쪽으로 밀어 여섯 켤레 폭, 바깥 넷은 회색 → 한 번 더 천천히 밀어 두 켤레 폭만 남고 바깥은 모두 회색 (화면이 두 판과 두 켤레로 다가감) → 내 두 손 핑크 → 초록 화살표 + \"좁히다\" → 두 판 사이 범위 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "shelf",
+          "s0",
+          "s1",
+          "s2",
+          "s3",
+          "s4",
+          "s5",
+          "s6",
+          "s7",
+          "s8",
+          "s9"
+        ],
+        "description_ko": "선반 위 운동화 열 켤레",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "shelf",
+          "s0",
+          "s1",
+          "s2",
+          "s3",
+          "s4",
+          "s5",
+          "s6",
+          "s7",
+          "s8",
+          "s9",
+          "g0",
+          "g1",
+          "g8",
+          "g9",
+          "g2",
+          "g3",
+          "g6",
+          "g7"
+        ],
+        "description_ko": "판 바깥으로 회색이 된 신발들",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "shelf",
+          "s0",
+          "s1",
+          "s2",
+          "s3",
+          "s4",
+          "s5",
+          "s6",
+          "s7",
+          "s8",
+          "s9",
+          "g0",
+          "g1",
+          "g8",
+          "g9",
+          "g2",
+          "g3",
+          "g6",
+          "g7",
+          "dl",
+          "dr",
+          "hl",
+          "hr",
+          "link"
+        ],
+        "description_ko": "내 두 손이 좁힌 두 판 사이 — 두 켤레",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 16700,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "두 켤레로 범위를 좁히다!!!",
+    "anchor_group_id": "dl"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "narrow",
+    "spelling_chunks": [
+      "na",
+      "nar",
+      "narrow"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/narrow/narrow.master.svg",
+    "motionRecipePath": "motion_recipes/narrow.motion.json",
+    "audioSpecPath": "assets/audio_tts/narrow/narrow.full.mp3",
+    "assetStatus": "generated"
+  }
+}

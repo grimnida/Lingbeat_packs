@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.pulse.core.v1",
+  "word": "pulse",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "pulse.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/pulse.motion.json",
+    "fallback_svg_path": "assets/images/pulse/pulse.master.svg",
+    "artboard": "pulse",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/pulse/pulse.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/pulse/pulse.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/pulse/pulse.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/pulse/pulse.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "pulse.app_wordpack.json",
+      "bytes": 4675,
+      "sha256": "044cf482be8a68f80f00e0fe0e1c6c3f43578fde1e48a016e1c062f237196680"
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.bribe.core.v1",
+  "word": "bribe",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "뇌물",
+    "accepted_meanings_ko": [
+      "뇌물",
+      "뇌물을 주다",
+      "매수",
+      "매수하다"
+    ],
+    "excluded_meanings_ko": [
+      "팁",
+      "벌금",
+      "보상",
+      "요금",
+      "선물"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "braɪb",
+    "full_audio_asset_id": "assets/audio_tts/bribe/bribe.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "b",
+        "cumulative_spelling": "b",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "braɪ",
+        "cumulative_spelling": "bri",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "braɪb",
+        "cumulative_spelling": "bribe",
+        "audio_asset_id": "assets/audio_tts/bribe/bribe.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/bribe/bribe.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "밤 보석 가게 문 앞: 큰 갈색 개가 문을 막고 이빨을 드러냄 → 검은 모자 도둑이 다가오다 멈춤 · 개가 으르렁 → 도둑이 등 뒤에서 빨간 리본으로 묶은 뼈다귀 다발을 꺼내 슬쩍 내밂 → 개 귀가 쫑긋 · 킁킁 → 개가 다발을 덥석 묾 (화면이 개 얼굴과 다발로 다가감) → 개가 다발을 문 채 문 옆으로 비켜 앉음 · 문 앞이 빔 → 개 입의 뼈다귀 다발 초록 윤곽 + \"뇌물\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "shop"
+        ],
+        "description_ko": "밤 보석 가게 문",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "shop",
+          "thief"
+        ],
+        "description_ko": "몸을 낮추고 손을 내민 도둑",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "shop",
+          "thief",
+          "dog_a",
+          "link"
+        ],
+        "description_ko": "뼈다귀 다발을 물고 문 옆으로 비킨 개 — 문 앞이 빔",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11450,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "슬쩍 건넨 뇌물!!!",
+    "anchor_group_id": "dog_a"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "bribe",
+    "spelling_chunks": [
+      "b",
+      "bri",
+      "bribe"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/bribe/bribe.master.svg",
+    "motionRecipePath": "motion_recipes/bribe.motion.json",
+    "audioSpecPath": "assets/audio_tts/bribe/bribe.full.mp3",
+    "assetStatus": "generated"
+  }
+}

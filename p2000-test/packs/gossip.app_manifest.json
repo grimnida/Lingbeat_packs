@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.gossip.core.v1",
+  "word": "gossip",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "gossip.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/gossip.motion.json",
+    "fallback_svg_path": "assets/images/gossip/gossip.master.svg",
+    "artboard": "gossip",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/gossip/gossip.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/gossip/gossip.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/gossip/gossip.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/gossip/gossip.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "gossip.app_wordpack.json",
+      "bytes": 4891,
+      "sha256": "a12efa914c68505795d2a0f4f1da9312f9585d49e2c98e283186a14854bc1deb"
+    }
+  ]
+}

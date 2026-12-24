@@ -1,0 +1,164 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.inability.core.v1",
+  "word": "inability",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "할 수 없음",
+    "accepted_meanings_ko": [
+      "할 수 없음",
+      "무능력",
+      "불능",
+      "능력 없음",
+      "못 함"
+    ],
+    "excluded_meanings_ko": [
+      "노력",
+      "약함",
+      "운동",
+      "인내",
+      "실수"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˌɪnəˈbɪləti",
+    "full_audio_asset_id": "assets/audio_tts/inability/inability.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˌɪn",
+        "cumulative_spelling": "in",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˌɪnəˈbɪl",
+        "cumulative_spelling": "inabil",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˌɪnəˈbɪləti",
+        "cumulative_spelling": "inability",
+        "audio_asset_id": "assets/audio_tts/inability/inability.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/inability/inability.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "옆에서 본 풀밭: 매끈한 줄기의 키 큰 나무 높은 가지에 빨간 사과 · 밑동에서 물방울을 떨구는 금붕어가 꼬리로 서서 올려다봄 → 지느러미로 줄기를 붙잡다 주르륵 → 다시 파닥파닥 뛰어 한 뼘 올라갔다 그대로 미끄러져 툭 → 밑동에 주저앉아 지느러미를 축 늘어뜨린 순간 멈춤 (주황 톱니) → 금붕어 + 줄기 초록 윤곽 + \"할 수 없음\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "풀밭 하늘",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "drops"
+        ],
+        "description_ko": "떨어지는 물방울",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "drops",
+          "tree",
+          "f_slump",
+          "link"
+        ],
+        "description_ko": "매끈한 줄기 밑동에 주저앉은 금붕어",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11050,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "오를 수 없음 — 할 수 없음!!!",
+    "anchor_group_id": "f_slump"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "inability",
+    "spelling_chunks": [
+      "in",
+      "inabil",
+      "inability"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/inability/inability.master.svg",
+    "motionRecipePath": "motion_recipes/inability.motion.json",
+    "audioSpecPath": "assets/audio_tts/inability/inability.full.mp3",
+    "assetStatus": "generated"
+  }
+}

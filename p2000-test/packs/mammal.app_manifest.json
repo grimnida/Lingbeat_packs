@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.mammal.core.v1",
+  "word": "mammal",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "mammal.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/mammal.motion.json",
+    "fallback_svg_path": "assets/images/mammal/mammal.master.svg",
+    "artboard": "mammal",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/mammal/mammal.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/mammal/mammal.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/mammal/mammal.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/mammal/mammal.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "mammal.app_wordpack.json",
+      "bytes": 4705,
+      "sha256": "221acfa0230a70a11962688ecaf4e877000986e74cec1b9ff01f4913a289f476"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.expert.core.v1",
+  "word": "expert",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "expert.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/expert.motion.json",
+    "fallback_svg_path": "assets/images/expert/expert.master.svg",
+    "artboard": "expert",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/expert/expert.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/expert/expert.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/expert/expert.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/expert/expert.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "expert.app_wordpack.json",
+      "bytes": 4669,
+      "sha256": "44b8b8a1f0afcff06ba54544d62cec05edec221ee67d777bb8ab1bee755df4c8"
+    }
+  ]
+}

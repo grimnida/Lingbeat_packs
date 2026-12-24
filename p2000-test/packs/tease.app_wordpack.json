@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.tease.core.v1",
+  "word": "tease",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "놀리다",
+    "accepted_meanings_ko": [
+      "놀리다",
+      "골리다",
+      "약 올리다",
+      "비웃다",
+      "괴롭히다",
+      "조롱하다"
+    ],
+    "excluded_meanings_ko": [
+      "웃다",
+      "때리다",
+      "흉내 내다",
+      "무시하다",
+      "훔치다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "tiːz",
+    "full_audio_asset_id": "assets/audio_tts/tease/tease.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "t",
+        "cumulative_spelling": "t",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "tiː",
+        "cumulative_spelling": "tea",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "tiːz",
+        "cumulative_spelling": "tease",
+        "audio_asset_id": "assets/audio_tts/tease/tease.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/tease/tease.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 운동장 벤치: 내 두 손이 크레용으로 그린 둥근 보라 괴물 그림을 펼쳐 듦 → 두 아이가 다가와 그림을 들여다봄 → 두 아이가 그림을 손가락질하며 혀를 내밀고 (메롱) 배를 잡고 웃음, 나를 향해 → 내 손이 그림을 조금 내리고 → 종이 끝을 구기고 → 가슴 쪽으로 당겨 감춤 (화면이 살짝 낮아짐, 주황 톱니) → 두 아이 핑크 → 초록 화살표 + \"놀리다\" → 내 손과 구겨진 그림 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bench"
+        ],
+        "description_ko": "운동장 벤치",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bench",
+          "kids"
+        ],
+        "description_ko": "그림을 구겨 쥔 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "bench",
+          "kids",
+          "hands",
+          "link"
+        ],
+        "description_ko": "메롱하며 웃는 두 아이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14900,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "내 그림을 보고 놀렸어!!!",
+    "anchor_group_id": "kids"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "tease",
+    "spelling_chunks": [
+      "t",
+      "tea",
+      "tease"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/tease/tease.master.svg",
+    "motionRecipePath": "motion_recipes/tease.motion.json",
+    "audioSpecPath": "assets/audio_tts/tease/tease.full.mp3",
+    "assetStatus": "generated"
+  }
+}

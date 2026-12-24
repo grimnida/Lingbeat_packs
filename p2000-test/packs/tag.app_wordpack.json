@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.tag.core.v1",
+  "word": "tag",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "꼬리표",
+    "accepted_meanings_ko": [
+      "꼬리표",
+      "태그",
+      "가격표",
+      "이름표",
+      "표"
+    ],
+    "excluded_meanings_ko": [
+      "라벨",
+      "가격",
+      "입장권",
+      "배지",
+      "스티커"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "tæɡ",
+    "full_audio_asset_id": "assets/audio_tts/tag/tag.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "t",
+        "cumulative_spelling": "t",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "tæ",
+        "cumulative_spelling": "ta",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "tæɡ",
+        "cumulative_spelling": "tag",
+        "audio_asset_id": "assets/audio_tts/tag/tag.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/tag/tag.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 옷 가게: 행거를 따라 파란 스웨터 하나가 끌려 나옴 → 오른 소매 끝에 빨간 끈으로 매달린 작은 흰 카드가 대롱대롱 흔들림 (빈 뒷면) → 내 손이 아래에서 올라와 카드를 집어 뒤집음 — 앞면 바코드와 짧은 가로선 (화면이 카드 · 끈 · 소매 끝으로 다가감 · 흰 집중선) → 카드가 끈에 매달린 채 손가락 위에 → 카드 초록 윤곽 + \"꼬리표\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "rod",
+          "sweater"
+        ],
+        "description_ko": "옷 가게 행거의 파란 스웨터",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "rod",
+          "sweater",
+          "hand"
+        ],
+        "description_ko": "아래에서 올라온 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "rod",
+          "sweater",
+          "hand",
+          "tagf",
+          "link"
+        ],
+        "description_ko": "소매 끝에 끈으로 매달린 카드 — 꼬리표",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 9650,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "소매 끝에 매달린 꼬리표!!!",
+    "anchor_group_id": "tagf"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "tag",
+    "spelling_chunks": [
+      "t",
+      "ta",
+      "tag"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/tag/tag.master.svg",
+    "motionRecipePath": "motion_recipes/tag.motion.json",
+    "audioSpecPath": "assets/audio_tts/tag/tag.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.neutral.core.v1",
+  "word": "neutral",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "중립의",
+    "accepted_meanings_ko": [
+      "중립의",
+      "중립적인",
+      "어느 편도 들지 않는",
+      "치우치지 않은",
+      "공정한",
+      "편들지 않는"
+    ],
+    "excluded_meanings_ko": [
+      "친절한",
+      "조용한",
+      "무관심한",
+      "용감한",
+      "평범한"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈnuːtrəl",
+    "full_audio_asset_id": "assets/audio_tts/neutral/neutral.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈnuː",
+        "cumulative_spelling": "neu",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈnuːt",
+        "cumulative_spelling": "neut",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈnuːtrəl",
+        "cumulative_spelling": "neutral",
+        "audio_asset_id": "assets/audio_tts/neutral/neutral.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/neutral/neutral.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "학교 복도 정면, 바닥 가운데 세로 줄: 왼쪽 빨간 체육복 소년과 오른쪽 파란 체육복 소녀가 공 하나를 서로 당김 → 회색 조끼 학생이 뒤에서 걸어와 둘 사이 줄 위에 섬 → 양쪽이 학생 팔을 하나씩 당김 → 왼쪽 반 걸음 · 오른쪽 반 걸음 끌렸다가 줄 양옆에 두 발을 딛고 가운데로, 양 손바닥을 같은 높이로 (화면이 학생으로 다가감 · 흰 집중선) → 양쪽 둘이 손을 놓음 → 학생 핑크 + 아래 막대 + \"중립의\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "ball"
+        ],
+        "description_ko": "복도 바닥 가운데 줄 · 굴러간 공",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "ball",
+          "red",
+          "blue"
+        ],
+        "description_ko": "빨간 체육복 소년 · 파란 체육복 소녀",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "ball",
+          "red",
+          "blue",
+          "mid",
+          "link"
+        ],
+        "description_ko": "줄 위에서 양 손바닥을 든 학생",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13900,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "어느 쪽 편도 안 들어, 중립의!!!",
+    "anchor_group_id": "mid"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "neutral",
+    "spelling_chunks": [
+      "neu",
+      "neut",
+      "neutral"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/neutral/neutral.master.svg",
+    "motionRecipePath": "motion_recipes/neutral.motion.json",
+    "audioSpecPath": "assets/audio_tts/neutral/neutral.full.mp3",
+    "assetStatus": "generated"
+  }
+}

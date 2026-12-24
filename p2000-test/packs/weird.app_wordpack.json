@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.weird.core.v1",
+  "word": "weird",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "이상한",
+    "accepted_meanings_ko": [
+      "이상한",
+      "기이한",
+      "별난",
+      "괴상한",
+      "희한한"
+    ],
+    "excluded_meanings_ko": [
+      "더운",
+      "추운",
+      "평범한",
+      "무서운",
+      "친절한"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "wɪrd",
+    "full_audio_asset_id": "assets/audio_tts/weird/weird.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "wɪ",
+        "cumulative_spelling": "we",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "wɪr",
+        "cumulative_spelling": "weir",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "wɪrd",
+        "cumulative_spelling": "weird",
+        "audio_asset_id": "assets/audio_tts/weird/weird.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/weird/weird.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "한여름 골목, 반팔 · 반바지 사람 둘이 부채질하고 땀을 닦으며 지나감, 내 손에는 아이스크림 → 모퉁이에서 이웃 아저씨가 털모자 · 목도리 · 두꺼운 패딩 · 장갑 차림으로 걸어 나옴 → 내 손의 아이스크림이 멈칫함 → 모두 멈춤 (화면이 아저씨로 다가감) → 내 손이 갸웃하듯 기울고 아저씨는 덤덤한 얼굴로 그대로 지나감 → 아저씨에 핑크 윤곽 → 머리 위 초록 막대 + \"이상한\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "alley"
+        ],
+        "description_ko": "한여름 주택가 골목",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "alley",
+          "woman",
+          "boy",
+          "hand"
+        ],
+        "description_ko": "반팔 차림으로 더워하는 두 사람과 내 아이스크림",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "alley",
+          "woman",
+          "boy",
+          "hand",
+          "man",
+          "link"
+        ],
+        "description_ko": "한여름에 털모자와 패딩을 입은 아저씨",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11500,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "보통과 달라 고개가 갸웃해지는, 이상한!!!",
+    "anchor_group_id": "man"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "weird",
+    "spelling_chunks": [
+      "we",
+      "weir",
+      "weird"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/weird/weird.master.svg",
+    "motionRecipePath": "motion_recipes/weird.motion.json",
+    "audioSpecPath": "assets/audio_tts/weird/weird.full.mp3",
+    "assetStatus": "generated"
+  }
+}

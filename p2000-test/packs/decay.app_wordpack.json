@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.decay.core.v1",
+  "word": "decay",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "부패하다",
+    "accepted_meanings_ko": [
+      "부패하다",
+      "썩다",
+      "상하다",
+      "부식하다",
+      "쇠퇴하다"
+    ],
+    "excluded_meanings_ko": [
+      "녹다",
+      "줄어들다",
+      "무너지다",
+      "시들다",
+      "마르다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "dɪˈkeɪ",
+    "full_audio_asset_id": "assets/audio_tts/decay/decay.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "dɪ",
+        "cumulative_spelling": "de",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "dɪˈk",
+        "cumulative_spelling": "dec",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "dɪˈkeɪ",
+        "cumulative_spelling": "decay",
+        "audio_asset_id": "assets/audio_tts/decay/decay.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/decay/decay.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "부엌 식탁, 흰 접시 위에 빨갛고 반들한 사과 하나 · 옆에 빈 탁상 달력 → 달력이 한 장 넘어가자 사과 옆면에 작은 갈색 점 → 또 한 장, 갈색이 반쪽으로 번지고 껍질이 쭈글쭈글 → 한 장 더, 사과 전체가 짙은 갈색이 되며 천천히 푹 꺼져 한쪽이 무너짐 · 흰 곰팡이 솜털 → 꺼진 사과로 화면이 다가감 → 무너진 사과 그대로 → 사과 핑크 → 꼭지에서 썩은 부분까지 초록 막대 + \"부패하다\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "plate"
+        ],
+        "description_ko": "부엌 식탁의 흰 접시",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "plate",
+          "cal"
+        ],
+        "description_ko": "넘어가는 탁상 달력",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "plate",
+          "cal",
+          "apple",
+          "link"
+        ],
+        "description_ko": "짙은 갈색으로 썩어 꺼진 사과",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13300,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "사과가 부패했어!!!",
+    "anchor_group_id": "apple"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "decay",
+    "spelling_chunks": [
+      "de",
+      "dec",
+      "decay"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/decay/decay.master.svg",
+    "motionRecipePath": "motion_recipes/decay.motion.json",
+    "audioSpecPath": "assets/audio_tts/decay/decay.full.mp3",
+    "assetStatus": "generated"
+  }
+}

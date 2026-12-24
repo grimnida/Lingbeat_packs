@@ -1,0 +1,181 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.cynical.core.v1",
+  "word": "cynical",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "냉소적인",
+    "accepted_meanings_ko": [
+      "냉소적인",
+      "비꼬는",
+      "시니컬한",
+      "빈정대는",
+      "부정적인",
+      "회의적인"
+    ],
+    "excluded_meanings_ko": [
+      "무례한",
+      "게으른",
+      "질투하는",
+      "부끄러운",
+      "심술궂은"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈsɪnɪkəl",
+    "full_audio_asset_id": "assets/audio_tts/cynical/cynical.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈsɪ",
+        "cumulative_spelling": "cy",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈsɪnɪ",
+        "cumulative_spelling": "cyni",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈsɪnɪkəl",
+        "cumulative_spelling": "cynical",
+        "audio_asset_id": "assets/audio_tts/cynical/cynical.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/cynical/cynical.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "쉬는 시간 교실: 단발 소녀가 게시판에 화분 · 손 든 아이 그림 종이를 붙이고 친구 셋이 웃으며 이름 줄을 그음 → 뒷자리 회색 스웨터 소년이 의자에 기대 팔짱 · 한쪽 입꼬리 · 눈 굴림 → 모두 멈춤, 소년 \"그런다고 뭐가 바뀌냐?\" → 친구들 손이 멈칫 · 한 줄이 지워짐 · 소녀 어깨가 내려감 (화면이 소년 얼굴로 다가감 · 주황 톱니) → 소년은 창밖으로 고개 · 종이가 기욺 → 소년 핑크 + 아래 막대 + \"냉소적인\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "window",
+          "board",
+          "poster_t",
+          "name0",
+          "name1"
+        ],
+        "description_ko": "교실 게시판 · 이름 줄 둘인 기운 종이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "window",
+          "board",
+          "poster_t",
+          "name0",
+          "name1",
+          "girl_s",
+          "fr_s"
+        ],
+        "description_ko": "어깨가 내려간 소녀 · 손이 멈춘 친구 셋",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "window",
+          "board",
+          "poster_t",
+          "name0",
+          "name1",
+          "girl_s",
+          "fr_s",
+          "boy_t",
+          "link"
+        ],
+        "description_ko": "팔짱 끼고 고개 돌린 소년",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 15900,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "그런다고 뭐가 바뀌냐니, 냉소적인!!!",
+    "anchor_group_id": "boy_t"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "cynical",
+    "spelling_chunks": [
+      "cy",
+      "cyni",
+      "cynical"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/cynical/cynical.master.svg",
+    "motionRecipePath": "motion_recipes/cynical.motion.json",
+    "audioSpecPath": "assets/audio_tts/cynical/cynical.full.mp3",
+    "assetStatus": "generated"
+  }
+}

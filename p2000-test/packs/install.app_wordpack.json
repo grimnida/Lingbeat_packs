@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.install.core.v1",
+  "word": "install",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "설치하다",
+    "accepted_meanings_ko": [
+      "설치하다",
+      "달다",
+      "설비하다",
+      "장치하다",
+      "고정하다"
+    ],
+    "excluded_meanings_ko": [
+      "붙이다",
+      "만들다",
+      "걸다",
+      "고치다",
+      "바꾸다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ɪnˈstɔːl",
+    "full_audio_asset_id": "assets/audio_tts/install/install.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ɪn",
+        "cumulative_spelling": "in",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ɪnˈstɔː",
+        "cumulative_spelling": "insta",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ɪnˈstɔːl",
+        "cumulative_spelling": "install",
+        "audio_asset_id": "assets/audio_tts/install/install.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/install/install.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 빈 하얀 벽, 바닥에 화분 · 책이 놓을 곳 없이 있고 옆 상자에 선반 판 → 내 왼손이 판을 벽에 대고 수평을 맞춤 → 오른손 (남색 소매) 의 주황 전동 드라이버가 나사 두 개를 드르륵 박음 → 손을 떼도 판은 그대로 → 화분 · 책을 판 위에 올려도 흔들리지 않음 (화면이 다가감) → 내 손 핑크 → 초록 화살표 + \"설치하다\" → 선반 (위 물건 포함) 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "box"
+        ],
+        "description_ko": "빈 하얀 벽과 바닥의 상자",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "box"
+        ],
+        "description_ko": "놓을 곳 없는 화분과 책",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "box",
+          "shelf",
+          "pot",
+          "books",
+          "drv",
+          "link"
+        ],
+        "description_ko": "벽에 나사로 박힌 선반과 드라이버를 쥔 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14100,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "벽에 선반을 설치했어!!!",
+    "anchor_group_id": "shelf"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "install",
+    "spelling_chunks": [
+      "in",
+      "insta",
+      "install"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/install/install.master.svg",
+    "motionRecipePath": "motion_recipes/install.motion.json",
+    "audioSpecPath": "assets/audio_tts/install/install.full.mp3",
+    "assetStatus": "generated"
+  }
+}

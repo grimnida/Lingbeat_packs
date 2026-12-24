@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.qualify.core.v1",
+  "word": "qualify",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "자격이 있다",
+    "accepted_meanings_ko": [
+      "자격이 있다",
+      "자격을 얻다",
+      "자격을 갖추다",
+      "적격이다",
+      "자격을 따다"
+    ],
+    "excluded_meanings_ko": [
+      "맞다",
+      "허락하다",
+      "들어가다",
+      "일치하다",
+      "통과하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈkwɑːləfaɪ",
+    "full_audio_asset_id": "assets/audio_tts/qualify/qualify.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈkwɑː",
+        "cumulative_spelling": "qua",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈkwɑːlə",
+        "cumulative_spelling": "quali",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈkwɑːləfaɪ",
+        "cumulative_spelling": "qualify",
+        "audio_asset_id": "assets/audio_tts/qualify/qualify.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/qualify/qualify.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 실내 수영장 가, 사다리 달린 높은 감시 의자 · 사다리 입구는 빨강흰줄 가로막대로 막힘 · 막대 옆 세로 판에 둥근 홈 → 화면 아래에서 내 손이 끈 달린 둥근 금색 배지를 들어 홈 쪽으로 → 배지가 홈에 쑥, 빈틈 없이 꼭 맞음 · 찰칵 (화면이 홈에 다가감, 작은 노랑 집중선) → 가로막대가 올라감 → 열린 사다리와 높은 의자 → 배지를 쥔 내 손 핑크 → 손에서 의자까지 초록 막대 + \"자격이 있다\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "chair",
+          "board"
+        ],
+        "description_ko": "수영장 가의 높은 감시 의자와 홈 판",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "chair",
+          "board",
+          "gate"
+        ],
+        "description_ko": "막힌 사다리 입구의 가로막대",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "chair",
+          "board",
+          "gate",
+          "hand",
+          "link"
+        ],
+        "description_ko": "홈에 꼭 맞은 배지를 쥔 내 손과 열린 막대",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11400,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "감시 의자에 오를 자격이 있다!!!",
+    "anchor_group_id": "hand"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "qualify",
+    "spelling_chunks": [
+      "qua",
+      "quali",
+      "qualify"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/qualify/qualify.master.svg",
+    "motionRecipePath": "motion_recipes/qualify.motion.json",
+    "audioSpecPath": "assets/audio_tts/qualify/qualify.full.mp3",
+    "assetStatus": "generated"
+  }
+}

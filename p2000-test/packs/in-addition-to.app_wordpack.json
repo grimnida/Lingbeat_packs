@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.in-addition-to.core.v1",
+  "word": "in addition to",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adverb",
+    "core_meaning_ko": "에 더하여",
+    "accepted_meanings_ko": [
+      "에 더하여",
+      "게다가",
+      "뿐만 아니라",
+      "외에도",
+      "위에 더해",
+      "덧붙여"
+    ],
+    "excluded_meanings_ko": [
+      "대신에",
+      "제외하고",
+      "때문에",
+      "앞에",
+      "에도 불구하고"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ɪn əˈdɪʃən tə",
+    "full_audio_asset_id": "assets/audio_tts/in-addition-to/in-addition-to.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ɪn",
+        "cumulative_spelling": "in",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ɪn əˈdɪʃən",
+        "cumulative_spelling": "in addition",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ɪn əˈdɪʃən tə",
+        "cumulative_spelling": "in addition to",
+        "audio_asset_id": "assets/audio_tts/in-addition-to/in-addition-to.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/in-addition-to/in-addition-to.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 아이스크림 가게 진열대 앞, 내 손의 콘 위에 크림색 바닐라 한 덩이가 이미 있음 → 진열대 너머에서 점원의 둥근 주걱이 갈색 초코 한 덩이를 떠서 가져옴 → 초코가 바닐라 위에 턱 얹히고 바닐라는 살짝 눌렸다 그대로 · 두 덩이 탑이 흔들 → 두 덩이 탑으로 화면이 다가가 멈춤 (흰 집중선) → 위 초코 핑크 → 옆 초록 선 + \"에 더하여\" → 아래 바닐라 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "counter",
+          "hand"
+        ],
+        "description_ko": "아이스크림 가게 진열대와 콘을 든 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "counter",
+          "hand",
+          "van"
+        ],
+        "description_ko": "콘 위 바닐라 한 덩이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "counter",
+          "hand",
+          "van",
+          "choco",
+          "link"
+        ],
+        "description_ko": "바닐라 위에 또 얹힌 초코 한 덩이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12100,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "바닐라에 더하여 초코까지!!!",
+    "anchor_group_id": "choco"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "in addition to",
+    "spelling_chunks": [
+      "in",
+      "in addition",
+      "in addition to"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/in-addition-to/in-addition-to.master.svg",
+    "motionRecipePath": "motion_recipes/in-addition-to.motion.json",
+    "audioSpecPath": "assets/audio_tts/in-addition-to/in-addition-to.full.mp3",
+    "assetStatus": "generated"
+  }
+}

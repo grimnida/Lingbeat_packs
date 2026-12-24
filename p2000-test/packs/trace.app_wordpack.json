@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.trace.core.v1",
+  "word": "trace",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "흔적",
+    "accepted_meanings_ko": [
+      "흔적",
+      "자국",
+      "자취",
+      "남은 표시",
+      "형적"
+    ],
+    "excluded_meanings_ko": [
+      "발자국",
+      "단서",
+      "유적",
+      "자국 길",
+      "증거"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "treɪs",
+    "full_audio_asset_id": "assets/audio_tts/trace/trace.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "tr",
+        "cumulative_spelling": "tr",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "treɪ",
+        "cumulative_spelling": "tra",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "treɪs",
+        "cumulative_spelling": "trace",
+        "audio_asset_id": "assets/audio_tts/trace/trace.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/trace/trace.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 · 이른 아침 숲 속 빈터, 아무도 없음 → 내 손이 앞의 나뭇가지를 젖히고 한 걸음 들어섬 → 눈길이 땅을 따라감: 돌로 둘러친 검은 재 (연기 한 줄) → 네모로 눌린 풀 자리 → 진흙 발자국 줄 → 세 가지가 한 화면에 (사람은 없음 · 흰 집중선) → 내 손을 재 위에 펴 대니 아지랑이가 오름 → 재 · 눌린 자리 · 발자국에 초록 윤곽 + \"흔적\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "숲 속 빈터와 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "smoke"
+        ],
+        "description_ko": "재 위 가는 연기",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "smoke",
+          "ashes",
+          "grass",
+          "mud",
+          "hand",
+          "link"
+        ],
+        "description_ko": "재 · 눌린 풀 자리 · 진흙 발자국 — 흔적",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10450,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "누군가 머문 흔적!!!",
+    "anchor_group_id": "ashes"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "trace",
+    "spelling_chunks": [
+      "tr",
+      "tra",
+      "trace"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/trace/trace.master.svg",
+    "motionRecipePath": "motion_recipes/trace.motion.json",
+    "audioSpecPath": "assets/audio_tts/trace/trace.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.impression.core.v1",
+  "word": "impression",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "impression.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/impression.motion.json",
+    "fallback_svg_path": "assets/images/impression/impression.master.svg",
+    "artboard": "impression",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/impression/impression.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/impression/impression.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/impression/impression.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/impression/impression.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "impression.app_wordpack.json",
+      "bytes": 4890,
+      "sha256": "b12ef138712bf0857cf829a6fb12a15ed9bee2e4ebee1574ad0042d8fef410e1"
+    }
+  ]
+}

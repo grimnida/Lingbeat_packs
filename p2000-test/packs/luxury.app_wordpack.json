@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.luxury.core.v1",
+  "word": "luxury",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "호화로운",
+    "accepted_meanings_ko": [
+      "호화로운",
+      "사치스러운",
+      "고급스러운",
+      "고급",
+      "사치",
+      "호화"
+    ],
+    "excluded_meanings_ko": [
+      "비싼",
+      "편안한",
+      "화려한",
+      "현대적인",
+      "아름다운"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈlʌkʃəri",
+    "full_audio_asset_id": "assets/audio_tts/luxury/luxury.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈlʌ",
+        "cumulative_spelling": "lu",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈlʌkʃə",
+        "cumulative_spelling": "luxu",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈlʌkʃəri",
+        "cumulative_spelling": "luxury",
+        "audio_asset_id": "assets/audio_tts/luxury/luxury.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/luxury/luxury.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "마트 주차장: 작고 평범한 회색 차 4대 사이 빈 칸 → 길고 낮은 검은 차가 천천히 들어옴 → 화면이 차를 따라 훑음: 매끈한 검정 차체 → 금빛 바퀴 → 문이 위로 열리며 하얀 가죽 의자 · 나무 대시보드 (화면이 다가감 · 흰 집중선) → 장바구니를 든 사람이 쳐다보고 지나감 → 검은 차 핑크 + 지붕 위 막대 + \"호화로운\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "pl0",
+          "pl1"
+        ],
+        "description_ko": "마트 주차장 · 뒷줄 평범한 차",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "pl0",
+          "pl1",
+          "pl2",
+          "pl3"
+        ],
+        "description_ko": "앞줄 평범한 작은 차",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "pl0",
+          "pl1",
+          "pl2",
+          "pl3",
+          "lux_o",
+          "link"
+        ],
+        "description_ko": "문이 위로 열린 검은 고급 차 · 가죽 의자",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "가죽 의자에 금빛 바퀴, 호화로운!!!",
+    "anchor_group_id": "lux_o"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "luxury",
+    "spelling_chunks": [
+      "lu",
+      "luxu",
+      "luxury"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/luxury/luxury.master.svg",
+    "motionRecipePath": "motion_recipes/luxury.motion.json",
+    "audioSpecPath": "assets/audio_tts/luxury/luxury.full.mp3",
+    "assetStatus": "generated"
+  }
+}

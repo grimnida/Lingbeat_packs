@@ -1,0 +1,184 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.submarine.core.v1",
+  "word": "submarine",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "잠수함",
+    "accepted_meanings_ko": [
+      "잠수함",
+      "잠수정",
+      "해저의"
+    ],
+    "excluded_meanings_ko": [
+      "배",
+      "고래",
+      "잠수부",
+      "보트",
+      "바다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈsʌbməriːn",
+    "full_audio_asset_id": "assets/audio_tts/submarine/submarine.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈsʌb",
+        "cumulative_spelling": "sub",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈsʌbmə",
+        "cumulative_spelling": "subma",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈsʌbməriːn",
+        "cumulative_spelling": "submarine",
+        "audio_asset_id": "assets/audio_tts/submarine/submarine.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/submarine/submarine.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "바다를 옆에서 자른 화면, 위는 하늘 · 아래는 파란 물속에 주황 물고기 떼 · 수면에 탑 뚜껑이 열린 노란 길쭉한 탈것이 떠 있음 → 뚜껑이 닫힘 → 노란 몸이 앞으로 기울며 수면 아래로 잠겨 들어감 · 거품이 오르고 탑까지 잠김 · 둥근 창에 불 (화면이 물속 노란 몸과 수면 선으로 다가감) → 물고기 떼 옆을 천천히 지나며 잠망경이 수면 쪽으로 올라감 → 물속 노란 탈것 초록 윤곽 + \"잠수함\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "바다 단면 (하늘 · 수면 · 물속)",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "f0",
+          "f1",
+          "f2",
+          "f3",
+          "f4",
+          "f5",
+          "f6",
+          "f7",
+          "f8",
+          "f9",
+          "f10",
+          "f11"
+        ],
+        "description_ko": "물고기 떼",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "f0",
+          "f1",
+          "f2",
+          "f3",
+          "f4",
+          "f5",
+          "f6",
+          "f7",
+          "f8",
+          "f9",
+          "f10",
+          "f11",
+          "peri",
+          "sub",
+          "link"
+        ],
+        "description_ko": "물속을 지나며 잠망경을 올린 노란 잠수함",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10450,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "물속을 다니는 잠수함!!!",
+    "anchor_group_id": "sub"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "submarine",
+    "spelling_chunks": [
+      "sub",
+      "subma",
+      "submarine"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/submarine/submarine.master.svg",
+    "motionRecipePath": "motion_recipes/submarine.motion.json",
+    "audioSpecPath": "assets/audio_tts/submarine/submarine.full.mp3",
+    "assetStatus": "generated"
+  }
+}

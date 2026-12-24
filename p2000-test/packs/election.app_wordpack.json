@@ -1,0 +1,180 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.election.core.v1",
+  "word": "election",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "선거",
+    "accepted_meanings_ko": [
+      "선거",
+      "투표",
+      "선출",
+      "총선거"
+    ],
+    "excluded_meanings_ko": [
+      "경쟁",
+      "우승자",
+      "회의",
+      "연설",
+      "투표하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ɪˈlɛkʃən",
+    "full_audio_asset_id": "assets/audio_tts/election/election.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ɪ",
+        "cumulative_spelling": "e",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ɪˈlɛk",
+        "cumulative_spelling": "elec",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ɪˈlɛkʃən",
+        "cumulative_spelling": "election",
+        "audio_asset_id": "assets/audio_tts/election/election.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/election/election.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "학교 강당: 무대 위 어깨띠 (파랑 · 노랑 · 주황) 후보 셋 · 무대 앞 투명 함 · 학생들이 줄 섬 → 학생들이 차례로 접은 종이를 함에 넣음 → 함이 종이로 가득 → 선생님이 한 장씩 읽을 때마다 판의 세 칸 막대가 자람 · 노랑 칸이 가장 김 → 노랑 후보가 한 걸음 나와 손을 듦 (멈춤) → 다른 후보가 다가서고 학생들이 박수 → 후보 셋 + 함 + 막대 판 초록 윤곽 + \"선거\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "stand",
+          "v0",
+          "v1",
+          "v2"
+        ],
+        "description_ko": "강당 · 줄 선 학생들",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "stand",
+          "v0",
+          "v1",
+          "v2",
+          "teacher",
+          "box_f"
+        ],
+        "description_ko": "선생님과 종이로 가득한 투명 함",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "stand",
+          "v0",
+          "v1",
+          "v2",
+          "teacher",
+          "box_f",
+          "cand_b",
+          "cand_o",
+          "y_raise",
+          "board",
+          "bars",
+          "link"
+        ],
+        "description_ko": "후보 셋과 세 칸 막대 판",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10950,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "무대 위의 선거!!!",
+    "anchor_group_id": "y_raise"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "election",
+    "spelling_chunks": [
+      "e",
+      "elec",
+      "election"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/election/election.master.svg",
+    "motionRecipePath": "motion_recipes/election.motion.json",
+    "audioSpecPath": "assets/audio_tts/election/election.full.mp3",
+    "assetStatus": "generated"
+  }
+}

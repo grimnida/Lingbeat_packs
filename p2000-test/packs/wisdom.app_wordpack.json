@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.wisdom.core.v1",
+  "word": "wisdom",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "지혜",
+    "accepted_meanings_ko": [
+      "지혜",
+      "슬기",
+      "현명함",
+      "삶의 지혜",
+      "노하우"
+    ],
+    "excluded_meanings_ko": [
+      "지식",
+      "기술",
+      "경험",
+      "힘",
+      "조언"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈwɪzdəm",
+    "full_audio_asset_id": "assets/audio_tts/wisdom/wisdom.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈwɪz",
+        "cumulative_spelling": "wis",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈwɪzdə",
+        "cumulative_spelling": "wisdo",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈwɪzdəm",
+        "cumulative_spelling": "wisdom",
+        "audio_asset_id": "assets/audio_tts/wisdom/wisdom.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/wisdom/wisdom.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "저녁 캠핑장: 근육 청년 둘이 굵은 장작더미에 성냥을 긋고 또 긋지만 연기만 남 · 발치에 다 쓴 성냥이 수북 · 이마에 땀 → 작은 흰 머리 할머니가 다가와 장작 밑에 솔방울 셋과 잔가지를 받침 → 성냥 하나를 대자 불이 화르르 모닥불 (화면이 할머니 손과 불길로 다가감) → 청년 둘이 할머니 옆에 쪼그려 들여다봄 → 할머니와 솔방울 받침 모닥불 초록 윤곽 + \"지혜\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "matches"
+        ],
+        "description_ko": "저녁 캠핑장과 다 쓴 성냥 더미",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "matches",
+          "sq1",
+          "sq2"
+        ],
+        "description_ko": "쪼그려 들여다보는 청년 둘",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "matches",
+          "sq1",
+          "sq2",
+          "granny",
+          "fire",
+          "link"
+        ],
+        "description_ko": "할머니와 솔방울 받침으로 피운 모닥불",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10450,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "할머니의 지혜!!!",
+    "anchor_group_id": "granny"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "wisdom",
+    "spelling_chunks": [
+      "wis",
+      "wisdo",
+      "wisdom"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/wisdom/wisdom.master.svg",
+    "motionRecipePath": "motion_recipes/wisdom.motion.json",
+    "audioSpecPath": "assets/audio_tts/wisdom/wisdom.full.mp3",
+    "assetStatus": "generated"
+  }
+}

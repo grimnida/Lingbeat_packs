@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.dwell.core.v1",
+  "word": "dwell",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "살다",
+    "accepted_meanings_ko": [
+      "살다",
+      "거주하다",
+      "머물러 살다",
+      "서식하다",
+      "지내다"
+    ],
+    "excluded_meanings_ko": [
+      "숨다",
+      "머무르다",
+      "둥지를 틀다",
+      "저장하다",
+      "잠자다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "dwel",
+    "full_audio_asset_id": "assets/audio_tts/dwell/dwell.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "d",
+        "cumulative_spelling": "d",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "dwe",
+        "cumulative_spelling": "dwe",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "dwel",
+        "cumulative_spelling": "dwell",
+        "audio_asset_id": "assets/audio_tts/dwell/dwell.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/dwell/dwell.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "숲 속 빈 풀밭 한 자리 · 오른쪽 구석에 작은 달력 → 황갈색 사슴 한 마리가 걸어와 그 자리에 푹 몸을 눕힘 → 사슴이 일어나 풀을 뜯고 다시 눕기를 네 번 · 한 번마다 달력이 넘어가고 덩굴이 기둥 → 벽 → 둥근 지붕으로 자라 몸에 꼭 맞는 오두막이 됨 → 덩굴 지붕 아래 누운 사슴으로 화면이 다가감 → 사슴이 눈 감고 편히 숨 쉼 → 사슴 핑크 → 사슴과 덩굴 집 사이 초록 막대 + \"살다\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "meadow",
+          "cal"
+        ],
+        "description_ko": "숲 속 풀밭과 달력",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "meadow",
+          "cal",
+          "hut"
+        ],
+        "description_ko": "자라난 덩굴 오두막",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "meadow",
+          "cal",
+          "hut",
+          "deer",
+          "link"
+        ],
+        "description_ko": "덩굴 집 아래 편히 누운 사슴",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13000,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "숲에서 오래 살다!!!",
+    "anchor_group_id": "deer"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "dwell",
+    "spelling_chunks": [
+      "d",
+      "dwe",
+      "dwell"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/dwell/dwell.master.svg",
+    "motionRecipePath": "motion_recipes/dwell.motion.json",
+    "audioSpecPath": "assets/audio_tts/dwell/dwell.full.mp3",
+    "assetStatus": "generated"
+  }
+}

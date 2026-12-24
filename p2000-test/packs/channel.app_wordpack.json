@@ -1,0 +1,176 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.channel.core.v1",
+  "word": "channel",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "채널",
+    "accepted_meanings_ko": [
+      "채널",
+      "방송 채널",
+      "유튜브 채널",
+      "경로",
+      "통로",
+      "해협"
+    ],
+    "excluded_meanings_ko": [
+      "영상",
+      "프로필",
+      "구독하다",
+      "화면",
+      "프로그램"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈtʃænl",
+    "full_audio_asset_id": "assets/audio_tts/channel/channel.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈtʃæ",
+        "cumulative_spelling": "cha",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈtʃæn",
+        "cumulative_spelling": "chan",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈtʃænl",
+        "cumulative_spelling": "channel",
+        "audio_asset_id": "assets/audio_tts/channel/channel.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/channel/channel.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "화면 가득 영상: 주황 앞치마 진행자가 부엌에서 손을 흔듦 (아래 재생 막대) → 화면이 물러나 내 왼손의 폰 속 영상임이 보이고 아래에 진행자 얼굴 동그라미 → 내 엄지가 얼굴 동그라미를 톡 → 폰 화면이 옆으로 넘어감 → 맨 위 큰 얼굴 동그라미 + 종 단추, 아래 영상 여섯 칸 (같은 진행자의 여러 요리) 이 한 칸씩 착착 채워짐 (화면이 폰으로 다가감) → 엄지가 종을 눌러 노랗게 → 얼굴 동그라미 + 여섯 칸 초록 윤곽 + \"채널\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "screen",
+          "phone"
+        ],
+        "description_ko": "책상 앞 내 손의 폰",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "screen",
+          "phone",
+          "icon"
+        ],
+        "description_ko": "진행자 얼굴 동그라미와 종 단추",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "screen",
+          "phone",
+          "icon",
+          "bell",
+          "cell1",
+          "cell2",
+          "cell3",
+          "cell4",
+          "cell5",
+          "cell6",
+          "link"
+        ],
+        "description_ko": "한 사람의 영상 여섯 칸이 모인 화면",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12550,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "한 사람의 영상이 모인 채널!!!",
+    "anchor_group_id": "icon"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "channel",
+    "spelling_chunks": [
+      "cha",
+      "chan",
+      "channel"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/channel/channel.master.svg",
+    "motionRecipePath": "motion_recipes/channel.motion.json",
+    "audioSpecPath": "assets/audio_tts/channel/channel.full.mp3",
+    "assetStatus": "generated"
+  }
+}

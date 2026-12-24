@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.keep-in-touch-with.core.v1",
+  "word": "keep in touch with",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "연락을 유지하다",
+    "accepted_meanings_ko": [
+      "연락을 유지하다",
+      "연락하고 지내다",
+      "소식을 주고받다",
+      "계속 연락하다",
+      "접촉을 유지하다"
+    ],
+    "excluded_meanings_ko": [
+      "연락이 끊기다",
+      "사이좋게 지내다",
+      "우연히 만나다",
+      "작별하다",
+      "찾다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "kiːp ɪn tʌtʃ wɪð",
+    "full_audio_asset_id": "assets/audio_tts/keep-in-touch-with/keep-in-touch-with.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "kiːp",
+        "cumulative_spelling": "keep",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "kiːp ɪn tʌtʃ",
+        "cumulative_spelling": "keep in touch",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "kiːp ɪn tʌtʃ wɪð",
+        "cumulative_spelling": "keep in touch with",
+        "audio_asset_id": "assets/audio_tts/keep-in-touch-with/keep-in-touch-with.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/keep-in-touch-with/keep-in-touch-with.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 내 책상, 벽 달력 3 · 어깨동무한 친구 사진 (뒤에 이삿짐 상자) · 받침대에 세운 꺼진 태블릿 → 내 검지가 아래에서 올라와 태블릿을 톡 → 멀리 이사 간 친구 (빨간 옷) 가 켜져 손을 흔듦 → 달력이 6 으로 넘어가고 화면이 꺼짐 → 다시 톡, 친구 (노란 옷) 가 손을 흔듦 → 달력 9 · 화면 꺼짐 → 또 톡, 친구 (파란 옷) 가 크게 웃으며 손을 흔듦 (화면이 다가감) → 내 손 핑크 → 초록 화살표 + \"연락을 유지하다\" → 화면 속 친구 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "photo",
+          "tablet"
+        ],
+        "description_ko": "내 책상과 꺼진 태블릿",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "photo",
+          "tablet",
+          "cal",
+          "n9"
+        ],
+        "description_ko": "넘어가는 달력",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "photo",
+          "tablet",
+          "cal",
+          "n9",
+          "friend",
+          "hand",
+          "link"
+        ],
+        "description_ko": "달마다 영상통화로 다시 만나는 먼 친구와 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 17800,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "멀리 있어도 연락을 유지해!!!",
+    "anchor_group_id": "friend"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "keep in touch with",
+    "spelling_chunks": [
+      "keep",
+      "keep in touch",
+      "keep in touch with"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/keep-in-touch-with/keep-in-touch-with.master.svg",
+    "motionRecipePath": "motion_recipes/keep-in-touch-with.motion.json",
+    "audioSpecPath": "assets/audio_tts/keep-in-touch-with/keep-in-touch-with.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.reflect.core.v1",
+  "word": "reflect",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "반영하다",
+    "accepted_meanings_ko": [
+      "반영하다",
+      "비추다",
+      "나타내다",
+      "보여 주다",
+      "드러내다"
+    ],
+    "excluded_meanings_ko": [
+      "기록하다",
+      "득점하다",
+      "상상하다",
+      "늘리다",
+      "베끼다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "rɪˈflekt",
+    "full_audio_asset_id": "assets/audio_tts/reflect/reflect.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "rɪ",
+        "cumulative_spelling": "re",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "rɪˈfle",
+        "cumulative_spelling": "refle",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "rɪˈflekt",
+        "cumulative_spelling": "reflect",
+        "audio_asset_id": "assets/audio_tts/reflect/reflect.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/reflect/reflect.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "소년의 방: 나무 테 전신 거울 앞 교복 소년 · 거울 속도 똑같은 교복 소년 → 소년이 책상의 축구공을 보고 두 손으로 꼭 껴안음 → 거울 속만 아래에서 위로 물결치며 바뀜: 잔디 운동장 · 빨간 축구 유니폼 · 공 차는 자세 (거울 밖 소년은 공을 안고 그대로, 화면이 둘로 다가감) → 거울 핑크 → 초록 화살표 + \"반영하다\" → 거울 밖 소년 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "desk",
+          "mirror",
+          "glass"
+        ],
+        "description_ko": "방과 전신 거울",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "desk",
+          "mirror",
+          "glass",
+          "boy"
+        ],
+        "description_ko": "축구공을 안은 교복 소년",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "desk",
+          "mirror",
+          "glass",
+          "boy",
+          "field",
+          "rs",
+          "link"
+        ],
+        "description_ko": "거울 속 잔디 운동장의 유니폼 소년",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "거울이 속마음을 반영했어!!!",
+    "anchor_group_id": "rs"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "reflect",
+    "spelling_chunks": [
+      "re",
+      "refle",
+      "reflect"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/reflect/reflect.master.svg",
+    "motionRecipePath": "motion_recipes/reflect.motion.json",
+    "audioSpecPath": "assets/audio_tts/reflect/reflect.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,241 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.spread.core.v1",
+  "word": "spread",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "확산되다",
+    "accepted_meanings_ko": [
+      "확산되다",
+      "퍼지다",
+      "번지다",
+      "널리 퍼지다",
+      "퍼져 나가다"
+    ],
+    "excluded_meanings_ko": [
+      "속삭이다",
+      "증가하다",
+      "나누다",
+      "알리다",
+      "모이다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "sprɛd",
+    "full_audio_asset_id": "assets/audio_tts/spread/spread.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "sp",
+        "cumulative_spelling": "sp",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "spr",
+        "cumulative_spelling": "spr",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "sprɛd",
+        "cumulative_spelling": "spread",
+        "audio_asset_id": "assets/audio_tts/spread/spread.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/spread/spread.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "위에서 비스듬히 본 쉬는 시간 교실 (책상 5 × 5 · 학생 25명) → 앞문으로 들어온 학생 머리 위에 작은 노랑 아이스크림 카드 → 맨 앞 친구에게 귓속말 (아이스크림 그림 말풍선) → 들은 친구 머리 위에도 같은 카드 → 옆 · 뒤로 한 명씩 → 카드가 물결처럼 교실 가운데에서 양옆과 뒤로 빠르게 번짐 → 맨 뒤 구석 학생 카드까지 켜짐 (화면이 교실 전체로 다가감) → 처음 카드 핑크 → 맨 뒤 구석 카드까지 대각선 초록 막대 + \"확산되다\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "cls"
+        ],
+        "description_ko": "교실",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "cls",
+          "s00",
+          "s01",
+          "s02",
+          "s03",
+          "s04",
+          "s10",
+          "s11",
+          "s12",
+          "s13",
+          "s14",
+          "s20",
+          "s21",
+          "s22",
+          "s23",
+          "s24",
+          "s30",
+          "s31",
+          "s32",
+          "s33",
+          "s34",
+          "s40",
+          "s41",
+          "s42",
+          "s43",
+          "s44",
+          "run"
+        ],
+        "description_ko": "앉은 학생 25명과 들어온 학생",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "cls",
+          "s00",
+          "s01",
+          "s02",
+          "s03",
+          "s04",
+          "s10",
+          "s11",
+          "s12",
+          "s13",
+          "s14",
+          "s20",
+          "s21",
+          "s22",
+          "s23",
+          "s24",
+          "s30",
+          "s31",
+          "s32",
+          "s33",
+          "s34",
+          "s40",
+          "s41",
+          "s42",
+          "s43",
+          "s44",
+          "run",
+          "rcard",
+          "k00",
+          "k01",
+          "k02",
+          "k03",
+          "k04",
+          "k10",
+          "k11",
+          "k12",
+          "k13",
+          "k14",
+          "k20",
+          "k21",
+          "k22",
+          "k23",
+          "k24",
+          "k30",
+          "k31",
+          "k32",
+          "k33",
+          "k34",
+          "k40",
+          "k41",
+          "k42",
+          "k43",
+          "k44",
+          "link"
+        ],
+        "description_ko": "25명 머리 위마다 켜진 같은 아이스크림 카드",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14400,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "소식이 교실 끝까지 확산됐어!!!",
+    "anchor_group_id": "rcard"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "spread",
+    "spelling_chunks": [
+      "sp",
+      "spr",
+      "spread"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/spread/spread.master.svg",
+    "motionRecipePath": "motion_recipes/spread.motion.json",
+    "audioSpecPath": "assets/audio_tts/spread/spread.full.mp3",
+    "assetStatus": "generated"
+  }
+}

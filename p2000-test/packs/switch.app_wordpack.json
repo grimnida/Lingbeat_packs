@@ -1,0 +1,173 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.switch.core.v1",
+  "word": "switch",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "바꾸다",
+    "accepted_meanings_ko": [
+      "바꾸다",
+      "전환하다",
+      "갈아타다",
+      "옮기다",
+      "바꿔 가다"
+    ],
+    "excluded_meanings_ko": [
+      "고르다",
+      "교환하다",
+      "돌려주다",
+      "돌리다",
+      "사다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "swɪtʃ",
+    "full_audio_asset_id": "assets/audio_tts/switch/switch.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "s",
+        "cumulative_spelling": "s",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "swɪ",
+        "cumulative_spelling": "swi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "swɪtʃ",
+        "cumulative_spelling": "switch",
+        "audio_asset_id": "assets/audio_tts/switch/switch.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/switch/switch.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 계산대, 검정 벨트가 앞에서 하나로 오다가 Y 자로 두 갈래 (왼쪽 끝 흰 빵 · 오른쪽 끝 통곡물빵) · 내 빨간 장바구니가 왼쪽 길로 가는 중 · 갈림목 앞에 빨간 레버를 쥔 내 손 → 손이 레버를 탁 젖힘 → 닿자마자 갈림목 은색 레일이 착 오른쪽 길로 꺾이고 장바구니가 덜컹 오른쪽 길로 옮겨 타 통곡물빵 쪽으로 미끄러져 감 (화면이 다가감) → 왼쪽 길은 빈 채 → 레버 쥔 내 손 핑크 → 초록 화살표 + \"바꾸다\" → 오른쪽 길의 장바구니 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "belt",
+          "bw",
+          "bg2"
+        ],
+        "description_ko": "두 갈래 계산대 벨트와 빵 코너",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "belt",
+          "bw",
+          "bg2",
+          "hand"
+        ],
+        "description_ko": "오른쪽으로 꺾인 갈림목 레일",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "belt",
+          "bw",
+          "bg2",
+          "hand",
+          "rail",
+          "basket",
+          "link"
+        ],
+        "description_ko": "레버를 젖힌 내 손과 오른쪽 길로 옮겨 탄 장바구니",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13000,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "왼쪽 길에서 오른쪽 길로 바꾸다!!!",
+    "anchor_group_id": "basket"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "switch",
+    "spelling_chunks": [
+      "s",
+      "swi",
+      "switch"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/switch/switch.master.svg",
+    "motionRecipePath": "motion_recipes/switch.motion.json",
+    "audioSpecPath": "assets/audio_tts/switch/switch.full.mp3",
+    "assetStatus": "generated"
+  }
+}

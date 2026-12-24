@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.sprout.core.v1",
+  "word": "sprout",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "sprout.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/sprout.motion.json",
+    "fallback_svg_path": "assets/images/sprout/sprout.master.svg",
+    "artboard": "sprout",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/sprout/sprout.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/sprout/sprout.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/sprout/sprout.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/sprout/sprout.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "sprout.app_wordpack.json",
+      "bytes": 4699,
+      "sha256": "9e7dcbae279fe74819a2bf88bab186fd5f615146e8615af206e3b5db4e6d7b01"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.flesh.core.v1",
+  "word": "flesh",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "flesh.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/flesh.motion.json",
+    "fallback_svg_path": "assets/images/flesh/flesh.master.svg",
+    "artboard": "flesh",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/flesh/flesh.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/flesh/flesh.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/flesh/flesh.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/flesh/flesh.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "flesh.app_wordpack.json",
+      "bytes": 4785,
+      "sha256": "c215085f80d27e779d69be8f41c380b0abe18929717fc45fd24e1fcb1188055d"
+    }
+  ]
+}

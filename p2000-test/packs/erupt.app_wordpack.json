@@ -1,0 +1,164 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.erupt.core.v1",
+  "word": "erupt",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "분출하다",
+    "accepted_meanings_ko": [
+      "분출하다",
+      "뿜어져 나오다",
+      "솟구치다",
+      "터져 나오다",
+      "분화하다"
+    ],
+    "excluded_meanings_ko": [
+      "쏟다",
+      "흔들다",
+      "폭발하다",
+      "붓다",
+      "녹다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ɪˈrʌpt",
+    "full_audio_asset_id": "assets/audio_tts/erupt/erupt.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ɪ",
+        "cumulative_spelling": "e",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ɪˈrʌp",
+        "cumulative_spelling": "erup",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ɪˈrʌpt",
+        "cumulative_spelling": "erupt",
+        "audio_asset_id": "assets/audio_tts/erupt/erupt.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/erupt/erupt.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 운동장 나무 벤치: 내 오른손에 콜라 페트병 (빨간 라벨) → 병을 마구 흔듦 → 병 속이 거품으로 꽉 차고 빵빵해짐 → 뚜껑을 살짝 비틂 → 뚜껑이 툭 날아가고 거품이 위로 솟구쳐 내 키보다 높은 기둥 (화면이 다가감) → 거품이 병 옆으로 흘러내림 · 병은 깨지지 않음 → 병 입구 핑크 → 입구에서 곧게 위로 초록 막대 + \"분출하다\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "운동장",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bench"
+        ],
+        "description_ko": "운동장 나무 벤치",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "bench",
+          "hand",
+          "column",
+          "link"
+        ],
+        "description_ko": "콜라병 입구에서 솟구친 거품 기둥",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12000,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "거품이 위로 분출했어!!!",
+    "anchor_group_id": "column"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "erupt",
+    "spelling_chunks": [
+      "e",
+      "erup",
+      "erupt"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/erupt/erupt.master.svg",
+    "motionRecipePath": "motion_recipes/erupt.motion.json",
+    "audioSpecPath": "assets/audio_tts/erupt/erupt.full.mp3",
+    "assetStatus": "generated"
+  }
+}

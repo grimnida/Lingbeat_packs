@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.constructive.core.v1",
+  "word": "constructive",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "건설적인",
+    "accepted_meanings_ko": [
+      "건설적인",
+      "도움이 되는",
+      "더 낫게 만드는",
+      "발전적인",
+      "보탬이 되는"
+    ],
+    "excluded_meanings_ko": [
+      "비판적인",
+      "시끄러운",
+      "친절한",
+      "파괴적인",
+      "재미있는"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "kənˈstrʌktɪv",
+    "full_audio_asset_id": "assets/audio_tts/constructive/constructive.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "kən",
+        "cumulative_spelling": "con",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "kənˈstrʌk",
+        "cumulative_spelling": "construc",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "kənˈstrʌktɪv",
+        "cumulative_spelling": "constructive",
+        "audio_asset_id": "assets/audio_tts/constructive/constructive.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/constructive/constructive.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "놀이방 마루, 아이가 쌓던 나무 블록 탑 가운데에 빈 틈 둘이 뚫려 기울어 있고 아이는 울상 → 다른 아이가 와서 틈을 가리키며 말함, 말풍선 안에 블록 그림 둘 → 말풍선이 사라지며 그 블록 둘이 진짜 블록이 되어 탑으로 날아감 → 빈 틈에 딱 끼워지고 탑이 반듯해져 한 층 더 높아짐 → 모두 멈춤 (화면이 탑으로 다가감) → 쌓던 아이가 고개를 듦 → 끼워진 두 블록에 핑크 윤곽 → 탑 아래 초록 막대 + \"건설적인\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "floor"
+        ],
+        "description_ko": "놀이방 마루",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "floor",
+          "look",
+          "talk"
+        ],
+        "description_ko": "고개를 든 아이와 말해 준 아이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "floor",
+          "look",
+          "talk",
+          "full",
+          "link"
+        ],
+        "description_ko": "말에서 나온 두 블록이 끼워져 더 높아진 탑",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12700,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "헐뜯지 않고 더 낫게 쌓아 주는, 건설적인!!!",
+    "anchor_group_id": "full"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "constructive",
+    "spelling_chunks": [
+      "con",
+      "construc",
+      "constructive"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/constructive/constructive.master.svg",
+    "motionRecipePath": "motion_recipes/constructive.motion.json",
+    "audioSpecPath": "assets/audio_tts/constructive/constructive.full.mp3",
+    "assetStatus": "generated"
+  }
+}

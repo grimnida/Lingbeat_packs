@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.irony.core.v1",
+  "word": "irony",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "역설",
+    "accepted_meanings_ko": [
+      "역설",
+      "아이러니",
+      "반어",
+      "얄궂음",
+      "모순"
+    ],
+    "excluded_meanings_ko": [
+      "실수",
+      "역효과",
+      "불운",
+      "실패",
+      "놀람"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈaɪrəni",
+    "full_audio_asset_id": "assets/audio_tts/irony/irony.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈaɪ",
+        "cumulative_spelling": "i",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈaɪrə",
+        "cumulative_spelling": "iro",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈaɪrəni",
+        "cumulative_spelling": "irony",
+        "audio_asset_id": "assets/audio_tts/irony/irony.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/irony/irony.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "비 오는 길: 노란 비옷의 사람이 작은 남색 우산을 썼지만 어깨가 젖어 찡그림 → 작은 우산을 내려놓고 파라솔만 한 빨간 우산을 머리 위로 활짝 폄 → 넓은 천 위에 빗물이 고여 가운데로 모이고 꼭지 구멍으로 물줄기가 머리 위에 콸 쏟아짐 (화면이 다가감 · 흰 집중선) → 흠뻑 젖은 사람이 갸웃하며 위를 올려다봄 → 큰 우산 · 물줄기 · 젖은 사람 한 덩어리 초록 윤곽 + \"역설\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "rain"
+        ],
+        "description_ko": "비 오는 길",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "rain",
+          "umbrella"
+        ],
+        "description_ko": "흠뻑 젖어 위를 올려다보는 사람",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "rain",
+          "umbrella",
+          "pool",
+          "stream",
+          "p_wet",
+          "link"
+        ],
+        "description_ko": "큰 우산에 모인 빗물이 머리 위로 쏟아짐",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "비를 피하려다 흠뻑, 역설!!!",
+    "anchor_group_id": "umbrella"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "irony",
+    "spelling_chunks": [
+      "i",
+      "iro",
+      "irony"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/irony/irony.master.svg",
+    "motionRecipePath": "motion_recipes/irony.motion.json",
+    "audioSpecPath": "assets/audio_tts/irony/irony.full.mp3",
+    "assetStatus": "generated"
+  }
+}

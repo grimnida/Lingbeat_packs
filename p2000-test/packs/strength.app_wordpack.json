@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.strength.core.v1",
+  "word": "strength",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "힘",
+    "accepted_meanings_ko": [
+      "힘",
+      "체력",
+      "근력",
+      "강함",
+      "세기",
+      "장점"
+    ],
+    "excluded_meanings_ko": [
+      "근육",
+      "승리",
+      "노력",
+      "용기",
+      "경쟁"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "streŋkθ",
+    "full_audio_asset_id": "assets/audio_tts/strength/strength.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "s",
+        "cumulative_spelling": "s",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "streŋ",
+        "cumulative_spelling": "stren",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "streŋkθ",
+        "cumulative_spelling": "strength",
+        "audio_asset_id": "assets/audio_tts/strength/strength.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/strength/strength.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "쉬는 시간 교실 책상: 마른 소년 (하늘색 티) 과 덩치 큰 소년 (주황 티) 이 오른손을 맞잡음 → 큰 소년이 밀자 마른 소년 손이 기욺 → 마른 소년이 이를 꽉 물고 버팀 → 위팔 근육이 불끈 솟고 팔이 떨림 → 한 번에 상대 손등을 책상까지 꽝 눕힘 (화면이 맞잡은 손과 불끈한 위팔로 다가감) → 큰 소년 눈이 동그래짐 → 마른 소년의 팔 초록 윤곽 + \"힘\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "desk"
+        ],
+        "description_ko": "교실 책상",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "desk",
+          "big"
+        ],
+        "description_ko": "덩치 큰 소년",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "desk",
+          "big",
+          "thin",
+          "link"
+        ],
+        "description_ko": "불끈한 팔로 상대 손을 눕힌 마른 소년",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "불끈 솟은 힘!!!",
+    "anchor_group_id": "thin"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "strength",
+    "spelling_chunks": [
+      "s",
+      "stren",
+      "strength"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/strength/strength.master.svg",
+    "motionRecipePath": "motion_recipes/strength.motion.json",
+    "audioSpecPath": "assets/audio_tts/strength/strength.full.mp3",
+    "assetStatus": "generated"
+  }
+}

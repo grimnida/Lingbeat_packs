@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.award.core.v1",
+  "word": "award",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "award.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/award.motion.json",
+    "fallback_svg_path": "assets/images/award/award.master.svg",
+    "artboard": "award",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/award/award.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/award/award.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/award/award.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/award/award.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "award.app_wordpack.json",
+      "bytes": 4730,
+      "sha256": "ae6d0e708fc0689a539b8905359906fa4be19f47a3242d8bae3fdce94f9d1449"
+    }
+  ]
+}

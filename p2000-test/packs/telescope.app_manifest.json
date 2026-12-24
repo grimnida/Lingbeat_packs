@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.telescope.core.v1",
+  "word": "telescope",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "telescope.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/telescope.motion.json",
+    "fallback_svg_path": "assets/images/telescope/telescope.master.svg",
+    "artboard": "telescope",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/telescope/telescope.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/telescope/telescope.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/telescope/telescope.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/telescope/telescope.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "telescope.app_wordpack.json",
+      "bytes": 4716,
+      "sha256": "322772766610d06d86f4a9ee78b88c6d516db58216d61d2653f6a34d2f348a37"
+    }
+  ]
+}

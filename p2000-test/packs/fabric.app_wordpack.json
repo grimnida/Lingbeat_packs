@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.fabric.core.v1",
+  "word": "fabric",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "천",
+    "accepted_meanings_ko": [
+      "천",
+      "직물",
+      "옷감",
+      "천 재료",
+      "섬유"
+    ],
+    "excluded_meanings_ko": [
+      "실",
+      "가죽",
+      "플라스틱",
+      "양모",
+      "면"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈfæbrɪk",
+    "full_audio_asset_id": "assets/audio_tts/fabric/fabric.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈfæ",
+        "cumulative_spelling": "fa",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈfæb",
+        "cumulative_spelling": "fab",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈfæbrɪk",
+        "cumulative_spelling": "fabric",
+        "audio_asset_id": "assets/audio_tts/fabric/fabric.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/fabric/fabric.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 가방 가게 진열대: 같은 크기 여행 가방 둘 — 왼쪽 매끈한 회색 플라스틱 · 오른쪽 남색 천 → 내 검지가 플라스틱 가방을 톡 (안 들어감) → 같은 손가락이 천 가방을 꾹 — 겉면이 쑥 들어가고 손가락 둘레로 가로 · 세로 실 짜임이 또렷이 (화면이 눌린 겉면으로 다가감 · 흰 집중선) → 손을 떼자 천이 천천히 다시 부풂 · 결은 그대로 → 실 짜임 겉면 한 장 초록 윤곽 + \"천\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bag_p"
+        ],
+        "description_ko": "가방 가게 진열대",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bag_p",
+          "bag_f"
+        ],
+        "description_ko": "회색 플라스틱 여행 가방",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "bag_p",
+          "bag_f",
+          "weave",
+          "dent",
+          "link"
+        ],
+        "description_ko": "남색 천 가방의 실 짜임 겉면 — 천",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10050,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "실로 짠 천!!!",
+    "anchor_group_id": "weave"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "fabric",
+    "spelling_chunks": [
+      "fa",
+      "fab",
+      "fabric"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/fabric/fabric.master.svg",
+    "motionRecipePath": "motion_recipes/fabric.motion.json",
+    "audioSpecPath": "assets/audio_tts/fabric/fabric.full.mp3",
+    "assetStatus": "generated"
+  }
+}

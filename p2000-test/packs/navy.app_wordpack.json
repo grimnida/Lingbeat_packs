@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.navy.core.v1",
+  "word": "navy",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "해군",
+    "accepted_meanings_ko": [
+      "해군",
+      "해군 부대",
+      "함대",
+      "해군력",
+      "바다의 군대"
+    ],
+    "excluded_meanings_ko": [
+      "수병",
+      "육군",
+      "군함",
+      "해적",
+      "선장"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈneɪvi",
+    "full_audio_asset_id": "assets/audio_tts/navy/navy.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "n",
+        "cumulative_spelling": "n",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "neɪ",
+        "cumulative_spelling": "na",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈneɪvi",
+        "cumulative_spelling": "navy",
+        "audio_asset_id": "assets/audio_tts/navy/navy.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/navy/navy.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "넓은 바다, 수평선 쪽에서 포탑과 함교가 달린 회색 군함이 물을 가르며 다가옴 → 화면 가득 가까워지고 돛대에 깃발이 펄럭임 → 흰 제복 수병 여섯이 차례로 걸어 나와 뱃전에 한 줄로 섬 → 여섯이 동시에 경례 (화면이 갑판 · 뱃머리로 다가감) → 경례한 채 머묾 → 군함 + 수병 초록 윤곽 + \"해군\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "넓은 바다",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "ship",
+          "flag",
+          "wave"
+        ],
+        "description_ko": "다가온 회색 군함",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "ship",
+          "flag",
+          "wave",
+          "sailorA",
+          "sailorB",
+          "sailorC",
+          "sailorD",
+          "sailorE",
+          "sailorF",
+          "link"
+        ],
+        "description_ko": "갑판에 늘어서 경례하는 수병들",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10450,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "바다를 지키는 해군!!!",
+    "anchor_group_id": "ship"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "navy",
+    "spelling_chunks": [
+      "n",
+      "na",
+      "navy"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/navy/navy.master.svg",
+    "motionRecipePath": "motion_recipes/navy.motion.json",
+    "audioSpecPath": "assets/audio_tts/navy/navy.full.mp3",
+    "assetStatus": "generated"
+  }
+}

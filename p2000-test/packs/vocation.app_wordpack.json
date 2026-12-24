@@ -1,0 +1,162 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.vocation.core.v1",
+  "word": "vocation",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "천직",
+    "accepted_meanings_ko": [
+      "천직",
+      "소명",
+      "평생의 일",
+      "맞는 일"
+    ],
+    "excluded_meanings_ko": [
+      "직업",
+      "취미",
+      "제복",
+      "꿈",
+      "재능"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "voʊˈkeɪʃən",
+    "full_audio_asset_id": "assets/audio_tts/vocation/vocation.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "voʊ",
+        "cumulative_spelling": "vo",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "voʊˈkeɪ",
+        "cumulative_spelling": "voca",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "voʊˈkeɪʃən",
+        "cumulative_spelling": "vocation",
+        "audio_asset_id": "assets/audio_tts/vocation/vocation.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/vocation/vocation.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "긴 옷걸이 봉에 일옷 넷 (요리사 흰옷 · 비행사 재킷 · 목수 연장 앞치마 · 화가 작업복) · 청년이 왼쪽에서 걸어 들어와 요리사 옷 · 비행사 재킷 앞을 그냥 지나감 → 목수 앞치마의 끈 하나가 팔처럼 들려 손짓 · 청년이 멈춰 돌아봄 → 앞치마가 옷걸이에서 날아와 몸에 감기고 끈이 묶임 · 망치가 손에 (화면이 몸통과 망치 쥔 손으로 다가감) → 청년이 미소 → 앞치마 + 망치 초록 윤곽 + \"천직\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "옷걸이의 일옷들",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "rack"
+        ],
+        "description_ko": "옷걸이의 일옷들",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "rack",
+          "youth",
+          "link"
+        ],
+        "description_ko": "몸에 딱 맞게 감긴 목수 앞치마와 망치를 쥔 청년",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "나를 부른 천직!!!",
+    "anchor_group_id": "youth"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "vocation",
+    "spelling_chunks": [
+      "vo",
+      "voca",
+      "vocation"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/vocation/vocation.master.svg",
+    "motionRecipePath": "motion_recipes/vocation.motion.json",
+    "audioSpecPath": "assets/audio_tts/vocation/vocation.full.mp3",
+    "assetStatus": "generated"
+  }
+}

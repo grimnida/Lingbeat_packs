@@ -1,0 +1,188 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.so-that.core.v1",
+  "word": "so ~ that ...",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "phrase",
+    "core_meaning_ko": "매우 ~해서 …하다",
+    "accepted_meanings_ko": [
+      "매우 ~해서 …하다",
+      "너무 ~해서 …하다",
+      "아주 ~해서 …하다",
+      "~할 정도로 …하다"
+    ],
+    "excluded_meanings_ko": [
+      "~하기 위해",
+      "너무 ~해서 …할 수 없다",
+      "~ 때문에",
+      "~할 만큼 충분히",
+      "포기하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "soʊ ðæt",
+    "full_audio_asset_id": "assets/audio_tts/so-that/so-that.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "soʊ",
+        "cumulative_spelling": "so",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "soʊ",
+        "cumulative_spelling": "so ~",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "soʊ ðæt",
+        "cumulative_spelling": "so ~ that",
+        "audio_asset_id": "assets/audio_tts/so-that/so-that.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/so-that/so-that.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "공원 앞 하늘색 아이스크림 트럭, 판매 창이 열려 있고 손님 셋이 줄을 섬 → 손님이 계속 몰려와 줄이 길어짐 → 줄이 트럭 앞 · 뒤 · 지붕 위로 세 바퀴 감아 트럭이 사람 줄에 파묻힘 → 판매 창에 은색 셔터가 쾅 내려오고 판매대에 빈 아이스크림 통 (화면이 창으로 다가감) → 줄이 풀려 사람들이 흩어지고 셔터 내린 트럭만 남음 → 트럭 몸통 핑크 → 초록 길 + \"매우 ~해서 …하다\" → 셔터와 빈 통 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "truck"
+        ],
+        "description_ko": "공원 앞 아이스크림 트럭",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "truck",
+          "lapf0",
+          "lapf1",
+          "lapf2",
+          "lapf3",
+          "lapb0",
+          "lapb1",
+          "lapb2",
+          "lapb3",
+          "lapr0",
+          "lapr1",
+          "lapr2",
+          "lapr3"
+        ],
+        "description_ko": "트럭을 세 바퀴 감은 손님 줄",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "truck",
+          "lapf0",
+          "lapf1",
+          "lapf2",
+          "lapf3",
+          "lapb0",
+          "lapb1",
+          "lapb2",
+          "lapb3",
+          "lapr0",
+          "lapr1",
+          "lapr2",
+          "lapr3",
+          "shut",
+          "tub",
+          "link"
+        ],
+        "description_ko": "줄이 너무 길어 다 팔려 내려진 셔터와 빈 통",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12600,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "너무 인기가 많아서 다 팔렸다!!!",
+    "anchor_group_id": "shut"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "so ~ that ...",
+    "spelling_chunks": [
+      "so",
+      "so ~",
+      "so ~ that"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/so-that/so-that.master.svg",
+    "motionRecipePath": "motion_recipes/so-that.motion.json",
+    "audioSpecPath": "assets/audio_tts/so-that/so-that.full.mp3",
+    "assetStatus": "generated"
+  }
+}

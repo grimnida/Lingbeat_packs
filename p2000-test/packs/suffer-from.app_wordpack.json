@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.suffer-from.core.v1",
+  "word": "suffer from",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "~로 고통받다",
+    "accepted_meanings_ko": [
+      "~로 고통받다",
+      "고통받다",
+      "시달리다",
+      "앓다",
+      "아파하다",
+      "괴로워하다"
+    ],
+    "excluded_meanings_ko": [
+      "다치다",
+      "참다",
+      "회복하다",
+      "불평하다",
+      "없애다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈsʌfɚ frʌm",
+    "full_audio_asset_id": "assets/audio_tts/suffer-from/suffer-from.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈsʌf",
+        "cumulative_spelling": "suf",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈsʌfɚ",
+        "cumulative_spelling": "suffer",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈsʌfɚ frʌm",
+        "cumulative_spelling": "suffer from",
+        "audio_asset_id": "assets/audio_tts/suffer-from/suffer-from.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/suffer-from/suffer-from.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "옆에서 본 책상, 학생이 의자에 구부정하게 앉아 책을 봄 → 허리를 펴려 하자 허리에 작은 주황 톱니가 번쩍, 찡긋하며 손이 허리로 → 다시 숙이자 톱니가 더 크게 번쩍 → 일어서려다 반쯤 일어선 채 굳고 톱니가 가장 크게 번쩍번쩍, 두 손으로 허리를 짚고 얼굴이 일그러짐 → 얼굴 · 허리 손 · 톱니 (화면이 다가감) → 엉거주춤 굳은 채 한숨 · 톱니는 약하게 계속 깜빡 → 학생 핑크 → 얼굴에서 허리 톱니까지 초록 막대 + \"~로 고통받다\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "desk"
+        ],
+        "description_ko": "책상과 의자",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "desk",
+          "stu"
+        ],
+        "description_ko": "반쯤 일어서다 굳은 학생",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "desk",
+          "stu",
+          "pain",
+          "link"
+        ],
+        "description_ko": "허리에서 번쩍이는 주황 톱니 (통증)",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13400,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "허리 통증으로 고통받다!!!",
+    "anchor_group_id": "pain"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "suffer from",
+    "spelling_chunks": [
+      "suf",
+      "suffer",
+      "suffer from"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/suffer-from/suffer-from.master.svg",
+    "motionRecipePath": "motion_recipes/suffer-from.motion.json",
+    "audioSpecPath": "assets/audio_tts/suffer-from/suffer-from.full.mp3",
+    "assetStatus": "generated"
+  }
+}

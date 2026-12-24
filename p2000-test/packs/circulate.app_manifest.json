@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.circulate.core.v1",
+  "word": "circulate",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "circulate.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/circulate.motion.json",
+    "fallback_svg_path": "assets/images/circulate/circulate.master.svg",
+    "artboard": "circulate",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/circulate/circulate.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/circulate/circulate.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/circulate/circulate.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/circulate/circulate.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "circulate.app_wordpack.json",
+      "bytes": 5458,
+      "sha256": "1731bf7610278f333089f69e7466639584cc13f11d25d14b664f779de81f1a30"
+    }
+  ]
+}

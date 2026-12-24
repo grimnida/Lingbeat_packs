@@ -1,0 +1,188 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.series.core.v1",
+  "word": "series",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "일련",
+    "accepted_meanings_ko": [
+      "일련",
+      "연속",
+      "시리즈",
+      "잇따름",
+      "계속"
+    ],
+    "excluded_meanings_ko": [
+      "줄",
+      "붕괴",
+      "도미노",
+      "신호",
+      "무늬"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈsɪriːz",
+    "full_audio_asset_id": "assets/audio_tts/series/series.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈsɪ",
+        "cumulative_spelling": "se",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈsɪri",
+        "cumulative_spelling": "seri",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈsɪriːz",
+        "cumulative_spelling": "series",
+        "audio_asset_id": "assets/audio_tts/series/series.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/series/series.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "흐린 낮 잔잔한 바다: 같은 하양-빨강 줄무늬 등대 열 개가 수평선까지 한 줄 · 모두 꺼짐 → 가장 가까운 등대에 노란 불 → 빛줄기가 다음 등대에 닿아 켜지고, 또 다음 … 열 개가 차례로 수평선까지 켜짐 → 열 개 빛의 줄이 바다를 가로지름 (화면이 다가감) → 등대 열 개 줄 초록 윤곽 + \"일련\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "흐린 바다",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "beam1",
+          "beam2",
+          "beam3",
+          "beam4",
+          "beam5",
+          "beam6",
+          "beam7",
+          "beam8",
+          "beam9"
+        ],
+        "description_ko": "등대 사이 이어진 빛줄기",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "beam1",
+          "beam2",
+          "beam3",
+          "beam4",
+          "beam5",
+          "beam6",
+          "beam7",
+          "beam8",
+          "beam9",
+          "lhon0",
+          "lhon1",
+          "lhon2",
+          "lhon3",
+          "lhon4",
+          "lhon5",
+          "lhon6",
+          "lhon7",
+          "lhon8",
+          "lhon9",
+          "link"
+        ],
+        "description_ko": "차례로 켜진 등대 열 개 줄",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11250,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "하나씩 이어지는 일련의 불빛!!!",
+    "anchor_group_id": "lhon0"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "series",
+    "spelling_chunks": [
+      "se",
+      "seri",
+      "series"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/series/series.master.svg",
+    "motionRecipePath": "motion_recipes/series.motion.json",
+    "audioSpecPath": "assets/audio_tts/series/series.full.mp3",
+    "assetStatus": "generated"
+  }
+}

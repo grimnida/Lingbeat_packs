@@ -1,0 +1,171 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.recent.core.v1",
+  "word": "recent",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "최근의",
+    "accepted_meanings_ko": [
+      "최근의",
+      "최신의",
+      "새로운",
+      "얼마 전의",
+      "근래의"
+    ],
+    "excluded_meanings_ko": [
+      "고대의",
+      "매일의",
+      "빠른",
+      "이전의",
+      "영구적인"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈriːsənt",
+    "full_audio_asset_id": "assets/audio_tts/recent/recent.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈriː",
+        "cumulative_spelling": "re",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈriːsən",
+        "cumulative_spelling": "recen",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈriːsənt",
+        "cumulative_spelling": "recent",
+        "audio_asset_id": "assets/audio_tts/recent/recent.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/recent/recent.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 현관 앞 계단, 접힌 신문 더미 (아래일수록 누렇고 끝이 말림) · 화면 아래 내 두 손 → 돌돌 말린 신문 한 부가 포물선으로 날아옴 → 더미 맨 위에 착 떨어져 펼쳐짐 (새하얀 종이 · 진한 글줄) → 흰 신문과 누런 신문의 경계 · 내 손이 크게 멈춤 (흰 집중선) → 새 신문 윤곽 → 새 신문에서 내 손으로 막대 + \"최근의\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "step",
+          "stack"
+        ],
+        "description_ko": "현관 앞 계단",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "step",
+          "stack",
+          "hl",
+          "hr"
+        ],
+        "description_ko": "누렇게 바랜 신문 더미와 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "step",
+          "stack",
+          "hl",
+          "hr",
+          "paper",
+          "link"
+        ],
+        "description_ko": "맨 위에 막 놓인 새 신문",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "방금 온 따끈따끈한 최근의 신문!!!",
+    "anchor_group_id": "paper"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "recent",
+    "spelling_chunks": [
+      "re",
+      "recen",
+      "recent"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/recent/recent.master.svg",
+    "motionRecipePath": "motion_recipes/recent.motion.json",
+    "audioSpecPath": "assets/audio_tts/recent/recent.full.mp3",
+    "assetStatus": "generated"
+  }
+}

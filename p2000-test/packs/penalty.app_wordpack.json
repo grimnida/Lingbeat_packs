@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.penalty.core.v1",
+  "word": "penalty",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "처벌",
+    "accepted_meanings_ko": [
+      "처벌",
+      "벌",
+      "벌칙",
+      "불이익",
+      "제재"
+    ],
+    "excluded_meanings_ko": [
+      "속임수",
+      "반칙",
+      "벌금",
+      "지다",
+      "출발"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈpenəlti",
+    "full_audio_asset_id": "assets/audio_tts/penalty/penalty.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈpen",
+        "cumulative_spelling": "pen",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈpenəl",
+        "cumulative_spelling": "penal",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈpenəlti",
+        "cumulative_spelling": "penalty",
+        "audio_asset_id": "assets/audio_tts/penalty/penalty.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/penalty/penalty.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "옆에서 본 트랙: 출발선의 선수들 · 깃발 든 심판 → 깃발이 내려가기 전에 노란 조끼 선수가 먼저 튀어 나감 → 심판이 손바닥으로 멈춤 → 열 걸음 뒤 바닥에 흰 줄을 새로 긋고 그 선수를 혼자 세움 (주황 톱니) → 어깨가 처짐 · 앞줄은 그대로 → 뒤로 물린 출발선 + 선수 초록 윤곽 + \"처벌\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "startline",
+          "five"
+        ],
+        "description_ko": "출발선의 선수들",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "startline",
+          "five",
+          "ref_e"
+        ],
+        "description_ko": "멈추게 한 심판",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "startline",
+          "five",
+          "ref_e",
+          "newline",
+          "yellow",
+          "link"
+        ],
+        "description_ko": "혼자 뒤로 물린 출발선 — 처벌",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "뒤로 물린 처벌!!!",
+    "anchor_group_id": "yellow"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "penalty",
+    "spelling_chunks": [
+      "pen",
+      "penal",
+      "penalty"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/penalty/penalty.master.svg",
+    "motionRecipePath": "motion_recipes/penalty.motion.json",
+    "audioSpecPath": "assets/audio_tts/penalty/penalty.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.naked.core.v1",
+  "word": "naked",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "벌거벗은",
+    "accepted_meanings_ko": [
+      "벌거벗은",
+      "알몸의",
+      "나체의",
+      "옷을 벗은",
+      "맨몸의",
+      "드러난"
+    ],
+    "excluded_meanings_ko": [
+      "대머리의",
+      "마른",
+      "추운",
+      "깨끗한",
+      "수줍은"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈneɪkɪd",
+    "full_audio_asset_id": "assets/audio_tts/naked/naked.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈneɪ",
+        "cumulative_spelling": "na",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈneɪk",
+        "cumulative_spelling": "nak",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈneɪkɪd",
+        "cumulative_spelling": "naked",
+        "audio_asset_id": "assets/audio_tts/naked/naked.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/naked/naked.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "헛간 바닥, 털이 복슬복슬한 양 · 털 가슴 한가운데 은색 지퍼 → 양이 앞발로 지퍼 손잡이를 쭉 내림 → 털이 외투처럼 벌어져 어깨에서 미끄러져 바닥에 털썩, 털 하나 없는 연살구빛 양이 남음 → 털 없는 양으로 다가감 (흰 집중선) → 두 앞발로 몸을 가리며 움찔 → 양 핑크 → 몸통에서 바닥의 털 외투 더미 쪽 초록 막대 + \"벌거벗은\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "헛간 바닥",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "pile"
+        ],
+        "description_ko": "바닥에 떨어진 털 외투 더미",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "pile",
+          "sheep",
+          "link"
+        ],
+        "description_ko": "털 하나 없는 양",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12400,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "털을 벗어 벌거벗은!!!",
+    "anchor_group_id": "sheep"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "naked",
+    "spelling_chunks": [
+      "na",
+      "nak",
+      "naked"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/naked/naked.master.svg",
+    "motionRecipePath": "motion_recipes/naked.motion.json",
+    "audioSpecPath": "assets/audio_tts/naked/naked.full.mp3",
+    "assetStatus": "generated"
+  }
+}

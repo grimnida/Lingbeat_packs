@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.eliminate.core.v1",
+  "word": "eliminate",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "제거하다",
+    "accepted_meanings_ko": [
+      "제거하다",
+      "없애다",
+      "없애 버리다",
+      "퇴치하다",
+      "근절하다",
+      "박멸하다"
+    ],
+    "excluded_meanings_ko": [
+      "청소하다",
+      "줄이다",
+      "덮다",
+      "치료하다",
+      "모으다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ɪˈlɪmɪneɪt",
+    "full_audio_asset_id": "assets/audio_tts/eliminate/eliminate.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ɪ",
+        "cumulative_spelling": "e",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ɪˈlɪmɪ",
+        "cumulative_spelling": "elimi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ɪˈlɪmɪneɪt",
+        "cumulative_spelling": "eliminate",
+        "audio_asset_id": "assets/audio_tts/eliminate/eliminate.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/eliminate/eliminate.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 연구실 책상: 큰 지구본의 대륙마다 짧은 다리가 달린 보라색 병균 점이 잔뜩 · 옆 액자에 마스크 쓴 사람들 사진 → 내 손이 주사기 몸통이 손잡이인 큰 붓으로 첫 대륙을 쓱 훑자 점이 모두 사라짐 → 다음 대륙도 쓱 — 점 0 → 다음 대륙도 0 → 마지막 작은 섬에 점 하나 · 붓끝이 톡 닿자 사라짐 → 점 하나 없는 깨끗한 지구본 (화면이 다가감) → 붓을 쥔 내 손 핑크 → 초록 화살표 + \"제거하다\" → 지구본 전체 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "photo"
+        ],
+        "description_ko": "연구실 책상과 마스크 사진 액자",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "photo"
+        ],
+        "description_ko": "연구실 책상",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "photo",
+          "globe",
+          "hand",
+          "link"
+        ],
+        "description_ko": "병균 점이 하나도 없는 지구본과 붓을 쥔 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 15300,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "병균을 모두 제거했어!!!",
+    "anchor_group_id": "globe"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "eliminate",
+    "spelling_chunks": [
+      "e",
+      "elimi",
+      "eliminate"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/eliminate/eliminate.master.svg",
+    "motionRecipePath": "motion_recipes/eliminate.motion.json",
+    "audioSpecPath": "assets/audio_tts/eliminate/eliminate.full.mp3",
+    "assetStatus": "generated"
+  }
+}

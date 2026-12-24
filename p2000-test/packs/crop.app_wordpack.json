@@ -1,0 +1,180 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.crop.core.v1",
+  "word": "crop",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "농작물",
+    "accepted_meanings_ko": [
+      "농작물",
+      "작물",
+      "곡물",
+      "수확물",
+      "농산물"
+    ],
+    "excluded_meanings_ko": [
+      "수확",
+      "채소",
+      "농장",
+      "씨앗",
+      "곡식"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "krɑːp",
+    "full_audio_asset_id": "assets/audio_tts/crop/crop.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "kr",
+        "cumulative_spelling": "cr",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "krɑː",
+        "cumulative_spelling": "cro",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "krɑːp",
+        "cumulative_spelling": "crop",
+        "audio_asset_id": "assets/audio_tts/crop/crop.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/crop/crop.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "빈 밭의 흙 이랑 세 줄 · 밀짚모자 농부가 씨앗 주머니를 듦 · 오른쪽 위 오두막 벽에 작은 달력 → 농부가 이랑마다 씨앗을 톡톡 심음 → 달력이 넘어갈 때마다 밭이 자람: ① 줄마다 작은 싹 ② 무릎 높이 ③ 키 큰 옥수수 두 줄과 통통한 배추 한 줄이 가득 → 줄지어 다 자란 밭으로 화면이 다가감 (오두막 · 하늘 회색) → 농부가 옥수수를 따서 바구니에 → 옥수수 · 배추 세 줄에 초록 윤곽 + \"농작물\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "hut",
+          "cal"
+        ],
+        "description_ko": "밭과 오두막 달력",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "hut",
+          "cal",
+          "f_pick"
+        ],
+        "description_ko": "바구니를 든 농부",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "hut",
+          "cal",
+          "f_pick",
+          "full_r0c0",
+          "full_r0c1",
+          "full_r0c2",
+          "full_r0c3",
+          "full_r1c0",
+          "full_r1c1",
+          "full_r1c2",
+          "full_r1c3",
+          "full_r2c0",
+          "full_r2c1",
+          "full_r2c2",
+          "full_r2c3",
+          "link"
+        ],
+        "description_ko": "줄지어 다 자란 옥수수와 배추 — 농작물",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "밭에서 기른 농작물!!!",
+    "anchor_group_id": "full_r0c0"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "crop",
+    "spelling_chunks": [
+      "cr",
+      "cro",
+      "crop"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/crop/crop.master.svg",
+    "motionRecipePath": "motion_recipes/crop.motion.json",
+    "audioSpecPath": "assets/audio_tts/crop/crop.full.mp3",
+    "assetStatus": "generated"
+  }
+}

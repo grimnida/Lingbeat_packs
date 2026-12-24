@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.bold.core.v1",
+  "word": "bold",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "bold.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/bold.motion.json",
+    "fallback_svg_path": "assets/images/bold/bold.master.svg",
+    "artboard": "bold",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/bold/bold.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/bold/bold.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/bold/bold.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/bold/bold.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "bold.app_wordpack.json",
+      "bytes": 4960,
+      "sha256": "131afd0f300069b17dd3c7d8568dcc8d64e3f747200f324817b937eaf280abea"
+    }
+  ]
+}

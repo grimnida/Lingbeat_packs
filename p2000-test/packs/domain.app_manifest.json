@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.domain.core.v1",
+  "word": "domain",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "domain.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/domain.motion.json",
+    "fallback_svg_path": "assets/images/domain/domain.master.svg",
+    "artboard": "domain",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/domain/domain.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/domain/domain.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/domain/domain.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/domain/domain.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "domain.app_wordpack.json",
+      "bytes": 4841,
+      "sha256": "9e9b0f1f964cba4dc436f7347cf863a0b47b5db6c066bad4db8ad6a0ef952b3a"
+    }
+  ]
+}

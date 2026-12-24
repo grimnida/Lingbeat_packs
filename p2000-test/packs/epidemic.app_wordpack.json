@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.epidemic.core.v1",
+  "word": "epidemic",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "전염병",
+    "accepted_meanings_ko": [
+      "전염병",
+      "유행병",
+      "역병",
+      "감염병",
+      "전염병 유행",
+      "돌림병"
+    ],
+    "excluded_meanings_ko": [
+      "독감",
+      "증상",
+      "병원",
+      "확산",
+      "백신"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˌepɪˈdemɪk",
+    "full_audio_asset_id": "assets/audio_tts/epidemic/epidemic.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˌepɪ",
+        "cumulative_spelling": "epi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˌepɪˈdem",
+        "cumulative_spelling": "epidem",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˌepɪˈdemɪk",
+        "cumulative_spelling": "epidemic",
+        "audio_asset_id": "assets/audio_tts/epidemic/epidemic.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/epidemic/epidemic.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "언덕 마을, 얼굴 달린 작은 집 7채가 다닥다닥 · 모두 눈을 말똥말똥 → 맨 왼쪽 집이 굴뚝으로 재채기 구름을 뿜고 지붕이 붉어짐 → 구름이 집에서 집으로 건너가며 한 채씩 지붕이 붉어지고 체온계 · 얼음주머니를 단 채 기울어 축 처짐 → 일곱째 집까지 앓아누움 (화면이 마을로 다가감) → 7채 모두 기운 채 머묾 → 집 7채 초록 윤곽 + \"전염병\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "언덕 마을",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "houseA"
+        ],
+        "description_ko": "처음 앓아누운 집",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "houseA",
+          "houseB",
+          "houseC",
+          "houseD",
+          "houseE",
+          "houseF",
+          "houseG",
+          "link"
+        ],
+        "description_ko": "차례로 앓아누운 마을 전체",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11750,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "마을에 번진 전염병!!!",
+    "anchor_group_id": "houseA"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "epidemic",
+    "spelling_chunks": [
+      "epi",
+      "epidem",
+      "epidemic"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/epidemic/epidemic.master.svg",
+    "motionRecipePath": "motion_recipes/epidemic.motion.json",
+    "audioSpecPath": "assets/audio_tts/epidemic/epidemic.full.mp3",
+    "assetStatus": "generated"
+  }
+}

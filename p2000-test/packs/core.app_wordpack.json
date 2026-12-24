@@ -1,0 +1,164 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.core.core.v1",
+  "word": "core",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "핵심적인",
+    "accepted_meanings_ko": [
+      "핵심적인",
+      "중심의",
+      "핵심의",
+      "가장 중요한",
+      "근본적인",
+      "주요한"
+    ],
+    "excluded_meanings_ko": [
+      "기본적인",
+      "키 큰",
+      "안정된",
+      "부서지기 쉬운",
+      "숨겨진"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "kɔːr",
+    "full_audio_asset_id": "assets/audio_tts/core/core.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "k",
+        "cumulative_spelling": "c",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "kɔː",
+        "cumulative_spelling": "co",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "kɔːr",
+        "cumulative_spelling": "core",
+        "audio_asset_id": "assets/audio_tts/core/core.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/core/core.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "바람 부는 들판: 큰 나무의 가지 · 잎 · 빨간 열매가 모두 떨어져 공중에 흩어져 떠 있고 가운데 굵은 줄기 하나만 서 있음 → 줄기 속 노란 빛 줄이 아래에서 위로 차오름 → 흩어진 것들이 줄기 쪽으로 끌려와 굵은 가지 → 잔가지 → 잎 → 열매 차례로 착 착 붙어 나무가 됨 (화면이 줄기로 다가감) → 가지는 연회색 · 줄기만 원목색 → 줄기 표시 + 꼭대기로 막대 \"핵심적인\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "들판",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "tree"
+        ],
+        "description_ko": "가지 · 잎 · 열매가 붙은 나무",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "tree",
+          "trunk",
+          "link"
+        ],
+        "description_ko": "모든 것이 뻗어 나온 가운데 줄기",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12500,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "모든 것을 받치는 핵심적인 줄기!!!",
+    "anchor_group_id": "trunk"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "core",
+    "spelling_chunks": [
+      "c",
+      "co",
+      "core"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/core/core.master.svg",
+    "motionRecipePath": "motion_recipes/core.motion.json",
+    "audioSpecPath": "assets/audio_tts/core/core.full.mp3",
+    "assetStatus": "generated"
+  }
+}

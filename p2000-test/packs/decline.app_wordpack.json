@@ -1,0 +1,181 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.decline.core.v1",
+  "word": "decline",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "감소",
+    "accepted_meanings_ko": [
+      "감소",
+      "하락",
+      "줄어듦",
+      "쇠퇴",
+      "감퇴",
+      "저하"
+    ],
+    "excluded_meanings_ko": [
+      "사라짐",
+      "떠남",
+      "손실",
+      "부족",
+      "성장"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "dɪˈklaɪn",
+    "full_audio_asset_id": "assets/audio_tts/decline/decline.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "dɪ",
+        "cumulative_spelling": "de",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "dɪˈkl",
+        "cumulative_spelling": "decl",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "dɪˈklaɪn",
+        "cumulative_spelling": "decline",
+        "audio_asset_id": "assets/audio_tts/decline/decline.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/decline/decline.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "넓은 들판 바닥에 흰 페인트 그래프 가로축 · 첫 칸에 나무가 빽빽이 뭉친 높은 숲 막대 (2000) → 다음 칸에 더 낮은 숲 막대가 솟음 (2005) → 더 낮은 막대 (2010) → 나무 몇 그루뿐인 가장 낮은 막대 (2015) · 계단처럼 내려가는 숲 막대 넷 (화면이 막대 넷으로 다가감) → 네 막대 묶음 초록 윤곽 + \"감소\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "axis",
+          "yr1",
+          "yr2",
+          "yr3",
+          "yr4"
+        ],
+        "description_ko": "들판과 흰 그래프 축",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "axis",
+          "yr1",
+          "yr2",
+          "yr3",
+          "yr4",
+          "bar1"
+        ],
+        "description_ko": "빽빽한 첫 숲 막대",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "axis",
+          "yr1",
+          "yr2",
+          "yr3",
+          "yr4",
+          "bar1",
+          "bar2",
+          "bar3",
+          "bar4",
+          "link"
+        ],
+        "description_ko": "갈수록 낮아지는 숲 막대 넷",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "숲이 갈수록 줄어드는 감소!!!",
+    "anchor_group_id": "bar4"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "decline",
+    "spelling_chunks": [
+      "de",
+      "decl",
+      "decline"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/decline/decline.master.svg",
+    "motionRecipePath": "motion_recipes/decline.motion.json",
+    "audioSpecPath": "assets/audio_tts/decline/decline.full.mp3",
+    "assetStatus": "generated"
+  }
+}

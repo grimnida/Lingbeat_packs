@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.resolution.core.v1",
+  "word": "resolution",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "해결",
+    "accepted_meanings_ko": [
+      "해결",
+      "해결책",
+      "해소",
+      "타결",
+      "분쟁 해결",
+      "해결함"
+    ],
+    "excluded_meanings_ko": [
+      "합의",
+      "협력",
+      "갈등",
+      "결정",
+      "매듭"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˌrezəˈluːʃn",
+    "full_audio_asset_id": "assets/audio_tts/resolution/resolution.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˌrez",
+        "cumulative_spelling": "res",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˌrezəˈluː",
+        "cumulative_spelling": "resolu",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˌrezəˈluːʃn",
+        "cumulative_spelling": "resolution",
+        "audio_asset_id": "assets/audio_tts/resolution/resolution.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/resolution/resolution.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "방 안 · 탁자 양쪽 두 어른이 팔짱 끼고 등을 돌림 · 탁자 위 굵은 밧줄이 수박만 한 매듭으로 꽉 엉킴 → 한 사람이 돌아앉고 상대도 돌아앉음 → 둘이 번갈아 말할 때마다 (빈 말풍선) 매듭 고리가 하나씩 풀림 → 마지막 풀림이 가장 크고 느림 · 곧은 밧줄 한 가닥만 남음 (화면이 다가감 · 흰 집중선) → 두 사람이 줄 양 끝을 쥐고 마주 앉음 → 곧은 밧줄 초록 윤곽 + \"해결\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "table"
+        ],
+        "description_ko": "방 안의 탁자",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "table",
+          "c_f",
+          "d_f"
+        ],
+        "description_ko": "돌아앉아 마주 본 두 어른",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "table",
+          "c_f",
+          "d_f",
+          "rope",
+          "link"
+        ],
+        "description_ko": "매듭이 다 풀린 곧은 밧줄 — 해결",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11650,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "엉킨 문제의 해결!!!",
+    "anchor_group_id": "rope"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "resolution",
+    "spelling_chunks": [
+      "res",
+      "resolu",
+      "resolution"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/resolution/resolution.master.svg",
+    "motionRecipePath": "motion_recipes/resolution.motion.json",
+    "audioSpecPath": "assets/audio_tts/resolution/resolution.full.mp3",
+    "assetStatus": "generated"
+  }
+}

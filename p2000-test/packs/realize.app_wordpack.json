@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.realize.core.v1",
+  "word": "realize",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "깨닫다",
+    "accepted_meanings_ko": [
+      "깨닫다",
+      "알아차리다",
+      "실감하다",
+      "실현하다"
+    ],
+    "excluded_meanings_ko": [
+      "발견하다",
+      "잊다",
+      "기억하다",
+      "놓치다",
+      "보다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈriːəlaɪz",
+    "full_audio_asset_id": "assets/audio_tts/realize/realize.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈriː",
+        "cumulative_spelling": "re",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈriːəl",
+        "cumulative_spelling": "real",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈriːəlaɪz",
+        "cumulative_spelling": "realize",
+        "audio_asset_id": "assets/audio_tts/realize/realize.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/realize/realize.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "아침 동네, 언덕 위 시계탑 학교 반대쪽으로 버스가 떠남 → 버스 창가의 여학생은 책을 읽고 창밖 학교는 점점 작아짐 → 책장을 넘기다 고개를 들어 창밖을 봄 → 창에 비친 학교가 그림 한 장으로 떨어져 나와 이마로 날아가 딱 들어감 → 책장을 넘기던 손이 멈추고 온몸이 굳음 (화면이 다가감) → 여학생 핑크 → 이마에서 창 속 학교로 초록 화살표 + \"깨닫다\" → 그 창 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "view",
+          "floor",
+          "inside"
+        ],
+        "description_ko": "버스 안 창가",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "view",
+          "floor",
+          "inside"
+        ],
+        "description_ko": "버스 안 창가",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "view",
+          "floor",
+          "inside",
+          "school",
+          "girl",
+          "link"
+        ],
+        "description_ko": "굳은 여학생과 창밖의 작아진 학교",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14300,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "버스를 잘못 탔다는 걸 이제야 깨닫다!!!",
+    "anchor_group_id": "girl"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "realize",
+    "spelling_chunks": [
+      "re",
+      "real",
+      "realize"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/realize/realize.master.svg",
+    "motionRecipePath": "motion_recipes/realize.motion.json",
+    "audioSpecPath": "assets/audio_tts/realize/realize.full.mp3",
+    "assetStatus": "generated"
+  }
+}

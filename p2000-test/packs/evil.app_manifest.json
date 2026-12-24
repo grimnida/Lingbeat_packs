@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.evil.core.v1",
+  "word": "evil",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "evil.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/evil.motion.json",
+    "fallback_svg_path": "assets/images/evil/evil.master.svg",
+    "artboard": "evil",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/evil/evil.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/evil/evil.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/evil/evil.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/evil/evil.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "evil.app_wordpack.json",
+      "bytes": 4825,
+      "sha256": "557bd4a4b3a3a1e634b47ad71c08027c9e6572d37ddae90eb803110e14b1a6e5"
+    }
+  ]
+}

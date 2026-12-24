@@ -1,0 +1,173 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.diameter.core.v1",
+  "word": "diameter",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "지름",
+    "accepted_meanings_ko": [
+      "지름",
+      "직경",
+      "원을 가로지르는 선",
+      "가운데를 지나는 선"
+    ],
+    "excluded_meanings_ko": [
+      "반지름",
+      "길이",
+      "원",
+      "재다",
+      "거리"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "daɪˈæmɪtər",
+    "full_audio_asset_id": "assets/audio_tts/diameter/diameter.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "daɪ",
+        "cumulative_spelling": "di",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "daɪˈæm",
+        "cumulative_spelling": "diam",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "daɪˈæmɪtər",
+        "cumulative_spelling": "diameter",
+        "audio_asset_id": "assets/audio_tts/diameter/diameter.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/diameter/diameter.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "까만 우주에 화면 가득 둥근 은빛 위성 원반 (가운데 금색 허브) · 왼쪽 끝에 작은 우주인 → 줄자 고리를 원반 왼쪽 끝에 철컥 걺 → 우주인이 등 분사로 날아가며 노란 줄자 띠가 풀려 허브 위를 지나 (허브 반짝) 오른쪽 끝까지 → 화면이 물러나 원반을 가로지른 띠 한 줄 (흰 집중선) → 옆에 작은 지구 · 우주인이 띠를 팽팽히 당김 → 띠 초록 윤곽 + \"지름\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "stars",
+          "disc",
+          "earth"
+        ],
+        "description_ko": "우주의 둥근 위성 원반",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "stars",
+          "disc",
+          "earth",
+          "astro",
+          "hook"
+        ],
+        "description_ko": "줄자를 쥔 우주인과 고리",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "stars",
+          "disc",
+          "earth",
+          "astro",
+          "hook",
+          "band",
+          "link"
+        ],
+        "description_ko": "끝 – 허브 – 끝을 가로지른 줄자 띠",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11050,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "원반의 지름!!!",
+    "anchor_group_id": "band"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "diameter",
+    "spelling_chunks": [
+      "di",
+      "diam",
+      "diameter"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/diameter/diameter.master.svg",
+    "motionRecipePath": "motion_recipes/diameter.motion.json",
+    "audioSpecPath": "assets/audio_tts/diameter/diameter.full.mp3",
+    "assetStatus": "generated"
+  }
+}

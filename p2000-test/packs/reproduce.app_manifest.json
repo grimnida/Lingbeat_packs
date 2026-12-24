@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.reproduce.core.v1",
+  "word": "reproduce",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "reproduce.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/reproduce.motion.json",
+    "fallback_svg_path": "assets/images/reproduce/reproduce.master.svg",
+    "artboard": "reproduce",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/reproduce/reproduce.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/reproduce/reproduce.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/reproduce/reproduce.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/reproduce/reproduce.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "reproduce.app_wordpack.json",
+      "bytes": 5054,
+      "sha256": "e34d6a773225b079a68e3af47153b46d5047c0a6bee1b7d1dab7bdc5147c2f87"
+    }
+  ]
+}

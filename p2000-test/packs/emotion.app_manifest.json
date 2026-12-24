@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.emotion.core.v1",
+  "word": "emotion",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "emotion.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/emotion.motion.json",
+    "fallback_svg_path": "assets/images/emotion/emotion.master.svg",
+    "artboard": "emotion",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/emotion/emotion.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/emotion/emotion.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/emotion/emotion.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/emotion/emotion.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "emotion.app_wordpack.json",
+      "bytes": 4557,
+      "sha256": "93d91e658c89f0460becd28afbc2455dfdd47e127f9fd01e5c660c9c5353a6fa"
+    }
+  ]
+}

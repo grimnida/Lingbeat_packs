@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.recollect.core.v1",
+  "word": "recollect",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "recollect.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/recollect.motion.json",
+    "fallback_svg_path": "assets/images/recollect/recollect.master.svg",
+    "artboard": "recollect",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/recollect/recollect.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/recollect/recollect.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/recollect/recollect.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/recollect/recollect.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "recollect.app_wordpack.json",
+      "bytes": 4777,
+      "sha256": "ecf7087d8c4bbc085aacb3e1ac6f8f729bb6e1378e0a79512aac9483eabc2461"
+    }
+  ]
+}

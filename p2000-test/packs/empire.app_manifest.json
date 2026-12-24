@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.empire.core.v1",
+  "word": "empire",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "empire.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/empire.motion.json",
+    "fallback_svg_path": "assets/images/empire/empire.master.svg",
+    "artboard": "empire",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/empire/empire.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/empire/empire.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/empire/empire.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/empire/empire.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "empire.app_wordpack.json",
+      "bytes": 4837,
+      "sha256": "b7f9b0211aa34fe1a2a3c241c6685d13ed83851bef79c69b60d06ca7c1dda912"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.gather.core.v1",
+  "word": "gather",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "gather.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/gather.motion.json",
+    "fallback_svg_path": "assets/images/gather/gather.master.svg",
+    "artboard": "gather",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/gather/gather.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/gather/gather.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/gather/gather.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/gather/gather.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "gather.app_wordpack.json",
+      "bytes": 4832,
+      "sha256": "79cd8e3d5bf046bb1b6ef480376c3169a9d8d160d55d9bb4aae9e7439f306332"
+    }
+  ]
+}

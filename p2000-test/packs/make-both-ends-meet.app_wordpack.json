@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.make-both-ends-meet.core.v1",
+  "word": "make ends meet",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "수입·지출을 맞추다",
+    "accepted_meanings_ko": [
+      "수입·지출을 맞추다",
+      "수입과 지출을 맞추다",
+      "빚을 지지 않고 지내다",
+      "겨우 살아가다",
+      "생활비를 맞추다",
+      "근근이 살아가다"
+    ],
+    "excluded_meanings_ko": [
+      "다 갚다",
+      "저축하다",
+      "여유가 있다",
+      "다 떨어지다",
+      "포장하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "meɪk ɛndz miːt",
+    "full_audio_asset_id": "assets/audio_tts/make-both-ends-meet/make-both-ends-meet.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "meɪk",
+        "cumulative_spelling": "make",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "meɪk ɛndz",
+        "cumulative_spelling": "make ends",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "meɪk ɛndz miːt",
+        "cumulative_spelling": "make ends meet",
+        "audio_asset_id": "assets/audio_tts/make-both-ends-meet/make-both-ends-meet.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/make-both-ends-meet/make-both-ends-meet.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 보는 방, 내 앞에 집 · 장바구니 · 전구 · 버스 그림이 있는 갈색 상자 · 내 두 손에 지폐를 이어 붙인 긴 띠 → 띠로 상자를 한 바퀴 두름 → 앞에서 두 끝이 한 뼘 모자람 → 두 손이 양끝을 힘껏 당김 (팔이 떨림) · 틈이 손가락 하나만큼 → 끝내 두 끝이 겨우 닿고 클립이 딸깍 (화면이 이음매로 다가감 · 주황 톱니 약하게) → 띠는 팽팽 · 손가락을 턺 → 내 두 손 핑크 → 띠 왼쪽에서 이음매를 지나 오른쪽까지 초록 막대 + \"수입·지출을 맞추다\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "box"
+        ],
+        "description_ko": "생활 상자",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "box",
+          "hl",
+          "hr"
+        ],
+        "description_ko": "지폐 띠의 두 끝을 당기는 내 두 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "box",
+          "hl",
+          "hr",
+          "clip",
+          "link"
+        ],
+        "description_ko": "두 끝이 겨우 맞닿아 클립으로 물린 지폐 띠",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13400,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "겨우 수입·지출을 맞췄어!!!",
+    "anchor_group_id": "box"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "make ends meet",
+    "spelling_chunks": [
+      "make",
+      "make ends",
+      "make ends meet"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/make-both-ends-meet/make-both-ends-meet.master.svg",
+    "motionRecipePath": "motion_recipes/make-both-ends-meet.motion.json",
+    "audioSpecPath": "assets/audio_tts/make-both-ends-meet/make-both-ends-meet.full.mp3",
+    "assetStatus": "generated"
+  }
+}

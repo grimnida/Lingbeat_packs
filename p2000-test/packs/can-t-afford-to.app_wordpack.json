@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.can-t-afford-to.core.v1",
+  "word": "can't afford to",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "할 여유가 없다",
+    "accepted_meanings_ko": [
+      "할 여유가 없다",
+      "살 돈이 없다",
+      "살 여유가 없다",
+      "감당할 수 없다",
+      "형편이 안 되다"
+    ],
+    "excluded_meanings_ko": [
+      "포기하다",
+      "거절하다",
+      "낭비하다",
+      "저축하다",
+      "할 수 없다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "kænt əˈfɔːrd tə",
+    "full_audio_asset_id": "assets/audio_tts/can-t-afford-to/can-t-afford-to.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "kænt",
+        "cumulative_spelling": "can't",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "kænt əˈfɔːrd",
+        "cumulative_spelling": "can't afford",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "kænt əˈfɔːrd tə",
+        "cumulative_spelling": "can't afford to",
+        "audio_asset_id": "assets/audio_tts/can-t-afford-to/can-t-afford-to.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/can-t-afford-to/can-t-afford-to.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈높이 신발 가게, 나무 진열대 가운데 빨간 운동화 한 켤레와 작은 가격표 → 내 오른손이 화면 아래에서 운동화 쪽으로 뻗어 감 → 내 왼손이 갈색 지갑을 열어 뒤집음 → 동전 두 개만 딸깍 떨어져 손바닥에 받히고 지갑 안이 텅 빔, 뻗던 오른손이 운동화 한 뼘 앞에서 멈춤 (화면이 다가감) → 오른손이 천천히 처지며 물러남, 운동화는 그대로 → 지갑 든 내 손 핑크 → 초록 화살표 + \"할 여유가 없다\" → 운동화 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "hr"
+        ],
+        "description_ko": "신발 가게 진열대의 빨간 운동화",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "hr",
+          "hw",
+          "coins"
+        ],
+        "description_ko": "운동화로 뻗는 내 오른손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "hr",
+          "hw",
+          "coins",
+          "shelf",
+          "link"
+        ],
+        "description_ko": "뒤집은 빈 지갑과 동전 두 개",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11900,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "돈이 모자라 할 여유가 없다!!!",
+    "anchor_group_id": "shelf"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "can't afford to",
+    "spelling_chunks": [
+      "can't",
+      "can't afford",
+      "can't afford to"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/can-t-afford-to/can-t-afford-to.master.svg",
+    "motionRecipePath": "motion_recipes/can-t-afford-to.motion.json",
+    "audioSpecPath": "assets/audio_tts/can-t-afford-to/can-t-afford-to.full.mp3",
+    "assetStatus": "generated"
+  }
+}

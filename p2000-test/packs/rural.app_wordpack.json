@@ -1,0 +1,175 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.rural.core.v1",
+  "word": "rural",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "시골의",
+    "accepted_meanings_ko": [
+      "시골의",
+      "농촌의",
+      "지방의",
+      "전원의",
+      "시골 같은"
+    ],
+    "excluded_meanings_ko": [
+      "도시의",
+      "자연의",
+      "지역의",
+      "외딴",
+      "평화로운"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈrʊrəl",
+    "full_audio_asset_id": "assets/audio_tts/rural/rural.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "rʊ",
+        "cumulative_spelling": "ru",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈrʊr",
+        "cumulative_spelling": "rur",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈrʊrəl",
+        "cumulative_spelling": "rural",
+        "audio_asset_id": "assets/audio_tts/rural/rural.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/rural/rural.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 버스 창가: 창밖에 빽빽한 빌딩 · 차 · 신호등이 빠르게 지나감, 창턱에 내 손 → 빌딩이 점점 낮아짐 → 마지막 빌딩이 빠져나가며 확 트임 → 논밭 한가운데 낮은 집들이 모인 마을 · 경운기 → 버스가 섬, 창 안이 논밭과 낮은 집들로 꽉 참 (화면이 다가감 · 흰 집중선) → 논에서 사람 둘이 허리 굽혀 일함 → 마을 핑크 + 오른쪽 아래 막대 + \"시골의\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "wall",
+          "win"
+        ],
+        "description_ko": "버스 창틀과 창턱의 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "wall",
+          "win",
+          "fields",
+          "tiller",
+          "fa",
+          "fb"
+        ],
+        "description_ko": "창밖 논밭 · 경운기 · 일하는 사람",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "wall",
+          "win",
+          "fields",
+          "tiller",
+          "fa",
+          "fb",
+          "village",
+          "link"
+        ],
+        "description_ko": "논밭 가운데 낮은 집들이 모인 마을",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12800,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "빌딩 대신 논밭과 낮은 집! 시골의!!!",
+    "anchor_group_id": "village"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "rural",
+    "spelling_chunks": [
+      "ru",
+      "rur",
+      "rural"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/rural/rural.master.svg",
+    "motionRecipePath": "motion_recipes/rural.motion.json",
+    "audioSpecPath": "assets/audio_tts/rural/rural.full.mp3",
+    "assetStatus": "generated"
+  }
+}

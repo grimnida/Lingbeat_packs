@@ -1,0 +1,165 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.satellite.core.v1",
+  "word": "satellite",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "인공위성",
+    "accepted_meanings_ko": [
+      "인공위성",
+      "위성",
+      "인공 위성"
+    ],
+    "excluded_meanings_ko": [
+      "로켓",
+      "달",
+      "행성",
+      "안테나",
+      "우주선"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈsætəlaɪt",
+    "full_audio_asset_id": "assets/audio_tts/satellite/satellite.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈsæ",
+        "cumulative_spelling": "sa",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈsætəl",
+        "cumulative_spelling": "satel",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈsætəlaɪt",
+        "cumulative_spelling": "satellite",
+        "audio_asset_id": "assets/audio_tts/satellite/satellite.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/satellite/satellite.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 · 자동차 조수석: 계기판 옆 길 안내 화면에 도로 지도와 파란 화살표 → 차가 갈림길에서 꺾자 화살표도 꺾임 → 화면 위로 흰 점선이 쭉 올라가고 화면이 점선을 따라 차 위 → 구름 → 하늘 너머로 → 둥근 지구 가장자리 위 궤도를 천천히 도는 기계 (금빛 상자 몸통 · 짙은 파랑 판 날개 · 아래로 향한 흰 접시) · 접시에서 흰 점선이 아래로 (별 회색) → 기계가 궤도를 따라 조금 움직임 → 기계 초록 윤곽 + \"인공위성\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "space"
+        ],
+        "description_ko": "우주 · 별",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "space",
+          "earth",
+          "orbit",
+          "signal"
+        ],
+        "description_ko": "지구 가장자리 · 궤도 · 아래로 내려가는 점선",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "space",
+          "earth",
+          "orbit",
+          "signal",
+          "sat",
+          "link"
+        ],
+        "description_ko": "지구 둘레를 도는 기계 한 대",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "지구 둘레를 도는 인공위성!!!",
+    "anchor_group_id": "sat"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "satellite",
+    "spelling_chunks": [
+      "sa",
+      "satel",
+      "satellite"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/satellite/satellite.master.svg",
+    "motionRecipePath": "motion_recipes/satellite.motion.json",
+    "audioSpecPath": "assets/audio_tts/satellite/satellite.full.mp3",
+    "assetStatus": "generated"
+  }
+}

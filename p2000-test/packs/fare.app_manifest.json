@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.fare.core.v1",
+  "word": "fare",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "fare.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/fare.motion.json",
+    "fallback_svg_path": "assets/images/fare/fare.master.svg",
+    "artboard": "fare",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/fare/fare.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/fare/fare.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/fare/fare.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/fare/fare.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "fare.app_wordpack.json",
+      "bytes": 4737,
+      "sha256": "a9ff45e338234d885b44383600c4070a0b32d22a8c88c300d9de5b90d841ced3"
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.evaluate.core.v1",
+  "word": "evaluate",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "평가하다",
+    "accepted_meanings_ko": [
+      "평가하다",
+      "심사하다",
+      "판단하다",
+      "가늠하다",
+      "매기다"
+    ],
+    "excluded_meanings_ko": [
+      "검사하다",
+      "비교하다",
+      "칭찬하다",
+      "노래하다",
+      "고르다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ɪˈvæljueɪt",
+    "full_audio_asset_id": "assets/audio_tts/evaluate/evaluate.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ɪ",
+        "cumulative_spelling": "e",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ɪˈvæl",
+        "cumulative_spelling": "eval",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ɪˈvæljueɪt",
+        "cumulative_spelling": "evaluate",
+        "audio_asset_id": "assets/audio_tts/evaluate/evaluate.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/evaluate/evaluate.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "노래 대회장, 무대 위 참가자가 노래 (음표) · 책상의 심사위원이 지켜봄 (시선 점선) → 모두 멈추고 심사위원 \"하나씩 볼까\" → 주황 심사표가 크게 펼쳐짐 (입 · 음표 · 메트로놈 세 줄) → 첫 줄 별 셋 → 둘째 줄 별 둘 · \"음…\" → 셋째 줄 별 둘, 펜이 머문 뒤 하나 더 → 펜을 떼는 순간 표 · 펜 · 참가자가 한 화면 (다가감) → 담담한 참가자 → 심사위원 핑크 → 초록 화살표 + \"평가하다\" → 참가자 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "stage"
+        ],
+        "description_ko": "노래 대회장 무대",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "stage",
+          "judge"
+        ],
+        "description_ko": "심사위원과 참가자",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "stage",
+          "judge",
+          "singer",
+          "sheet",
+          "star0",
+          "star1",
+          "star2",
+          "star3",
+          "star4",
+          "star5",
+          "star6",
+          "star7",
+          "link"
+        ],
+        "description_ko": "별 3 · 2 · 3 이 채워진 심사표",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 18100,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "노래를 평가했어!!!",
+    "anchor_group_id": "sheet"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "evaluate",
+    "spelling_chunks": [
+      "e",
+      "eval",
+      "evaluate"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/evaluate/evaluate.master.svg",
+    "motionRecipePath": "motion_recipes/evaluate.motion.json",
+    "audioSpecPath": "assets/audio_tts/evaluate/evaluate.full.mp3",
+    "assetStatus": "generated"
+  }
+}

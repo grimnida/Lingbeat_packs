@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.apply-for.core.v1",
+  "word": "apply for",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "지원하다",
+    "accepted_meanings_ko": [
+      "지원하다",
+      "신청하다",
+      "응모하다",
+      "지원서를 내다",
+      "참가 신청하다"
+    ],
+    "excluded_meanings_ko": [
+      "제출하다",
+      "등록하다",
+      "보내다",
+      "가입하다",
+      "우승하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "əˈplaɪ fɔːr",
+    "full_audio_asset_id": "assets/audio_tts/apply-for/apply-for.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "əp",
+        "cumulative_spelling": "ap",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "əˈplaɪ",
+        "cumulative_spelling": "apply",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "əˈplaɪ fɔːr",
+        "cumulative_spelling": "apply for",
+        "audio_asset_id": "assets/audio_tts/apply-for/apply-for.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/apply-for/apply-for.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 학교 복도: 코르크 게시판에 노래 대회 포스터 (아무도 없는 나무 무대와 마이크 하나) · 포스터 바로 아래 투명 신청함 (안에 서류 두 장) · 내 손에 내 얼굴 사진이 붙은 서류 → 내 손이 서류를 함 위 투입구로 쑥 밀어 넣음 → 서류가 미끄러져 두 장 옆에 셋째로 섬 → 모두 멈춤 (화면이 내 서류와 빈 무대로 다가감 · 무대는 여전히 빔) → 내 손 핑크 → 초록 화살표 + \"지원하다\" → 포스터 빈 무대 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "board"
+        ],
+        "description_ko": "복도 코르크 게시판",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "board",
+          "box",
+          "hand"
+        ],
+        "description_ko": "투명 신청함과 화면 아래 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "board",
+          "box",
+          "hand",
+          "poster",
+          "form",
+          "link"
+        ],
+        "description_ko": "빈 무대 포스터와 함 안에 셋째로 선 내 서류",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12500,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "노래 대회에 지원했어!!!",
+    "anchor_group_id": "poster"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "apply for",
+    "spelling_chunks": [
+      "ap",
+      "apply",
+      "apply for"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/apply-for/apply-for.master.svg",
+    "motionRecipePath": "motion_recipes/apply-for.motion.json",
+    "audioSpecPath": "assets/audio_tts/apply-for/apply-for.full.mp3",
+    "assetStatus": "generated"
+  }
+}

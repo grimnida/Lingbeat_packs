@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.myth.core.v1",
+  "word": "myth",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "근거 없는 믿음",
+    "accepted_meanings_ko": [
+      "근거 없는 믿음",
+      "잘못된 믿음",
+      "통념",
+      "오해",
+      "미신",
+      "신화"
+    ],
+    "excluded_meanings_ko": [
+      "거짓말",
+      "소문",
+      "전설",
+      "실수",
+      "포스터"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "mɪθ",
+    "full_audio_asset_id": "assets/audio_tts/myth/myth.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "m",
+        "cumulative_spelling": "m",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "mɪ",
+        "cumulative_spelling": "my",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "mɪθ",
+        "cumulative_spelling": "myth",
+        "audio_asset_id": "assets/audio_tts/myth/myth.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/myth/myth.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "학교 식당: 벽에 시금치 → 굵은 화살 → 울퉁불퉁한 굵은 팔 포스터 · 학생 셋이 고개를 끄덕이며 시금치를 수북이 → (내 눈) 내 식판의 시금치를 다 먹고 팔에 힘을 주지만 그대로 가늚 → 옆 학생 셋도 팔에 힘을 주지만 그대로 → 포스터 굵은 팔 한가운데에 금이 쩍 (화면이 포스터로 다가감) → 금 간 포스터 초록 윤곽 + \"근거 없는 믿음\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "학교 식당",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "st0f",
+          "st1f",
+          "st2f"
+        ],
+        "description_ko": "팔에 힘을 줘도 그대로 가는 학생 셋",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "st0f",
+          "st1f",
+          "st2f",
+          "poster",
+          "link"
+        ],
+        "description_ko": "굵은 팔 그림에 금이 간 시금치 포스터",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "사실이 아닌, 근거 없는 믿음!!!",
+    "anchor_group_id": "poster"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "myth",
+    "spelling_chunks": [
+      "m",
+      "my",
+      "myth"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/myth/myth.master.svg",
+    "motionRecipePath": "motion_recipes/myth.motion.json",
+    "audioSpecPath": "assets/audio_tts/myth/myth.full.mp3",
+    "assetStatus": "generated"
+  }
+}

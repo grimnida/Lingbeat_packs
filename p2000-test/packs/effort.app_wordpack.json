@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.effort.core.v1",
+  "word": "effort",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "노력",
+    "accepted_meanings_ko": [
+      "노력",
+      "애씀",
+      "수고",
+      "힘씀",
+      "분투"
+    ],
+    "excluded_meanings_ko": [
+      "등반",
+      "피로",
+      "성공",
+      "운동",
+      "속도"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈefərt",
+    "full_audio_asset_id": "assets/audio_tts/effort/effort.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈef",
+        "cumulative_spelling": "ef",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈefə",
+        "cumulative_spelling": "effo",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈefərt",
+        "cumulative_spelling": "effort",
+        "audio_asset_id": "assets/audio_tts/effort/effort.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/effort/effort.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "옆에서 본 동네의 아주 가파른 오르막: 자전거를 탄 소년이 비탈 아래, 꼭대기에 친구 집 대문 → 앉아서 밟다 바퀴가 느려지고 휘청 → 안장에서 일어서 핸들을 꽉 쥐고 몸을 좌우로 흔들며 한 바퀴씩, 이마의 땀방울이 셋에서 다섯으로 → 꼭대기 앞 가장 무거운 한 바퀴, 땀이 튐 (화면이 몸으로 다가감) → 바퀴가 꼭대기 선을 넘고 소년은 숨을 몰아쉼 → 소년 + 자전거 + 땀 초록 윤곽 + \"노력\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "gate"
+        ],
+        "description_ko": "가파른 오르막과 꼭대기 대문",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "gate"
+        ],
+        "description_ko": "가파른 오르막",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "gate",
+          "boy",
+          "sw0",
+          "sw1",
+          "sw2",
+          "sw3",
+          "sw4",
+          "link"
+        ],
+        "description_ko": "땀 흘리며 오른 소년과 자전거",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11950,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "꼭대기까지 오른 노력!!!",
+    "anchor_group_id": "boy"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "effort",
+    "spelling_chunks": [
+      "ef",
+      "effo",
+      "effort"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/effort/effort.master.svg",
+    "motionRecipePath": "motion_recipes/effort.motion.json",
+    "audioSpecPath": "assets/audio_tts/effort/effort.full.mp3",
+    "assetStatus": "generated"
+  }
+}

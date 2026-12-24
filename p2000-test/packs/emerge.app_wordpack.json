@@ -1,0 +1,184 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.emerge.core.v1",
+  "word": "emerge",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "나타나다",
+    "accepted_meanings_ko": [
+      "나타나다",
+      "생겨나다",
+      "드러나다",
+      "나오다",
+      "출현하다"
+    ],
+    "excluded_meanings_ko": [
+      "짓다",
+      "자라다",
+      "떠오르다",
+      "모이다",
+      "사라지다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ɪˈmɜːrdʒ",
+    "full_audio_asset_id": "assets/audio_tts/emerge/emerge.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ɪ",
+        "cumulative_spelling": "e",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ɪˈmɜːr",
+        "cumulative_spelling": "emer",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ɪˈmɜːrdʒ",
+        "cumulative_spelling": "emerge",
+        "audio_asset_id": "assets/audio_tts/emerge/emerge.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/emerge/emerge.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "위에서 비스듬히 본 둥근 연못: 둘레에 마을 사람 여섯이 둘러앉아 있고 물은 잔잔하고 비어 있음 → 사람들이 손을 흔들며 이야기하고, 글자 없는 작은 흰 말풍선들이 연못 가운데로 톡톡 떨어짐 → 떨어진 자리마다 둥근 물결이 퍼지고 물 아래 그림자가 커짐 → 물결 한가운데서 빨간 지붕 → 굴뚝 → 다른 지붕들이 차례로 솟아 작은 마을이 물 위에 섬 (화면이 다가감) → 마을 핑크 → 둘러앉은 사람 쪽에서 마을까지 초록 막대 + \"나타나다\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "pond",
+          "m0",
+          "m1",
+          "m2",
+          "m3",
+          "m4",
+          "m5"
+        ],
+        "description_ko": "둘러앉은 마을 사람들과 빈 연못",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "pond",
+          "m0",
+          "m1",
+          "m2",
+          "m3",
+          "m4",
+          "m5",
+          "ripbig"
+        ],
+        "description_ko": "물결이 퍼지는 연못",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "pond",
+          "m0",
+          "m1",
+          "m2",
+          "m3",
+          "m4",
+          "m5",
+          "ripbig",
+          "village",
+          "link"
+        ],
+        "description_ko": "물 위로 솟아 나타난 작은 마을",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14300,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "마을이 나타났어!!!",
+    "anchor_group_id": "village"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "emerge",
+    "spelling_chunks": [
+      "e",
+      "emer",
+      "emerge"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/emerge/emerge.master.svg",
+    "motionRecipePath": "motion_recipes/emerge.motion.json",
+    "audioSpecPath": "assets/audio_tts/emerge/emerge.full.mp3",
+    "assetStatus": "generated"
+  }
+}

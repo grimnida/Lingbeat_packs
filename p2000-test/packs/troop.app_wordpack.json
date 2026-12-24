@@ -1,0 +1,205 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.troop.core.v1",
+  "word": "troop",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "군대",
+    "accepted_meanings_ko": [
+      "군대",
+      "부대",
+      "병력",
+      "군인들",
+      "무리"
+    ],
+    "excluded_meanings_ko": [
+      "행진",
+      "소풍",
+      "줄서기",
+      "등산객",
+      "경찰"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "truːp",
+    "full_audio_asset_id": "assets/audio_tts/troop/troop.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "truː",
+        "cumulative_spelling": "troo",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "truːp",
+        "cumulative_spelling": "troop",
+        "audio_asset_id": "assets/audio_tts/troop/troop.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/troop/troop.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "들판 사이 빈 흙길 → 같은 국방색 옷 · 같은 철모 · 같은 배낭의 사람 넷이 한 줄로 발맞춰 나타남 → 둘째 · 셋째 … 여섯째 줄이 같은 박자로 이어 나옴 → 스물네 명이 일제히 멈춰 섬, 먼지 한 줄 (화면이 무리로 다가감) → 같은 방향 · 같은 간격으로 선 무리 전체에 초록 윤곽 + \"군대\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "road",
+          "dust"
+        ],
+        "description_ko": "들판 사이 흙길",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "road",
+          "dust"
+        ],
+        "description_ko": "흙길",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "road",
+          "dust",
+          "w00",
+          "w10",
+          "w20",
+          "w30",
+          "w40",
+          "w50",
+          "w01",
+          "w11",
+          "w21",
+          "w31",
+          "w41",
+          "w51",
+          "w02",
+          "w12",
+          "w22",
+          "w32",
+          "w42",
+          "w52",
+          "w03",
+          "w13",
+          "w23",
+          "w33",
+          "w43",
+          "w53",
+          "s00",
+          "s10",
+          "s20",
+          "s30",
+          "s40",
+          "s50",
+          "s01",
+          "s11",
+          "s21",
+          "s31",
+          "s41",
+          "s51",
+          "s02",
+          "s12",
+          "s22",
+          "s32",
+          "s42",
+          "s52",
+          "s03",
+          "s13",
+          "s23",
+          "s33",
+          "s43",
+          "s53",
+          "link"
+        ],
+        "description_ko": "발맞춰 와서 일제히 멈춰 선 스물네 명 무리",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10750,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "발맞춰 움직이는 군대!!!",
+    "anchor_group_id": "s00"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "troop",
+    "spelling_chunks": [
+      "troo",
+      "troop"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/troop/troop.master.svg",
+    "motionRecipePath": "motion_recipes/troop.motion.json",
+    "audioSpecPath": "assets/audio_tts/troop/troop.full.mp3",
+    "assetStatus": "generated"
+  }
+}

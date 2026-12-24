@@ -1,0 +1,163 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.elaborate.core.v1",
+  "word": "elaborate",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "정교한",
+    "accepted_meanings_ko": [
+      "정교한",
+      "공들인",
+      "복잡한",
+      "세밀한",
+      "정성 들인"
+    ],
+    "excluded_meanings_ko": [
+      "단순한",
+      "아름다운",
+      "거대한",
+      "섬세한",
+      "튼튼한"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ɪˈlæbərət",
+    "full_audio_asset_id": "assets/audio_tts/elaborate/elaborate.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ɪ",
+        "cumulative_spelling": "e",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ɪˈlæbə",
+        "cumulative_spelling": "elabo",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ɪˈlæbərət",
+        "cumulative_spelling": "elaborate",
+        "audio_asset_id": "assets/audio_tts/elaborate/elaborate.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/elaborate/elaborate.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "숲 바닥 빈 흙, 참새가 부리에 성냥개비를 물고 있음 → 첫 성냥개비를 흙에 꽂음 → 성냥개비가 더해져 둥근 벽이 됨 → 참새가 바쁘게 오가며 꽃잎 지붕 · 단추 창 · 딱정벌레 날개 깃발 · 조약돌 계단을 붙여 탑 셋 달린 작은 성이 됨 (화면이 성으로 다가감) → 성 핑크 → 성 아래 초록 막대 + \"정교한\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "숲 바닥",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "sparrow"
+        ],
+        "description_ko": "성냥개비를 문 참새",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "sparrow",
+          "castle",
+          "link"
+        ],
+        "description_ko": "꽃잎 · 단추 · 날개 · 조약돌로 지은 작은 성",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13800,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "참새가 지은 성, 정교한!!!",
+    "anchor_group_id": "castle"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "elaborate",
+    "spelling_chunks": [
+      "e",
+      "elabo",
+      "elaborate"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/elaborate/elaborate.master.svg",
+    "motionRecipePath": "motion_recipes/elaborate.motion.json",
+    "audioSpecPath": "assets/audio_tts/elaborate/elaborate.full.mp3",
+    "assetStatus": "generated"
+  }
+}

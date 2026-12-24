@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.cavity.core.v1",
+  "word": "cavity",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "cavity.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/cavity.motion.json",
+    "fallback_svg_path": "assets/images/cavity/cavity.master.svg",
+    "artboard": "cavity",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/cavity/cavity.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/cavity/cavity.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/cavity/cavity.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/cavity/cavity.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "cavity.app_wordpack.json",
+      "bytes": 4702,
+      "sha256": "0d107a86d963ad574bfffc33d4719e4b39243740c54cbe908f8c12b11c3cbd8f"
+    }
+  ]
+}

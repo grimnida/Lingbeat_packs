@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.standard.core.v1",
+  "word": "standard",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "standard.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/standard.motion.json",
+    "fallback_svg_path": "assets/images/standard/standard.master.svg",
+    "artboard": "standard",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/standard/standard.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/standard/standard.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/standard/standard.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/standard/standard.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "standard.app_wordpack.json",
+      "bytes": 4747,
+      "sha256": "10eae2db45303a0b57e89d2461cc45fcf11de401d7f2774d61b18c65ef863d49"
+    }
+  ]
+}

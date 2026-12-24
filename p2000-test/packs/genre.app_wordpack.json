@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.genre.core.v1",
+  "word": "genre",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "장르",
+    "accepted_meanings_ko": [
+      "장르",
+      "갈래",
+      "종류",
+      "영화 장르",
+      "문학 장르",
+      "부류"
+    ],
+    "excluded_meanings_ko": [
+      "범주",
+      "도서관",
+      "채널",
+      "스타일",
+      "줄거리"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈʒɑːnrə",
+    "full_audio_asset_id": "assets/audio_tts/genre/genre.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈʒɑːn",
+        "cumulative_spelling": "gen",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈʒɑːnr",
+        "cumulative_spelling": "genr",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈʒɑːnrə",
+        "cumulative_spelling": "genre",
+        "audio_asset_id": "assets/audio_tts/genre/genre.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/genre/genre.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "극장 큰 스크린: 평범한 방에서 남자가 나무 문 손잡이를 잡음 · 앞줄 노란 옷 소녀가 리모컨을 쥠 → 소녀가 리모컨을 딸깍 → 딸깍마다 같은 남자의 같은 문 열기가 어두운 복도 문틈 빨간 눈 (공포) → 꽃잎 · 웃는 여자와 하트 (로맨스) → 우주복 · 금속 문 · 로봇 (SF) → 카우보이 모자 · 술집 반문 (서부) 으로 바뀜 → 스크린이 넷으로 나뉘어 네 판이 나란히 · 흰 집중선 → 소녀가 로맨스 판을 가리키며 끄덕 → 네 판 하나씩 초록 윤곽 + 가운데 아래 \"장르\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "어두운 극장 스크린",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "girl_p"
+        ],
+        "description_ko": "리모컨으로 가리키는 소녀",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "girl_p",
+          "horror",
+          "romance",
+          "scifi",
+          "western",
+          "link"
+        ],
+        "description_ko": "같은 동작 다른 분위기의 네 판 — 장르",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "같은 장면, 다른 장르!!!",
+    "anchor_group_id": "romance"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "genre",
+    "spelling_chunks": [
+      "gen",
+      "genr",
+      "genre"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/genre/genre.master.svg",
+    "motionRecipePath": "motion_recipes/genre.motion.json",
+    "audioSpecPath": "assets/audio_tts/genre/genre.full.mp3",
+    "assetStatus": "generated"
+  }
+}

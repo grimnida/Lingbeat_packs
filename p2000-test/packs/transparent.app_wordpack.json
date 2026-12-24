@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.transparent.core.v1",
+  "word": "transparent",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "투명한",
+    "accepted_meanings_ko": [
+      "투명한",
+      "속이 비치는",
+      "속이 보이는",
+      "맑은",
+      "비치는"
+    ],
+    "excluded_meanings_ko": [
+      "텅 빈",
+      "깨지기 쉬운",
+      "보이지 않는",
+      "밝은",
+      "매끈한"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "trænsˈpærənt",
+    "full_audio_asset_id": "assets/audio_tts/transparent/transparent.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "træns",
+        "cumulative_spelling": "trans",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "trænsˈpær",
+        "cumulative_spelling": "transpar",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "trænsˈpærənt",
+        "cumulative_spelling": "transparent",
+        "audio_asset_id": "assets/audio_tts/transparent/transparent.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/transparent/transparent.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 찬장 선반: 같은 모양 뚜껑 닫힌 통 셋 (빨강 · 맑은 통 · 노랑), 딸기를 찾는 중 → 손이 빨강 통을 열어 봄 (쌀) 다시 닫음 → 손이 가운데 통 앞에서 멈춤, 시선 점선 → 뚜껑을 열지 않았는데 벽 너머 빨간 딸기 다섯 알이 또렷 (화면이 다가감 · 흰 집중선 · 양옆 통 회색) → 손이 뚜껑을 열지 않고 가운데 통을 집어 듦 → 통 핑크 + 아래 막대 + \"투명한\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "red",
+          "yel"
+        ],
+        "description_ko": "찬장 선반 위 빨강 통과 노랑 통",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "red",
+          "yel",
+          "hand"
+        ],
+        "description_ko": "통을 집는 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "red",
+          "yel",
+          "hand",
+          "box",
+          "link"
+        ],
+        "description_ko": "벽 너머 딸기가 보이는 맑은 통",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11700,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "안 열어도 딸기가 보여! 투명한!!!",
+    "anchor_group_id": "box"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "transparent",
+    "spelling_chunks": [
+      "trans",
+      "transpar",
+      "transparent"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/transparent/transparent.master.svg",
+    "motionRecipePath": "motion_recipes/transparent.motion.json",
+    "audioSpecPath": "assets/audio_tts/transparent/transparent.full.mp3",
+    "assetStatus": "generated"
+  }
+}

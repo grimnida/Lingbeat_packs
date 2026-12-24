@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.inform.core.v1",
+  "word": "inform",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "알리다",
+    "accepted_meanings_ko": [
+      "알리다",
+      "통지하다",
+      "알려 주다",
+      "통보하다",
+      "전하다"
+    ],
+    "excluded_meanings_ko": [
+      "경고하다",
+      "설명하다",
+      "묻다",
+      "명령하다",
+      "사과하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ɪnˈfɔːrm",
+    "full_audio_asset_id": "assets/audio_tts/inform/inform.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ɪn",
+        "cumulative_spelling": "in",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ɪnˈfɔːr",
+        "cumulative_spelling": "infor",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ɪnˈfɔːrm",
+        "cumulative_spelling": "inform",
+        "audio_asset_id": "assets/audio_tts/inform/inform.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/inform/inform.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 아파트 1층 닫힌 은색 엘리베이터 앞: 내 오른손 검지가 버튼 쪽으로 다가감 → 회색 작업복 관리 아저씨가 걸어와 내 앞에 서고 내 손가락이 멈춤 → 아저씨 입에서 그림 말풍선 (엘리베이터 문에 주황 스패너 · 옆 계단) → 말풍선이 그림 쪽지로 접혀 내 쪽으로 날아와 내 손바닥에 내려앉음 (화면이 다가감) → 내 손이 쪽지를 쥠 · 아저씨는 담담 → 아저씨 핑크 → 초록 화살표 + \"알리다\" → 내 손과 쪽지 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "elev"
+        ],
+        "description_ko": "아파트 엘리베이터 앞",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "elev",
+          "jan"
+        ],
+        "description_ko": "관리 아저씨",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "elev",
+          "jan",
+          "hand",
+          "link"
+        ],
+        "description_ko": "아저씨에게서 받은 그림 쪽지를 쥔 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14900,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "엘리베이터 점검을 알렸어!!!",
+    "anchor_group_id": "hand"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "inform",
+    "spelling_chunks": [
+      "in",
+      "infor",
+      "inform"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/inform/inform.master.svg",
+    "motionRecipePath": "motion_recipes/inform.motion.json",
+    "audioSpecPath": "assets/audio_tts/inform/inform.full.mp3",
+    "assetStatus": "generated"
+  }
+}

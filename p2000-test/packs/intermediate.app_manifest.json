@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.intermediate.core.v1",
+  "word": "intermediate",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "intermediate.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/intermediate.motion.json",
+    "fallback_svg_path": "assets/images/intermediate/intermediate.master.svg",
+    "artboard": "intermediate",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/intermediate/intermediate.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/intermediate/intermediate.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/intermediate/intermediate.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/intermediate/intermediate.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "intermediate.app_wordpack.json",
+      "bytes": 4938,
+      "sha256": "63652236ecc3d2e3a18c87b95e7f391533f5f3ea29dc9dde1a194b91c23e0b83"
+    }
+  ]
+}

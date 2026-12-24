@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.ethnic.core.v1",
+  "word": "ethnic",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "민족의",
+    "accepted_meanings_ko": [
+      "민족의",
+      "민족적인",
+      "종족의",
+      "민족",
+      "인종의"
+    ],
+    "excluded_meanings_ko": [
+      "가족의",
+      "전통의",
+      "둥근",
+      "시끄러운",
+      "나라의"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈeθnɪk",
+    "full_audio_asset_id": "assets/audio_tts/ethnic/ethnic.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "eθ",
+        "cumulative_spelling": "eth",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈeθn",
+        "cumulative_spelling": "ethn",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈeθnɪk",
+        "cumulative_spelling": "ethnic",
+        "audio_asset_id": "assets/audio_tts/ethnic/ethnic.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/ethnic/ethnic.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 넓은 마당 잔치, 아이부터 할아버지까지 얼굴 · 키 · 나이는 저마다 다른데 모두 어깨에 같은 빨강 · 흰 지그재그 무늬 띠를 두르고 노래함 → 가운데 할머니가 큰 솥의 뚜껑을 엶 → 같은 노란 빚은 음식 접시가 나옴 → 할머니가 막 걸음마를 뗀 아기 어깨에 같은 무늬 띠를 매어 줌 → 같은 띠를 두른 사람들이 손을 잡고 한 둥근 원으로 섬 → 띠 없는 내 빈손만 원 밖에 → 모두 멈춤 (화면이 원으로 다가감) → 원 안 사람들 전체에 핑크 윤곽 하나 → 원 위 하늘 쪽 초록 막대 + \"민족의\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "yard"
+        ],
+        "description_ko": "벽돌 담이 있는 넓은 마당",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "yard",
+          "hand"
+        ],
+        "description_ko": "띠가 없는 내 빈손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "yard",
+          "hand",
+          "circle",
+          "link"
+        ],
+        "description_ko": "같은 무늬 띠를 두르고 한 원으로 선 사람들",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12600,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "같은 무늬 · 같은 음식 · 같은 노래로 이어진, 민족의!!!",
+    "anchor_group_id": "circle"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "ethnic",
+    "spelling_chunks": [
+      "eth",
+      "ethn",
+      "ethnic"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/ethnic/ethnic.master.svg",
+    "motionRecipePath": "motion_recipes/ethnic.motion.json",
+    "audioSpecPath": "assets/audio_tts/ethnic/ethnic.full.mp3",
+    "assetStatus": "generated"
+  }
+}

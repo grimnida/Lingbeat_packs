@@ -1,0 +1,173 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.appear.core.v1",
+  "word": "appear",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "~처럼 보이다",
+    "accepted_meanings_ko": [
+      "~처럼 보이다",
+      "~인 것 같다",
+      "보이다",
+      "~해 보이다",
+      "~인 듯하다"
+    ],
+    "excluded_meanings_ko": [
+      "줄어들다",
+      "비교하다",
+      "알아차리다",
+      "사라지다",
+      "재다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "əˈpɪr",
+    "full_audio_asset_id": "assets/audio_tts/appear/appear.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ə",
+        "cumulative_spelling": "a",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "əp",
+        "cumulative_spelling": "ap",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "əˈpɪr",
+        "cumulative_spelling": "appear",
+        "audio_asset_id": "assets/audio_tts/appear/appear.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/appear/appear.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 높은 전망대 유리창 앞: 손바닥 위 엄지만 한 빨간 장난감 차 · 창밖 아주 아래 도로에 차들이 개미처럼 다님 → 손을 들어 장난감 차를 창밖 도로와 겹침 · 시선이 도로 위 진짜 빨간 차에 머묾 → 손 위 장난감 차와 진짜 차가 똑같은 크기 · 같은 높이로 나란히 (진짜 차 둘레 흰 테 · 화면이 다가감) → 오른쪽 작은 칸: 같은 차 옆에 선 사람보다 차가 큼 → 진짜 차 핑크 → 손 위 같은 크기 자리까지 초록 막대 + \"~처럼 보이다\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "road",
+          "ants",
+          "frame"
+        ],
+        "description_ko": "전망대 창밖 도로",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "road",
+          "ants",
+          "frame",
+          "hand"
+        ],
+        "description_ko": "장난감 차를 든 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "road",
+          "ants",
+          "frame",
+          "hand",
+          "real",
+          "toy",
+          "link"
+        ],
+        "description_ko": "장난감만 하게 보이는 진짜 차",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14000,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "진짜 차가 장난감처럼 보이다!!!",
+    "anchor_group_id": "real"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "appear",
+    "spelling_chunks": [
+      "a",
+      "ap",
+      "appear"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/appear/appear.master.svg",
+    "motionRecipePath": "motion_recipes/appear.motion.json",
+    "audioSpecPath": "assets/audio_tts/appear/appear.full.mp3",
+    "assetStatus": "generated"
+  }
+}

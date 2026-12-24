@@ -1,0 +1,173 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.publish.core.v1",
+  "word": "publish",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "출판하다",
+    "accepted_meanings_ko": [
+      "출판하다",
+      "발행하다",
+      "펴내다",
+      "출간하다",
+      "게재하다",
+      "싣다"
+    ],
+    "excluded_meanings_ko": [
+      "인쇄하다",
+      "광고하다",
+      "쓰다",
+      "배달하다",
+      "복사하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈpʌblɪʃ",
+    "full_audio_asset_id": "assets/audio_tts/publish/publish.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈpʌb",
+        "cumulative_spelling": "pub",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈpʌblɪ",
+        "cumulative_spelling": "publi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈpʌblɪʃ",
+        "cumulative_spelling": "publish",
+        "audio_asset_id": "assets/audio_tts/publish/publish.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/publish/publish.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 책상: 손글씨가 빽빽한 원고 묶음 (맨 위에 내 얼굴 낙서) · 오른쪽에 작은 인쇄기 · 그 뒤 텅 빈 서점 서가 한 칸 → 내 오른손 (남색 소매) 이 원고 묶음을 들어 인쇄기 투입구에 밀어 넣음 → 배출구에서 같은 얼굴 낙서가 있는 노란 표지 책이 한 권 · 두 권 … 일곱 권 차례로 나와 서가에 착착 꽂힘 → 서가 한 줄이 꽉 참 (화면이 서가로 다가감) → 오른쪽에서 남의 손이 들어와 한 권을 집어 감 → 내 손 핑크 → 초록 화살표 + \"출판하다\" → 서가의 노란 책 무리 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "press"
+        ],
+        "description_ko": "책상 위 인쇄기와 빈 서가",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "press",
+          "hand"
+        ],
+        "description_ko": "원고를 넣은 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "press",
+          "hand",
+          "shelf",
+          "bk1",
+          "bk2",
+          "bk3",
+          "bk4",
+          "bk5",
+          "bk6",
+          "link"
+        ],
+        "description_ko": "서가 한 줄을 채운 같은 노란 책 무리",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13100,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "내 책을 출판했어!!!",
+    "anchor_group_id": "bk1"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "publish",
+    "spelling_chunks": [
+      "pub",
+      "publi",
+      "publish"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/publish/publish.master.svg",
+    "motionRecipePath": "motion_recipes/publish.motion.json",
+    "audioSpecPath": "assets/audio_tts/publish/publish.full.mp3",
+    "assetStatus": "generated"
+  }
+}

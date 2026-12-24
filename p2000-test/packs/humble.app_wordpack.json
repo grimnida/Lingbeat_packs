@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.humble.core.v1",
+  "word": "humble",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "겸손한",
+    "accepted_meanings_ko": [
+      "겸손한",
+      "겸허한",
+      "소박한",
+      "잘난 체하지 않는",
+      "미천한"
+    ],
+    "excluded_meanings_ko": [
+      "거만한",
+      "자랑스러운",
+      "예의 바른",
+      "관대한",
+      "수줍은",
+      "감사하는"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈhʌmbəl",
+    "full_audio_asset_id": "assets/audio_tts/humble/humble.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈhʌ",
+        "cumulative_spelling": "hu",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈhʌm",
+        "cumulative_spelling": "hum",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈhʌmbəl",
+        "cumulative_spelling": "humble",
+        "audio_asset_id": "assets/audio_tts/humble/humble.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/humble/humble.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "숲속 빈터, 나무만큼 높은 책 탑 꼭대기에 박사모 올빼미 교수 · 높은 가지에 박사모 까마귀 · 바닥에 작은 병아리가 나뭇가지로 흙에 무늬를 그림 → 까마귀는 부리를 들고 등을 돌림 → 올빼미는 무늬를 보고 박사모를 벗고 책 탑을 밟고 내려와 병아리 앞 흙바닥에 앉아 병아리가 가리키는 것을 공책에 받아 적음 (화면이 다가감 · 흰 집중선) → 올빼미 핑크 + 아래 막대 + \"겸손한\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "tower",
+          "crow"
+        ],
+        "description_ko": "숲속 책 탑 · 가지 위에서 등 돌린 까마귀",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "tower",
+          "crow",
+          "chick"
+        ],
+        "description_ko": "나뭇가지로 가르치는 병아리",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "tower",
+          "crow",
+          "chick",
+          "owl",
+          "link"
+        ],
+        "description_ko": "바닥에 앉아 받아 적는 올빼미 교수",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14000,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "높은 자리에서 내려와 배우는, 겸손한!!!",
+    "anchor_group_id": "owl"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "humble",
+    "spelling_chunks": [
+      "hu",
+      "hum",
+      "humble"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/humble/humble.master.svg",
+    "motionRecipePath": "motion_recipes/humble.motion.json",
+    "audioSpecPath": "assets/audio_tts/humble/humble.full.mp3",
+    "assetStatus": "generated"
+  }
+}

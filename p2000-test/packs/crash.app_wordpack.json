@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.crash.core.v1",
+  "word": "crash",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "충돌 사고",
+    "accepted_meanings_ko": [
+      "충돌 사고",
+      "충돌",
+      "교통사고",
+      "추돌",
+      "사고",
+      "부딪힘"
+    ],
+    "excluded_meanings_ko": [
+      "깨짐",
+      "브레이크",
+      "교통 체증",
+      "살짝 부딪힘",
+      "미끄러짐"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "kræʃ",
+    "full_audio_asset_id": "assets/audio_tts/crash/crash.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "kr",
+        "cumulative_spelling": "cr",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "kræ",
+        "cumulative_spelling": "cra",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "kræʃ",
+        "cumulative_spelling": "crash",
+        "audio_asset_id": "assets/audio_tts/crash/crash.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/crash/crash.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "옆에서 본 시내 도로: 파란 소형차가 앞 · 노란 소형차가 바짝 붙어 뒤따라 오른쪽으로 → 파란 차 브레이크등이 빨갛게 켜지며 멈춤 · 노란 차는 그대로 → 쾅 — 노란 차 앞이 파란 차 뒤에 박힘 (부딪친 자리로 다가감 · 구겨진 보닛 · 움푹한 뒤 범퍼 · 조각이 공중에 멈춤 · 주황 톱니 · 나머지 회색) → 보닛에서 흰 김 · 두 운전자가 내려 머리를 감싸 쥠 → 맞붙어 찌그러진 두 차 초록 윤곽 + \"충돌 사고\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "시내 도로",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "drv_a",
+          "drv_b"
+        ],
+        "description_ko": "머리를 감싸 쥔 두 운전자",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "drv_a",
+          "drv_b",
+          "blue_hit",
+          "yellow_hit",
+          "link"
+        ],
+        "description_ko": "맞붙어 찌그러진 두 차 — 충돌 사고",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 9050,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "쾅! 충돌 사고!!!",
+    "anchor_group_id": "yellow_hit"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "crash",
+    "spelling_chunks": [
+      "cr",
+      "cra",
+      "crash"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/crash/crash.master.svg",
+    "motionRecipePath": "motion_recipes/crash.motion.json",
+    "audioSpecPath": "assets/audio_tts/crash/crash.full.mp3",
+    "assetStatus": "generated"
+  }
+}

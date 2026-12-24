@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.sphere.core.v1",
+  "word": "sphere",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "sphere.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/sphere.motion.json",
+    "fallback_svg_path": "assets/images/sphere/sphere.master.svg",
+    "artboard": "sphere",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/sphere/sphere.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/sphere/sphere.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/sphere/sphere.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/sphere/sphere.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "sphere.app_wordpack.json",
+      "bytes": 4599,
+      "sha256": "1918fec70dbfba6d3068a92177032683a0774a7426fc3f941121957df11e8b99"
+    }
+  ]
+}

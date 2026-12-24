@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.effort.core.v1",
+  "word": "effort",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "effort.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/effort.motion.json",
+    "fallback_svg_path": "assets/images/effort/effort.master.svg",
+    "artboard": "effort",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/effort/effort.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/effort/effort.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/effort/effort.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/effort/effort.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "effort.app_wordpack.json",
+      "bytes": 4757,
+      "sha256": "59aeb74372fa18bcd7ef091909fa840eb4ac747261917c91d8f2feafab112537"
+    }
+  ]
+}

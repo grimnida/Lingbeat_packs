@@ -1,0 +1,173 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.responsibility.core.v1",
+  "word": "responsibility",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "책임",
+    "accepted_meanings_ko": [
+      "책임",
+      "책무",
+      "맡은 일",
+      "의무",
+      "책임감"
+    ],
+    "excluded_meanings_ko": [
+      "돌봄",
+      "짐",
+      "도움",
+      "자원봉사",
+      "약속"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "rɪˌspɑːnsəˈbɪləti",
+    "full_audio_asset_id": "assets/audio_tts/responsibility/responsibility.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "rɪ",
+        "cumulative_spelling": "re",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "rɪˈspɑːn",
+        "cumulative_spelling": "respon",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "rɪˌspɑːnsəˈbɪləti",
+        "cumulative_spelling": "responsibility",
+        "audio_asset_id": "assets/audio_tts/responsibility/responsibility.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/responsibility/responsibility.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "교실 · 선생님이 금붕어 어항을 들고 둘러봄 · 하늘색 원피스 소녀 혼자 손을 듦 → 소녀가 어항을 두 손으로 받아 안음 (무릎이 살짝 굽음) → 소녀 방 창가 · 벽 달력이 한 칸씩: 아침 먹이 → 비 오는 날 물을 갈아 부음 → 창밖 친구들이 공을 들고 손짓 · 소녀가 손을 저어 거절하고 어항을 닦음 (화면이 다가가고 흰 집중선) → 맑아진 어항 → 소녀 + 어항 초록 윤곽 + \"책임\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "room",
+          "table",
+          "winE",
+          "cal"
+        ],
+        "description_ko": "소녀 방 · 창 · 달력",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "room",
+          "table",
+          "winE",
+          "cal",
+          "friends"
+        ],
+        "description_ko": "창밖에서 손짓하는 친구들",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "room",
+          "table",
+          "winE",
+          "cal",
+          "friends",
+          "g_wipe",
+          "bowl",
+          "link"
+        ],
+        "description_ko": "어항을 닦는 소녀와 어항",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12450,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "어항은 내 책임!!!",
+    "anchor_group_id": "bowl"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "responsibility",
+    "spelling_chunks": [
+      "re",
+      "respon",
+      "responsibility"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/responsibility/responsibility.master.svg",
+    "motionRecipePath": "motion_recipes/responsibility.motion.json",
+    "audioSpecPath": "assets/audio_tts/responsibility/responsibility.full.mp3",
+    "assetStatus": "generated"
+  }
+}

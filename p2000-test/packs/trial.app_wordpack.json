@@ -1,0 +1,173 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.trial.core.v1",
+  "word": "trial",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "시도",
+    "accepted_meanings_ko": [
+      "시도",
+      "시험",
+      "시행착오",
+      "해 봄",
+      "재판"
+    ],
+    "excluded_meanings_ko": [
+      "선택",
+      "성공",
+      "실수",
+      "연습",
+      "열쇠"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈtraɪəl",
+    "full_audio_asset_id": "assets/audio_tts/trial/trial.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈtraɪ",
+        "cumulative_spelling": "tri",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈtraɪə",
+        "cumulative_spelling": "tria",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈtraɪəl",
+        "cumulative_spelling": "trial",
+        "audio_asset_id": "assets/audio_tts/trial/trial.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/trial/trial.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 · 창고 나무문에 큰 놋쇠 자물쇠 · 내 손에 머리 색만 다른 열쇠 꾸러미 → 빨강 열쇠를 꽂아 돌림 — 안 돌아감 · 꾸러미 빨강 머리 위 회색 X → 파랑 열쇠 — 반쯤 들어가다 걸림 · 회색 X → 노랑 열쇠를 꽂아 천천히 돌림 — 딸깍 고리가 튀어 오름 (화면이 꽂힌 열쇠 · 열린 고리 · X 두 열쇠로 다가감) → 손이 그대로 → 열쇠 셋과 자물쇠 초록 윤곽 + \"시도\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "door"
+        ],
+        "description_ko": "창고 나무문",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "door",
+          "ring",
+          "x_red",
+          "x_blue",
+          "hand"
+        ],
+        "description_ko": "열쇠 꾸러미 (X 두 개) 와 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "door",
+          "ring",
+          "x_red",
+          "x_blue",
+          "hand",
+          "lock_o",
+          "key_y",
+          "link"
+        ],
+        "description_ko": "열린 자물쇠에 꽂힌 노랑 열쇠 — 하나씩 해 봄",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11350,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "하나씩 해 본 시도!!!",
+    "anchor_group_id": "key_y"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "trial",
+    "spelling_chunks": [
+      "tri",
+      "tria",
+      "trial"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/trial/trial.master.svg",
+    "motionRecipePath": "motion_recipes/trial.motion.json",
+    "audioSpecPath": "assets/audio_tts/trial/trial.full.mp3",
+    "assetStatus": "generated"
+  }
+}

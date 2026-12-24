@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.agony.core.v1",
+  "word": "agony",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "agony.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/agony.motion.json",
+    "fallback_svg_path": "assets/images/agony/agony.master.svg",
+    "artboard": "agony",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/agony/agony.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/agony/agony.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/agony/agony.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/agony/agony.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "agony.app_wordpack.json",
+      "bytes": 4515,
+      "sha256": "837d5ff940ef85782236dffbf86fb6dc49bbb05fa97a38491474fc8c446d8b65"
+    }
+  ]
+}

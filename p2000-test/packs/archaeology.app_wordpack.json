@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.archaeology.core.v1",
+  "word": "archaeology",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "고고학",
+    "accepted_meanings_ko": [
+      "고고학",
+      "고고학 연구",
+      "유물 발굴 연구",
+      "발굴학"
+    ],
+    "excluded_meanings_ko": [
+      "역사",
+      "화석",
+      "발굴",
+      "지질학",
+      "보물"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˌɑːrkiˈɑːlədʒi",
+    "full_audio_asset_id": "assets/audio_tts/archaeology/archaeology.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˌɑːr",
+        "cumulative_spelling": "ar",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˌɑːrkiˈɑː",
+        "cumulative_spelling": "archae",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˌɑːrkiˈɑːlədʒi",
+        "cumulative_spelling": "archaeology",
+        "audio_asset_id": "assets/audio_tts/archaeology/archaeology.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/archaeology/archaeology.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 · 땅의 네모 흙 구덩이 위에 흰 끈 격자 · 옆에 모종삽 · 흙 속에 항아리 테두리만 조금 보임 → 내 손의 넓은 붓이 테두리 둘레 흙을 쓱 털어 냄 → 털 때마다 무늬 새긴 흙빛 옛 항아리가 위에서 아래로 한 띠씩 드러남 (세 번째에 전부 · 입이 조금 깨짐) → 화면이 항아리 · 붓 · 격자로 다가감 (흰 집중선) → 다른 손이 연필로 공책에 항아리 모양을 그림 → 구덩이 · 항아리 · 붓 든 손 한 덩어리 초록 윤곽 + 아래 \"고고학\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "trowel"
+        ],
+        "description_ko": "끈 격자를 친 발굴 구덩이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "trowel",
+          "note"
+        ],
+        "description_ko": "공책에 기록하는 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "trowel",
+          "note",
+          "pit",
+          "jar3",
+          "brush",
+          "link"
+        ],
+        "description_ko": "붓으로 흙을 털어 드러낸 옛 항아리 — 고고학",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11250,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "흙 속 옛 물건을 연구하는 고고학!!!",
+    "anchor_group_id": "jar3"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "archaeology",
+    "spelling_chunks": [
+      "ar",
+      "archae",
+      "archaeology"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/archaeology/archaeology.master.svg",
+    "motionRecipePath": "motion_recipes/archaeology.motion.json",
+    "audioSpecPath": "assets/audio_tts/archaeology/archaeology.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.vigorous.core.v1",
+  "word": "vigorous",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "활기찬",
+    "accepted_meanings_ko": [
+      "활기찬",
+      "활발한",
+      "힘찬",
+      "기운찬",
+      "원기 왕성한"
+    ],
+    "excluded_meanings_ko": [
+      "강한",
+      "흥분한",
+      "빠른",
+      "지친",
+      "무거운"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈvɪɡərəs",
+    "full_audio_asset_id": "assets/audio_tts/vigorous/vigorous.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈvɪ",
+        "cumulative_spelling": "vi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈvɪɡə",
+        "cumulative_spelling": "vigo",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈvɪɡərəs",
+        "cumulative_spelling": "vigorous",
+        "audio_asset_id": "assets/audio_tts/vigorous/vigorous.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/vigorous/vigorous.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 공원 길, 내 손에 빨간 목줄 · 벤치 옆에 다른 개 둘이 엎드려 있음 → 내 강아지가 앞발을 들썩이며 꼬리를 흔듦 → 땅을 박차고 뛰어나감 → 줄이 팽팽해지고 내 손이 끌려감 → 강아지가 세 번 높이 뜀 (화면이 공중의 강아지와 팽팽한 줄로 다가감) → 강아지에 핑크 윤곽 → 강아지에서 줄 쪽으로 초록 막대 + \"활기찬\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "공원 길과 엎드린 개 둘",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bench"
+        ],
+        "description_ko": "팽팽한 목줄을 쥔 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "bench",
+          "hand",
+          "leash",
+          "dog",
+          "link"
+        ],
+        "description_ko": "높이 뛰는 강아지",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12800,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "쉬지 않고 펄쩍, 활기찬!!!",
+    "anchor_group_id": "dog"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "vigorous",
+    "spelling_chunks": [
+      "vi",
+      "vigo",
+      "vigorous"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/vigorous/vigorous.master.svg",
+    "motionRecipePath": "motion_recipes/vigorous.motion.json",
+    "audioSpecPath": "assets/audio_tts/vigorous/vigorous.full.mp3",
+    "assetStatus": "generated"
+  }
+}

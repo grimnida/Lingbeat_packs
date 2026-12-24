@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.hand-down.core.v1",
+  "word": "hand down",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "물려주다",
+    "accepted_meanings_ko": [
+      "물려주다",
+      "전하다",
+      "대대로 전하다",
+      "남겨 주다",
+      "넘겨주다"
+    ],
+    "excluded_meanings_ko": [
+      "물려받다",
+      "제출하다",
+      "빌려주다",
+      "포기하다",
+      "거절하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "hænd daʊn",
+    "full_audio_asset_id": "assets/audio_tts/hand-down/hand-down.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "hænd",
+        "cumulative_spelling": "hand",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "hænd daʊ",
+        "cumulative_spelling": "hand do",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "hænd daʊn",
+        "cumulative_spelling": "hand down",
+        "audio_asset_id": "assets/audio_tts/hand-down/hand-down.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/hand-down/hand-down.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "벽에 나무 액자 셋 (맨 위 흑백 할아버지 · 가운데 바랜 아버지 · 맨 아래 선명한 아이) · 할아버지 가슴 앞에 금빛 회중시계 → 할아버지 팔이 액자 밖으로 나와 시계를 줄에 매달아 내림 → 아버지가 손을 내밀어 받고 할아버지 팔은 돌아감 → 아버지 팔이 액자 아래로 나와 시계를 맨 아래로 내림 → 아이가 두 손으로 받아 가슴 앞에 → 모두 멈춤 (아이 손의 시계) → 위 두 사진은 빈손 → 할아버지 핑크 → 초록 화살표 + \"물려주다\" → 시계 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "f2"
+        ],
+        "description_ko": "가운데 아버지 사진",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "f2",
+          "f1"
+        ],
+        "description_ko": "맨 위 할아버지 흑백 사진",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "f2",
+          "f1",
+          "f3",
+          "watch",
+          "link"
+        ],
+        "description_ko": "시계를 받아 든 맨 아래 아이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14700,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "할아버지가 시계를 물려줬어!!!",
+    "anchor_group_id": "watch"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "hand down",
+    "spelling_chunks": [
+      "hand",
+      "hand do",
+      "hand down"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/hand-down/hand-down.master.svg",
+    "motionRecipePath": "motion_recipes/hand-down.motion.json",
+    "audioSpecPath": "assets/audio_tts/hand-down/hand-down.full.mp3",
+    "assetStatus": "generated"
+  }
+}

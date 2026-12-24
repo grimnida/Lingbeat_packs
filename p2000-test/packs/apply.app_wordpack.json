@@ -1,0 +1,173 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.apply.core.v1",
+  "word": "apply",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "적용하다",
+    "accepted_meanings_ko": [
+      "적용하다",
+      "적용시키다",
+      "응용하다",
+      "적용되다"
+    ],
+    "excluded_meanings_ko": [
+      "들어 올리다",
+      "기억하다",
+      "따라 하다",
+      "배우다",
+      "사용하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "əˈplaɪ",
+    "full_audio_asset_id": "assets/audio_tts/apply/apply.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ə",
+        "cumulative_spelling": "a",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "əp",
+        "cumulative_spelling": "app",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "əˈplaɪ",
+        "cumulative_spelling": "apply",
+        "audio_asset_id": "assets/audio_tts/apply/apply.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/apply/apply.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 시골집 마루 끝, 책의 지렛대 그림 (받침 위 긴 막대 · 들린 돌 · 누르는 손) 을 연필로 따라 그음 → 텃밭 흙 속 큰 돌을 두 손으로 당겨도 꿈쩍 않음 → 긴 장대를 돌 밑에 끼우고 벽돌을 받쳐 그림과 같은 방향으로 놓음 → 새끼손가락 하나로 장대 끝을 누르자 큰 돌이 들려 넘어감 (화면이 장대와 책 그림으로 다가감) → 내 손 핑크 → 초록 화살표 + \"적용하다\" → 책 그림 + 장대 + 벽돌 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "soil",
+          "porch"
+        ],
+        "description_ko": "텃밭과 마루",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "soil",
+          "porch",
+          "pit",
+          "front",
+          "rock"
+        ],
+        "description_ko": "구덩이와 넘어간 큰 돌",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "soil",
+          "porch",
+          "pit",
+          "front",
+          "rock",
+          "book",
+          "trace",
+          "brick",
+          "pole",
+          "pinky",
+          "link"
+        ],
+        "description_ko": "책의 지렛대 그림과 같은 모양으로 놓인 장대 · 벽돌, 새끼손가락",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 16200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "책에서 배운 원리를 돌에 적용하다!!!",
+    "anchor_group_id": "pole"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "apply",
+    "spelling_chunks": [
+      "a",
+      "app",
+      "apply"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/apply/apply.master.svg",
+    "motionRecipePath": "motion_recipes/apply.motion.json",
+    "audioSpecPath": "assets/audio_tts/apply/apply.full.mp3",
+    "assetStatus": "generated"
+  }
+}

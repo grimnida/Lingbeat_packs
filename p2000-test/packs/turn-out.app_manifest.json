@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.turn-out.core.v1",
+  "word": "turn out",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "turn-out.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/turn-out.motion.json",
+    "fallback_svg_path": "assets/images/turn-out/turn-out.master.svg",
+    "artboard": "turn-out",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/turn-out/turn-out.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/turn-out/turn-out.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/turn-out/turn-out.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/turn-out/turn-out.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "turn-out.app_wordpack.json",
+      "bytes": 5111,
+      "sha256": "c28ad6726cd2db2f850f6097bbc2865bf86613a9305541703ef00580d49d1bb0"
+    }
+  ]
+}

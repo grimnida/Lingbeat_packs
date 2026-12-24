@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.mischief.core.v1",
+  "word": "mischief",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "mischief.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/mischief.motion.json",
+    "fallback_svg_path": "assets/images/mischief/mischief.master.svg",
+    "artboard": "mischief",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/mischief/mischief.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/mischief/mischief.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/mischief/mischief.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/mischief/mischief.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "mischief.app_wordpack.json",
+      "bytes": 4810,
+      "sha256": "e0dedd3b5812d11b9824bb381dad4bd7612a0d1bcf68465aba4a958755324915"
+    }
+  ]
+}

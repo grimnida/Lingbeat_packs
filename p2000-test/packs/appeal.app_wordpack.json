@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.appeal.core.v1",
+  "word": "appeal",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "관심을 끌다",
+    "accepted_meanings_ko": [
+      "관심을 끌다",
+      "마음을 끌다",
+      "흥미를 끌다",
+      "매력적이다",
+      "호소하다"
+    ],
+    "excluded_meanings_ko": [
+      "끌어당기다",
+      "원하다",
+      "감탄하다",
+      "초대하다",
+      "알아차리다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "əˈpiːl",
+    "full_audio_asset_id": "assets/audio_tts/appeal/appeal.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ə",
+        "cumulative_spelling": "a",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "əˈp",
+        "cumulative_spelling": "ap",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "əˈpiːl",
+        "cumulative_spelling": "appeal",
+        "audio_asset_id": "assets/audio_tts/appeal/appeal.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/appeal/appeal.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 차 가게, 똑같은 회색 소형차 셋이 나란히 → 가운데 차 앞면이 큰 동그란 아기 눈 · 작은 코 · 둥근 볼로 바뀌고 몸 색은 연노랑, 차가 눈을 한 번 깜빡임 → 내 시점이 그 차로 곧장 다가가고 화면 아래에서 내 손이 올라와 보닛을 살며시 쓰다듬음 (화면이 다가감) → 아기 얼굴 차 핑크 → 초록 화살표 + \"관심을 끌다\" → 내 손 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "car_l",
+          "car_r"
+        ],
+        "description_ko": "차 가게의 회색 차들",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "car_l",
+          "car_r",
+          "hand"
+        ],
+        "description_ko": "보닛을 쓰다듬는 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "car_l",
+          "car_r",
+          "hand",
+          "car",
+          "link"
+        ],
+        "description_ko": "아기 얼굴로 바뀐 노란 차와 그 차를 쓰다듬는 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12900,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "아기 얼굴 차가 내 관심을 끌었어!!!",
+    "anchor_group_id": "car"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "appeal",
+    "spelling_chunks": [
+      "a",
+      "ap",
+      "appeal"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/appeal/appeal.master.svg",
+    "motionRecipePath": "motion_recipes/appeal.motion.json",
+    "audioSpecPath": "assets/audio_tts/appeal/appeal.full.mp3",
+    "assetStatus": "generated"
+  }
+}

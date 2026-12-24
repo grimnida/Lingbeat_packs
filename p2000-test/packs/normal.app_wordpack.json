@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.normal.core.v1",
+  "word": "normal",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "정상의",
+    "accepted_meanings_ko": [
+      "정상의",
+      "보통의",
+      "평소의",
+      "정상적인",
+      "표준의"
+    ],
+    "excluded_meanings_ko": [
+      "건강한",
+      "평균의",
+      "안정된",
+      "흔한",
+      "시원한"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈnɔrməl",
+    "full_audio_asset_id": "assets/audio_tts/normal/normal.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈnɔr",
+        "cumulative_spelling": "nor",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈnɔrm",
+        "cumulative_spelling": "norm",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈnɔrməl",
+        "cumulative_spelling": "normal",
+        "audio_asset_id": "assets/audio_tts/normal/normal.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/normal/normal.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 침대 맡, 땀 나고 볼이 빨간 동생, 내 손의 둥근 체온계 바늘이 파란 띠 밖 → 동생 이마에 젖은 수건 → 바늘이 천천히 내려옴, 볼 색이 옅어짐 → 바늘이 파란 띠 안에 딱 멈춤 (화면이 체온계로 다가감) → 동생이 편히 눈 감음 → 바늘 핑크 윤곽 → 파란 띠 아래 끝 ↔ 위 끝 초록 막대 + \"정상의\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "sib"
+        ],
+        "description_ko": "열 난 동생과 체온계",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "sib",
+          "towel",
+          "hand"
+        ],
+        "description_ko": "파란 띠가 있는 체온계 문자판",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "sib",
+          "towel",
+          "hand",
+          "dial",
+          "needle",
+          "link"
+        ],
+        "description_ko": "띠 안에 들어온 바늘",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12700,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "체온이 띠 안으로, 정상이야!!!",
+    "anchor_group_id": "needle"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "normal",
+    "spelling_chunks": [
+      "nor",
+      "norm",
+      "normal"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/normal/normal.master.svg",
+    "motionRecipePath": "motion_recipes/normal.motion.json",
+    "audioSpecPath": "assets/audio_tts/normal/normal.full.mp3",
+    "assetStatus": "generated"
+  }
+}

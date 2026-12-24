@@ -1,0 +1,176 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.obvious.core.v1",
+  "word": "obvious",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "명백한",
+    "accepted_meanings_ko": [
+      "명백한",
+      "분명한",
+      "뻔한",
+      "확실한",
+      "누가 봐도 아는",
+      "눈에 띄는"
+    ],
+    "excluded_meanings_ko": [
+      "거대한",
+      "숨겨진",
+      "부주의한",
+      "웃긴",
+      "이상한"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈɑːbviəs",
+    "full_audio_asset_id": "assets/audio_tts/obvious/obvious.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈɑːb",
+        "cumulative_spelling": "ob",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈɑːbvi",
+        "cumulative_spelling": "obvi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈɑːbviəs",
+        "cumulative_spelling": "obvious",
+        "audio_asset_id": "assets/audio_tts/obvious/obvious.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/obvious/obvious.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 집 마당, 화면 아래 내 두 손이 눈을 가리고 있음 → 두 손을 내림 → 마당 한가운데 작은 화분 하나, 그 뒤에 회색 코끼리가 웅크려 숨어 있는데 몸통 · 코 · 귀가 다 보임 · 핑크 점선 눈길이 곧장 코끼리로 (멈춤) → 코끼리가 잎으로 자기 눈만 가림 → 코끼리 핑크 윤곽 → 코끼리에서 아래 내 손까지 초록 막대 + \"명백한\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "fencea",
+          "fenceb",
+          "fencec"
+        ],
+        "description_ko": "울타리 친 마당",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "fencea",
+          "fenceb",
+          "fencec",
+          "handl",
+          "handr"
+        ],
+        "description_ko": "작은 화분 · 내린 내 두 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "fencea",
+          "fenceb",
+          "fencec",
+          "handl",
+          "handr",
+          "pot",
+          "elephant",
+          "link"
+        ],
+        "description_ko": "화분 뒤에 다 보이는 코끼리",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11600,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "숨어도 다 보여, 명백한!!!",
+    "anchor_group_id": "elephant"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "obvious",
+    "spelling_chunks": [
+      "ob",
+      "obvi",
+      "obvious"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/obvious/obvious.master.svg",
+    "motionRecipePath": "motion_recipes/obvious.motion.json",
+    "audioSpecPath": "assets/audio_tts/obvious/obvious.full.mp3",
+    "assetStatus": "generated"
+  }
+}

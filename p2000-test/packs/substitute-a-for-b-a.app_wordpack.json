@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.substitute-a-for-b-a.core.v1",
+  "word": "substitute A for B",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "B 대신 A를 쓰다",
+    "accepted_meanings_ko": [
+      "B 대신 A를 쓰다",
+      "A를 B 대신 쓰다",
+      "A로 B를 대신하다",
+      "대신 쓰다",
+      "대체하다",
+      "바꿔 쓰다"
+    ],
+    "excluded_meanings_ko": [
+      "A에 B를 더하다",
+      "A를 B로 착각하다",
+      "B보다 A를 좋아하다",
+      "A와 B를 비교하다",
+      "A와 B를 나누다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈsʌbstɪtuːt eɪ fər biː",
+    "full_audio_asset_id": "assets/audio_tts/substitute-a-for-b-a/substitute-a-for-b-a.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈsʌbstɪtuːt",
+        "cumulative_spelling": "substitute",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈsʌbstɪtuːt eɪ",
+        "cumulative_spelling": "substitute A",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈsʌbstɪtuːt eɪ fər biː",
+        "cumulative_spelling": "substitute A for B",
+        "audio_asset_id": "assets/audio_tts/substitute-a-for-b-a/substitute-a-for-b-a.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/substitute-a-for-b-a/substitute-a-for-b-a.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "눈 쌓인 마당: 눈 · 단추 · 빨간 목도리를 갖췄는데 코만 없는 눈사람 · 털모자 아이가 당근 바구니를 뒤집어 봄 — 텅 빔 → 모두 멈춤, 아이 \"당근이 없어\" · 코 자리에 당근 모양 연회색 점선 → 아이가 빈 과자 콘을 번쩍 들어 코 자리에 뾰족한 끝이 앞으로 나오게 쏙 꽂음 (점선과 딱 겹침) → 화면이 눈사람 얼굴로 다가감 (흰 선) → 아이 손 핑크 → 초록 화살표 + \"B 대신 A를 쓰다\" → 콘 코 초록 (빈 바구니 연회색 점선) → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "snowman"
+        ],
+        "description_ko": "코 없는 눈사람",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "snowman",
+          "basket",
+          "bgrey"
+        ],
+        "description_ko": "텅 빈 당근 바구니",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "snowman",
+          "basket",
+          "bgrey",
+          "kid",
+          "cone",
+          "link"
+        ],
+        "description_ko": "당근 대신 코 자리에 꽂은 과자 콘과 아이 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 15200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "당근 대신 콘을 썼어!!!",
+    "anchor_group_id": "cone"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "substitute A for B",
+    "spelling_chunks": [
+      "substitute",
+      "substitute A",
+      "substitute A for B"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/substitute-a-for-b-a/substitute-a-for-b-a.master.svg",
+    "motionRecipePath": "motion_recipes/substitute-a-for-b-a.motion.json",
+    "audioSpecPath": "assets/audio_tts/substitute-a-for-b-a/substitute-a-for-b-a.full.mp3",
+    "assetStatus": "generated"
+  }
+}

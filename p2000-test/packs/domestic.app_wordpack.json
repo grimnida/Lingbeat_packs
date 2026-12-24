@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.domestic.core.v1",
+  "word": "domestic",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "국내의",
+    "accepted_meanings_ko": [
+      "국내의",
+      "나라 안의",
+      "자국의",
+      "국산의",
+      "국내선의"
+    ],
+    "excluded_meanings_ko": [
+      "외국의",
+      "지역의",
+      "시골의",
+      "신선한",
+      "세계적인"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "dəˈmestɪk",
+    "full_audio_asset_id": "assets/audio_tts/domestic/domestic.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "də",
+        "cumulative_spelling": "do",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "dəˈmes",
+        "cumulative_spelling": "domes",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "dəˈmestɪk",
+        "cumulative_spelling": "domestic",
+        "audio_asset_id": "assets/audio_tts/domestic/domestic.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/domestic/domestic.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "위에서 본 큰 둥근 섬나라 (둘레는 바다, 바다 너머 다른 땅 한 조각) → 북쪽 공항에서 작은 하얀 비행기가 떠 바다 쪽으로 곧장 날아감 → 해안선에 닿자 보이지 않는 벽에 닿은 듯 퐁 튕겨 돌아섬 → 해안선을 따라 안쪽으로만 둥글게 돌아 남쪽 공항에 내림, 지나온 점선 길은 섬 안에만 → 비행기와 길 핑크 윤곽 → 비행기에서 섬 안쪽으로 초록 막대 + \"국내의\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "island"
+        ],
+        "description_ko": "바다 위 섬나라",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "island",
+          "far"
+        ],
+        "description_ko": "바다 너머 다른 땅",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "island",
+          "far",
+          "trail",
+          "plane",
+          "link"
+        ],
+        "description_ko": "섬 안에서만 오간 비행기와 그 길",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11800,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "나라 안에서만, 국내의!!!",
+    "anchor_group_id": "plane"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "domestic",
+    "spelling_chunks": [
+      "do",
+      "domes",
+      "domestic"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/domestic/domestic.master.svg",
+    "motionRecipePath": "motion_recipes/domestic.motion.json",
+    "audioSpecPath": "assets/audio_tts/domestic/domestic.full.mp3",
+    "assetStatus": "generated"
+  }
+}

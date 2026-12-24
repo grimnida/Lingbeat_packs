@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.disgust.core.v1",
+  "word": "disgust",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "disgust.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/disgust.motion.json",
+    "fallback_svg_path": "assets/images/disgust/disgust.master.svg",
+    "artboard": "disgust",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/disgust/disgust.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/disgust/disgust.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/disgust/disgust.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/disgust/disgust.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "disgust.app_wordpack.json",
+      "bytes": 4780,
+      "sha256": "2ab01625a5a0f41ef7e77cd2cb74aab9e6555a8ac95e583e88f4552b992dab66"
+    }
+  ]
+}

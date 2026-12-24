@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.tragedy.core.v1",
+  "word": "tragedy",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "tragedy.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/tragedy.motion.json",
+    "fallback_svg_path": "assets/images/tragedy/tragedy.master.svg",
+    "artboard": "tragedy",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/tragedy/tragedy.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/tragedy/tragedy.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/tragedy/tragedy.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/tragedy/tragedy.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "tragedy.app_wordpack.json",
+      "bytes": 4843,
+      "sha256": "e171f92e23919b6939674107322c65ce55dd1a135345911416f615da141466cb"
+    }
+  ]
+}

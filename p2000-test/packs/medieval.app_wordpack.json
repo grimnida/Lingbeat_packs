@@ -1,0 +1,174 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.medieval.core.v1",
+  "word": "medieval",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "중세의",
+    "accepted_meanings_ko": [
+      "중세의",
+      "중세 시대의",
+      "중세풍의",
+      "봉건 시대의",
+      "중세적인"
+    ],
+    "excluded_meanings_ko": [
+      "고대의",
+      "현대의",
+      "왕실의",
+      "역사적인",
+      "원시적인"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˌmediˈiːvəl",
+    "full_audio_asset_id": "assets/audio_tts/medieval/medieval.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˌme",
+        "cumulative_spelling": "me",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˌmedi",
+        "cumulative_spelling": "medi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˌmediˈiːvəl",
+        "cumulative_spelling": "medieval",
+        "audio_asset_id": "assets/audio_tts/medieval/medieval.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/medieval/medieval.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "돌성 마을 광장: 회갈색 돌 성벽 · 쇠창살 달린 나무 성문 · 우물 · 깃발 → 쇠창살이 올라가고 은빛 갑옷에 파랑 망토 기사가 갈색 말을 타고 들어옴 → 망토 · 두건 차림 마을 사람들이 비키고 성탑 창가에서 수도사가 책을 베낌 (화면이 기사와 성문으로 다가감) → 기사 핑크 윤곽 → 기사에서 돌성 성문까지 초록 막대 + \"중세의\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "castle",
+          "monk",
+          "flag"
+        ],
+        "description_ko": "돌성 · 성문 · 성탑 창가 수도사 · 깃발",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "castle",
+          "monk",
+          "flag",
+          "well",
+          "vil"
+        ],
+        "description_ko": "우물과 망토 · 두건 차림 마을 사람들",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "castle",
+          "monk",
+          "flag",
+          "well",
+          "vil",
+          "kn",
+          "link"
+        ],
+        "description_ko": "갑옷 입고 말 탄 기사",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11400,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "갑옷 기사와 돌성, 중세의!!!",
+    "anchor_group_id": "kn"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "medieval",
+    "spelling_chunks": [
+      "me",
+      "medi",
+      "medieval"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/medieval/medieval.master.svg",
+    "motionRecipePath": "motion_recipes/medieval.motion.json",
+    "audioSpecPath": "assets/audio_tts/medieval/medieval.full.mp3",
+    "assetStatus": "generated"
+  }
+}

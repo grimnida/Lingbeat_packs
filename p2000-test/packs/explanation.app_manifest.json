@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.explanation.core.v1",
+  "word": "explanation",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "explanation.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/explanation.motion.json",
+    "fallback_svg_path": "assets/images/explanation/explanation.master.svg",
+    "artboard": "explanation",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/explanation/explanation.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/explanation/explanation.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/explanation/explanation.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/explanation/explanation.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "explanation.app_wordpack.json",
+      "bytes": 4684,
+      "sha256": "a92a44d812c921f75ef683bed0331ca223a9c40c6c52e4a2194d6613b448e88f"
+    }
+  ]
+}

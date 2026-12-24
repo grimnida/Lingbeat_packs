@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.junk.core.v1",
+  "word": "junk",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "junk.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/junk.motion.json",
+    "fallback_svg_path": "assets/images/junk/junk.master.svg",
+    "artboard": "junk",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/junk/junk.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/junk/junk.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/junk/junk.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/junk/junk.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "junk.app_wordpack.json",
+      "bytes": 4691,
+      "sha256": "a0696618c2cf11a1fb9904a07892294444ab9a7f182ea138cdfff1c8be267790"
+    }
+  ]
+}

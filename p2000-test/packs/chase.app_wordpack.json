@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.chase.core.v1",
+  "word": "chase",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "뒤쫓다",
+    "accepted_meanings_ko": [
+      "뒤쫓다",
+      "쫓다",
+      "추적하다",
+      "추격하다",
+      "쫓아가다",
+      "뒤따르다"
+    ],
+    "excluded_meanings_ko": [
+      "잡다",
+      "달리다",
+      "도망치다",
+      "따라가다",
+      "숨다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "tʃeɪs",
+    "full_audio_asset_id": "assets/audio_tts/chase/chase.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "tʃ",
+        "cumulative_spelling": "ch",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "tʃeɪ",
+        "cumulative_spelling": "cha",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "tʃeɪs",
+        "cumulative_spelling": "chase",
+        "audio_asset_id": "assets/audio_tts/chase/chase.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/chase/chase.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "옆에서 본 낡은 나무 창고 바닥, 곡식 자루 옆 작은 회갈색 쥐 · 왼쪽 나무통 뒤에 엎드린 주황 줄무늬 고양이 → 쥐가 고양이를 보고 오른쪽으로 튀어 달아나고 고양이가 몸을 낮췄다 튀어 나감 → 화면이 둘을 옆에서 따라감 (속도선) · 쥐가 위로 꺾으면 고양이도 바로 같은 쪽으로 (두 번) · 거리는 늘 한 뼘 → 공중에 뜬 두 몸, 앞발은 닿지 않음 (화면이 다가감) → 같은 거리로 계속 달림 · 잡지 않음 → 고양이 핑크 → 초록 화살표 + \"뒤쫓다\" → 쥐 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "planks"
+        ],
+        "description_ko": "나무 창고 바닥",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "planks",
+          "mouse"
+        ],
+        "description_ko": "튀어 나간 고양이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "planks",
+          "mouse",
+          "cat",
+          "link"
+        ],
+        "description_ko": "고양이가 한 뼘 뒤에서 뒤쫓는 쥐",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12900,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "고양이가 쥐를 뒤쫓았어!!!",
+    "anchor_group_id": "mouse"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "chase",
+    "spelling_chunks": [
+      "ch",
+      "cha",
+      "chase"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/chase/chase.master.svg",
+    "motionRecipePath": "motion_recipes/chase.motion.json",
+    "audioSpecPath": "assets/audio_tts/chase/chase.full.mp3",
+    "assetStatus": "generated"
+  }
+}

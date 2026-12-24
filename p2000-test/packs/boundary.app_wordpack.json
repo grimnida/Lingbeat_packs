@@ -1,0 +1,176 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.boundary.core.v1",
+  "word": "boundary",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "경계(선)",
+    "accepted_meanings_ko": [
+      "경계(선)",
+      "경계",
+      "경계선",
+      "분계선",
+      "구분선",
+      "한계"
+    ],
+    "excluded_meanings_ko": [
+      "선",
+      "벽",
+      "나누다",
+      "가장자리",
+      "제한"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈbaʊndri",
+    "full_audio_asset_id": "assets/audio_tts/boundary/boundary.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈbaʊn",
+        "cumulative_spelling": "boun",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈbaʊndə",
+        "cumulative_spelling": "bounda",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈbaʊndri",
+        "cumulative_spelling": "boundary",
+        "audio_asset_id": "assets/audio_tts/boundary/boundary.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/boundary/boundary.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "이웃한 두 마당, 한가운데 흰 선 한 줄 — 왼쪽은 노란 꽃밭 · 오른쪽은 눈 덮인 땅으로 선에서 칼같이 바뀜 → 주황 고양이가 꽃밭에서 선 쪽으로 걸어옴 → 앞발 하나가 선을 넘어 눈을 딛자 그 발끝에만 눈이 묻고 고양이가 발을 쏙 거둠 → 선 위 고양이 발과 양쪽 땅에 화면이 다가감 → 눈송이들이 날려 와 선에서 딱 멈춤 → 흰 선 초록 윤곽 + \"경계(선)\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "yards"
+        ],
+        "description_ko": "선을 두고 꽃밭과 눈밭으로 갈린 두 마당",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "yards",
+          "fl0",
+          "fl1",
+          "fl2",
+          "fl3",
+          "fl4"
+        ],
+        "description_ko": "선 너머 눈을 디딘 고양이와 선에서 멈춘 눈송이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "yards",
+          "fl0",
+          "fl1",
+          "fl2",
+          "fl3",
+          "fl4",
+          "cat_p",
+          "divline",
+          "link"
+        ],
+        "description_ko": "두 마당을 가르는 흰 선 — 경계",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 9850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "두 마당을 가르는 경계(선)!!!",
+    "anchor_group_id": "divline"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "boundary",
+    "spelling_chunks": [
+      "boun",
+      "bounda",
+      "boundary"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/boundary/boundary.master.svg",
+    "motionRecipePath": "motion_recipes/boundary.motion.json",
+    "audioSpecPath": "assets/audio_tts/boundary/boundary.full.mp3",
+    "assetStatus": "generated"
+  }
+}

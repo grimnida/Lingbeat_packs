@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.bleed.core.v1",
+  "word": "bleed",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "피를 흘리다",
+    "accepted_meanings_ko": [
+      "피를 흘리다",
+      "피가 나다",
+      "출혈하다",
+      "피를 흘렸다",
+      "피가 흐르다"
+    ],
+    "excluded_meanings_ko": [
+      "아프다",
+      "베다",
+      "다치게 하다",
+      "똑똑 떨어지다",
+      "긁다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "bliːd",
+    "full_audio_asset_id": "assets/audio_tts/bleed/bleed.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "b",
+        "cumulative_spelling": "b",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "bliː",
+        "cumulative_spelling": "blee",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "bliːd",
+        "cumulative_spelling": "bleed",
+        "audio_asset_id": "assets/audio_tts/bleed/bleed.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/bleed/bleed.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 화단: 빨간 장미 한 송이 · 줄기에 작은 가시 셋 · 화면 아래 내 왼손이 흰 손수건을 펼쳐 듦 → 내 오른손 검지가 줄기를 잡으려다 가시에 콕 찔리고 움찔 물러남 → 화면이 손끝으로 다가가고 빨간 방울이 부풀어 손가락을 따라 흘러 손수건에 똑 · 두 번째도 똑 (멈춤) → 검지 끝 핑크 → 상처에서 손수건 방울까지 초록 막대 + \"피를 흘리다\" → 방울 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "rose",
+          "hanky"
+        ],
+        "description_ko": "화단 장미와 손수건을 든 내 왼손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "rose",
+          "hanky",
+          "finger"
+        ],
+        "description_ko": "가시에 찔린 내 오른손 검지",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "rose",
+          "hanky",
+          "finger",
+          "trickle",
+          "spota",
+          "spotb",
+          "spotmark",
+          "link"
+        ],
+        "description_ko": "손끝에서 흐르는 피와 손수건 위 방울",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12500,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "손가락에서 피를 흘리다!!!",
+    "anchor_group_id": "trickle"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "bleed",
+    "spelling_chunks": [
+      "b",
+      "blee",
+      "bleed"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/bleed/bleed.master.svg",
+    "motionRecipePath": "motion_recipes/bleed.motion.json",
+    "audioSpecPath": "assets/audio_tts/bleed/bleed.full.mp3",
+    "assetStatus": "generated"
+  }
+}

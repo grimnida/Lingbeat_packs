@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.medical.core.v1",
+  "word": "medical",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "의료의",
+    "accepted_meanings_ko": [
+      "의료의",
+      "의학의",
+      "의학적인",
+      "진료의",
+      "병원의"
+    ],
+    "excluded_meanings_ko": [
+      "아픈",
+      "건강한",
+      "과학의",
+      "신체의",
+      "조심스러운"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈmedɪkəl",
+    "full_audio_asset_id": "assets/audio_tts/medical/medical.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈme",
+        "cumulative_spelling": "me",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈmedɪ",
+        "cumulative_spelling": "medi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈmedɪkəl",
+        "cumulative_spelling": "medical",
+        "audio_asset_id": "assets/audio_tts/medical/medical.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/medical/medical.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 진료실, 의자에 앉은 내 무릎 위에 두 손, 앞에 흰 가운 의사 → 내가 콜록 기침하고 손으로 목을 짚음 → 의사가 청진기를 내 가슴에 대고, 체온계를 내 귀에 대고, 벽 판에 가슴뼈 사진이 켜짐 → 가슴에 닿은 청진기와 켜진 뼈 사진이 함께 멈춤 (흰 집중선) → 진찰 도구 핑크 윤곽 → 뼈 사진 판에서 내 가슴까지 초록 막대 + \"의료의\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "doc"
+        ],
+        "description_ko": "진료실 의사",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "doc",
+          "chest"
+        ],
+        "description_ko": "의자에 앉은 내 몸",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "doc",
+          "chest",
+          "xray",
+          "tube",
+          "disc",
+          "thermo",
+          "link"
+        ],
+        "description_ko": "청진기 · 체온계 · 뼈 사진 판 — 몸을 살피는 도구",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "몸을 살피는 도구들, 의료의!!!",
+    "anchor_group_id": "disc"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "medical",
+    "spelling_chunks": [
+      "me",
+      "medi",
+      "medical"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/medical/medical.master.svg",
+    "motionRecipePath": "motion_recipes/medical.motion.json",
+    "audioSpecPath": "assets/audio_tts/medical/medical.full.mp3",
+    "assetStatus": "generated"
+  }
+}

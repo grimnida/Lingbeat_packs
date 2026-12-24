@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.kingdom.core.v1",
+  "word": "kingdom",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "kingdom.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/kingdom.motion.json",
+    "fallback_svg_path": "assets/images/kingdom/kingdom.master.svg",
+    "artboard": "kingdom",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/kingdom/kingdom.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/kingdom/kingdom.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/kingdom/kingdom.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/kingdom/kingdom.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "kingdom.app_wordpack.json",
+      "bytes": 5037,
+      "sha256": "2cc26236de1e4470af03cbcceafd4210698053b9ceb3557dd0f0865926dc419b"
+    }
+  ]
+}

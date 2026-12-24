@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.link.core.v1",
+  "word": "link",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "연결하다",
+    "accepted_meanings_ko": [
+      "연결하다",
+      "잇다",
+      "관련시키다",
+      "결합하다"
+    ],
+    "excluded_meanings_ko": [
+      "묶다",
+      "던지다",
+      "붙이다",
+      "보내다",
+      "나누다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "lɪŋk",
+    "full_audio_asset_id": "assets/audio_tts/link/link.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "l",
+        "cumulative_spelling": "l",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "lɪŋ",
+        "cumulative_spelling": "lin",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "lɪŋk",
+        "cumulative_spelling": "link",
+        "audio_asset_id": "assets/audio_tts/link/link.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/link/link.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 내 방 창가: 길 건너 마주 본 창에 친구 · 내 손에 종이컵 → 컵에 대고 말해도 친구는 고개를 저음 (안 들림) → 내가 실 뭉치를 던져 친구 창으로 건너감 → 내 오른손이 실 끝을 잡고 쭉 당겨 실이 팽팽 (화면이 실로 다가감) → 내가 컵에 말하자 동그란 물결이 실을 타고 건너가 친구가 컵을 귀에 대고 눈이 커짐 → 내 오른손 핑크 → 초록 화살표 + \"연결하다\" → 두 컵과 실 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "mywin"
+        ],
+        "description_ko": "내 방 창가 · 길 건너 창",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "mywin",
+          "fr_w",
+          "hand_c"
+        ],
+        "description_ko": "친구 · 내 컵",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "mywin",
+          "fr_w",
+          "hand_c",
+          "str_t",
+          "hand_p",
+          "link"
+        ],
+        "description_ko": "팽팽한 실로 이어진 두 컵과 당긴 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14900,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "두 컵을 연결했어!!!",
+    "anchor_group_id": "str_t"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "link",
+    "spelling_chunks": [
+      "l",
+      "lin",
+      "link"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/link/link.master.svg",
+    "motionRecipePath": "motion_recipes/link.motion.json",
+    "audioSpecPath": "assets/audio_tts/link/link.full.mp3",
+    "assetStatus": "generated"
+  }
+}

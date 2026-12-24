@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.enforce.core.v1",
+  "word": "enforce",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "시행하다",
+    "accepted_meanings_ko": [
+      "시행하다",
+      "집행하다",
+      "실시하다",
+      "지키게 하다",
+      "강제하다"
+    ],
+    "excluded_meanings_ko": [
+      "멈추다",
+      "통제하다",
+      "금지하다",
+      "따르다",
+      "경고하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ɪnˈfɔːrs",
+    "full_audio_asset_id": "assets/audio_tts/enforce/enforce.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ɪn",
+        "cumulative_spelling": "en",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ɪnˈfɔːr",
+        "cumulative_spelling": "enfor",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ɪnˈfɔːrs",
+        "cumulative_spelling": "enforce",
+        "audio_asset_id": "assets/audio_tts/enforce/enforce.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/enforce/enforce.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "학교 앞 도로: 노란 학교 담장 · 길가에 빨간 테 흰 원판 속도 표지 (30) · 옆에 노란 형광 조끼 경찰 → 왼쪽에서 빨간 승용차가 빠르게 들어옴 → 경찰이 손바닥을 번쩍 들고 표지를 가리킴 → 차가 끼익 속도를 줄여 거의 멈췄다가 천천히 표지 앞을 지나감 (화면이 경찰 손 · 표지 · 차로 다가감) → 차 셋이 느린 간격으로 지나감 → 경찰 핑크 → 초록 화살표 + \"시행하다\" → 속도 표지 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "학교 앞 도로",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "wall"
+        ],
+        "description_ko": "노란 학교 담장",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "wall",
+          "police",
+          "sign",
+          "num",
+          "car",
+          "car1",
+          "car2",
+          "link"
+        ],
+        "description_ko": "손을 든 경찰 · 속도 표지 · 천천히 지나가는 차들",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12700,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "경찰이 속도 제한을 시행했어!!!",
+    "anchor_group_id": "sign"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "enforce",
+    "spelling_chunks": [
+      "en",
+      "enfor",
+      "enforce"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/enforce/enforce.master.svg",
+    "motionRecipePath": "motion_recipes/enforce.motion.json",
+    "audioSpecPath": "assets/audio_tts/enforce/enforce.full.mp3",
+    "assetStatus": "generated"
+  }
+}

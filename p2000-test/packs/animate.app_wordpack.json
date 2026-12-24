@@ -1,0 +1,164 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.animate.core.v1",
+  "word": "animate",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "만화로 만들다",
+    "accepted_meanings_ko": [
+      "만화로 만들다",
+      "움직이게 하다",
+      "살아 움직이게 하다",
+      "애니메이션으로 만들다",
+      "생기를 불어넣다"
+    ],
+    "excluded_meanings_ko": [
+      "그리다",
+      "넘기다",
+      "베끼다",
+      "날다",
+      "칠하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈænɪmeɪt",
+    "full_audio_asset_id": "assets/audio_tts/animate/animate.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈæn",
+        "cumulative_spelling": "an",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈænɪ",
+        "cumulative_spelling": "ani",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈænɪmeɪt",
+        "cumulative_spelling": "animate",
+        "audio_asset_id": "assets/audio_tts/animate/animate.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/animate/animate.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 책상 위 두꺼운 공책, 귀퉁이에 연필로 그린 작은 새 (날개 접음) → 내 오른손 엄지가 귀퉁이를 휘리릭 넘김 → 넘어갈 때마다 새가 날개를 살짝 → 반쯤 → 활짝 폄 → 마지막 장에서 연필 새가 종이 위로 한 뼘 떠오름 (화면이 다가감) → 귀퉁이 위 제자리 날갯짓 → 내 엄지 · 손 핑크 → 초록 화살표 + \"만화로 만들다\" → 연필 새 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "책상 위 공책",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "nb"
+        ],
+        "description_ko": "귀퉁이를 넘기는 내 엄지",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "nb",
+          "hand",
+          "bird",
+          "link"
+        ],
+        "description_ko": "넘기자 살아 움직여 떠오른 연필 새",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12900,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "그림을 만화로 만들다!!!",
+    "anchor_group_id": "bird"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "animate",
+    "spelling_chunks": [
+      "an",
+      "ani",
+      "animate"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/animate/animate.master.svg",
+    "motionRecipePath": "motion_recipes/animate.motion.json",
+    "audioSpecPath": "assets/audio_tts/animate/animate.full.mp3",
+    "assetStatus": "generated"
+  }
+}

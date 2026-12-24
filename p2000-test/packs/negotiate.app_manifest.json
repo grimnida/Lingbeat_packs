@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.negotiate.core.v1",
+  "word": "negotiate",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "negotiate.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/negotiate.motion.json",
+    "fallback_svg_path": "assets/images/negotiate/negotiate.master.svg",
+    "artboard": "negotiate",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/negotiate/negotiate.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/negotiate/negotiate.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/negotiate/negotiate.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/negotiate/negotiate.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "negotiate.app_wordpack.json",
+      "bytes": 5084,
+      "sha256": "dce638dce4a076cef490e2fa6e86ee1d6fce5d18cf23b2f81cd4ed41fe41f1a4"
+    }
+  ]
+}

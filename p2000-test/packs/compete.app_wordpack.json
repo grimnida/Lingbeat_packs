@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.compete.core.v1",
+  "word": "compete",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "경쟁하다",
+    "accepted_meanings_ko": [
+      "경쟁하다",
+      "겨루다",
+      "다투다",
+      "맞붙다",
+      "시합하다"
+    ],
+    "excluded_meanings_ko": [
+      "이기다",
+      "달리다",
+      "쫓다",
+      "자라다",
+      "협력하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "kəmˈpiːt",
+    "full_audio_asset_id": "assets/audio_tts/compete/compete.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "kəm",
+        "cumulative_spelling": "com",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "kəmˈpiː",
+        "cumulative_spelling": "compe",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "kəmˈpiːt",
+        "cumulative_spelling": "compete",
+        "audio_asset_id": "assets/audio_tts/compete/compete.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/compete/compete.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "옆에서 본 운동회 트랙: 파랑 조끼 · 빨강 조끼 두 학생이 출발선에 나란히 · 앞에 흰 결승 테이프 → 둘이 동시에 튀어 나감 → 파랑이 앞서고 빨강이 따라잡아 앞서고 다시 나란히 (세 번) → 결승 테이프 한 걸음 앞에서 두 가슴이 똑같은 높이로 나란 · 이를 악문 옆얼굴 (화면이 다가가 멈춤 · 테이프는 아직 안 끊김) → 두 학생 핑크 → 가슴 앞에서 테이프까지 초록 막대 + \"경쟁하다\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "lanes"
+        ],
+        "description_ko": "운동회 트랙",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "lanes",
+          "tape"
+        ],
+        "description_ko": "결승 테이프",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "lanes",
+          "tape",
+          "red",
+          "blue",
+          "link"
+        ],
+        "description_ko": "테이프 앞에서 나란히 맞붙은 두 학생",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12600,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "결승선 앞에서 경쟁해!!!",
+    "anchor_group_id": "blue"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "compete",
+    "spelling_chunks": [
+      "com",
+      "compe",
+      "compete"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/compete/compete.master.svg",
+    "motionRecipePath": "motion_recipes/compete.motion.json",
+    "audioSpecPath": "assets/audio_tts/compete/compete.full.mp3",
+    "assetStatus": "generated"
+  }
+}

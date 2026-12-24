@@ -1,0 +1,164 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.rotate.core.v1",
+  "word": "rotate",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "회전하다",
+    "accepted_meanings_ko": [
+      "회전하다",
+      "돌다",
+      "자전하다",
+      "빙글 돌다",
+      "돌리다"
+    ],
+    "excluded_meanings_ko": [
+      "구르다",
+      "공전하다",
+      "흔들리다",
+      "튀다",
+      "비틀다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈroʊteɪt",
+    "full_audio_asset_id": "assets/audio_tts/rotate/rotate.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈroʊ",
+        "cumulative_spelling": "ro",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈroʊteɪ",
+        "cumulative_spelling": "rota",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈroʊteɪt",
+        "cumulative_spelling": "rotate",
+        "audio_asset_id": "assets/audio_tts/rotate/rotate.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/rotate/rotate.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 책상 위 지구본: 둥근 받침 · 비스듬한 금빛 축 · 노랑 땅에 빨간 동그라미 스티커가 정면 → 내 검지가 지구본 옆을 툭 밀고 빠짐 → 지구본이 축을 꽂은 채 제자리에서 빙글 두 바퀴 (스티커가 옆으로 사라졌다 반대쪽에서 다시 정면) · 받침과 축은 꼼짝 안 함 → 스티커가 다시 정면에 온 순간 (흰 집중선) · 천천히 한 바퀴 더 → 지구본 핑크 → 허리를 감싸는 초록 막대 + \"회전하다\" · 축 끝 초록 점 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "책상",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "globe"
+        ],
+        "description_ko": "받침과 축에 꽂힌 지구본",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "globe",
+          "tex",
+          "link",
+          "dots"
+        ],
+        "description_ko": "제자리에서 도는 지구본 겉면과 빨간 스티커",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "지구본이 제자리에서 회전해!!!",
+    "anchor_group_id": "tex"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "rotate",
+    "spelling_chunks": [
+      "ro",
+      "rota",
+      "rotate"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/rotate/rotate.master.svg",
+    "motionRecipePath": "motion_recipes/rotate.motion.json",
+    "audioSpecPath": "assets/audio_tts/rotate/rotate.full.mp3",
+    "assetStatus": "generated"
+  }
+}

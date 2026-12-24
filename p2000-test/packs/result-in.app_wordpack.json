@@ -1,0 +1,179 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.result-in.core.v1",
+  "word": "result in",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "결과를 가져오다",
+    "accepted_meanings_ko": [
+      "결과를 가져오다",
+      "결과를 낳다",
+      "초래하다",
+      "결국 ~이 되다",
+      "~로 끝나다",
+      "야기하다"
+    ],
+    "excluded_meanings_ko": [
+      "~에서 비롯되다",
+      "쏟다",
+      "넘어지다",
+      "쌓다",
+      "~에 달려 있다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "rɪˈzʌlt ɪn",
+    "full_audio_asset_id": "assets/audio_tts/result-in/result-in.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "rɪ",
+        "cumulative_spelling": "re",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "rɪˈzʌlt",
+        "cumulative_spelling": "result",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "rɪˈzʌlt ɪn",
+        "cumulative_spelling": "result in",
+        "audio_asset_id": "assets/audio_tts/result-in/result-in.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/result-in/result-in.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 보는 카페, 내 왼손이 받친 쟁반 위에 흰 종이컵 셋이 층층이 · 옆 의자 등받이에 깨끗한 흰 코트 → 내 오른손이 커피 든 컵 하나를 맨 위에 더 올림 → 탑이 살짝 흔들림 → 맨 위 컵이 넘어지며 커피가 쏟아져 흰 코트에 떨어지고 갈색 얼룩이 번짐 (화면이 다가감 · 주황 톱니) → 얼룩에서 방울 하나가 떨어짐 → 넘어진 컵 핑크 → 초록 화살표 + \"결과를 가져오다\" → 코트의 얼룩 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "table",
+          "tray",
+          "cup1",
+          "cup2",
+          "cup3"
+        ],
+        "description_ko": "쟁반 위 컵 탑",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "table",
+          "tray",
+          "cup1",
+          "cup2",
+          "cup3",
+          "cupf"
+        ],
+        "description_ko": "넘어진 맨 위 컵",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "table",
+          "tray",
+          "cup1",
+          "cup2",
+          "cup3",
+          "cupf",
+          "chair",
+          "link"
+        ],
+        "description_ko": "커피 얼룩이 번진 흰 코트",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12900,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "컵 하나가 얼룩이라는 결과를 가져왔어!!!",
+    "anchor_group_id": "chair"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "result in",
+    "spelling_chunks": [
+      "re",
+      "result",
+      "result in"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/result-in/result-in.master.svg",
+    "motionRecipePath": "motion_recipes/result-in.motion.json",
+    "audioSpecPath": "assets/audio_tts/result-in/result-in.full.mp3",
+    "assetStatus": "generated"
+  }
+}

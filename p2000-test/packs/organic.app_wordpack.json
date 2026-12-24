@@ -1,0 +1,171 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.organic.core.v1",
+  "word": "organic",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "유기농의",
+    "accepted_meanings_ko": [
+      "유기농의",
+      "화학 비료를 쓰지 않은",
+      "자연 그대로 기른",
+      "유기 재배한",
+      "무농약의"
+    ],
+    "excluded_meanings_ko": [
+      "신선한",
+      "화학의",
+      "주황색의",
+      "더러운",
+      "익은"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ɔːrˈɡænɪk",
+    "full_audio_asset_id": "assets/audio_tts/organic/organic.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ɔːr",
+        "cumulative_spelling": "or",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ɔːrˈɡæn",
+        "cumulative_spelling": "organ",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ɔːrˈɡænɪk",
+        "cumulative_spelling": "organic",
+        "audio_asset_id": "assets/audio_tts/organic/organic.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/organic/organic.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "텃밭의 두 고랑, 왼쪽은 메마른 회갈색 흙에 흰 비료 알갱이와 회색 분무기 통, 오른쪽 내 고랑은 짙은 퇴비 흙에 당근 잎이 무성하고 잎 위에 무당벌레 → 내 손이 퇴비 한 줌을 뿌리자 흙에서 지렁이가 꿈틀 나옴 → 내 손이 잎을 쥐고 당김 → 굵은 당근이 쑥 뽑혀 나옴, 뿌리에 짙은 흙덩이와 지렁이, 잎에 무당벌레가 그대로 → 모두 멈춤 (화면이 당근으로 다가감) → 당근에 핑크 윤곽 → 당근 옆 초록 막대 + \"유기농의\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "dry",
+          "rich"
+        ],
+        "description_ko": "텃밭의 메마른 고랑과 짙은 퇴비 흙 고랑",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "dry",
+          "rich",
+          "grip"
+        ],
+        "description_ko": "당근 잎을 쥔 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "dry",
+          "rich",
+          "grip",
+          "carrot",
+          "worm",
+          "bug",
+          "link"
+        ],
+        "description_ko": "흙 · 지렁이 · 무당벌레가 붙은 채 뽑힌 당근",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12300,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "약 없이 흙과 벌레가 기른, 유기농의!!!",
+    "anchor_group_id": "carrot"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "organic",
+    "spelling_chunks": [
+      "or",
+      "organ",
+      "organic"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/organic/organic.master.svg",
+    "motionRecipePath": "motion_recipes/organic.motion.json",
+    "audioSpecPath": "assets/audio_tts/organic/organic.full.mp3",
+    "assetStatus": "generated"
+  }
+}

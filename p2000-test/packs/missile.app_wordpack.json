@@ -1,0 +1,171 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.missile.core.v1",
+  "word": "missile",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "미사일",
+    "accepted_meanings_ko": [
+      "미사일",
+      "유도탄",
+      "유도 미사일",
+      "발사체"
+    ],
+    "excluded_meanings_ko": [
+      "로켓",
+      "폭탄",
+      "총알",
+      "제트기",
+      "화살"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈmɪsəl",
+    "full_audio_asset_id": "assets/audio_tts/missile/missile.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "mɪ",
+        "cumulative_spelling": "mi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈmɪs",
+        "cumulative_spelling": "miss",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈmɪsəl",
+        "cumulative_spelling": "missile",
+        "audio_asset_id": "assets/audio_tts/missile/missile.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/missile/missile.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "멀리서 본 사막 시험장: 왼쪽 트럭 발사대 · 오른쪽 멀리 모래언덕 위 빨강 · 흰 과녁판 · 사람 없음 → 발사대 아래로 흰 연기가 확 → 흰 몸통 · 빨간 머리의 길쭉한 비행체가 주황 불꽃을 뿜으며 솟음 → 몸을 틀어 과녁 쪽으로 휘어 내려감 → 과녁 한가운데에 꽂히며 주황 원으로 펑 (화면이 다가감) → 과녁 가운데에 구멍 · 하늘에 발사대에서 과녁까지 흰 연기 곡선 → 곡선 가운데 비행체 초록 윤곽 + \"미사일\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "dune",
+          "truck",
+          "target"
+        ],
+        "description_ko": "사막 시험장의 트럭 발사대와 가운데가 뚫린 과녁",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "dune",
+          "truck",
+          "target",
+          "trail"
+        ],
+        "description_ko": "발사대에서 과녁까지 이어진 흰 연기 곡선",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "dune",
+          "truck",
+          "target",
+          "trail",
+          "ms",
+          "link"
+        ],
+        "description_ko": "연기 곡선 위의 길쭉한 비행체",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11350,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "과녁까지 날아간 미사일!!!",
+    "anchor_group_id": "ms"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "missile",
+    "spelling_chunks": [
+      "mi",
+      "miss",
+      "missile"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/missile/missile.master.svg",
+    "motionRecipePath": "motion_recipes/missile.motion.json",
+    "audioSpecPath": "assets/audio_tts/missile/missile.full.mp3",
+    "assetStatus": "generated"
+  }
+}

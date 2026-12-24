@@ -1,0 +1,162 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.mimic.core.v1",
+  "word": "mimic",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "흉내 내다",
+    "accepted_meanings_ko": [
+      "흉내 내다",
+      "모방하다",
+      "따라 하다",
+      "흉내를 내다",
+      "본뜨다"
+    ],
+    "excluded_meanings_ko": [
+      "뒤따라가다",
+      "놀다",
+      "바꾸다",
+      "가리키다",
+      "가르치다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈmɪmɪk",
+    "full_audio_asset_id": "assets/audio_tts/mimic/mimic.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈmɪ",
+        "cumulative_spelling": "mi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈmɪmɪ",
+        "cumulative_spelling": "mimi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈmɪmɪk",
+        "cumulative_spelling": "mimic",
+        "audio_asset_id": "assets/audio_tts/mimic/mimic.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/mimic/mimic.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 아기 방, 하얀 식탁 의자에 노랑 턱받이 아기 · 화면 아래 내 오른손이 주먹 → 내 손이 검지 · 중지를 세워 토끼 귀를 만들고 까딱까딱 → 아기가 빤히 봄 → 아기가 손가락을 하나 → 둘 세우고 같은 박자로 까딱 → 위아래로 같은 토끼 귀 두 손 (화면이 다가감) → 아기 상반신 핑크 → 아기 손에서 초록 화살표 + \"흉내 내다\" → 내 손 토끼 귀 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "아기 방과 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "토끼 귀를 만든 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "baby",
+          "hand",
+          "link"
+        ],
+        "description_ko": "내 손 모양을 그대로 따라 한 아기",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13000,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "아기가 내 손을 흉내 내다!!!",
+    "anchor_group_id": "baby"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "mimic",
+    "spelling_chunks": [
+      "mi",
+      "mimi",
+      "mimic"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/mimic/mimic.master.svg",
+    "motionRecipePath": "motion_recipes/mimic.motion.json",
+    "audioSpecPath": "assets/audio_tts/mimic/mimic.full.mp3",
+    "assetStatus": "generated"
+  }
+}

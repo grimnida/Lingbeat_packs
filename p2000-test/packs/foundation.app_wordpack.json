@@ -1,0 +1,189 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.foundation.core.v1",
+  "word": "foundation",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "토대",
+    "accepted_meanings_ko": [
+      "토대",
+      "기초",
+      "기반",
+      "바탕",
+      "밑바탕",
+      "기본"
+    ],
+    "excluded_meanings_ko": [
+      "바닥",
+      "탑",
+      "구조",
+      "지지",
+      "땅"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "faʊnˈdeɪʃən",
+    "full_audio_asset_id": "assets/audio_tts/foundation/foundation.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "faʊn",
+        "cumulative_spelling": "foun",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "faʊnˈdeɪ",
+        "cumulative_spelling": "founda",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "faʊnˈdeɪʃən",
+        "cumulative_spelling": "foundation",
+        "audio_asset_id": "assets/audio_tts/foundation/foundation.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/foundation/foundation.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 · 놀이방 파란 카펫: 내 두 손 · 옆에 색 블록 무더기 → 두 손이 넓고 납작한 회색 블록 판을 바닥에 깔고 꾹 눌러 고정 (딸깍) → 판 위로 색 블록이 1층 → 4층 → 9층으로 쌓임 → 검지가 탑 옆을 톡 · 탑은 흔들리지 않음 (화면이 판과 탑 밑동으로 다가감 · 노랑 집중선) → 넓은 판이 탑 전체를 받침 → 아래 판 초록 윤곽 + \"토대\" · 탑 회색 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "pile0",
+          "pile1",
+          "pile2"
+        ],
+        "description_ko": "파란 카펫과 블록 무더기",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "pile0",
+          "pile1",
+          "pile2",
+          "blk0",
+          "blk1",
+          "blk2",
+          "blk3",
+          "blk4",
+          "blk5",
+          "blk6",
+          "blk7",
+          "blk8"
+        ],
+        "description_ko": "높이 쌓인 블록 탑",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "pile0",
+          "pile1",
+          "pile2",
+          "blk0",
+          "blk1",
+          "blk2",
+          "blk3",
+          "blk4",
+          "blk5",
+          "blk6",
+          "blk7",
+          "blk8",
+          "plate",
+          "link"
+        ],
+        "description_ko": "탑 전체를 받치는 넓은 판 — 먼저 깐 토대",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10650,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "탑을 받치는 토대!!!",
+    "anchor_group_id": "plate"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "foundation",
+    "spelling_chunks": [
+      "foun",
+      "founda",
+      "foundation"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/foundation/foundation.master.svg",
+    "motionRecipePath": "motion_recipes/foundation.motion.json",
+    "audioSpecPath": "assets/audio_tts/foundation/foundation.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.electricity.core.v1",
+  "word": "electricity",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "전기",
+    "accepted_meanings_ko": [
+      "전기",
+      "전력",
+      "전류",
+      "전기 에너지"
+    ],
+    "excluded_meanings_ko": [
+      "빛",
+      "건전지",
+      "전선",
+      "스위치",
+      "번개"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ɪˌlɛkˈtrɪsəti",
+    "full_audio_asset_id": "assets/audio_tts/electricity/electricity.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ɪˌlɛk",
+        "cumulative_spelling": "elec",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ɪˌlɛkˈtrɪs",
+        "cumulative_spelling": "electric",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ɪˌlɛkˈtrɪsəti",
+        "cumulative_spelling": "electricity",
+        "audio_asset_id": "assets/audio_tts/electricity/electricity.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/electricity/electricity.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 밤 어두운 방: 책상 스탠드는 꺼져 있고 플러그는 바닥에 빠져 있음 · 내 손이 스위치를 딸깍 눌러도 안 켜짐 → 플러그를 집어 벽 콘센트에 꾹 꽂음 → 노란 빛 줄기가 전선 속을 따라 바닥 · 책상 다리 · 책상 위로 흘러감 (화면이 따라감) → 줄기가 스탠드에 닿아 확 켜짐 (멈춤) → 화면이 물러나 콘센트 → 전선 → 켜진 스탠드 · 줄기가 은은히 흐름 → 빛 줄기 초록 윤곽 + \"전기\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "outlet",
+          "desk",
+          "wire",
+          "lamp_on"
+        ],
+        "description_ko": "밤 방 · 콘센트 · 책상 위 스탠드 · 전선",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "outlet",
+          "desk",
+          "wire",
+          "lamp_on",
+          "wire_in",
+          "glow"
+        ],
+        "description_ko": "꽂힌 플러그와 켜진 스탠드",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "outlet",
+          "desk",
+          "wire",
+          "lamp_on",
+          "wire_in",
+          "glow",
+          "flow",
+          "link"
+        ],
+        "description_ko": "전선 속을 흐르는 빛 줄기",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10350,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "전선 따라 흐르는 전기!!!",
+    "anchor_group_id": "flow"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "electricity",
+    "spelling_chunks": [
+      "elec",
+      "electric",
+      "electricity"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/electricity/electricity.master.svg",
+    "motionRecipePath": "motion_recipes/electricity.motion.json",
+    "audioSpecPath": "assets/audio_tts/electricity/electricity.full.mp3",
+    "assetStatus": "generated"
+  }
+}

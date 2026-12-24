@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.habitual.core.v1",
+  "word": "habitual",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "습관적인",
+    "accepted_meanings_ko": [
+      "습관적인",
+      "늘 하는",
+      "평소의",
+      "상습적인",
+      "버릇이 된"
+    ],
+    "excluded_meanings_ko": [
+      "자동의",
+      "조심스러운",
+      "갑작스러운",
+      "매일의",
+      "익숙한"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "həˈbɪtʃuəl",
+    "full_audio_asset_id": "assets/audio_tts/habitual/habitual.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "hə",
+        "cumulative_spelling": "ha",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "həˈbɪt",
+        "cumulative_spelling": "habit",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "həˈbɪtʃuəl",
+        "cumulative_spelling": "habitual",
+        "audio_asset_id": "assets/audio_tts/habitual/habitual.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/habitual/habitual.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 현관 벽: 고리 하나, 그 아래 벽은 매끈, 구석에 작은 달력 → 화면 아래에서 내 손이 올라와 열쇠를 고리에 걸고 손바닥으로 그 아래 벽을 짚음 → 달력이 빠르게 넘어가는 동안 같은 동작이 되풀이되어 손이 짚는 그 자리 벽이 닳아 손바닥 모양 홈이 패임 → 내 손이 홈에 딱 맞게 들어감 (화면이 홈으로 다가감) → 내 손 핑크 윤곽 → 손에서 고리까지 초록 막대 + \"습관적인\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "door",
+          "hook",
+          "cal"
+        ],
+        "description_ko": "현관 벽 · 고리 · 작은 달력",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "door",
+          "hook",
+          "cal",
+          "dent"
+        ],
+        "description_ko": "손바닥 모양으로 패인 벽의 홈",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "door",
+          "hook",
+          "cal",
+          "dent",
+          "palm",
+          "link"
+        ],
+        "description_ko": "홈에 딱 맞게 들어간 내 손 — 날마다 되풀이한 동작",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13400,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "날마다 똑같이, 습관적인!!!",
+    "anchor_group_id": "dent"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "habitual",
+    "spelling_chunks": [
+      "ha",
+      "habit",
+      "habitual"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/habitual/habitual.master.svg",
+    "motionRecipePath": "motion_recipes/habitual.motion.json",
+    "audioSpecPath": "assets/audio_tts/habitual/habitual.full.mp3",
+    "assetStatus": "generated"
+  }
+}

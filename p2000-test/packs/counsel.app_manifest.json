@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.counsel.core.v1",
+  "word": "counsel",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "counsel.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/counsel.motion.json",
+    "fallback_svg_path": "assets/images/counsel/counsel.master.svg",
+    "artboard": "counsel",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/counsel/counsel.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/counsel/counsel.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/counsel/counsel.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/counsel/counsel.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "counsel.app_wordpack.json",
+      "bytes": 4822,
+      "sha256": "6ed861e8fcef50c4d05222ad8286bd9d1abc1b54620b6b25049004cb6da13c8a"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.external.core.v1",
+  "word": "external",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "external.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/external.motion.json",
+    "fallback_svg_path": "assets/images/external/external.master.svg",
+    "artboard": "external",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/external/external.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/external/external.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/external/external.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/external/external.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "external.app_wordpack.json",
+      "bytes": 4767,
+      "sha256": "c9915889316bb0bd5ade35157b0261f55472bd76dcb401f239d940d38890a823"
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.bring-up.core.v1",
+  "word": "bring up",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "기르다",
+    "accepted_meanings_ko": [
+      "기르다",
+      "키우다",
+      "양육하다",
+      "길러 내다",
+      "키워 내다"
+    ],
+    "excluded_meanings_ko": [
+      "먹이다",
+      "줍다",
+      "자라다",
+      "일으키다",
+      "돌보다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "brɪŋ ʌp",
+    "full_audio_asset_id": "assets/audio_tts/bring-up/bring-up.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "brɪŋ",
+        "cumulative_spelling": "bring",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "brɪŋ ʌ",
+        "cumulative_spelling": "bring u",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "brɪŋ ʌp",
+        "cumulative_spelling": "bring up",
+        "audio_asset_id": "assets/audio_tts/bring-up/bring-up.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/bring-up/bring-up.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "부엌 나무 문틀 옆: 할머니가 포대기 아기를 안고 숟가락으로 밥을 떠먹임 → 아기 자리에 노란 모자 다섯 살 아이 (할머니 허리) · 문틀에 금 하나 → 할머니가 쪼그려 앉아 신발 끈을 묶어 줌 → 열 살 아이 (할머니 어깨) · 금 둘 → 할머니가 가방을 메어 줌 → 교복 입은 고등학생 (할머니보다 머리 하나 큼) · 셋째 금이 할머니 머리 위 → 모두 멈춤 (할머니 · 손주 · 금 셋) · 할머니가 손주를 올려다봄 → 할머니 핑크 → 초록 화살표 + \"기르다\" → 다 큰 손주 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "frame"
+        ],
+        "description_ko": "부엌 문틀과 키 금",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "frame",
+          "mk0",
+          "mk1",
+          "mk2"
+        ],
+        "description_ko": "할머니",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "frame",
+          "mk0",
+          "mk1",
+          "mk2",
+          "grandma",
+          "kid17",
+          "link"
+        ],
+        "description_ko": "할머니보다 커진 손주",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 17300,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "할머니가 손주를 길렀어!!!",
+    "anchor_group_id": "kid17"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "bring up",
+    "spelling_chunks": [
+      "bring",
+      "bring u",
+      "bring up"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/bring-up/bring-up.master.svg",
+    "motionRecipePath": "motion_recipes/bring-up.motion.json",
+    "audioSpecPath": "assets/audio_tts/bring-up/bring-up.full.mp3",
+    "assetStatus": "generated"
+  }
+}

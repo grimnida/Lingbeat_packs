@@ -1,0 +1,164 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.afford.core.v1",
+  "word": "afford",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "can't afford",
+    "accepted_meanings_ko": [
+      "can't afford",
+      "살 여유가 없다",
+      "형편이 안 되다",
+      "감당할 수 없다",
+      "여유가 되다",
+      "여유가 있다"
+    ],
+    "excluded_meanings_ko": [
+      "사다",
+      "비싸다",
+      "빌리다",
+      "팔다",
+      "쓰다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "əˈfɔːrd",
+    "full_audio_asset_id": "assets/audio_tts/afford/afford.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ə",
+        "cumulative_spelling": "af",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "əˈfɔːr",
+        "cumulative_spelling": "affor",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "əˈfɔːrd",
+        "cumulative_spelling": "afford",
+        "audio_asset_id": "assets/audio_tts/afford/afford.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/afford/afford.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 가게: 내 손에 열린 보라 지갑 (지폐 조금) · 앞에 $20 찻주전자와 $900 나무 탁자 → 찻주전자가 지갑 입구로 쏙 → \"살 여유가 있어\" → 내 손이 지갑을 탁자 쪽으로 내밂 → 탁자가 지갑 입구에 걸려 세 번 밀려 들어가려다 꽉 막힘 (화면이 다가감) → 탁자가 튕겨 바닥으로 · 손이 축 처짐 → \"살 여유가 없어!!!\" → 지갑 쥔 손 핑크 → 초록 화살표 + \"can't afford\" → 탁자 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "가게 바닥과 벽",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "table"
+        ],
+        "description_ko": "열린 지갑을 쥔 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "table",
+          "hd",
+          "link"
+        ],
+        "description_ko": "지갑에 못 들어가고 바닥에 남은 $900 탁자",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 17600,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "탁자는 살 여유가 없어!!!",
+    "anchor_group_id": "table"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "afford",
+    "spelling_chunks": [
+      "af",
+      "affor",
+      "afford"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/afford/afford.master.svg",
+    "motionRecipePath": "motion_recipes/afford.motion.json",
+    "audioSpecPath": "assets/audio_tts/afford/afford.full.mp3",
+    "assetStatus": "generated"
+  }
+}

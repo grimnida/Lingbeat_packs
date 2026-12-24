@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.progress.core.v1",
+  "word": "progress",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "진전",
+    "accepted_meanings_ko": [
+      "진전",
+      "진보",
+      "진척",
+      "진행",
+      "향상"
+    ],
+    "excluded_meanings_ko": [
+      "완성",
+      "개선하다",
+      "발달",
+      "인내",
+      "노력"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈprɑːɡres",
+    "full_audio_asset_id": "assets/audio_tts/progress/progress.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈprɑː",
+        "cumulative_spelling": "pro",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈprɑːɡre",
+        "cumulative_spelling": "progre",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈprɑːɡres",
+        "cumulative_spelling": "progress",
+        "audio_asset_id": "assets/audio_tts/progress/progress.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/progress/progress.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 내 방 책상: 세워 둔 상자 뚜껑 (등대 바다 그림) · 빈 퍼즐 판 · 조각 더미 · 탁상 달력 1 → 내 손이 테두리를 맞춤 (달력 2) → 바다 아래쪽을 채워 절반 (달력 3) → 등대와 하늘까지 채움 → 내가 물러나 판 전체를 봄 (화면이 판으로 다가감) · 첫날 테두리만 있던 판이 흐리게 겹쳤다 사라짐 · 오른쪽 위는 아직 빔 → 맞춘 부분 초록 윤곽 + \"진전\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "lid",
+          "cal",
+          "heap"
+        ],
+        "description_ko": "책상 위 상자 뚜껑 · 조각 더미 · 달력",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "lid",
+          "cal",
+          "heap",
+          "cal3"
+        ],
+        "description_ko": "사흘째 달력",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "lid",
+          "cal",
+          "heap",
+          "cal3",
+          "b3",
+          "link"
+        ],
+        "description_ko": "오늘까지 맞춘 퍼즐 판",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11250,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "여기까지 온 진전!!!",
+    "anchor_group_id": "b3"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "progress",
+    "spelling_chunks": [
+      "pro",
+      "progre",
+      "progress"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/progress/progress.master.svg",
+    "motionRecipePath": "motion_recipes/progress.motion.json",
+    "audioSpecPath": "assets/audio_tts/progress/progress.full.mp3",
+    "assetStatus": "generated"
+  }
+}

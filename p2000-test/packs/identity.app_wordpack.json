@@ -1,0 +1,181 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.identity.core.v1",
+  "word": "identity",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "정체성",
+    "accepted_meanings_ko": [
+      "정체성",
+      "본모습",
+      "고유성",
+      "우리다움",
+      "독자성"
+    ],
+    "excluded_meanings_ko": [
+      "통일",
+      "축제",
+      "춤",
+      "무리",
+      "조화"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "aɪˈdentəti",
+    "full_audio_asset_id": "assets/audio_tts/identity/identity.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "aɪ",
+        "cumulative_spelling": "i",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "aɪˈden",
+        "cumulative_spelling": "iden",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "aɪˈdentəti",
+        "cumulative_spelling": "identity",
+        "audio_asset_id": "assets/audio_tts/identity/identity.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/identity/identity.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "축제 광장에 옷 무늬가 다른 세 무리 (가운데 주황 물결 · 왼쪽 파란 줄 · 오른쪽 보라 점) → 모두 멈추고 왼쪽 무리 한 사람이 \"너희는 무슨 춤?\" → 가운데 무리 다섯이 한꺼번에 두 팔을 물결처럼 들어 올림 → 다섯이 똑같은 물결 춤, 옷 무늬와 팔이 하나의 물결 (화면이 다가감) → 다른 두 무리는 각자 다른 춤 (발 구르기 · 손뼉) → 가운데 무리 초록 윤곽 + \"정체성\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "b1",
+          "b2",
+          "b3",
+          "b4"
+        ],
+        "description_ko": "파란 줄무늬 무리",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "b1",
+          "b2",
+          "b3",
+          "b4",
+          "c1",
+          "c2",
+          "c3",
+          "c4"
+        ],
+        "description_ko": "보라 점무늬 무리",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "b1",
+          "b2",
+          "b3",
+          "b4",
+          "c1",
+          "c2",
+          "c3",
+          "c4",
+          "grp",
+          "link"
+        ],
+        "description_ko": "같은 물결 춤을 추는 주황 물결무늬 무리",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12450,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "우리만의 정체성!!!",
+    "anchor_group_id": "grp"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "identity",
+    "spelling_chunks": [
+      "i",
+      "iden",
+      "identity"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/identity/identity.master.svg",
+    "motionRecipePath": "motion_recipes/identity.motion.json",
+    "audioSpecPath": "assets/audio_tts/identity/identity.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.admire.core.v1",
+  "word": "admire",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "admire.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/admire.motion.json",
+    "fallback_svg_path": "assets/images/admire/admire.master.svg",
+    "artboard": "admire",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/admire/admire.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/admire/admire.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/admire/admire.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/admire/admire.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "admire.app_wordpack.json",
+      "bytes": 4784,
+      "sha256": "c22d2115a43d1c39b50bc71df83cc44a18703f702e59cc198020dacf2c189666"
+    }
+  ]
+}

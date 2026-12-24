@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.plain.core.v1",
+  "word": "plain",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "무늬가 없는",
+    "accepted_meanings_ko": [
+      "무늬가 없는",
+      "꾸밈없는",
+      "민무늬의",
+      "수수한",
+      "단순한",
+      "무지의"
+    ],
+    "excluded_meanings_ko": [
+      "화려한",
+      "분명한",
+      "평평한",
+      "텅 빈"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "pleɪn",
+    "full_audio_asset_id": "assets/audio_tts/plain/plain.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "p",
+        "cumulative_spelling": "p",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "pleɪ",
+        "cumulative_spelling": "plai",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "pleɪn",
+        "cumulative_spelling": "plain",
+        "audio_asset_id": "assets/audio_tts/plain/plain.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/plain/plain.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 미술실 책상, 주황 줄 · 파랑 물방울 · 보라 꽃이 가득 찍힌 종이들이 부채꼴로 겹쳐 있음 → 내 손이 위의 종이들을 한 장씩 옆으로 밀어 냄 → 맨 아래에서 아무 무늬 없는 흰 종이 한 장이 드러나고 손이 집어 가운데로 듦 → 흰 종이가 크게 (화면이 다가감, 둘레 무늬 종이 회색) → 흰 종이 핑크 윤곽 → 종이 위 초록 막대 + \"무늬가 없는\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "미술실 책상",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "fl",
+          "dt",
+          "sp"
+        ],
+        "description_ko": "옆으로 밀려난 줄 · 점 · 꽃무늬 종이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "fl",
+          "dt",
+          "sp",
+          "pp",
+          "hand",
+          "link"
+        ],
+        "description_ko": "손에 든 아무 무늬 없는 흰 종이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11400,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "아무 무늬가 없는 종이!!!",
+    "anchor_group_id": "pp"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "plain",
+    "spelling_chunks": [
+      "p",
+      "plai",
+      "plain"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/plain/plain.master.svg",
+    "motionRecipePath": "motion_recipes/plain.motion.json",
+    "audioSpecPath": "assets/audio_tts/plain/plain.full.mp3",
+    "assetStatus": "generated"
+  }
+}

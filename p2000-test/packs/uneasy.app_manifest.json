@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.uneasy.core.v1",
+  "word": "uneasy",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "uneasy.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/uneasy.motion.json",
+    "fallback_svg_path": "assets/images/uneasy/uneasy.master.svg",
+    "artboard": "uneasy",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/uneasy/uneasy.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/uneasy/uneasy.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/uneasy/uneasy.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/uneasy/uneasy.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "uneasy.app_wordpack.json",
+      "bytes": 4779,
+      "sha256": "bfa3b9eb1dd1a5e57b82d7ae21b8ff2a5e09abf0ff84d77feaaa028371523c7e"
+    }
+  ]
+}

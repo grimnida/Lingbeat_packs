@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.sigh.core.v1",
+  "word": "sigh",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "한숨",
+    "accepted_meanings_ko": [
+      "한숨",
+      "긴 한숨",
+      "깊은 한숨",
+      "탄식",
+      "한숨 쉬기",
+      "한숨을 쉬다"
+    ],
+    "excluded_meanings_ko": [
+      "숨",
+      "하품",
+      "기침",
+      "실망",
+      "속삭임"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "saɪ",
+    "full_audio_asset_id": "assets/audio_tts/sigh/sigh.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "s",
+        "cumulative_spelling": "s",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "saɪ",
+        "cumulative_spelling": "sig",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "saɪ",
+        "cumulative_spelling": "sigh",
+        "audio_asset_id": "assets/audio_tts/sigh/sigh.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/sigh/sigh.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "겨울 아침 버스 정류장: 남색 외투에 가방을 멘 학생이 옆모습으로 뛰어옴 · 입김이 짧게 퐁퐁 → 눈앞에서 노란 버스가 떠나 화면 밖으로 · 학생이 멈춰 섬 → 숨을 크게 들이쉬어 어깨가 올라감 → 어깨가 툭 떨어지고 고개가 숙여지며 입에서 하얀 숨이 길게 길게 나와 땅 쪽으로 처짐 (화면이 입과 숨 줄기로 다가감) → 긴 숨 줄기 초록 윤곽 + \"한숨\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "stop"
+        ],
+        "description_ko": "겨울 아침 버스 정류장",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "stop"
+        ],
+        "description_ko": "겨울 아침 버스 정류장 (버스가 떠남)",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "stop",
+          "stu",
+          "breath",
+          "link"
+        ],
+        "description_ko": "학생 입에서 땅 쪽으로 길게 처진 하얀 숨 줄기 (한숨)",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11450,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "버스를 놓쳐 나온 긴 한숨!!!",
+    "anchor_group_id": "breath"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "sigh",
+    "spelling_chunks": [
+      "s",
+      "sig",
+      "sigh"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/sigh/sigh.master.svg",
+    "motionRecipePath": "motion_recipes/sigh.motion.json",
+    "audioSpecPath": "assets/audio_tts/sigh/sigh.full.mp3",
+    "assetStatus": "generated"
+  }
+}

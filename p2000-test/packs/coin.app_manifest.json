@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.coin.core.v1",
+  "word": "coin",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "coin.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/coin.motion.json",
+    "fallback_svg_path": "assets/images/coin/coin.master.svg",
+    "artboard": "coin",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/coin/coin.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/coin/coin.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/coin/coin.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/coin/coin.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "coin.app_wordpack.json",
+      "bytes": 4513,
+      "sha256": "dfe3060c3039b9b71096bd04c57f7b8d67e03ef18740b84be6aee497bddbbc75"
+    }
+  ]
+}

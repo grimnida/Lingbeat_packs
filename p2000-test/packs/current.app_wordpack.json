@@ -1,0 +1,201 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.current.core.v1",
+  "word": "current",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "현재의",
+    "accepted_meanings_ko": [
+      "현재의",
+      "지금의",
+      "현행의",
+      "지금 쓰는",
+      "오늘날의"
+    ],
+    "excluded_meanings_ko": [
+      "새로운",
+      "오래된",
+      "최근의",
+      "미래의",
+      "일시적인"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈkɜːrənt",
+    "full_audio_asset_id": "assets/audio_tts/current/current.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈkɜːr",
+        "cumulative_spelling": "cur",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈkɜːrə",
+        "cumulative_spelling": "curre",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈkɜːrənt",
+        "cumulative_spelling": "current",
+        "audio_asset_id": "assets/audio_tts/current/current.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/current/current.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 컨베이어 벨트: 같은 주황 머그컵이 한 칸에 하나씩 왼쪽에서 오른쪽으로 흐름, 왼쪽 컵은 비닐 포장 · 오른쪽 컵은 금 가고 빛바램, 칸마다 작은 달력 → 내 앞 칸에 컵이 오자 벨트가 멈추고 내 손이 손잡이를 쥠 → 그 컵의 포장이 벗겨지고 따뜻한 차가 차며 김이 남 (화면이 다가감) → 벨트가 다시 움직이려다 멈춤, 내 컵은 그대로 → 내 컵 핑크 → 컵 위 초록 막대 + \"현재의\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "beltbase",
+          "divs",
+          "cal0",
+          "cal1",
+          "cal2",
+          "cal3",
+          "cal4",
+          "cal5",
+          "cal6"
+        ],
+        "description_ko": "컨베이어 벨트와 칸마다 달력",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "beltbase",
+          "divs",
+          "cal0",
+          "cal1",
+          "cal2",
+          "cal3",
+          "cal4",
+          "cal5",
+          "cal6",
+          "cup0",
+          "cup1",
+          "cup2",
+          "cup4",
+          "cup5",
+          "cup6"
+        ],
+        "description_ko": "포장된 컵 (왼쪽) 과 금 간 컵 (오른쪽)",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "beltbase",
+          "divs",
+          "cal0",
+          "cal1",
+          "cal2",
+          "cal3",
+          "cal4",
+          "cal5",
+          "cal6",
+          "cup0",
+          "cup1",
+          "cup2",
+          "cup4",
+          "cup5",
+          "cup6",
+          "mynow",
+          "hand",
+          "link"
+        ],
+        "description_ko": "내 앞 칸에서 지금 쓰이는 김 나는 컵과 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "지금 이 칸의 현재의 컵!!!",
+    "anchor_group_id": "mynow"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "current",
+    "spelling_chunks": [
+      "cur",
+      "curre",
+      "current"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/current/current.master.svg",
+    "motionRecipePath": "motion_recipes/current.motion.json",
+    "audioSpecPath": "assets/audio_tts/current/current.full.mp3",
+    "assetStatus": "generated"
+  }
+}

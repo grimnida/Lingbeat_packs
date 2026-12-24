@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.derive-from.core.v1",
+  "word": "derive from",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "~에서 유래하다",
+    "accepted_meanings_ko": [
+      "~에서 유래하다",
+      "~에서 나오다",
+      "~에서 비롯되다",
+      "~에서 얻다",
+      "~에서 파생하다",
+      "~에서 기원하다"
+    ],
+    "excluded_meanings_ko": [
+      "~을 낳다",
+      "~으로 변하다",
+      "~에서 달아나다",
+      "~와 다르다",
+      "~에 의존하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "dɪˈraɪv frʌm",
+    "full_audio_asset_id": "assets/audio_tts/derive-from/derive-from.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "dɪ",
+        "cumulative_spelling": "de",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "dɪˈraɪv",
+        "cumulative_spelling": "derive",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "dɪˈraɪv frʌm",
+        "cumulative_spelling": "derive from",
+        "audio_asset_id": "assets/audio_tts/derive-from/derive-from.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/derive-from/derive-from.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "가을 숲: 붉은 잎 단풍나무 줄기에 쇠 꼭지 · 꼭지에서 투명한 관이 탁자 위 빈 유리병까지 이어짐 · 사람 없음 → 화면이 꼭지로 다가가고 호박색 방울이 맺혀 커짐 → 방울이 똑 떨어져 관 속으로 → 호박색 줄기가 관을 타고 흘러 내려가고 (화면이 따라감) 병이 바닥부터 차올라 가득 참 (화면이 병으로 다가감) → 화면이 관을 거슬러 꼭지까지 올라갔다 물러남 → 병 핑크 → 병에서 관을 거슬러 줄기 꼭지까지 초록 막대 + \"~에서 유래하다\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "table"
+        ],
+        "description_ko": "숲 바닥과 탁자",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "table",
+          "trunk"
+        ],
+        "description_ko": "단풍나무 줄기와 꼭지",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "table",
+          "trunk",
+          "tube",
+          "bottle",
+          "link"
+        ],
+        "description_ko": "관을 타고 와 병에 가득 찬 호박색 시럽",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13500,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "시럽은 단풍나무에서 유래하다!!!",
+    "anchor_group_id": "bottle"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "derive from",
+    "spelling_chunks": [
+      "de",
+      "derive",
+      "derive from"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/derive-from/derive-from.master.svg",
+    "motionRecipePath": "motion_recipes/derive-from.motion.json",
+    "audioSpecPath": "assets/audio_tts/derive-from/derive-from.full.mp3",
+    "assetStatus": "generated"
+  }
+}

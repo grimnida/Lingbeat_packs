@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.subtle.core.v1",
+  "word": "subtle",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "미묘한",
+    "accepted_meanings_ko": [
+      "미묘한",
+      "미세한",
+      "알아채기 힘든",
+      "은근한",
+      "섬세한"
+    ],
+    "excluded_meanings_ko": [
+      "다른",
+      "아주 작은",
+      "실수",
+      "알아내다",
+      "비슷한"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈsʌtəl",
+    "full_audio_asset_id": "assets/audio_tts/subtle/subtle.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈsʌ",
+        "cumulative_spelling": "su",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈsʌt",
+        "cumulative_spelling": "subt",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈsʌtəl",
+        "cumulative_spelling": "subtle",
+        "audio_asset_id": "assets/audio_tts/subtle/subtle.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/subtle/subtle.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "책상 위 틀린그림찾기 책 (1인칭): 똑같아 보이는 고양이 그림 두 장을 내 손가락이 왔다 갔다 짚다 멈춤 → 돋보기를 두 그림의 같은 자리에 차례로 댐 → 오른쪽 그림 맨 아래 수염 한 가닥만 아주 조금 짧음 (화면이 그 수염으로 다가감) → 돋보기를 치우면 다시 거의 같아 보임 → 짧은 수염 자리 핑크 원 → 돋보기 쪽 초록 막대 + \"미묘한\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "book"
+        ],
+        "description_ko": "책상 위 틀린그림찾기 책",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "book",
+          "pica",
+          "loupe"
+        ],
+        "description_ko": "고양이 그림과 돋보기",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "book",
+          "pica",
+          "loupe",
+          "picb",
+          "link"
+        ],
+        "description_ko": "수염 한 가닥만 짧은 오른쪽 그림",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12400,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "수염 한 가닥, 미묘한 차이!!!",
+    "anchor_group_id": "picb"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "subtle",
+    "spelling_chunks": [
+      "su",
+      "subt",
+      "subtle"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/subtle/subtle.master.svg",
+    "motionRecipePath": "motion_recipes/subtle.motion.json",
+    "audioSpecPath": "assets/audio_tts/subtle/subtle.full.mp3",
+    "assetStatus": "generated"
+  }
+}

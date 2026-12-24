@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.ritual.core.v1",
+  "word": "ritual",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "ritual.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/ritual.motion.json",
+    "fallback_svg_path": "assets/images/ritual/ritual.master.svg",
+    "artboard": "ritual",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/ritual/ritual.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/ritual/ritual.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/ritual/ritual.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/ritual/ritual.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "ritual.app_wordpack.json",
+      "bytes": 4937,
+      "sha256": "89efe66768d37e33addcd5dae4c718180b1d4b99105ab3258d72581c0b3f2e09"
+    }
+  ]
+}

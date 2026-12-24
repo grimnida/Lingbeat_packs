@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.reconcile.core.v1",
+  "word": "reconcile",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "reconcile.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/reconcile.motion.json",
+    "fallback_svg_path": "assets/images/reconcile/reconcile.master.svg",
+    "artboard": "reconcile",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/reconcile/reconcile.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/reconcile/reconcile.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/reconcile/reconcile.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/reconcile/reconcile.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "reconcile.app_wordpack.json",
+      "bytes": 4992,
+      "sha256": "76bb03606db95cc604f53a577878ce9656ac0211c1b3ecce221215ca4f996f77"
+    }
+  ]
+}

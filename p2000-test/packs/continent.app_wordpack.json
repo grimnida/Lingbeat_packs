@@ -1,0 +1,162 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.continent.core.v1",
+  "word": "continent",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "대륙",
+    "accepted_meanings_ko": [
+      "대륙",
+      "큰 땅덩이",
+      "육지",
+      "본토"
+    ],
+    "excluded_meanings_ko": [
+      "섬",
+      "나라",
+      "대양",
+      "지구본",
+      "지역"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈkɑːntɪnənt",
+    "full_audio_asset_id": "assets/audio_tts/continent/continent.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈkɑːn",
+        "cumulative_spelling": "con",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈkɑːntɪ",
+        "cumulative_spelling": "conti",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈkɑːntɪnənt",
+        "cumulative_spelling": "continent",
+        "audio_asset_id": "assets/audio_tts/continent/continent.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/continent/continent.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 · 거실 책상 위 지구본 (파란 바다, 갈색 땅): 내 오른손 검지가 지구본 옆 → 검지로 툭 밀어 돌림 → 바다와 땅이 빙글빙글 지나다 점점 느려짐 → 멈춘 정면에 아주 큰 땅덩이 하나 (아프리카) · 검지가 해안선을 한 바퀴 짚음 · 사방이 바다 → 그 땅으로 크게 다가감 → 지구본 위 큰 땅 하나와 둘레 바다 → 땅덩이 초록 윤곽 + \"대륙\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "거실 책상",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "hand"
+        ],
+        "description_ko": "검지 손가락",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "hand",
+          "globe",
+          "link"
+        ],
+        "description_ko": "지구본 위 바다로 둘러싸인 큰 땅덩이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11050,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "바다로 둘러싸인 큰 대륙!!!",
+    "anchor_group_id": "globe"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "continent",
+    "spelling_chunks": [
+      "con",
+      "conti",
+      "continent"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/continent/continent.master.svg",
+    "motionRecipePath": "motion_recipes/continent.motion.json",
+    "audioSpecPath": "assets/audio_tts/continent/continent.full.mp3",
+    "assetStatus": "generated"
+  }
+}

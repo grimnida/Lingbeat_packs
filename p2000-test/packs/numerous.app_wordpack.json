@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.numerous.core.v1",
+  "word": "numerous",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "수많은",
+    "accepted_meanings_ko": [
+      "수많은",
+      "많은",
+      "셀 수 없이 많은",
+      "다수의",
+      "무수한"
+    ],
+    "excluded_meanings_ko": [
+      "무거운",
+      "가득 찬",
+      "텅 빈",
+      "하나의",
+      "거대한"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈnuːmərəs",
+    "full_audio_asset_id": "assets/audio_tts/numerous/numerous.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈnuː",
+        "cumulative_spelling": "nu",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈnuːmə",
+        "cumulative_spelling": "nume",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈnuːmərəs",
+        "cumulative_spelling": "numerous",
+        "audio_asset_id": "assets/audio_tts/numerous/numerous.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/numerous/numerous.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 아파트 현관, 벽에 작은 철제 우편함 → 내 손이 봉투 한 장을 꺼내 검지로 하나를 셈 → 열린 우편함에서 흰 · 하늘 · 분홍 · 노랑 봉투가 줄줄이 쏟아져 발밑에 무릎 높이로 쌓임 → 봉투 더미와 한 장 든 내 손이 함께 멈춤 (흰 집중선) → 봉투 더미 핑크 윤곽 → 더미에서 내 손의 봉투 한 장까지 초록 막대 + \"수많은\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "mbox"
+        ],
+        "description_ko": "아파트 현관 벽의 우편함",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "mbox",
+          "hand"
+        ],
+        "description_ko": "봉투 한 장을 들고 하나를 세는 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "mbox",
+          "hand",
+          "pile",
+          "link"
+        ],
+        "description_ko": "발밑에 쌓인 봉투 수십 장 더미",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "하나 둘… 셀 수 없이 수많은!!!",
+    "anchor_group_id": "pile"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "numerous",
+    "spelling_chunks": [
+      "nu",
+      "nume",
+      "numerous"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/numerous/numerous.master.svg",
+    "motionRecipePath": "motion_recipes/numerous.motion.json",
+    "audioSpecPath": "assets/audio_tts/numerous/numerous.full.mp3",
+    "assetStatus": "generated"
+  }
+}

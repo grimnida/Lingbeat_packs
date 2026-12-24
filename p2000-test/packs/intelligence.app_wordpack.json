@@ -1,0 +1,177 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.intelligence.core.v1",
+  "word": "intelligence",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "지능",
+    "accepted_meanings_ko": [
+      "지능",
+      "지성",
+      "지혜로움",
+      "머리"
+    ],
+    "excluded_meanings_ko": [
+      "뇌",
+      "생각",
+      "지식",
+      "본능",
+      "지혜"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ɪnˈtelɪdʒəns",
+    "full_audio_asset_id": "assets/audio_tts/intelligence/intelligence.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ɪn",
+        "cumulative_spelling": "in",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ɪnˈtelɪ",
+        "cumulative_spelling": "intelli",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ɪnˈtelɪdʒəns",
+        "cumulative_spelling": "intelligence",
+        "audio_asset_id": "assets/audio_tts/intelligence/intelligence.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/intelligence/intelligence.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "집 뒷마당 돌바닥: 목 긴 투명 물병 (바닥에 물 조금 · 먹이 조각이 뜸) · 작은 돌 몇 개 · 까마귀가 내려앉음 → 부리를 병에 넣어 보지만 안 닿음 · 갸웃 → 병과 돌을 번갈아 보다 멈칫 · 머릿속 뇌 빛이 희미하게 켜짐 → 돌 하나 퐁 · 물 한 칸 · 돌 둘 · 돌 셋 → 먹이가 입구까지 · 돌마다 뇌 빛이 한 단계씩 밝아짐 (화면이 머리와 병으로 다가감) → 입구의 먹이를 집어 묾 → 머릿속 뇌 빛 초록 윤곽 + \"지능\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bottle",
+          "pb0",
+          "pb1",
+          "pb2",
+          "w3"
+        ],
+        "description_ko": "뒷마당 물병 · 돌",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bottle",
+          "pb0",
+          "pb1",
+          "pb2",
+          "w3",
+          "c_eat"
+        ],
+        "description_ko": "먹이를 문 까마귀",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "bottle",
+          "pb0",
+          "pb1",
+          "pb2",
+          "w3",
+          "c_eat",
+          "brain",
+          "link"
+        ],
+        "description_ko": "까마귀 머릿속 밝은 뇌 빛",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11650,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "문제를 푸는 지능!!!",
+    "anchor_group_id": "brain"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "intelligence",
+    "spelling_chunks": [
+      "in",
+      "intelli",
+      "intelligence"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/intelligence/intelligence.master.svg",
+    "motionRecipePath": "motion_recipes/intelligence.motion.json",
+    "audioSpecPath": "assets/audio_tts/intelligence/intelligence.full.mp3",
+    "assetStatus": "generated"
+  }
+}

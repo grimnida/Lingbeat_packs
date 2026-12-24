@@ -1,0 +1,163 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.sin.core.v1",
+  "word": "sin",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "죄",
+    "accepted_meanings_ko": [
+      "죄",
+      "죄악",
+      "잘못",
+      "악행",
+      "나쁜 짓"
+    ],
+    "excluded_meanings_ko": [
+      "범죄",
+      "죄책감",
+      "실수",
+      "훔치다",
+      "수치심"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "sɪn",
+    "full_audio_asset_id": "assets/audio_tts/sin/sin.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "s",
+        "cumulative_spelling": "s",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "sɪ",
+        "cumulative_spelling": "si",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "sɪn",
+        "cumulative_spelling": "sin",
+        "audio_asset_id": "assets/audio_tts/sin/sin.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/sin/sin.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 · 동생 방 작은 책상: 분홍 돼지 저금통 · 방문 쪽은 비어 있음 → 내 손이 저금통 쪽으로 다가가 배의 마개를 열고 기울임 → 동전 세 개가 손바닥으로 굴러 나오고 손이 꽉 쥠 · 문 쪽 발소리 물결선 → 동전 쥔 손과 빈 저금통으로 화면이 다가감 · 주황 톱니 · 나머지 회색 · 손등 식은땀 → 손이 움찔 떨리고 등 뒤로 숨기려다 멈춤 → 동전 쥔 손 + 열린 저금통 초록 윤곽 + \"죄\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "동생 방 책상과 빈 방문",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "동생 방 책상과 빈 방문",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "piggy_o",
+          "fist",
+          "drops",
+          "link"
+        ],
+        "description_ko": "저금통에서 몰래 꺼낸 동전을 쥔 내 손 — 저지른 잘못",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 9850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "몰래 저지른 죄!!!",
+    "anchor_group_id": "fist"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "sin",
+    "spelling_chunks": [
+      "s",
+      "si",
+      "sin"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/sin/sin.master.svg",
+    "motionRecipePath": "motion_recipes/sin.motion.json",
+    "audioSpecPath": "assets/audio_tts/sin/sin.full.mp3",
+    "assetStatus": "generated"
+  }
+}

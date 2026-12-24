@@ -1,0 +1,164 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.as-a-whole.core.v1",
+  "word": "as a whole",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adverb",
+    "core_meaning_ko": "전체로서",
+    "accepted_meanings_ko": [
+      "전체로서",
+      "전체적으로",
+      "하나의 전체로",
+      "통째로",
+      "전체로 보아",
+      "대체로"
+    ],
+    "excluded_meanings_ko": [
+      "완성하다",
+      "자세히",
+      "모으다",
+      "하나씩",
+      "부분적으로"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "æz ə hoʊl",
+    "full_audio_asset_id": "assets/audio_tts/as-a-whole/as-a-whole.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "æz",
+        "cumulative_spelling": "as",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "æz ə",
+        "cumulative_spelling": "as a",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "æz ə hoʊl",
+        "cumulative_spelling": "as a whole",
+        "audio_asset_id": "assets/audio_tts/as-a-whole/as-a-whole.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/as-a-whole/as-a-whole.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "맑은 하늘, 참새 한 마리가 화면 가득 날갯짓 → 그 참새가 휙 방향을 틀자 둘레 새들도 같은 쪽으로 틂 → 카메라가 천천히 물러나며 새 수백 마리가 모여 이룬 큰 물고기 모양이 드러남 → 물고기 모양 전체가 화면을 채우고 멈춤 (흰 집중선 · 하늘 회색) → 물고기 모양이 꼬리를 천천히 흔듦 → 처음 참새 핑크 → 초록 선 + \"전체로서\" → 물고기 모양 전체 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "맑은 하늘",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bird"
+        ],
+        "description_ko": "날갯짓하는 참새 한 마리",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "bird",
+          "fish",
+          "link"
+        ],
+        "description_ko": "새 수백 마리가 모여 이룬 큰 물고기 모양 전체",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12700,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "하나씩이 아니라 전체로서!!!",
+    "anchor_group_id": "fish"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "as a whole",
+    "spelling_chunks": [
+      "as",
+      "as a",
+      "as a whole"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/as-a-whole/as-a-whole.master.svg",
+    "motionRecipePath": "motion_recipes/as-a-whole.motion.json",
+    "audioSpecPath": "assets/audio_tts/as-a-whole/as-a-whole.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.barely.core.v1",
+  "word": "barely",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adverb",
+    "core_meaning_ko": "거의 ~않다",
+    "accepted_meanings_ko": [
+      "거의 ~않다",
+      "가까스로",
+      "간신히",
+      "겨우",
+      "거의 ~없다",
+      "빠듯하게"
+    ],
+    "excluded_meanings_ko": [
+      "완전히",
+      "쉽게",
+      "전혀 ~않다",
+      "약간",
+      "빨리"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈberli",
+    "full_audio_asset_id": "assets/audio_tts/barely/barely.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈber",
+        "cumulative_spelling": "bar",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈber",
+        "cumulative_spelling": "bare",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈberli",
+        "cumulative_spelling": "barely",
+        "audio_asset_id": "assets/audio_tts/barely/barely.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/barely/barely.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "옆에서 본 마른 흙바닥: 가만히 선 큰 코끼리, 뒷발 옆 눈금 말뚝, 엉덩이 뒤 개미 (돋보기 원 안에 크게) → 개미가 땅을 다지고 → 뒷발꿈치에 온몸을 대고 으으읏 밂 → 부들부들, 코끼리는 귀만 펄럭 → 뒷발이 찌익… 아주 조금만 밀리고 실금 자국 하나 (화면이 발끝 · 말뚝 · 원래 발 자리로 다가감) → 개미가 주저앉아 헉헉 → 개미 핑크 → 뒷발로 짧은 초록 화살표 + \"거의 ~않다\" → 뒷발과 실금 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "stake",
+          "shadow"
+        ],
+        "description_ko": "흙바닥과 눈금 말뚝",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "stake",
+          "shadow",
+          "eleph"
+        ],
+        "description_ko": "꿈쩍 않는 큰 코끼리",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "stake",
+          "shadow",
+          "eleph",
+          "crack",
+          "ant_s",
+          "lens",
+          "link"
+        ],
+        "description_ko": "돋보기 원 안의 개미와 아주 조금 밀린 뒷발",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14900,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "밀어도 거의 안 움직여!!!",
+    "anchor_group_id": "crack"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "barely",
+    "spelling_chunks": [
+      "bar",
+      "bare",
+      "barely"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/barely/barely.master.svg",
+    "motionRecipePath": "motion_recipes/barely.motion.json",
+    "audioSpecPath": "assets/audio_tts/barely/barely.full.mp3",
+    "assetStatus": "generated"
+  }
+}

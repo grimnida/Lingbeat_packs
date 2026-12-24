@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.vague.core.v1",
+  "word": "vague",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "vague.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/vague.motion.json",
+    "fallback_svg_path": "assets/images/vague/vague.master.svg",
+    "artboard": "vague",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/vague/vague.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/vague/vague.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/vague/vague.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/vague/vague.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "vague.app_wordpack.json",
+      "bytes": 4802,
+      "sha256": "ceb86336dca52942e0ab9363cec623909ad4206b1ee770606bcbf31977724cee"
+    }
+  ]
+}

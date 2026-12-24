@@ -1,0 +1,164 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.necessary.core.v1",
+  "word": "necessary",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "필요한",
+    "accepted_meanings_ko": [
+      "필요한",
+      "꼭 있어야 하는",
+      "없어서는 안 될",
+      "필수적인",
+      "요구되는"
+    ],
+    "excluded_meanings_ko": [
+      "쓸모 있는",
+      "완전한",
+      "이용 가능한",
+      "빠진",
+      "튼튼한"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈnɛsəˌsɛri",
+    "full_audio_asset_id": "assets/audio_tts/necessary/necessary.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈnɛ",
+        "cumulative_spelling": "ne",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈnɛsəs",
+        "cumulative_spelling": "neces",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈnɛsəˌsɛri",
+        "cumulative_spelling": "necessary",
+        "audio_asset_id": "assets/audio_tts/necessary/necessary.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/necessary/necessary.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 낮 캠핑장, 두 손이 폴대 하나 빠진 파란 돔 텐트 천을 들어 올림 → 놓자 한쪽이 푹 주저앉음, 다시 들었다 놓아도 또 → 가방에서 은색 폴대를 꺼냄 → 고리에 딸깍 → 텐트가 둥글게 섬 (화면이 폴대 · 꼭대기로 다가감) → 텐트가 선 채 머묾 → 폴대 핑크 윤곽 → 폴대 ↔ 텐트 꼭대기 초록 막대 + \"필요한\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "캠핑장과 가방",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bag"
+        ],
+        "description_ko": "파란 돔 텐트",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "bag",
+          "tent",
+          "pole",
+          "link"
+        ],
+        "description_ko": "끼워진 폴대 하나로 선 텐트",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13600,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "폴대 하나가 꼭 필요해!!!",
+    "anchor_group_id": "pole"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "necessary",
+    "spelling_chunks": [
+      "ne",
+      "neces",
+      "necessary"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/necessary/necessary.master.svg",
+    "motionRecipePath": "motion_recipes/necessary.motion.json",
+    "audioSpecPath": "assets/audio_tts/necessary/necessary.full.mp3",
+    "assetStatus": "generated"
+  }
+}

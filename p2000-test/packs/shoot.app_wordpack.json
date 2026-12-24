@@ -1,0 +1,162 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.shoot.core.v1",
+  "word": "shoot",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "촬영하다",
+    "accepted_meanings_ko": [
+      "촬영하다",
+      "찍다",
+      "사진을 찍다",
+      "영상을 찍다"
+    ],
+    "excluded_meanings_ko": [
+      "쏘다",
+      "잡다",
+      "얼리다",
+      "사냥하다",
+      "달리다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ʃut",
+    "full_audio_asset_id": "assets/audio_tts/shoot/shoot.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ʃ",
+        "cumulative_spelling": "sh",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ʃu",
+        "cumulative_spelling": "shoo",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ʃut",
+        "cumulative_spelling": "shoot",
+        "audio_asset_id": "assets/audio_tts/shoot/shoot.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/shoot/shoot.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 밀색 들판, 치타가 오른쪽에서 왼쪽으로 쏜살같이 달림, 내 두 손에 큰 카메라 → 카메라를 치타에게 겨누고 단추를 꾹 누름 → 렌즈에서 속 빈 흰 네모 틀이 쏘듯 날아가 달리는 치타를 탁 감싸고 틀 안 치타가 달리던 자세 그대로 굳음 → 굳은 치타와 네모 틀로 화면이 다가감 → 네모 틀이 굳은 모습째 렌즈로 쓱 돌아가고 들판의 치타는 다시 풀려 달려 나감 → 카메라 렌즈와 내 손 핑크 → 초록 화살표 + \"촬영하다\" → 치타 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "밀색 들판",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "cam"
+        ],
+        "description_ko": "카메라를 든 내 두 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "cam",
+          "cheetah",
+          "link"
+        ],
+        "description_ko": "달리는 치타",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12500,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "달리는 치타를 촬영하다!!!",
+    "anchor_group_id": "cheetah"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "shoot",
+    "spelling_chunks": [
+      "sh",
+      "shoo",
+      "shoot"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/shoot/shoot.master.svg",
+    "motionRecipePath": "motion_recipes/shoot.motion.json",
+    "audioSpecPath": "assets/audio_tts/shoot/shoot.full.mp3",
+    "assetStatus": "generated"
+  }
+}

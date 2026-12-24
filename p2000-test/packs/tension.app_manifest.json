@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.tension.core.v1",
+  "word": "tension",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "tension.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/tension.motion.json",
+    "fallback_svg_path": "assets/images/tension/tension.master.svg",
+    "artboard": "tension",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/tension/tension.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/tension/tension.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/tension/tension.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/tension/tension.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "tension.app_wordpack.json",
+      "bytes": 4918,
+      "sha256": "0ad67e1b64900b803b292c950bbc2f30e11ef1f249a87dc78109f8821b5ee90a"
+    }
+  ]
+}

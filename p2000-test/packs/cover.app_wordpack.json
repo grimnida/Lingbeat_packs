@@ -1,0 +1,165 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.cover.core.v1",
+  "word": "cover",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "덮다",
+    "accepted_meanings_ko": [
+      "덮다",
+      "씌우다",
+      "덮어 주다",
+      "덮어씌우다",
+      "천을 덮다"
+    ],
+    "excluded_meanings_ko": [
+      "싸다",
+      "숨기다",
+      "펼치다",
+      "보호하다",
+      "접다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈkʌvər",
+    "full_audio_asset_id": "assets/audio_tts/cover/cover.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈkʌ",
+        "cumulative_spelling": "co",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈkʌv",
+        "cumulative_spelling": "cov",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈkʌvər",
+        "cumulative_spelling": "cover",
+        "audio_asset_id": "assets/audio_tts/cover/cover.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/cover/cover.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 부엌 나무 식탁, 큰 흰 그릇 속 동그란 빵 반죽 · 내 두 손 (하늘색 소매) 이 접힌 빨간 체크무늬 천을 듦 → 두 손이 그릇 위에서 천을 활짝 펼침 → 천이 위에서 천천히 내려앉아 가장자리가 그릇 둘레로 흘러내리고 반죽이 안 보이게 됨 (화면이 다가감) → 손이 천 귀퉁이를 놓고 살짝 물러남 → 두 손 핑크 → 초록 화살표 + \"덮다\" → 천에 덮인 그릇 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "부엌 식탁",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "hl",
+          "hr"
+        ],
+        "description_ko": "천 귀퉁이를 잡은 내 두 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "hl",
+          "hr",
+          "drape",
+          "link"
+        ],
+        "description_ko": "빨간 체크 천이 덮은 반죽 그릇",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12300,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "천으로 그릇을 덮었어!!!",
+    "anchor_group_id": "drape"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "cover",
+    "spelling_chunks": [
+      "co",
+      "cov",
+      "cover"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/cover/cover.master.svg",
+    "motionRecipePath": "motion_recipes/cover.motion.json",
+    "audioSpecPath": "assets/audio_tts/cover/cover.full.mp3",
+    "assetStatus": "generated"
+  }
+}

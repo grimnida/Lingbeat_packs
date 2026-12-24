@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.resource-pl.core.v1",
+  "word": "resources",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "자원",
+    "accepted_meanings_ko": [
+      "자원",
+      "천연자원",
+      "재원",
+      "물자",
+      "원료"
+    ],
+    "excluded_meanings_ko": [
+      "부족",
+      "냉장고",
+      "캠핑",
+      "연료",
+      "행성"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈriːsɔːrsɪz",
+    "full_audio_asset_id": "assets/audio_tts/resource-pl/resource-pl.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈriː",
+        "cumulative_spelling": "re",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈriːsɔːr",
+        "cumulative_spelling": "resour",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈriːsɔːrsɪz",
+        "cumulative_spelling": "resources",
+        "audio_asset_id": "assets/audio_tts/resource-pl/resource-pl.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/resource-pl/resource-pl.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "우주: 지구 앞면이 냉장고 문처럼 열림 · 칸 다섯에 물병 · 나무 · 석탄 · 금속 · 곡식이 가득 → 공장 · 자동차 · 집 모형을 든 작은 사람들이 줄 서서 하나씩 꺼내 감 → 칸마다 한 층씩 줄어듦 → 물 · 석탄 칸이 빔 (흰 집중선) → 맨 앞 사람이 빈 칸 앞에서 손을 내민 채 멈춤 → 칸 판 초록 윤곽 + \"자원\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "eopen",
+          "line"
+        ],
+        "description_ko": "열린 지구 · 줄 선 사람들",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "eopen",
+          "line",
+          "reach"
+        ],
+        "description_ko": "빈 칸 앞에 손 내민 사람",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "eopen",
+          "line",
+          "reach",
+          "slow",
+          "link"
+        ],
+        "description_ko": "쓰면 줄어드는 칸 속 물 · 나무 · 석탄 — 자원",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10450,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "쓰면 줄어드는 자원!!!",
+    "anchor_group_id": "slow"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "resources",
+    "spelling_chunks": [
+      "re",
+      "resour",
+      "resources"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/resource-pl/resource-pl.master.svg",
+    "motionRecipePath": "motion_recipes/resource-pl.motion.json",
+    "audioSpecPath": "assets/audio_tts/resource-pl/resource-pl.full.mp3",
+    "assetStatus": "generated"
+  }
+}

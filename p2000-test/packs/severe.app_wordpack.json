@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.severe.core.v1",
+  "word": "severe",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "심한",
+    "accepted_meanings_ko": [
+      "심한",
+      "극심한",
+      "혹독한",
+      "심각한",
+      "엄청 아픈"
+    ],
+    "excluded_meanings_ko": [
+      "아픈",
+      "화난",
+      "날카로운",
+      "갑작스러운",
+      "약한"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "sɪˈvɪr",
+    "full_audio_asset_id": "assets/audio_tts/severe/severe.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "sɪ",
+        "cumulative_spelling": "se",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "sɪˈvɪ",
+        "cumulative_spelling": "sev",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "sɪˈvɪr",
+        "cumulative_spelling": "severe",
+        "audio_asset_id": "assets/audio_tts/severe/severe.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/severe/severe.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "어두운 방 옆모습: 잠옷 학생이 맨발로 침대 옆을 졸린 듯 걸어감 → 새끼발가락이 침대 나무 다리 모서리에 쾅 → 발가락이 빨갛게 붓고 주황 톱니 파동이 하나 → 셋으로 커짐, 학생이 한 발로 깡충 뛰다 주저앉아 두 손으로 발을 움켜쥐고 웅크림 · 진땀 → 가장 큰 파동 (주황 톱니 · 화면이 발가락으로 다가감) → 발가락 + 파동 핑크 윤곽 + 초록 막대 + \"심한\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bed"
+        ],
+        "description_ko": "어두운 방과 침대 다리",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bed",
+          "kid",
+          "sweat"
+        ],
+        "description_ko": "발을 움켜쥐고 웅크린 학생",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "bed",
+          "kid",
+          "sweat",
+          "swell",
+          "wave",
+          "link"
+        ],
+        "description_ko": "빨갛게 부은 발가락과 주황 톱니 파동",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13000,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "눈물 나게 심한 아픔!!!",
+    "anchor_group_id": "wave"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "severe",
+    "spelling_chunks": [
+      "se",
+      "sev",
+      "severe"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/severe/severe.master.svg",
+    "motionRecipePath": "motion_recipes/severe.motion.json",
+    "audioSpecPath": "assets/audio_tts/severe/severe.full.mp3",
+    "assetStatus": "generated"
+  }
+}

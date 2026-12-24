@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.soul.core.v1",
+  "word": "soul",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "soul.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/soul.motion.json",
+    "fallback_svg_path": "assets/images/soul/soul.master.svg",
+    "artboard": "soul",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/soul/soul.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/soul/soul.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/soul/soul.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/soul/soul.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "soul.app_wordpack.json",
+      "bytes": 4574,
+      "sha256": "1c86dfeb72a9fcb484d01d99e960897329b74c10e5fac3a49d1575c0d5337fb9"
+    }
+  ]
+}

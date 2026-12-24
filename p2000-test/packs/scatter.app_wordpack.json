@@ -1,0 +1,195 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.scatter.core.v1",
+  "word": "scatter",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "흩뿌리다",
+    "accepted_meanings_ko": [
+      "흩뿌리다",
+      "흩어 놓다",
+      "흩뜨리다",
+      "뿌리다",
+      "흩어지게 하다"
+    ],
+    "excluded_meanings_ko": [
+      "쏟다",
+      "던지다",
+      "떨어뜨리다",
+      "모으다",
+      "어지르다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈskætər",
+    "full_audio_asset_id": "assets/audio_tts/scatter/scatter.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈskæ",
+        "cumulative_spelling": "sca",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈskæt",
+        "cumulative_spelling": "scat",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈskætər",
+        "cumulative_spelling": "scatter",
+        "audio_asset_id": "assets/audio_tts/scatter/scatter.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/scatter/scatter.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 내 방 나무 바닥 (텅 빔), 내 오른손이 알록달록 블록이 가득한 투명 통을 쥠 → 손이 통을 옆으로 크게 휙 휘두름 → 블록 24개가 사방으로 날아가 바닥 가운데 · 침대 밑 · 책장 앞 · 의자 옆에 띄엄띄엄 떨어져 멈춤 → 바닥 전체에 흩어진 블록 (화면 강조) · 손에는 빈 통 → 내 손 핑크 → 초록 화살표 + \"흩뿌리다\" → 흩어진 블록 전체 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bed",
+          "shelf",
+          "chair"
+        ],
+        "description_ko": "내 방",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bed",
+          "shelf",
+          "chair",
+          "hand"
+        ],
+        "description_ko": "블록 통을 쥔 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "bed",
+          "shelf",
+          "chair",
+          "hand",
+          "bk0",
+          "bk1",
+          "bk2",
+          "bk3",
+          "bk4",
+          "bk5",
+          "bk6",
+          "bk7",
+          "bk8",
+          "bk9",
+          "bk10",
+          "bk11",
+          "bk12",
+          "bk13",
+          "bk14",
+          "bk15",
+          "bk16",
+          "bk17",
+          "bk18",
+          "bk19",
+          "bk20",
+          "bk21",
+          "bk22",
+          "bk23",
+          "link"
+        ],
+        "description_ko": "바닥 전체에 흩어진 블록과 빈 통",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12500,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "블록을 바닥에 흩뿌리다!!!",
+    "anchor_group_id": "bk0"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "scatter",
+    "spelling_chunks": [
+      "sca",
+      "scat",
+      "scatter"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/scatter/scatter.master.svg",
+    "motionRecipePath": "motion_recipes/scatter.motion.json",
+    "audioSpecPath": "assets/audio_tts/scatter/scatter.full.mp3",
+    "assetStatus": "generated"
+  }
+}

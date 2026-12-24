@@ -1,0 +1,176 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.smooth.core.v1",
+  "word": "smooth",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "매끈한",
+    "accepted_meanings_ko": [
+      "매끈한",
+      "부드러운",
+      "매끄러운",
+      "반들반들한",
+      "고른"
+    ],
+    "excluded_meanings_ko": [
+      "거친",
+      "미끄러운",
+      "반짝이는",
+      "평평한",
+      "말랑한"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "smuːð",
+    "full_audio_asset_id": "assets/audio_tts/smooth/smooth.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "s",
+        "cumulative_spelling": "s",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "smuː",
+        "cumulative_spelling": "smoo",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "smuːð",
+        "cumulative_spelling": "smooth",
+        "audio_asset_id": "assets/audio_tts/smooth/smooth.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/smooth/smooth.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "빈 실내 링크, 얼음판이 스케이트 자국으로 긁혀 울퉁불퉁 → 하키 스틱이 퍽을 치자 퍽이 덜컹덜컹 튀다 금방 멈춤 → 정빙차가 긁힌 줄 위를 지나가고 지나간 자리부터 얼음이 반들 → 얼음판 전체가 거울처럼 바뀌어 천장 조명이 또렷이 비침 → 스틱이 다시 친 퍽이 걸림 없이 반대편 끝까지 쭉 (화면이 얼음 면으로 다가감) → 얼음판 핑크 윤곽 → 아래 초록 막대 + \"매끈한\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "lights",
+          "ro0",
+          "ro1",
+          "ro2",
+          "ro3"
+        ],
+        "description_ko": "긁혀 울퉁불퉁한 얼음판과 천장 조명",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "lights",
+          "ro0",
+          "ro1",
+          "ro2",
+          "ro3",
+          "stick"
+        ],
+        "description_ko": "하키 스틱과 퍽",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "lights",
+          "stick",
+          "rink",
+          "refl",
+          "puck",
+          "link"
+        ],
+        "description_ko": "조명이 거울처럼 비치는 반들반들한 얼음판",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12400,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "긁힌 얼음이 거울처럼 매끈한!!!",
+    "anchor_group_id": "rink"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "smooth",
+    "spelling_chunks": [
+      "s",
+      "smoo",
+      "smooth"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/smooth/smooth.master.svg",
+    "motionRecipePath": "motion_recipes/smooth.motion.json",
+    "audioSpecPath": "assets/audio_tts/smooth/smooth.full.mp3",
+    "assetStatus": "generated"
+  }
+}

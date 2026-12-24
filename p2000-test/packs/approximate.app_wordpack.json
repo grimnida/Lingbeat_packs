@@ -1,0 +1,173 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.approximate.core.v1",
+  "word": "approximate",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "대략의",
+    "accepted_meanings_ko": [
+      "대략의",
+      "대략적인",
+      "근사치의",
+      "어림한",
+      "거의 정확한",
+      "근사한"
+    ],
+    "excluded_meanings_ko": [
+      "평균의",
+      "정확한",
+      "무작위의",
+      "전체의",
+      "비슷한"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "əˈprɑːksɪmət",
+    "full_audio_asset_id": "assets/audio_tts/approximate/approximate.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "əp",
+        "cumulative_spelling": "ap",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "əˈprɑːks",
+        "cumulative_spelling": "approx",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "əˈprɑːksɪmət",
+        "cumulative_spelling": "approximate",
+        "audio_asset_id": "assets/audio_tts/approximate/approximate.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/approximate/approximate.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 교실 책상: 색 구슬이 빽빽한 유리병 · 하늘 소매의 내 손 → 손가락이 병 표면을 한 번 쓱 훑음 (세지 않음, 시선 점선) → 손이 쪽지에 \"500\" 을 한 번에 씀 → 병을 기울여 구슬을 계수기 통에 쏟음, 숫자판이 빠르게 오름 → 숫자판이 \"487\" 에서 멈춤 (화면이 쪽지 500 과 숫자판 487 로 다가감 · 흰 집중선 · 나머지 회색) → 손가락이 두 수 사이를 짚음 → 쪽지 500 핑크 + 오른쪽 막대 + \"대략의\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "jar",
+          "counter"
+        ],
+        "description_ko": "책상 위 구슬 병과 계수기",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "jar",
+          "counter",
+          "d8"
+        ],
+        "description_ko": "계수기 숫자판의 실제 수 487",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "jar",
+          "counter",
+          "d8",
+          "note",
+          "n0",
+          "n1",
+          "n2",
+          "link"
+        ],
+        "description_ko": "내가 세지 않고 쓴 둥근 수 500",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12400,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "세지 않고 500! 대략의 수!!!",
+    "anchor_group_id": "note"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "approximate",
+    "spelling_chunks": [
+      "ap",
+      "approx",
+      "approximate"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/approximate/approximate.master.svg",
+    "motionRecipePath": "motion_recipes/approximate.motion.json",
+    "audioSpecPath": "assets/audio_tts/approximate/approximate.full.mp3",
+    "assetStatus": "generated"
+  }
+}

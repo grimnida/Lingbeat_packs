@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.majority.core.v1",
+  "word": "majority",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "majority.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/majority.motion.json",
+    "fallback_svg_path": "assets/images/majority/majority.master.svg",
+    "artboard": "majority",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/majority/majority.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/majority/majority.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/majority/majority.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/majority/majority.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "majority.app_wordpack.json",
+      "bytes": 6729,
+      "sha256": "cedaa7ad2faf8bbd45953a907b7d40639e358457a21581e4f3ba6f0b28f1427c"
+    }
+  ]
+}

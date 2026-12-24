@@ -1,0 +1,175 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.catch-up-with.core.v1",
+  "word": "catch up with",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "따라잡다",
+    "accepted_meanings_ko": [
+      "따라잡다",
+      "따라붙다",
+      "나란해지다",
+      "격차를 좁히다",
+      "뒤쫓아 따라잡다"
+    ],
+    "excluded_meanings_ko": [
+      "추월하다",
+      "쫓다",
+      "따라가다",
+      "뒤처지다",
+      "뒤지지 않다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "kætʃ ʌp wɪð",
+    "full_audio_asset_id": "assets/audio_tts/catch-up-with/catch-up-with.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "kætʃ",
+        "cumulative_spelling": "catch",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "kætʃ ʌp",
+        "cumulative_spelling": "catch up",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "kætʃ ʌp wɪð",
+        "cumulative_spelling": "catch up with",
+        "audio_asset_id": "assets/audio_tts/catch-up-with/catch-up-with.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/catch-up-with/catch-up-with.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "옆에서 본 긴 흙길, 흰 토끼가 뒷짐을 지고 느긋하게 앞서 걷고 한참 뒤에서 거북이가 느릿느릿 걸음 · 길가에 말뚝 네 개 → 거북이가 빨간 스케이트보드에 올라타 한 발로 땅을 힘껏 참 → 말뚝을 하나 · 둘 · 셋 지나며 토끼와의 사이가 쭉 줄어듦 → 거북이 머리와 토끼 머리가 나란한 순간 멈춤 (화면이 다가감) → 둘이 나란히 가다 멈춤 (넘어가지 않음) → 거북이 핑크 → 초록 화살표 + \"따라잡다\" → 토끼 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "post0",
+          "post1",
+          "post2",
+          "post3"
+        ],
+        "description_ko": "흙길과 말뚝",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "post0",
+          "post1",
+          "post2",
+          "post3",
+          "rabbit"
+        ],
+        "description_ko": "앞서 걷는 토끼",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "post0",
+          "post1",
+          "post2",
+          "post3",
+          "rabbit",
+          "turtle",
+          "link"
+        ],
+        "description_ko": "보드를 타고 토끼와 나란해진 거북이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12900,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "토끼를 따라잡았어!!!",
+    "anchor_group_id": "rabbit"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "catch up with",
+    "spelling_chunks": [
+      "catch",
+      "catch up",
+      "catch up with"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/catch-up-with/catch-up-with.master.svg",
+    "motionRecipePath": "motion_recipes/catch-up-with.motion.json",
+    "audioSpecPath": "assets/audio_tts/catch-up-with/catch-up-with.full.mp3",
+    "assetStatus": "generated"
+  }
+}

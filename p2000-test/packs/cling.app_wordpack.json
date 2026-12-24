@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.cling.core.v1",
+  "word": "cling",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "집착하다",
+    "accepted_meanings_ko": [
+      "집착하다",
+      "매달리다",
+      "달라붙다",
+      "고수하다",
+      "놓지 않다"
+    ],
+    "excluded_meanings_ko": [
+      "잡다",
+      "저항하다",
+      "껴안다",
+      "움켜쥐다",
+      "간직하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "klɪŋ",
+    "full_audio_asset_id": "assets/audio_tts/cling/cling.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "k",
+        "cumulative_spelling": "c",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "klɪ",
+        "cumulative_spelling": "cli",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "klɪŋ",
+        "cumulative_spelling": "cling",
+        "audio_asset_id": "assets/audio_tts/cling/cling.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/cling/cling.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "맑고 얕은 강가, 노란 우비 사람이 금 가고 이끼 낀 낡은 나무 말뚝을 두 손으로 잡고 발목까지 물에 잠겨 섬 → 위쪽에서 물살이 세차게 밀려옴 → 몸이 들려 깃발처럼 수평으로 휘날려도 두 손은 말뚝을 더 꽉 감음 (화면이 다가감) → 몸은 계속 휘날리고 손은 놓지 않음 → 사람 핑크 → 몸에서 말뚝까지 초록 막대 + \"집착하다\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "water"
+        ],
+        "description_ko": "강가",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "water",
+          "post"
+        ],
+        "description_ko": "낡은 나무 말뚝",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "water",
+          "post",
+          "man",
+          "link"
+        ],
+        "description_ko": "물살에 몸이 떠도 말뚝을 꽉 붙잡은 사람",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12000,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "놓지 않고 집착하다!!!",
+    "anchor_group_id": "man"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "cling",
+    "spelling_chunks": [
+      "c",
+      "cli",
+      "cling"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/cling/cling.master.svg",
+    "motionRecipePath": "motion_recipes/cling.motion.json",
+    "audioSpecPath": "assets/audio_tts/cling/cling.full.mp3",
+    "assetStatus": "generated"
+  }
+}

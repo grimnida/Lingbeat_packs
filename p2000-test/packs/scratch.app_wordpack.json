@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.scratch.core.v1",
+  "word": "scratch",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "긁다",
+    "accepted_meanings_ko": [
+      "긁다",
+      "긁적이다",
+      "긁어 대다",
+      "박박 긁다"
+    ],
+    "excluded_meanings_ko": [
+      "문지르다",
+      "가렵다",
+      "닦다",
+      "만지다",
+      "치다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "skrætʃ",
+    "full_audio_asset_id": "assets/audio_tts/scratch/scratch.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "s",
+        "cumulative_spelling": "s",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "skræ",
+        "cumulative_spelling": "scra",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "skrætʃ",
+        "cumulative_spelling": "scratch",
+        "audio_asset_id": "assets/audio_tts/scratch/scratch.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/scratch/scratch.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "마른 들판: 등에 마른 흙이 얼룩진 코끼리가 옆모습으로 크게 서 있고 발 앞에 긴 나뭇가지 → 등 가운데에 작은 물결선, 코끼리가 몸을 비틀고 꼬리를 휘둘러도 닿지 않음 → 코로 나뭇가지를 감아 쥐고 머리 위로 넘김 → 나뭇가지 끝이 등 위를 박박 세 번 — 마른 흙이 떨어지고 줄 자국이 하나씩, 마지막이 가장 큼 (화면이 가지 끝과 줄 자국으로 다가감) → 가지가 등 위에 얹힌 채 눈이 반쯤 감김 → 코와 나뭇가지 핑크 → 초록 화살표 + \"긁다\" → 등의 가려운 자리 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "field"
+        ],
+        "description_ko": "마른 들판",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "field"
+        ],
+        "description_ko": "마른 들판",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "field",
+          "el",
+          "mk0",
+          "mk1",
+          "mk2",
+          "link"
+        ],
+        "description_ko": "코로 쥔 나뭇가지로 등을 긁은 코끼리와 등의 줄 자국",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13900,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "가려운 등을 긁었어!!!",
+    "anchor_group_id": "el"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "scratch",
+    "spelling_chunks": [
+      "s",
+      "scra",
+      "scratch"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/scratch/scratch.master.svg",
+    "motionRecipePath": "motion_recipes/scratch.motion.json",
+    "audioSpecPath": "assets/audio_tts/scratch/scratch.full.mp3",
+    "assetStatus": "generated"
+  }
+}

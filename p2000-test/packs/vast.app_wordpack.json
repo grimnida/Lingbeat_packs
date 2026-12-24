@@ -1,0 +1,163 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.vast.core.v1",
+  "word": "vast",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "막대한",
+    "accepted_meanings_ko": [
+      "막대한",
+      "방대한",
+      "거대한",
+      "어마어마한",
+      "광대한"
+    ],
+    "excluded_meanings_ko": [
+      "먼",
+      "긴",
+      "상당한",
+      "붐비는",
+      "높은"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "væst",
+    "full_audio_asset_id": "assets/audio_tts/vast/vast.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "v",
+        "cumulative_spelling": "v",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "væ",
+        "cumulative_spelling": "va",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "væst",
+        "cumulative_spelling": "vast",
+        "audio_asset_id": "assets/audio_tts/vast/vast.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/vast/vast.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 도서관 첫 책장 앞, 내 오른손에 두꺼운 책 한 권 → 책을 든 채 책장 사이 통로로 한 걸음 들어섬 → 카메라가 천천히 위로 떠오르며 물러남, 책장 줄이 양옆과 앞으로 끝없이 이어지고 멀수록 점처럼 작아짐 → 위에서 본 끝없는 책장 바다와 아래 작게 내 손의 책 한 권에서 멈춤 → 책장 전체 핑크 윤곽 → 책장 가운데에서 내 손의 책까지 초록 막대 + \"막대한\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "도서관",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "hand"
+        ],
+        "description_ko": "내 손의 책 한 권",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "hand",
+          "rows",
+          "link"
+        ],
+        "description_ko": "끝이 안 보이는 책장 바다",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13000,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "끝이 안 보이는 책장, 막대한!!!",
+    "anchor_group_id": "rows"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "vast",
+    "spelling_chunks": [
+      "v",
+      "va",
+      "vast"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/vast/vast.master.svg",
+    "motionRecipePath": "motion_recipes/vast.motion.json",
+    "audioSpecPath": "assets/audio_tts/vast/vast.full.mp3",
+    "assetStatus": "generated"
+  }
+}

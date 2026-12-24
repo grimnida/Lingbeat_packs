@@ -1,0 +1,177 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.quote.core.v1",
+  "word": "quote",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "인용하다",
+    "accepted_meanings_ko": [
+      "인용하다",
+      "따오다",
+      "말을 옮기다",
+      "인용해 쓰다",
+      "그대로 옮기다"
+    ],
+    "excluded_meanings_ko": [
+      "베끼다",
+      "읽다",
+      "밑줄 긋다",
+      "번역하다",
+      "훔치다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "kwoʊt",
+    "full_audio_asset_id": "assets/audio_tts/quote/quote.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "kw",
+        "cumulative_spelling": "qu",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "kwoʊ",
+        "cumulative_spelling": "quo",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "kwoʊt",
+        "cumulative_spelling": "quote",
+        "audio_asset_id": "assets/audio_tts/quote/quote.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/quote/quote.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 교실 앞: 벽에 금빛 액자 속 옛 학자 초상화 · 입 옆 말풍선 안에 물결 줄 한 줄 · 옆에 큰 따옴표 두 개만 있고 사이가 빈 내 발표 화면 → 화면 아래 내 손이 말풍선 속 줄을 스티커처럼 집어 뗌 · 말풍선에는 같은 줄이 그대로 남음 → 떼어 낸 줄을 발표 화면으로 옮겨 빈 따옴표 사이에 꾹 붙임 · 따옴표가 줄을 감싸며 닫힘 → 말풍선 속 줄과 따옴표 안 줄이 똑같이 보임 (화면이 다가감 · 흰 집중선) → 내 손 핑크 → 초록 화살표 + \"인용하다\" → 따옴표 안 줄 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "portrait",
+          "bubble",
+          "strip0",
+          "screen"
+        ],
+        "description_ko": "교실 벽의 초상화 말풍선과 빈 발표 화면",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "portrait",
+          "bubble",
+          "strip0",
+          "screen",
+          "hand"
+        ],
+        "description_ko": "말풍선 속 줄을 집은 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "portrait",
+          "bubble",
+          "strip0",
+          "screen",
+          "hand",
+          "qL",
+          "qR",
+          "strip",
+          "link"
+        ],
+        "description_ko": "따옴표 안에 옮겨 붙인 같은 줄",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13300,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "위인의 말을 인용했어!!!",
+    "anchor_group_id": "strip"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "quote",
+    "spelling_chunks": [
+      "qu",
+      "quo",
+      "quote"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/quote/quote.master.svg",
+    "motionRecipePath": "motion_recipes/quote.motion.json",
+    "audioSpecPath": "assets/audio_tts/quote/quote.full.mp3",
+    "assetStatus": "generated"
+  }
+}

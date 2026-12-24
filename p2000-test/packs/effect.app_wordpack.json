@@ -1,0 +1,175 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.effect.core.v1",
+  "word": "effect",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "영향",
+    "accepted_meanings_ko": [
+      "영향",
+      "효과",
+      "결과",
+      "작용",
+      "여파"
+    ],
+    "excluded_meanings_ko": [
+      "성장",
+      "비료",
+      "차이",
+      "원인",
+      "색깔"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ɪˈfɛkt",
+    "full_audio_asset_id": "assets/audio_tts/effect/effect.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ɪ",
+        "cumulative_spelling": "e",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ɪˈfɛ",
+        "cumulative_spelling": "effe",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ɪˈfɛkt",
+        "cumulative_spelling": "effect",
+        "audio_asset_id": "assets/audio_tts/effect/effect.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/effect/effect.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 · 텅 빈 실외 수영장 가장자리: 맑은 파란 물 · 흰 튜브 · 내 손의 붓끝에 노란 물감 한 방울 → 붓을 톡 — 방울이 물에 떨어짐 → 떨어진 자리에서 노란 물결이 둥글게 번져 수영장 물 전체가 레몬빛 · 튜브도 노래짐 → 붓끝과 노란 수영장이 한 화면 (흰 집중선) → 노란 물 초록 윤곽 + \"영향\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "pool_b",
+          "tube_w",
+          "hand"
+        ],
+        "description_ko": "파란 수영장 · 흰 튜브 · 붓 든 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "pool_b",
+          "tube_w",
+          "hand",
+          "drop",
+          "ripple"
+        ],
+        "description_ko": "물감 한 방울이 떨어져 물결이 번짐",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "pool_b",
+          "tube_w",
+          "hand",
+          "drop",
+          "ripple",
+          "pool",
+          "tube",
+          "link"
+        ],
+        "description_ko": "수영장 물 전체가 노랗게 달라짐 — 한 방울의 영향",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10450,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "한 방울의 영향!!!",
+    "anchor_group_id": "pool"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "effect",
+    "spelling_chunks": [
+      "e",
+      "effe",
+      "effect"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/effect/effect.master.svg",
+    "motionRecipePath": "motion_recipes/effect.motion.json",
+    "audioSpecPath": "assets/audio_tts/effect/effect.full.mp3",
+    "assetStatus": "generated"
+  }
+}

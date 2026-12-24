@@ -1,0 +1,173 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.commute.core.v1",
+  "word": "commute",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "통근하다",
+    "accepted_meanings_ko": [
+      "통근하다",
+      "출퇴근하다",
+      "통학하다",
+      "오가다",
+      "출근하다"
+    ],
+    "excluded_meanings_ko": [
+      "여행하다",
+      "타다",
+      "도착하다",
+      "돌아다니다",
+      "운송하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "kəˈmjuːt",
+    "full_audio_asset_id": "assets/audio_tts/commute/commute.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "kə",
+        "cumulative_spelling": "com",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "kəˈmjuː",
+        "cumulative_spelling": "commu",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "kəˈmjuːt",
+        "cumulative_spelling": "commute",
+        "audio_asset_id": "assets/audio_tts/commute/commute.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/commute/commute.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "옆에서 자른 단면: 왼쪽 아파트 문 · 가운데 지하철 역 · 오른쪽 회사 유리문 · 오른쪽 위 작은 달력 → 서류 가방 회사원이 아파트 문에서 나와 역으로 걸어가 지하철 칸에 타고 손잡이를 잡음 → 지하철이 오른쪽으로 달리고 내려 회사 문으로 들어감 → 달력이 넘어가고 같은 길을 조금 빠르게 되풀이 → 두 번째로 회사 문 앞에 선 회사원 (화면이 다가감) → 회사 문 손잡이를 잡음 → 회사원 핑크 → 아파트 문에서 회사 문까지 초록 막대 + \"통근하다\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "apt",
+          "station",
+          "cal"
+        ],
+        "description_ko": "아파트 문 · 지하철 역 · 달력",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "apt",
+          "station",
+          "cal",
+          "car"
+        ],
+        "description_ko": "지하철 칸",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "apt",
+          "station",
+          "cal",
+          "car",
+          "office",
+          "worker",
+          "link"
+        ],
+        "description_ko": "아파트 문과 회사 문 사이를 날마다 오가는 회사원",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14800,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "날마다 지하철로 통근하다!!!",
+    "anchor_group_id": "worker"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "commute",
+    "spelling_chunks": [
+      "com",
+      "commu",
+      "commute"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/commute/commute.master.svg",
+    "motionRecipePath": "motion_recipes/commute.motion.json",
+    "audioSpecPath": "assets/audio_tts/commute/commute.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.shortcoming.core.v1",
+  "word": "shortcoming",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "결점",
+    "accepted_meanings_ko": [
+      "결점",
+      "단점",
+      "약점",
+      "결함",
+      "흠"
+    ],
+    "excluded_meanings_ko": [
+      "실수",
+      "손상",
+      "장점",
+      "사고",
+      "구멍"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈʃɔːrtkʌmɪŋ",
+    "full_audio_asset_id": "assets/audio_tts/shortcoming/shortcoming.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈʃɔːrt",
+        "cumulative_spelling": "short",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈʃɔːrtkʌm",
+        "cumulative_spelling": "shortcom",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈʃɔːrtkʌmɪŋ",
+        "cumulative_spelling": "shortcoming",
+        "audio_asset_id": "assets/audio_tts/shortcoming/shortcoming.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/shortcoming/shortcoming.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "부엌: 팔 여덟 개 흰 로봇이 요리 · 설거지 · 수건 · 화분 물주기 · 빗자루질을 동시에 척척 (다리 대신 바퀴 하나) → 쟁반을 들고 거실 쪽으로 굴러감 → 부엌과 거실 사이 손가락 높이 작은 나무 문턱에 바퀴가 턱 걸려 헛돌고 팔이 허우적 (주황 톱니 집중선) → 바퀴는 계속 헛돌고 로봇은 그 자리 → 바퀴 초록 윤곽 + \"결점\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "부엌 · 거실 바닥",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "rbody"
+        ],
+        "description_ko": "작은 나무 문턱",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "rbody",
+          "sill",
+          "wheel",
+          "link"
+        ],
+        "description_ko": "뭐든 하는 로봇의 문턱 하나 못 넘는 바퀴 — 결점",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10450,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "바퀴가 로봇의 결점!!!",
+    "anchor_group_id": "wheel"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "shortcoming",
+    "spelling_chunks": [
+      "short",
+      "shortcom",
+      "shortcoming"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/shortcoming/shortcoming.master.svg",
+    "motionRecipePath": "motion_recipes/shortcoming.motion.json",
+    "audioSpecPath": "assets/audio_tts/shortcoming/shortcoming.full.mp3",
+    "assetStatus": "generated"
+  }
+}

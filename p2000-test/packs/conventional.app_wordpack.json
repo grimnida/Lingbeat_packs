@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.conventional.core.v1",
+  "word": "conventional",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "종래의",
+    "accepted_meanings_ko": [
+      "종래의",
+      "전통적인",
+      "관습적인",
+      "기존의",
+      "늘 하던"
+    ],
+    "excluded_meanings_ko": [
+      "오래된",
+      "흔한",
+      "현대의",
+      "이상한",
+      "단순한"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "kənˈvɛnʃənəl",
+    "full_audio_asset_id": "assets/audio_tts/conventional/conventional.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "kən",
+        "cumulative_spelling": "con",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "kənˈvɛn",
+        "cumulative_spelling": "conven",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "kənˈvɛnʃənəl",
+        "cumulative_spelling": "conventional",
+        "audio_asset_id": "assets/audio_tts/conventional/conventional.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/conventional/conventional.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 낯선 도시 광장, 앞에 선 여행객 다섯이 모두 똑같이 큰 종이 지도를 펼쳐 들고 고개를 숙임 → 내 오른손이 휴대 화면을 꺼내 켬 (같은 길 지도와 파란 점) → 잠깐 → 바람에 다섯 장 종이 지도가 동시에 펄럭이고 다섯 사람이 똑같이 지도를 접었다 다시 폄, 내 화면은 그대로 (카메라가 물러나 다섯과 나를 한 화면에) → 종이 지도 다섯 핑크 윤곽 → 지도에서 내 화면 쪽으로 초록 막대 + \"종래의\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "광장",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "phone"
+        ],
+        "description_ko": "내 손의 휴대 화면 지도",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "phone",
+          "t0",
+          "t1",
+          "t2",
+          "t3",
+          "t4",
+          "link"
+        ],
+        "description_ko": "똑같이 종이 지도를 편 여행객 다섯",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "늘 쓰던 종이 지도, 종래의!!!",
+    "anchor_group_id": "t2"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "conventional",
+    "spelling_chunks": [
+      "con",
+      "conven",
+      "conventional"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/conventional/conventional.master.svg",
+    "motionRecipePath": "motion_recipes/conventional.motion.json",
+    "audioSpecPath": "assets/audio_tts/conventional/conventional.full.mp3",
+    "assetStatus": "generated"
+  }
+}

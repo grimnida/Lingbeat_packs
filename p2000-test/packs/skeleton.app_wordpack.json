@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.skeleton.core.v1",
+  "word": "skeleton",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "뼈대",
+    "accepted_meanings_ko": [
+      "뼈대",
+      "골격",
+      "해골",
+      "뼈 모형",
+      "골조"
+    ],
+    "excluded_meanings_ko": [
+      "근육",
+      "조각상",
+      "장기",
+      "화석",
+      "꼭두각시"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈskelɪtn",
+    "full_audio_asset_id": "assets/audio_tts/skeleton/skeleton.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈske",
+        "cumulative_spelling": "ske",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈskelɪ",
+        "cumulative_spelling": "skele",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈskelɪtn",
+        "cumulative_spelling": "skeleton",
+        "audio_asset_id": "assets/audio_tts/skeleton/skeleton.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/skeleton/skeleton.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "밝은 과학실: 흰 가운 선생님 옆에 흰 천을 덮은 사람 키만 한 것 · 학생 둘이 책상에서 봄 → 선생님이 천 끝을 잡음 → 천이 위에서부터 걷혀 머리 · 갈비 살대 · 팔 · 다리 · 발 차례로 뼈 모형이 드러남 → 선생님이 팔을 살짝 들어 팔꿈치 마디가 꺾임 (화면이 다가감 · 흰 집중선) → 학생 하나가 자기 팔을 같은 모양으로 들어 봄 → 뼈 모형 한 벌 초록 윤곽 + \"뼈대\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "desk",
+          "boy",
+          "garm"
+        ],
+        "description_ko": "과학실 책상과 학생 둘",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "desk",
+          "boy",
+          "garm",
+          "teach"
+        ],
+        "description_ko": "팔을 뻗은 선생님",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "desk",
+          "boy",
+          "garm",
+          "teach",
+          "model",
+          "link"
+        ],
+        "description_ko": "드러난 뼈 모형 한 벌",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11050,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "몸을 받치는 뼈대!!!",
+    "anchor_group_id": "model"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "skeleton",
+    "spelling_chunks": [
+      "ske",
+      "skele",
+      "skeleton"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/skeleton/skeleton.master.svg",
+    "motionRecipePath": "motion_recipes/skeleton.motion.json",
+    "audioSpecPath": "assets/audio_tts/skeleton/skeleton.full.mp3",
+    "assetStatus": "generated"
+  }
+}

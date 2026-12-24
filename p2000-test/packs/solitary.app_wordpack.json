@@ -1,0 +1,174 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.solitary.core.v1",
+  "word": "solitary",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "고독한",
+    "accepted_meanings_ko": [
+      "고독한",
+      "혼자 하는",
+      "홀로 있는",
+      "외로운",
+      "혼자서의",
+      "외톨이의"
+    ],
+    "excluded_meanings_ko": [
+      "붐비는",
+      "조용한",
+      "인기 있는",
+      "배고픈",
+      "게으른"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈsɑːləteri",
+    "full_audio_asset_id": "assets/audio_tts/solitary/solitary.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈsɑː",
+        "cumulative_spelling": "so",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈsɑːlə",
+        "cumulative_spelling": "soli",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈsɑːləteri",
+        "cumulative_spelling": "solitary",
+        "audio_asset_id": "assets/audio_tts/solitary/solitary.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/solitary/solitary.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "회사 구내식당, 왼쪽 긴 식탁에 여럿이 어깨를 붙이고 앉아 웃고 떠들며 밥을 먹음 (소리 물결), 빈 의자 하나 → 식판을 든 회색 카디건 사람이 그 빈 의자 옆을 그대로 지나쳐 걸어감 → 빈 식탁 셋을 지나 맨 오른쪽 구석, 벽을 보는 1인 식탁에 앉아 먹기 시작 (화면이 구석 식탁으로 다가감, 흰 집중선) → 조용히 먹고, 왼쪽 식탁은 계속 웃음 → 구석에서 먹는 사람에 핑크 윤곽 → 긴 식탁 끝과 그 사람 사이 빈 거리에 초록 막대 + \"고독한\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "group",
+          "talk"
+        ],
+        "description_ko": "여럿이 웃으며 먹는 긴 식탁",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "group",
+          "talk",
+          "et0",
+          "et1",
+          "et2"
+        ],
+        "description_ko": "아무도 없는 식탁 셋",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "group",
+          "talk",
+          "et0",
+          "et1",
+          "et2",
+          "corner",
+          "link"
+        ],
+        "description_ko": "구석에서 벽을 보고 혼자 먹는 사람",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11800,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "무리와 떨어져 혼자인, 고독한!!!",
+    "anchor_group_id": "corner"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "solitary",
+    "spelling_chunks": [
+      "so",
+      "soli",
+      "solitary"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/solitary/solitary.master.svg",
+    "motionRecipePath": "motion_recipes/solitary.motion.json",
+    "audioSpecPath": "assets/audio_tts/solitary/solitary.full.mp3",
+    "assetStatus": "generated"
+  }
+}

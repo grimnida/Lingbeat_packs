@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.latter.core.v1",
+  "word": "latter",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "latter.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/latter.motion.json",
+    "fallback_svg_path": "assets/images/latter/latter.master.svg",
+    "artboard": "latter",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/latter/latter.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/latter/latter.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/latter/latter.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/latter/latter.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "latter.app_wordpack.json",
+      "bytes": 4873,
+      "sha256": "45b1da97e55306bba80185abe2e49744890126cf8f83b5835dbba796707da0f2"
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.pay-off.core.v1",
+  "word": "pay off",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "성과를 올리다",
+    "accepted_meanings_ko": [
+      "성과를 올리다",
+      "결실을 맺다",
+      "보람이 있다",
+      "효과가 있다",
+      "성공하다",
+      "빛을 보다"
+    ],
+    "excluded_meanings_ko": [
+      "열심히 하다",
+      "포기하다",
+      "값을 치르다",
+      "자랑하다",
+      "공부하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "peɪ ɔːf",
+    "full_audio_asset_id": "assets/audio_tts/pay-off/pay-off.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "peɪ",
+        "cumulative_spelling": "pay",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "peɪ ɔ",
+        "cumulative_spelling": "pay o",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "peɪ ɔːf",
+        "cumulative_spelling": "pay off",
+        "audio_asset_id": "assets/audio_tts/pay-off/pay-off.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/pay-off/pay-off.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "책상을 비스듬히 위에서, 노란 옷 소녀가 문제집을 펴고 연필로 풂 · 벽에 작은 달력 → 달력이 넘어갈 때마다 다 푼 파란 문제집이 책상 왼쪽에 한 권 · 두 권 · 세 권 탁 쌓임 → 선생님 손이 뒤집힌 시험지를 책상 오른쪽에 놓음 → 소녀가 시험지를 뒤집자 빨간 동그라미 줄과 100 → 문제집 더미와 100점 시험지가 나란히 멈춤 (화면이 다가감) → 소녀가 시험지를 더미 쪽으로 당기고 활짝 웃음 → 문제집 더미 핑크 → 초록 길 + \"성과를 올리다\" → 시험지 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "cal"
+        ],
+        "description_ko": "책상에서 공부하는 소녀와 달력",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "cal",
+          "girl",
+          "smile"
+        ],
+        "description_ko": "다 풀어 쌓인 문제집 더미",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "cal",
+          "girl",
+          "smile",
+          "wb0",
+          "wb1",
+          "wb2",
+          "paper",
+          "p100",
+          "link"
+        ],
+        "description_ko": "동그라미 가득한 100점 시험지",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 15100,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "노력이 성과를 올렸어!!!",
+    "anchor_group_id": "paper"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "pay off",
+    "spelling_chunks": [
+      "pay",
+      "pay o",
+      "pay off"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/pay-off/pay-off.master.svg",
+    "motionRecipePath": "motion_recipes/pay-off.motion.json",
+    "audioSpecPath": "assets/audio_tts/pay-off/pay-off.full.mp3",
+    "assetStatus": "generated"
+  }
+}

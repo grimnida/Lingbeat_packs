@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.cease.core.v1",
+  "word": "cease",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "그치다",
+    "accepted_meanings_ko": [
+      "그치다",
+      "멈추다",
+      "끝나다",
+      "중단되다",
+      "멎다"
+    ],
+    "excluded_meanings_ko": [
+      "잠시 멈추다",
+      "희미해지다",
+      "깨지다",
+      "마르다",
+      "느려지다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "siːs",
+    "full_audio_asset_id": "assets/audio_tts/cease/cease.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "s",
+        "cumulative_spelling": "c",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "siː",
+        "cumulative_spelling": "cea",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "siːs",
+        "cumulative_spelling": "cease",
+        "audio_asset_id": "assets/audio_tts/cease/cease.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/cease/cease.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 교실 창밖: 비구름에서 굵은 빗줄기가 쉴 새 없이 쏟아지고 웅덩이에 물방울 동그라미 · 처마에서 물이 줄줄 → 빗줄기가 점점 가늘고 드물어지고 처마 물이 똑 · 똑 → 마지막 한 방울이 웅덩이에 동그라미 하나 → 하늘과 웅덩이 사이에 빗줄기가 하나도 없고 수면이 잔잔 (화면이 다가감 · 하늘은 회색 그대로) → 비구름 핑크 → 구름 아래 초록 막대 + \"그치다\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "wall",
+          "win",
+          "eave"
+        ],
+        "description_ko": "교실 창과 처마",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "wall",
+          "win",
+          "eave",
+          "pc"
+        ],
+        "description_ko": "잔잔해진 웅덩이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "wall",
+          "win",
+          "eave",
+          "pc",
+          "cloud",
+          "link"
+        ],
+        "description_ko": "빗줄기가 그친 비구름",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13600,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "쏟아지던 비가 뚝 그쳤어!!!",
+    "anchor_group_id": "cloud"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "cease",
+    "spelling_chunks": [
+      "c",
+      "cea",
+      "cease"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/cease/cease.master.svg",
+    "motionRecipePath": "motion_recipes/cease.motion.json",
+    "audioSpecPath": "assets/audio_tts/cease/cease.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.risk.core.v1",
+  "word": "risk",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "위험",
+    "accepted_meanings_ko": [
+      "위험",
+      "위험성",
+      "모험",
+      "위험을 무릅쓰다",
+      "위기"
+    ],
+    "excluded_meanings_ko": [
+      "넘어짐",
+      "신발 끈",
+      "경주",
+      "균형",
+      "실수"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "rɪsk",
+    "full_audio_asset_id": "assets/audio_tts/risk/risk.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "r",
+        "cumulative_spelling": "r",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "rɪ",
+        "cumulative_spelling": "ri",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "rɪsk",
+        "cumulative_spelling": "risk",
+        "audio_asset_id": "assets/audio_tts/risk/risk.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/risk/risk.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 학교 트랙 출발선: 내려다본 두 운동화 · 오른쪽 끈이 풀려 길게 늘어짐 → 달리기 시작 (화면 흔들림) · 끈이 휘날림 → 땅 높이: 걸음마다 끈 끝이 왼발 앞으로 멀리 · 가까이 · 바로 아래 → 왼발 바닥이 끈 끝 바로 위 한 뼘에 떠 멈춤 (화면이 발과 끈으로 다가감 · 주황 톱니) → 그 틈 그대로 → 끈 끝과 뜬 발 초록 윤곽 + \"위험\" → 멈춤 (넘어지지 않음)",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "side"
+        ],
+        "description_ko": "트랙",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "side",
+          "foot"
+        ],
+        "description_ko": "왼발 앞으로 들어온 끈 끝",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "side",
+          "foot",
+          "lace_close",
+          "link"
+        ],
+        "description_ko": "끈 끝 바로 위에 뜬 왼발",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 9850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "밟기 직전, 위험!!!",
+    "anchor_group_id": "foot"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "risk",
+    "spelling_chunks": [
+      "r",
+      "ri",
+      "risk"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/risk/risk.master.svg",
+    "motionRecipePath": "motion_recipes/risk.motion.json",
+    "audioSpecPath": "assets/audio_tts/risk/risk.full.mp3",
+    "assetStatus": "generated"
+  }
+}

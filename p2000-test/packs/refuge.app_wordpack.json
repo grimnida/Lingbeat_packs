@@ -1,0 +1,165 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.refuge.core.v1",
+  "word": "refuge",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "피난처",
+    "accepted_meanings_ko": [
+      "피난처",
+      "은신처",
+      "대피소",
+      "안식처",
+      "피난"
+    ],
+    "excluded_meanings_ko": [
+      "둥지",
+      "숨다",
+      "탈출",
+      "덫",
+      "감옥"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈrɛfjudʒ",
+    "full_audio_asset_id": "assets/audio_tts/refuge/refuge.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈrɛ",
+        "cumulative_spelling": "re",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈrɛf",
+        "cumulative_spelling": "ref",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈrɛfjudʒ",
+        "cumulative_spelling": "refuge",
+        "audio_asset_id": "assets/audio_tts/refuge/refuge.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/refuge/refuge.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "마른 들판, 흰 토끼가 달리고 주황 여우가 바짝 쫓음 → 여우가 입을 벌리고 덮침 → 토끼가 땅의 작은 구멍으로 쏙 → 구멍으로 다가간 뒤 땅 단면: 안은 넓은 둥근 돌 방, 토끼가 짚 위로 떨어지고 둥근 돌문이 쿵 닫힘 → 밖에서 여우가 돌문을 긁고 안에서는 토끼가 웅크림 (흰 집중선) → 토끼 몸이 풀림 → 돌 방 · 돌문 · 토끼 초록 윤곽 + \"피난처\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "땅 단면의 흙",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "fs"
+        ],
+        "description_ko": "돌문을 긁는 여우",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "fs",
+          "room",
+          "door",
+          "rest",
+          "link"
+        ],
+        "description_ko": "돌문으로 닫힌 돌 방 안의 토끼",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11950,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "쫓기다 숨은 피난처!!!",
+    "anchor_group_id": "room"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "refuge",
+    "spelling_chunks": [
+      "re",
+      "ref",
+      "refuge"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/refuge/refuge.master.svg",
+    "motionRecipePath": "motion_recipes/refuge.motion.json",
+    "audioSpecPath": "assets/audio_tts/refuge/refuge.full.mp3",
+    "assetStatus": "generated"
+  }
+}

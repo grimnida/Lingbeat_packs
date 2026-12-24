@@ -1,0 +1,178 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.fair.core.v1",
+  "word": "fair",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "박람회",
+    "accepted_meanings_ko": [
+      "박람회",
+      "전시회",
+      "과학 전람회",
+      "엑스포",
+      "행사장"
+    ],
+    "excluded_meanings_ko": [
+      "시장",
+      "전시",
+      "축제",
+      "박물관",
+      "파티"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "fɛr",
+    "full_audio_asset_id": "assets/audio_tts/fair/fair.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "f",
+        "cumulative_spelling": "f",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "fɛ",
+        "cumulative_spelling": "fai",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "fɛr",
+        "cumulative_spelling": "fair",
+        "audio_asset_id": "assets/audio_tts/fair/fair.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/fair/fair.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 학교 체육관 큰 나무 문, 내 손이 문을 밀어 엶 → 같은 모양 부스 (흰 탁자 + 하늘색 뒤판) 가 두 줄로 쭉 · 화산 모형 · 로봇 팔 · 화분 · 태양계 모형 · 통로를 걷는 사람들 → 통로를 따라 걸어 들어감, 화산에서 거품이 퐁 · 로봇 팔이 노란 공을 집음 → 양쪽 부스 줄이 이어진 순간 멈춤 → 부스 줄 초록 윤곽 + \"박람회\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "체육관 안",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "visitors"
+        ],
+        "description_ko": "통로를 걷는 사람들",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "visitors",
+          "bol3",
+          "bor3",
+          "bol2",
+          "bor2",
+          "bol1",
+          "bor1",
+          "bol0",
+          "bor0",
+          "exl3",
+          "exr3",
+          "exl2",
+          "exr2",
+          "exl1",
+          "exr1",
+          "exl0",
+          "exr0",
+          "link"
+        ],
+        "description_ko": "전시물이 놓인 같은 모양 부스 두 줄",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11050,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "부스가 쭉, 과학 박람회!!!",
+    "anchor_group_id": "bol0"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "fair",
+    "spelling_chunks": [
+      "f",
+      "fai",
+      "fair"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/fair/fair.master.svg",
+    "motionRecipePath": "motion_recipes/fair.motion.json",
+    "audioSpecPath": "assets/audio_tts/fair/fair.full.mp3",
+    "assetStatus": "generated"
+  }
+}

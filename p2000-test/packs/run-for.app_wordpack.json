@@ -1,0 +1,179 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.run-for.core.v1",
+  "word": "run for",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "출마하다",
+    "accepted_meanings_ko": [
+      "출마하다",
+      "입후보하다",
+      "선거에 나가다",
+      "후보로 나서다",
+      "출마 선언하다"
+    ],
+    "excluded_meanings_ko": [
+      "투표하다",
+      "당선되다",
+      "지원하다",
+      "도망치다",
+      "찾다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "rʌn fɔːr",
+    "full_audio_asset_id": "assets/audio_tts/run-for/run-for.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "rʌn",
+        "cumulative_spelling": "run",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "rʌn fɔː",
+        "cumulative_spelling": "run fo",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "rʌn fɔːr",
+        "cumulative_spelling": "run for",
+        "audio_asset_id": "assets/audio_tts/run-for/run-for.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/run-for/run-for.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "교실 앞, 오른쪽에 금색 \"회장\" 명패가 놓인 빈 의자와 책상 · 칠판에 빈 네모 칸 셋 · 선생님이 빈 칸을 가리킴 · 앉은 학생들 뒷모습 → 학생들 사이에서 한 소녀가 손을 번쩍 들고 일어섬 → 앞으로 나와 칠판 첫 칸에 자기 얼굴 자석을 탁 붙임 → 노란 어깨띠를 스스로 두름 → 빈 회장 자리 쪽으로 몸을 돌려 한 발 내디딘 순간 멈춤 (화면이 다가감) → 교탁 앞에 서서 주먹을 가볍게 쥠 · 회장 자리는 그대로 빔 → 소녀 핑크 → 초록 화살표 + \"출마하다\" → 명패와 빈 의자 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "board",
+          "teacher",
+          "students",
+          "lectern"
+        ],
+        "description_ko": "교실 앞 칠판 · 선생님 · 학생들",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "board",
+          "teacher",
+          "students",
+          "lectern",
+          "seat",
+          "plate_txt",
+          "magnet"
+        ],
+        "description_ko": "빈 회장 자리와 칠판의 얼굴 자석",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "board",
+          "teacher",
+          "students",
+          "lectern",
+          "seat",
+          "plate_txt",
+          "magnet",
+          "girl",
+          "link"
+        ],
+        "description_ko": "어깨띠를 두르고 회장 자리를 향해 나선 소녀",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12900,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "회장 선거에 출마했어!!!",
+    "anchor_group_id": "seat"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "run for",
+    "spelling_chunks": [
+      "run",
+      "run fo",
+      "run for"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/run-for/run-for.master.svg",
+    "motionRecipePath": "motion_recipes/run-for.motion.json",
+    "audioSpecPath": "assets/audio_tts/run-for/run-for.full.mp3",
+    "assetStatus": "generated"
+  }
+}

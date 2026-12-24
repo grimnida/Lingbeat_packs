@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.regulate.core.v1",
+  "word": "regulate",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "조절하다",
+    "accepted_meanings_ko": [
+      "조절하다",
+      "조정하다",
+      "알맞게 맞추다",
+      "맞추다",
+      "규제하다",
+      "통제하다"
+    ],
+    "excluded_meanings_ko": [
+      "줄이다",
+      "재다",
+      "늘리다",
+      "보호하다",
+      "막다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈrɛɡjəleɪt",
+    "full_audio_asset_id": "assets/audio_tts/regulate/regulate.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈrɛɡ",
+        "cumulative_spelling": "reg",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈrɛɡjə",
+        "cumulative_spelling": "regu",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈrɛɡjəleɪt",
+        "cumulative_spelling": "regulate",
+        "audio_asset_id": "assets/audio_tts/regulate/regulate.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/regulate/regulate.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "작은 유리 온실, 화분 넷 · 벽에 큰 막대 온도계 (가운데 흰 띠) · 옆에 둥근 다이얼 → 온도계 빨간 기둥이 띠 위로 쑥 올라가고 잎이 처짐 → 아무도 손대지 않았는데 다이얼이 스스로 왼쪽으로 돎 → 기둥이 내려오다 띠 아래로 지나침 → 다이얼이 오른쪽으로 살짝 되돌아 돎 → 기둥이 다시 올라와 띠 안에 딱 멈추고 잎이 펴짐 (화면이 다가감) → 다이얼 핑크 → 초록 화살표 + \"조절하다\" → 온도계 기둥 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "gh"
+        ],
+        "description_ko": "작은 유리 온실",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "gh",
+          "pu",
+          "thermo",
+          "band"
+        ],
+        "description_ko": "흰 띠가 있는 막대 온도계와 화분",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "gh",
+          "pu",
+          "thermo",
+          "band",
+          "col",
+          "dial",
+          "link"
+        ],
+        "description_ko": "띠 안에 맞춰진 빨간 기둥과 스스로 돈 다이얼",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 16200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "온도를 알맞게 조절하다!!!",
+    "anchor_group_id": "col"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "regulate",
+    "spelling_chunks": [
+      "reg",
+      "regu",
+      "regulate"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/regulate/regulate.master.svg",
+    "motionRecipePath": "motion_recipes/regulate.motion.json",
+    "audioSpecPath": "assets/audio_tts/regulate/regulate.full.mp3",
+    "assetStatus": "generated"
+  }
+}

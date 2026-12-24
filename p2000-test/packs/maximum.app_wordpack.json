@@ -1,0 +1,174 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.maximum.core.v1",
+  "word": "maximum",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "최대",
+    "accepted_meanings_ko": [
+      "최대",
+      "최대의",
+      "최대치",
+      "최대 인원",
+      "최고"
+    ],
+    "excluded_meanings_ko": [
+      "가득 찬",
+      "한계",
+      "혼잡한",
+      "최소",
+      "전체"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈmæksɪməm",
+    "full_audio_asset_id": "assets/audio_tts/maximum/maximum.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈmæks",
+        "cumulative_spelling": "max",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈmæksɪ",
+        "cumulative_spelling": "maxi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈmæksɪməm",
+        "cumulative_spelling": "maximum",
+        "audio_asset_id": "assets/audio_tts/maximum/maximum.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/maximum/maximum.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 건물 로비, 문 열린 빈 엘리베이터 위 표시판에 사람 아이콘 6칸이 모두 꺼져 있음 → 앞사람들이 한 명씩 타고 탈 때마다 칸이 하나씩 노랗게 켜짐 (1 → 6) → 여섯째 칸이 켜지자 표시판이 한 번 딱 밝아지고 안은 꽉 참 → 내 발이 문턱을 넘으려 하자 삐- 물결, 발이 물러남 → 화면이 표시판과 꽉 찬 안으로 다가감 → 여섯 사람 핑크 윤곽 → 위로 표시판까지 초록 막대 + \"최대\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "lift"
+        ],
+        "description_ko": "로비의 빈 엘리베이터와 정원 표시판",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "lift",
+          "fl",
+          "fr"
+        ],
+        "description_ko": "문턱 앞 내 발",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "lift",
+          "fl",
+          "fr",
+          "r0",
+          "r1",
+          "r2",
+          "r3",
+          "r4",
+          "r5",
+          "panel",
+          "link"
+        ],
+        "description_ko": "여섯 칸이 다 켜지고 꽉 찬 엘리베이터 — 최대 인원",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13400,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "여섯 명이 정원 최대!!!",
+    "anchor_group_id": "r4"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "maximum",
+    "spelling_chunks": [
+      "max",
+      "maxi",
+      "maximum"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/maximum/maximum.master.svg",
+    "motionRecipePath": "motion_recipes/maximum.motion.json",
+    "audioSpecPath": "assets/audio_tts/maximum/maximum.full.mp3",
+    "assetStatus": "generated"
+  }
+}

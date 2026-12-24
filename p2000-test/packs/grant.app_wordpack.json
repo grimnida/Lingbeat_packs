@@ -1,0 +1,174 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.grant.core.v1",
+  "word": "grant",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "허락하다",
+    "accepted_meanings_ko": [
+      "허락하다",
+      "허가하다",
+      "승인하다",
+      "들어주다",
+      "내주다",
+      "인정하다"
+    ],
+    "excluded_meanings_ko": [
+      "열다",
+      "도장을 찍다",
+      "주다",
+      "들어가다",
+      "거절하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ɡrænt",
+    "full_audio_asset_id": "assets/audio_tts/grant/grant.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ɡ",
+        "cumulative_spelling": "g",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ɡræ",
+        "cumulative_spelling": "gra",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ɡrænt",
+        "cumulative_spelling": "grant",
+        "audio_asset_id": "assets/audio_tts/grant/grant.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/grant/grant.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 높은 돌담 앞 작은 창구, 담에는 문이 없음 → 내 손이 종이 한 장을 창구에 내고 황토색 제복 직원이 받아 훑어봄 → 직원이 큰 둥근 도장을 쾅 → 도장 찍힌 종이가 창구 밖으로 미끄러져 나와 쑥쑥 커지며 돌담에 척 붙어 사람 키만 한 흰 종이 문이 되고 빨간 도장 자국이 손잡이 자리에 → 문이 활짝 열려 담 너머 숲길 (화면이 다가감) → 내 운동화가 한 걸음 → 직원 핑크 → 초록 화살표 + \"허락하다\" → 종이 문 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "room",
+          "wall"
+        ],
+        "description_ko": "문 없는 돌담과 창구",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "room",
+          "wall",
+          "clerk",
+          "footl",
+          "footr"
+        ],
+        "description_ko": "도장을 찍은 직원과 내 발",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "room",
+          "wall",
+          "clerk",
+          "footl",
+          "footr",
+          "door",
+          "link"
+        ],
+        "description_ko": "도장 찍힌 종이가 된 열린 문",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12700,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "도장 쾅, 들어가도록 허락하다!!!",
+    "anchor_group_id": "door"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "grant",
+    "spelling_chunks": [
+      "g",
+      "gra",
+      "grant"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/grant/grant.master.svg",
+    "motionRecipePath": "motion_recipes/grant.motion.json",
+    "audioSpecPath": "assets/audio_tts/grant/grant.full.mp3",
+    "assetStatus": "generated"
+  }
+}

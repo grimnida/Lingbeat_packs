@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.stir.core.v1",
+  "word": "stir",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "stir.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/stir.motion.json",
+    "fallback_svg_path": "assets/images/stir/stir.master.svg",
+    "artboard": "stir",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/stir/stir.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/stir/stir.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/stir/stir.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/stir/stir.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "stir.app_wordpack.json",
+      "bytes": 4770,
+      "sha256": "b4ecb0a5ec85db75fcc05e0fdd267a374719c7ed7b256ee8cad0f47774b72f28"
+    }
+  ]
+}

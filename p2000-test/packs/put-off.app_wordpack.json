@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.put-off.core.v1",
+  "word": "put off",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "미루다",
+    "accepted_meanings_ko": [
+      "미루다",
+      "연기하다",
+      "늦추다",
+      "뒤로 미루다",
+      "연기시키다"
+    ],
+    "excluded_meanings_ko": [
+      "취소하다",
+      "옮기다",
+      "기다리다",
+      "일정을 잡다",
+      "벗다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "pʊt ɔːf",
+    "full_audio_asset_id": "assets/audio_tts/put-off/put-off.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "pʊ",
+        "cumulative_spelling": "pu",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "pʊt",
+        "cumulative_spelling": "put",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "pʊt ɔːf",
+        "cumulative_spelling": "put off",
+        "audio_asset_id": "assets/audio_tts/put-off/put-off.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/put-off/put-off.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 책상, 숫자 없는 탁상 달력 14칸 · 셋째 칸 (오늘) 빨간 동그라미 · 다음 칸 (내일) 마이크 스티커 · 휴지 상자 → 내 왼손이 휴지로 코를 막고 에취 → 내 오른손이 내일 칸 스티커를 떼어 냄 (빈 점선 네모가 남음) → 스티커를 쥔 손이 칸을 하나씩 건너 일곱 칸 뒤 (다음 주 같은 자리) 에 꾹 붙임 (화면이 다가감) → 내 오른손 핑크 → 오른쪽으로 초록 화살표 + \"미루다\" → 옮겨진 스티커 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "tissue"
+        ],
+        "description_ko": "책상과 휴지 상자",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "tissue",
+          "cal"
+        ],
+        "description_ko": "탁상 달력",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "tissue",
+          "cal",
+          "hole",
+          "sticker",
+          "hand",
+          "link"
+        ],
+        "description_ko": "빈 점선 칸과 일곱 칸 뒤로 옮겨 붙인 스티커, 내 오른손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13500,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "발표를 다음 주로 미루다!!!",
+    "anchor_group_id": "sticker"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "put off",
+    "spelling_chunks": [
+      "pu",
+      "put",
+      "put off"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/put-off/put-off.master.svg",
+    "motionRecipePath": "motion_recipes/put-off.motion.json",
+    "audioSpecPath": "assets/audio_tts/put-off/put-off.full.mp3",
+    "assetStatus": "generated"
+  }
+}

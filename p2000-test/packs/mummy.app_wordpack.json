@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.mummy.core.v1",
+  "word": "mummy",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "미라",
+    "accepted_meanings_ko": [
+      "미라",
+      "미이라",
+      "이집트 미라"
+    ],
+    "excluded_meanings_ko": [
+      "관",
+      "유령",
+      "피라미드",
+      "조각상",
+      "해골"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈmʌmi",
+    "full_audio_asset_id": "assets/audio_tts/mummy/mummy.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈmʌ",
+        "cumulative_spelling": "mu",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈmʌm",
+        "cumulative_spelling": "mum",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈmʌmi",
+        "cumulative_spelling": "mummy",
+        "audio_asset_id": "assets/audio_tts/mummy/mummy.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/mummy/mummy.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 · 밝은 박물관 전시실: 벽에 옆얼굴 사람들이 그려진 이집트 벽화 · 앞에 유리 진열장 안 뚜껑이 옆으로 열린 금빛 석관 → 한 걸음 다가가 관 안을 내려다봄 → 누런 붕대가 머리부터 발끝까지 겹겹 감긴 사람 모양 (팔은 가슴에 엇갈림) 을 머리 → 발끝으로 훑음 → 온몸이 한 화면에 든 순간 멈춤 (흰 집중선 · 관 · 벽화 회색) → 몸 전체 초록 윤곽 + \"미라\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "painting"
+        ],
+        "description_ko": "박물관 벽의 이집트 벽화",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "painting",
+          "case",
+          "sarc"
+        ],
+        "description_ko": "유리 진열장 안 열린 금빛 석관",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "painting",
+          "case",
+          "sarc",
+          "mummy",
+          "link"
+        ],
+        "description_ko": "석관 안 붕대로 겹겹 감긴 몸",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10250,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "붕대로 감긴 미라!!!",
+    "anchor_group_id": "mummy"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "mummy",
+    "spelling_chunks": [
+      "mu",
+      "mum",
+      "mummy"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/mummy/mummy.master.svg",
+    "motionRecipePath": "motion_recipes/mummy.motion.json",
+    "audioSpecPath": "assets/audio_tts/mummy/mummy.full.mp3",
+    "assetStatus": "generated"
+  }
+}

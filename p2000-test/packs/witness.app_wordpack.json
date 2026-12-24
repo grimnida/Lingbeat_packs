@@ -1,0 +1,196 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.witness.core.v1",
+  "word": "witness",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "목격자",
+    "accepted_meanings_ko": [
+      "목격자",
+      "증인",
+      "본 사람",
+      "목격한 사람",
+      "증언자"
+    ],
+    "excluded_meanings_ko": [
+      "경찰",
+      "피해자",
+      "용의자",
+      "판사",
+      "구경꾼"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈwɪtnəs",
+    "full_audio_asset_id": "assets/audio_tts/witness/witness.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈwɪt",
+        "cumulative_spelling": "wit",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈwɪtn",
+        "cumulative_spelling": "witn",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈwɪtnəs",
+        "cumulative_spelling": "witness",
+        "audio_asset_id": "assets/audio_tts/witness/witness.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/witness/witness.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "길가 정류장: 휴대폰에 고개를 푹 숙인 아홉 명 사이 자주색 카디건에 장바구니를 든 아주머니만 고개를 듦 · 길 건너 파란 자전거 → 주황 배달 오토바이가 자전거를 툭 치고 사라짐 · 자전거가 쓰러짐 → 아홉 명은 그대로 · 아주머니의 눈만 접시처럼 커짐 → 경찰이 숙인 아홉 명을 지나 곧장 아주머니 앞 · 아주머니가 오토바이 간 쪽을 가리킴 (흰 집중선) → 경찰이 수첩에 적음 → 아주머니 초록 윤곽 + \"목격자\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "shelter",
+          "bike",
+          "p0",
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p6",
+          "p7",
+          "p8",
+          "p9"
+        ],
+        "description_ko": "길가 정류장 · 휴대폰에 고개 숙인 사람들 · 쓰러진 자전거",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "shelter",
+          "bike",
+          "p0",
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p6",
+          "p7",
+          "p8",
+          "p9",
+          "officer"
+        ],
+        "description_ko": "수첩을 든 경찰",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "shelter",
+          "bike",
+          "p0",
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p6",
+          "p7",
+          "p8",
+          "p9",
+          "officer",
+          "lady",
+          "link"
+        ],
+        "description_ko": "사고를 본 단 한 사람 — 목격자",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11250,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "사고를 본 목격자!!!",
+    "anchor_group_id": "lady"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "witness",
+    "spelling_chunks": [
+      "wit",
+      "witn",
+      "witness"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/witness/witness.master.svg",
+    "motionRecipePath": "motion_recipes/witness.motion.json",
+    "audioSpecPath": "assets/audio_tts/witness/witness.full.mp3",
+    "assetStatus": "generated"
+  }
+}

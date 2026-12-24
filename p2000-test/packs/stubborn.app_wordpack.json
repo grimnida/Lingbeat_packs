@@ -1,0 +1,162 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.stubborn.core.v1",
+  "word": "stubborn",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "고집 센",
+    "accepted_meanings_ko": [
+      "고집 센",
+      "완고한",
+      "고집스러운",
+      "고집이 센",
+      "없애기 힘든"
+    ],
+    "excluded_meanings_ko": [
+      "힘센",
+      "화난",
+      "게으른",
+      "거절하다",
+      "차분한"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈstʌbərn",
+    "full_audio_asset_id": "assets/audio_tts/stubborn/stubborn.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈstʌ",
+        "cumulative_spelling": "stu",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈstʌb",
+        "cumulative_spelling": "stub",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈstʌbərn",
+        "cumulative_spelling": "stubborn",
+        "audio_asset_id": "assets/audio_tts/stubborn/stubborn.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/stubborn/stubborn.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 거실: 나무 의자의 할아버지가 콜록 기침 · 내 손에 남색 외투 → 외투를 내밂 → 할아버지가 팔짱을 끼고 고개를 홱 돌림 → 외투를 내리고 두 손으로 팔을 잡아 힘껏 당김 → 두 번 당겨도 팔짱 그대로 · 엉덩이가 조금도 안 뜸 → 모두 멈춤 (팽팽한 내 손과 꿈쩍 않는 할아버지, 약한 주황 톱니) → 내 손이 힘 빠져 내려감 → 할아버지 핑크 → 옆에 발밑에서 머리 쪽 초록 막대 + \"고집 센\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "거실 벽과 바닥",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "gp"
+        ],
+        "description_ko": "팔짱 끼고 의자에 앉은 할아버지",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "gp",
+          "link"
+        ],
+        "description_ko": "당겨도 꿈쩍 않는 할아버지",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12800,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "아무리 당겨도 꿈쩍 않아, 고집 센 할아버지!!!",
+    "anchor_group_id": "gp"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "stubborn",
+    "spelling_chunks": [
+      "stu",
+      "stub",
+      "stubborn"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/stubborn/stubborn.master.svg",
+    "motionRecipePath": "motion_recipes/stubborn.motion.json",
+    "audioSpecPath": "assets/audio_tts/stubborn/stubborn.full.mp3",
+    "assetStatus": "generated"
+  }
+}

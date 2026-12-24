@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.vital.core.v1",
+  "word": "vital",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "필수적인",
+    "accepted_meanings_ko": [
+      "필수적인",
+      "꼭 필요한",
+      "생명 유지에 필수적인",
+      "매우 중요한",
+      "없어서는 안 될"
+    ],
+    "excluded_meanings_ko": [
+      "신선한",
+      "건강한",
+      "목마른",
+      "튼튼한",
+      "자연의"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈvaɪtl",
+    "full_audio_asset_id": "assets/audio_tts/vital/vital.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈvaɪ",
+        "cumulative_spelling": "vi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈvaɪt",
+        "cumulative_spelling": "vit",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈvaɪtl",
+        "cumulative_spelling": "vital",
+        "audio_asset_id": "assets/audio_tts/vital/vital.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/vital/vital.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "하늘 높이 떠 있는 작은 섬, 꽃과 나무가 가득 · 위 흰 구름에서 가는 물줄기 하나가 섬으로 내려옴 → 물줄기가 뚝 끊김 → 꽃과 나무가 색이 빠지며 처지고 섬이 기울며 가라앉음 → 물줄기가 다시 이어지자 꽃이 활짝 일어나고 섬이 바로 서며 떠오름 → 물줄기가 닿는 자리와 정원으로 다가감 (흰 집중선) → 물줄기 핑크 → 섬 정원 쪽 초록 막대 + \"필수적인\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "cloud"
+        ],
+        "description_ko": "하늘과 구름",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "cloud",
+          "island"
+        ],
+        "description_ko": "꽃이 활짝 핀 공중 섬 정원",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "cloud",
+          "island",
+          "stream",
+          "link"
+        ],
+        "description_ko": "구름에서 섬으로 내려오는 물줄기",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14400,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "물이 없으면 안 돼, 필수적인!!!",
+    "anchor_group_id": "stream"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "vital",
+    "spelling_chunks": [
+      "vi",
+      "vit",
+      "vital"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/vital/vital.master.svg",
+    "motionRecipePath": "motion_recipes/vital.motion.json",
+    "audioSpecPath": "assets/audio_tts/vital/vital.full.mp3",
+    "assetStatus": "generated"
+  }
+}

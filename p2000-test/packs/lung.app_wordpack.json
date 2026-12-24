@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.lung.core.v1",
+  "word": "lung",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "폐",
+    "accepted_meanings_ko": [
+      "폐",
+      "허파",
+      "폐장"
+    ],
+    "excluded_meanings_ko": [
+      "숨",
+      "심장",
+      "가슴",
+      "위",
+      "풍선"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "lʌŋ",
+    "full_audio_asset_id": "assets/audio_tts/lung/lung.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "l",
+        "cumulative_spelling": "l",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "lʌ",
+        "cumulative_spelling": "lu",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "lʌŋ",
+        "cumulative_spelling": "lung",
+        "audio_asset_id": "assets/audio_tts/lung/lung.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/lung/lung.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "정면 아이 상반신 · 옆 탁자에 초 10개가 켜진 생일 케이크 → 아이가 어깨를 들며 숨을 길게 들이쉼 (코로 들어가는 흰 점선 공기) → 반투명 가슴 속 두 주머니 모양 분홍 기관이 보이고 공기가 들어가며 작게 → 가슴을 꽉 채우게 부풂 (화면이 가슴 속 두 폐로 다가감 · 흰 집중선) → 아이가 '후' 불자 두 폐가 조금 줄고 공기 줄이 케이크로 가서 촛불 10개가 한 번에 꺼짐 → 가슴 속 두 폐에 초록 윤곽 + \"폐\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "table",
+          "cake_o"
+        ],
+        "description_ko": "방 · 탁자 위 촛불 꺼진 케이크",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "table",
+          "cake_o",
+          "kid_o"
+        ],
+        "description_ko": "입을 오므려 분 아이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "table",
+          "cake_o",
+          "kid_o",
+          "lungs_f",
+          "link"
+        ],
+        "description_ko": "반투명 가슴 속 두 폐 — 폐",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10450,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "숨을 담는 폐!!!",
+    "anchor_group_id": "lungs_f"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "lung",
+    "spelling_chunks": [
+      "l",
+      "lu",
+      "lung"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/lung/lung.master.svg",
+    "motionRecipePath": "motion_recipes/lung.motion.json",
+    "audioSpecPath": "assets/audio_tts/lung/lung.full.mp3",
+    "assetStatus": "generated"
+  }
+}

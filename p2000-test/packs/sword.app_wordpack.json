@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.sword.core.v1",
+  "word": "sword",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "(긴) 칼",
+    "accepted_meanings_ko": [
+      "(긴) 칼",
+      "칼",
+      "검",
+      "긴 칼",
+      "장검",
+      "양날 칼"
+    ],
+    "excluded_meanings_ko": [
+      "나이프",
+      "도끼",
+      "무기",
+      "방패",
+      "창"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "sɔːrd",
+    "full_audio_asset_id": "assets/audio_tts/sword/sword.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "sɔː",
+        "cumulative_spelling": "so",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "sɔːr",
+        "cumulative_spelling": "sor",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "sɔːrd",
+        "cumulative_spelling": "sword",
+        "audio_asset_id": "assets/audio_tts/sword/sword.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/sword/sword.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "돌 성문 앞 은회색 갑옷 경비병 · 허리에 길쭉한 가죽 칼집 → 성문 쪽으로 커다란 그림자가 다가옴 (작게) · 경비병이 십자 손잡이를 쥠 → 팔보다 긴 곧은 쇠 칼을 칼집에서 끝까지 뽑아 머리 위로 들고 한 번 크게 휘두름 (머리 위 칼로 화면이 다가감 · 흰 집중선 · 나머지 회색) → 든 자세 그대로, 그림자가 물러남 → 십자 손잡이가 달린 긴 칼 한 자루에 초록 윤곽 + \"(긴) 칼\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "gate"
+        ],
+        "description_ko": "돌 성문",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "gate",
+          "g_raise"
+        ],
+        "description_ko": "두 팔을 머리 위로 든 경비병",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "gate",
+          "g_raise",
+          "sword",
+          "link"
+        ],
+        "description_ko": "경비병이 머리 위로 든 십자 손잡이 긴 칼 — 칼",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10050,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "경비병의 긴 칼!!!",
+    "anchor_group_id": "sword"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "sword",
+    "spelling_chunks": [
+      "so",
+      "sor",
+      "sword"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/sword/sword.master.svg",
+    "motionRecipePath": "motion_recipes/sword.motion.json",
+    "audioSpecPath": "assets/audio_tts/sword/sword.full.mp3",
+    "assetStatus": "generated"
+  }
+}

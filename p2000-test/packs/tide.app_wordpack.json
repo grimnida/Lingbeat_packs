@@ -1,0 +1,179 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.tide.core.v1",
+  "word": "tide",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "조수",
+    "accepted_meanings_ko": [
+      "조수",
+      "밀물과 썰물",
+      "조류",
+      "바닷물의 오르내림",
+      "밀물",
+      "썰물"
+    ],
+    "excluded_meanings_ko": [
+      "파도",
+      "홍수",
+      "해안",
+      "해류",
+      "대양"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "taɪd",
+    "full_audio_asset_id": "assets/audio_tts/tide/tide.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "t",
+        "cumulative_spelling": "t",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "taɪ",
+        "cumulative_spelling": "ti",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "taɪd",
+        "cumulative_spelling": "tide",
+        "audio_asset_id": "assets/audio_tts/tide/tide.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/tide/tide.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "항구 방파제 옆, 물속 빨강 · 하양 눈금 기둥 맨 아래 칸에 수면 · 갯바닥에 비스듬히 얹힌 배 · 걷는 게 · 방파제 위 벽시계 → 바닷물이 고르게 차올라 기둥 네 칸을 올라가고 배가 똑바로 떠오름 (시계 바늘 반 바퀴) → 맨 위 칸에서 잠깐 멈춤 → 물이 도로 네 칸 내려가 배가 다시 얹힘 (시계 바늘 남은 반 바퀴) → 젖은 자국과 내려간 수면 (화면이 기둥으로 다가감) → 수면이 찰랑이며 머묾 → 바닷물 + 젖은 자국 초록 윤곽 + \"조수\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "crab",
+          "pier",
+          "hour",
+          "hands",
+          "boat"
+        ],
+        "description_ko": "항구 방파제 · 배 · 벽시계",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "crab",
+          "pier",
+          "hour",
+          "hands",
+          "boat",
+          "pole"
+        ],
+        "description_ko": "젖은 자국이 남은 눈금 기둥",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "crab",
+          "pier",
+          "hour",
+          "hands",
+          "boat",
+          "pole",
+          "water",
+          "link"
+        ],
+        "description_ko": "오르내린 바닷물",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "바닷물이 오르내리는 조수!!!",
+    "anchor_group_id": "pole"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "tide",
+    "spelling_chunks": [
+      "t",
+      "ti",
+      "tide"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/tide/tide.master.svg",
+    "motionRecipePath": "motion_recipes/tide.motion.json",
+    "audioSpecPath": "assets/audio_tts/tide/tide.full.mp3",
+    "assetStatus": "generated"
+  }
+}

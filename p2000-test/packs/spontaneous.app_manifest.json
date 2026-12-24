@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.spontaneous.core.v1",
+  "word": "spontaneous",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "spontaneous.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/spontaneous.motion.json",
+    "fallback_svg_path": "assets/images/spontaneous/spontaneous.master.svg",
+    "artboard": "spontaneous",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/spontaneous/spontaneous.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/spontaneous/spontaneous.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/spontaneous/spontaneous.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/spontaneous/spontaneous.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "spontaneous.app_wordpack.json",
+      "bytes": 5077,
+      "sha256": "02cbca2b0165c113b7f91f3a6e8a32cabc94481fbf841643e7eed93f2db3cd16"
+    }
+  ]
+}

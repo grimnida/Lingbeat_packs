@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.disgrace.core.v1",
+  "word": "disgrace",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "불명예",
+    "accepted_meanings_ko": [
+      "불명예",
+      "망신",
+      "수치",
+      "치욕",
+      "창피"
+    ],
+    "excluded_meanings_ko": [
+      "명예",
+      "패배",
+      "벌칙",
+      "명성",
+      "실패"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "dɪsˈɡreɪs",
+    "full_audio_asset_id": "assets/audio_tts/disgrace/disgrace.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "dɪs",
+        "cumulative_spelling": "dis",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "dɪsˈɡreɪ",
+        "cumulative_spelling": "disgra",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "dɪsˈɡreɪs",
+        "cumulative_spelling": "disgrace",
+        "audio_asset_id": "assets/audio_tts/disgrace/disgrace.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/disgrace/disgrace.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "공원 광장: 높은 돌 받침대 위 금빛 동상이 가슴을 펴고 한 손을 듦 · 사람 넷이 꽃을 들고 우러러봄 → 빨간 X 가 찍힌 낡은 편지가 바람에 날려 발 앞에 놓임 → 사람들이 얼굴을 찌푸리고 모두 동상을 손가락질 → 동상의 금빛이 회색 돌빛으로 바래고 든 팔이 축 처짐 (화면이 동상으로 다가감) → 동상이 받침대에서 내려와 광장 구석으로 가 등을 돌리고 얼굴을 가림 · 빈 받침대만 남음 → 구석의 회색 동상과 빈 받침대 초록 윤곽 + \"불명예\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "letter"
+        ],
+        "description_ko": "광장 바닥의 빨간 X 편지",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "letter",
+          "cr_p",
+          "kd_p"
+        ],
+        "description_ko": "동상을 손가락질하는 사람들",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "letter",
+          "cr_p",
+          "kd_p",
+          "ped",
+          "st_c",
+          "link"
+        ],
+        "description_ko": "구석에서 얼굴을 가린 회색 동상과 빈 받침대",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11150,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "손가락질받는 불명예!!!",
+    "anchor_group_id": "st_c"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "disgrace",
+    "spelling_chunks": [
+      "dis",
+      "disgra",
+      "disgrace"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/disgrace/disgrace.master.svg",
+    "motionRecipePath": "motion_recipes/disgrace.motion.json",
+    "audioSpecPath": "assets/audio_tts/disgrace/disgrace.full.mp3",
+    "assetStatus": "generated"
+  }
+}

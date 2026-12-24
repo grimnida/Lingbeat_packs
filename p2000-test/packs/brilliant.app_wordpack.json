@@ -1,0 +1,179 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.brilliant.core.v1",
+  "word": "brilliant",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "훌륭한",
+    "accepted_meanings_ko": [
+      "훌륭한",
+      "뛰어난",
+      "기발한",
+      "탁월한",
+      "멋진"
+    ],
+    "excluded_meanings_ko": [
+      "똑똑한",
+      "유용한",
+      "강한",
+      "밝은",
+      "단순한"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈbrɪljənt",
+    "full_audio_asset_id": "assets/audio_tts/brilliant/brilliant.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈbrɪl",
+        "cumulative_spelling": "bril",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈbrɪlj",
+        "cumulative_spelling": "brilli",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈbrɪljənt",
+        "cumulative_spelling": "brilliant",
+        "audio_asset_id": "assets/audio_tts/brilliant/brilliant.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/brilliant/brilliant.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "공장만 한 거대 톱니 기계가 멈춘 채 굴뚝으로 연기를 뿜고 주황 작업복 기술자 둘이 렌치를 들고 난처해함 → 내 손이 작은 노란 메모지 (톱니 하나를 옮긴 그림) 를 기계 아래 투입구에 쏙 넣음 → 그림대로 비뚤게 걸린 놋쇠 톱니 하나가 빈 자리로 옮겨 끼워짐 → 톱니가 하나씩 차례로 돌기 시작해 기계 전체가 힘차게 돎, 연기가 멎고 기술자들 입이 벌어짐 (화면이 톱니로 다가감) → 메모지 핑크 윤곽 → 메모지에서 기계 속 큰 톱니까지 초록 막대 + \"훌륭한\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "smoke",
+          "mach0",
+          "el",
+          "er"
+        ],
+        "description_ko": "멈춰 연기 나는 거대 기계와 난처한 기술자들",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "smoke",
+          "mach0",
+          "el",
+          "er",
+          "note"
+        ],
+        "description_ko": "투입구에 넣은 작은 메모지",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "machine",
+          "g0",
+          "g1",
+          "g2",
+          "g3",
+          "g4",
+          "gear",
+          "el",
+          "er",
+          "note",
+          "link"
+        ],
+        "description_ko": "메모지대로 톱니가 옮겨 끼워져 힘차게 도는 기계",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13000,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "메모 한 장이 기계를 살린 훌륭한 생각!!!",
+    "anchor_group_id": "gear"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "brilliant",
+    "spelling_chunks": [
+      "bril",
+      "brilli",
+      "brilliant"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/brilliant/brilliant.master.svg",
+    "motionRecipePath": "motion_recipes/brilliant.motion.json",
+    "audioSpecPath": "assets/audio_tts/brilliant/brilliant.full.mp3",
+    "assetStatus": "generated"
+  }
+}

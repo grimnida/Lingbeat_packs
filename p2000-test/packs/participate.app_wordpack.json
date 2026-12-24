@@ -1,0 +1,182 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.participate.core.v1",
+  "word": "participate",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "참가하다",
+    "accepted_meanings_ko": [
+      "참가하다",
+      "참여하다",
+      "함께하다",
+      "끼다",
+      "가담하다"
+    ],
+    "excluded_meanings_ko": [
+      "구경하다",
+      "경쟁하다",
+      "당기다",
+      "응원하다",
+      "떠나다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "pɑːrˈtɪsɪpeɪt",
+    "full_audio_asset_id": "assets/audio_tts/participate/participate.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "pɑːr",
+        "cumulative_spelling": "par",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "pɑːrˈtɪsɪ",
+        "cumulative_spelling": "partici",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "pɑːrˈtɪsɪpeɪt",
+        "cumulative_spelling": "participate",
+        "audio_asset_id": "assets/audio_tts/participate/participate.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/participate/participate.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈높이 · 운동장 가장자리 의자에 앉아 무릎 위 빈 두 손 · 청팀 여섯이 굵은 흰 밧줄을 당기고 가운데 매듭 한 칸이 비어 늘어짐 · 맞은편 상대 팀 → 청팀 한 명이 돌아보며 빈 칸을 가리킴 → 내가 일어나 밧줄 옆으로 감 → 내 두 손이 빈 매듭을 꽉 잡음 · 줄이 팽팽해지고 빈 칸이 사라짐 → 일곱이 한 줄 (화면이 내 손과 앞뒤 손으로 다가감) → 다 같이 영차 두 번 → 내 두 손 핑크 → 청팀 줄 가운데까지 초록 막대 + \"참가하다\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "rv0",
+          "rv1"
+        ],
+        "description_ko": "운동장 줄다리기의 상대 팀",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "rv0",
+          "rv1",
+          "rope",
+          "tm0",
+          "tm1",
+          "tm2",
+          "tm3",
+          "tm4",
+          "tm5"
+        ],
+        "description_ko": "밧줄을 당기는 청팀 여섯과 빈 매듭",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "rv0",
+          "rv1",
+          "rope",
+          "tm0",
+          "tm1",
+          "tm2",
+          "tm3",
+          "tm4",
+          "tm5",
+          "r_taut",
+          "hand",
+          "link"
+        ],
+        "description_ko": "빈 매듭을 꽉 잡은 내 두 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13300,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "줄다리기에 참가했어!!!",
+    "anchor_group_id": "hand"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "participate",
+    "spelling_chunks": [
+      "par",
+      "partici",
+      "participate"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/participate/participate.master.svg",
+    "motionRecipePath": "motion_recipes/participate.motion.json",
+    "audioSpecPath": "assets/audio_tts/participate/participate.full.mp3",
+    "assetStatus": "generated"
+  }
+}

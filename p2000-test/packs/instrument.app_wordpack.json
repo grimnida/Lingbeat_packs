@@ -1,0 +1,164 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.instrument.core.v1",
+  "word": "instrument",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "악기",
+    "accepted_meanings_ko": [
+      "악기",
+      "악기류",
+      "연주 악기"
+    ],
+    "excluded_meanings_ko": [
+      "기타",
+      "음악",
+      "도구",
+      "장난감",
+      "스피커"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈɪnstrəmənt",
+    "full_audio_asset_id": "assets/audio_tts/instrument/instrument.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈɪn",
+        "cumulative_spelling": "in",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈɪnstrə",
+        "cumulative_spelling": "instru",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈɪnstrəmənt",
+        "cumulative_spelling": "instrument",
+        "audio_asset_id": "assets/audio_tts/instrument/instrument.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/instrument/instrument.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 학교 음악실 · 낮은 나무 선반 위에 바이올린과 활 · 작은 북과 채 · 리코더 · 트라이앵글과 막대 → 내 손이 활로 바이올린 줄을 스윽 (보라 음표) → 채로 북을 둥 (음표) → 리코더를 입에 대고 삐 (음표) → 막대로 트라이앵글을 팅 (음표) → 네 음표가 선반 위에 함께 (흰 집중선) → 음표가 옅어지고 네 물건이 남음 → 네 물건 초록 윤곽 + \"악기\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "음악실 벽",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "shelf"
+        ],
+        "description_ko": "낮은 나무 선반",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "shelf",
+          "vio",
+          "drum",
+          "rec",
+          "tri",
+          "link"
+        ],
+        "description_ko": "바이올린 · 작은 북 · 리코더 · 트라이앵글 — 모두 소리 내는 물건",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13050,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "소리 내는 악기 넷!!!",
+    "anchor_group_id": "tri"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "instrument",
+    "spelling_chunks": [
+      "in",
+      "instru",
+      "instrument"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/instrument/instrument.master.svg",
+    "motionRecipePath": "motion_recipes/instrument.motion.json",
+    "audioSpecPath": "assets/audio_tts/instrument/instrument.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.particular.core.v1",
+  "word": "particular",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "특정한",
+    "accepted_meanings_ko": [
+      "특정한",
+      "바로 그",
+      "정해진",
+      "어떤 특정의",
+      "특정의"
+    ],
+    "excluded_meanings_ko": [
+      "특별한",
+      "빈",
+      "가까운",
+      "유명한",
+      "비슷한"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "pərˈtɪkjələr",
+    "full_audio_asset_id": "assets/audio_tts/particular/particular.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "pər",
+        "cumulative_spelling": "par",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "pərˈtɪ",
+        "cumulative_spelling": "parti",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "pərˈtɪkjələr",
+        "cumulative_spelling": "particular",
+        "audio_asset_id": "assets/audio_tts/particular/particular.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/particular/particular.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 끝이 안 보이는 복도: 양쪽에 똑같은 하늘색 문 수십 개 · 내 손바닥에 놋쇠 열쇠 → 손바닥을 앞으로 내밂 → 열쇠가 떠올라 문들 앞을 차례로 스쳐 가다 한 문의 열쇠 구멍에 딱 꽂힘 → 그 문과 열쇠가 크게 (나머지 문은 회색) · 문은 열리지 않음 → 그 문 핑크 윤곽 + 열쇠가 온 쪽 → 문 초록 막대 + \"특정한\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "hall",
+          "caps"
+        ],
+        "description_ko": "똑같은 하늘색 문이 줄지은 긴 복도",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "hall",
+          "caps",
+          "hand"
+        ],
+        "description_ko": "열쇠를 올린 내 손바닥",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "hall",
+          "caps",
+          "hand",
+          "door_sel",
+          "key",
+          "link"
+        ],
+        "description_ko": "열쇠가 꽂힌 바로 그 문 하나",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "수많은 문 중 바로 그 특정한 문!!!",
+    "anchor_group_id": "door_sel"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "particular",
+    "spelling_chunks": [
+      "par",
+      "parti",
+      "particular"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/particular/particular.master.svg",
+    "motionRecipePath": "motion_recipes/particular.motion.json",
+    "audioSpecPath": "assets/audio_tts/particular/particular.full.mp3",
+    "assetStatus": "generated"
+  }
+}

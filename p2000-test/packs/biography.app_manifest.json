@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.biography.core.v1",
+  "word": "biography",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "biography.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/biography.motion.json",
+    "fallback_svg_path": "assets/images/biography/biography.master.svg",
+    "artboard": "biography",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/biography/biography.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/biography/biography.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/biography/biography.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/biography/biography.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "biography.app_wordpack.json",
+      "bytes": 4882,
+      "sha256": "6e82950fad382eb28b4f7b542254f6894a9f7c794d4b306c914d8ef16d5f6a1a"
+    }
+  ]
+}

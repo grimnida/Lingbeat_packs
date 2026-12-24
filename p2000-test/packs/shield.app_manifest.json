@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.shield.core.v1",
+  "word": "shield",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "shield.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/shield.motion.json",
+    "fallback_svg_path": "assets/images/shield/shield.master.svg",
+    "artboard": "shield",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/shield/shield.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/shield/shield.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/shield/shield.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/shield/shield.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "shield.app_wordpack.json",
+      "bytes": 4852,
+      "sha256": "46801dd7288842c16da73fecd14f151180b8d9b1a60cdc0f16891aacf5dbf952"
+    }
+  ]
+}

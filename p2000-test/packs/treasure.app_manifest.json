@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.treasure.core.v1",
+  "word": "treasure",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "treasure.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/treasure.motion.json",
+    "fallback_svg_path": "assets/images/treasure/treasure.master.svg",
+    "artboard": "treasure",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/treasure/treasure.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/treasure/treasure.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/treasure/treasure.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/treasure/treasure.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "treasure.app_wordpack.json",
+      "bytes": 4656,
+      "sha256": "90e9b0172bf38607c0a2a67c21bfc64fd076116806c5bd8d1bcc23c68c31efbf"
+    }
+  ]
+}

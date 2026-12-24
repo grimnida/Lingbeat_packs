@@ -1,0 +1,171 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.military.core.v1",
+  "word": "military",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "군사의",
+    "accepted_meanings_ko": [
+      "군사의",
+      "군대의",
+      "군의",
+      "군인다운",
+      "무력의"
+    ],
+    "excluded_meanings_ko": [
+      "엄격한",
+      "격식 있는",
+      "용감한",
+      "공공의",
+      "제복의"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈmɪlətɛri",
+    "full_audio_asset_id": "assets/audio_tts/military/military.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈmɪ",
+        "cumulative_spelling": "mi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈmɪlə",
+        "cumulative_spelling": "mili",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈmɪlətɛri",
+        "cumulative_spelling": "military",
+        "audio_asset_id": "assets/audio_tts/military/military.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/military/military.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "연못가, 거북이 여섯이 제각각 엎드려 졺 → 작은 군모를 쓴 대장 거북이 나팔을 빠밤 불음 → 거북이들이 일어나며 등딱지가 위장 무늬로 바뀌고 작은 철모를 씀, 두 줄로 칼같이 맞춰 서서 경례하고 같은 발로 한 걸음 척 (화면이 경례 대열로 다가감) → 거북이 무리 핑크 → 대장 거북에서 대열까지 초록 막대 + \"군사의\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "pond"
+        ],
+        "description_ko": "연못가",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "pond",
+          "leader"
+        ],
+        "description_ko": "나팔 부는 대장 거북",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "pond",
+          "leader",
+          "t0",
+          "t1",
+          "t2",
+          "t3",
+          "t4",
+          "t5",
+          "link"
+        ],
+        "description_ko": "위장 등딱지 · 철모로 경례하는 거북 대열",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12600,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "거북이들이 군대처럼, 군사의!!!",
+    "anchor_group_id": "t4"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "military",
+    "spelling_chunks": [
+      "mi",
+      "mili",
+      "military"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/military/military.master.svg",
+    "motionRecipePath": "motion_recipes/military.motion.json",
+    "audioSpecPath": "assets/audio_tts/military/military.full.mp3",
+    "assetStatus": "generated"
+  }
+}

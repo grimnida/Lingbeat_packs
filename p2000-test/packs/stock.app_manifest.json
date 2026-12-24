@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.stock.core.v1",
+  "word": "stock",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "stock.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/stock.motion.json",
+    "fallback_svg_path": "assets/images/stock/stock.master.svg",
+    "artboard": "stock",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/stock/stock.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/stock/stock.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/stock/stock.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/stock/stock.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "stock.app_wordpack.json",
+      "bytes": 4741,
+      "sha256": "4ed9322c2bf66552b8d45a387dd6906a5ec5de83f9a3eb1083fe14626b00c75c"
+    }
+  ]
+}

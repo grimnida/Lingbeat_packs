@@ -1,0 +1,182 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.barrier.core.v1",
+  "word": "barrier",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "장벽",
+    "accepted_meanings_ko": [
+      "장벽",
+      "장애물",
+      "가로막는 것",
+      "방해물",
+      "벽"
+    ],
+    "excluded_meanings_ko": [
+      "울타리",
+      "국경",
+      "다리",
+      "문",
+      "대피소"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈbæriər",
+    "full_audio_asset_id": "assets/audio_tts/barrier/barrier.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈbæ",
+        "cumulative_spelling": "ba",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈbæri",
+        "cumulative_spelling": "barri",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈbæriər",
+        "cumulative_spelling": "barrier",
+        "audio_asset_id": "assets/audio_tts/barrier/barrier.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/barrier/barrier.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "빈 광장: 소녀와 소년이 마주 섬 → 소녀 입에서 흰 말풍선이 나와 소년 쪽으로 날아감 → 둘 사이 바닥에서 붉은 돌 막이가 차곡차곡 솟음 → 말풍선이 돌 막이에 부딪혀 산산이 부서짐 (화면이 다가감 · 주황 톱니) → 소년은 귀에 손을 댄 채 갸웃 → 돌 막이 초록 윤곽 + \"장벽\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "gfront",
+          "girl",
+          "boy"
+        ],
+        "description_ko": "광장에 마주 선 소녀와 소년",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "gfront",
+          "girl",
+          "boy",
+          "shard0",
+          "shard1",
+          "shard2",
+          "shard3",
+          "shard4",
+          "shard5"
+        ],
+        "description_ko": "부서져 떨어진 말풍선 조각",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "gfront",
+          "girl",
+          "boy",
+          "shard0",
+          "shard1",
+          "shard2",
+          "shard3",
+          "shard4",
+          "shard5",
+          "wall",
+          "link"
+        ],
+        "description_ko": "둘 사이를 가로막은 붉은 돌 막이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11050,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "말이 막히는 장벽!!!",
+    "anchor_group_id": "wall"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "barrier",
+    "spelling_chunks": [
+      "ba",
+      "barri",
+      "barrier"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/barrier/barrier.master.svg",
+    "motionRecipePath": "motion_recipes/barrier.motion.json",
+    "audioSpecPath": "assets/audio_tts/barrier/barrier.full.mp3",
+    "assetStatus": "generated"
+  }
+}

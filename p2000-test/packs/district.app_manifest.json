@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.district.core.v1",
+  "word": "district",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "district.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/district.motion.json",
+    "fallback_svg_path": "assets/images/district/district.master.svg",
+    "artboard": "district",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/district/district.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/district/district.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/district/district.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/district/district.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "district.app_wordpack.json",
+      "bytes": 4806,
+      "sha256": "6141dd71d52f300aea911ee89d7b6248054a501e6fa29562df41d1be6406bbf6"
+    }
+  ]
+}

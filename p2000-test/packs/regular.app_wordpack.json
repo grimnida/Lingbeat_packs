@@ -1,0 +1,176 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.regular.core.v1",
+  "word": "regular",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "규칙적인",
+    "accepted_meanings_ko": [
+      "규칙적인",
+      "정기적인",
+      "일정한",
+      "꾸준한",
+      "규칙적으로 하는"
+    ],
+    "excluded_meanings_ko": [
+      "매일의",
+      "잦은",
+      "반복된",
+      "건강한",
+      "평소의"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈreɡjələr",
+    "full_audio_asset_id": "assets/audio_tts/regular/regular.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈre",
+        "cumulative_spelling": "re",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈreɡjə",
+        "cumulative_spelling": "regu",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈreɡjələr",
+        "cumulative_spelling": "regular",
+        "audio_asset_id": "assets/audio_tts/regular/regular.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/regular/regular.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "현관 벽에 숫자 없는 빈 달력, 옆 열린 문 너머 마당 → 분홍 운동복 소녀가 마당에서 빠르게 줄넘기 → 돌아와 달력 첫 주 월요일 칸에 줄넘기 스티커를 붙임 → 칸이 같은 빠르기로 한 칸씩 넘어가며 화요일은 지나가고 수요일 · 금요일에 스티커, 다음 주도 월 · 수 · 금 (화면이 달력으로 다가감) → 스티커 줄 핑크 윤곽 → 아래 초록 막대 + \"규칙적인\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "park",
+          "door"
+        ],
+        "description_ko": "현관 문과 마당",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "park",
+          "door",
+          "cal",
+          "gstick"
+        ],
+        "description_ko": "빈 달력과 스티커를 붙이는 소녀",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "park",
+          "door",
+          "cal",
+          "gstick",
+          "st0",
+          "st1",
+          "st2",
+          "st3",
+          "st4",
+          "st5",
+          "link"
+        ],
+        "description_ko": "같은 간격으로 붙은 줄넘기 스티커",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13800,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "같은 간격으로 되풀이하는, 규칙적인!!!",
+    "anchor_group_id": "st0"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "regular",
+    "spelling_chunks": [
+      "re",
+      "regu",
+      "regular"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/regular/regular.master.svg",
+    "motionRecipePath": "motion_recipes/regular.motion.json",
+    "audioSpecPath": "assets/audio_tts/regular/regular.full.mp3",
+    "assetStatus": "generated"
+  }
+}

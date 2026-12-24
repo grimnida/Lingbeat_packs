@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.task.core.v1",
+  "word": "task",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "과업",
+    "accepted_meanings_ko": [
+      "과업",
+      "일",
+      "과제",
+      "임무",
+      "맡은 일",
+      "힘든 일"
+    ],
+    "excluded_meanings_ko": [
+      "삽",
+      "치우다",
+      "노력",
+      "눈",
+      "도움"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "tæsk",
+    "full_audio_asset_id": "assets/audio_tts/task/task.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "t",
+        "cumulative_spelling": "t",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "tæ",
+        "cumulative_spelling": "ta",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "tæsk",
+        "cumulative_spelling": "task",
+        "audio_asset_id": "assets/audio_tts/task/task.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/task/task.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 방: 책상 위에서 내 두 손이 눈길과 삽이 그려진 흰 쪽지를 펼침 → 쪽지 속 눈이 푸욱 부풀어 쏟아져 책상과 방바닥을 덮고 방문까지 산처럼 막음 · 내 손에 삽 → 문 쪽으로 두 번 퍼 길이 열림 → 남은 눈이 쪽지 속으로 빨려 들어감 (화면이 쪽지와 문으로 다가감) → 쪽지 + 문까지 열린 길 초록 윤곽 + \"과업\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "desk"
+        ],
+        "description_ko": "방과 책상",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "desk",
+          "hands"
+        ],
+        "description_ko": "삽을 쥔 내 두 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "desk",
+          "hands",
+          "note",
+          "door",
+          "link"
+        ],
+        "description_ko": "책상 위 쪽지와 문까지 열린 길",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11450,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "눈 치우기 과업 끝!!!",
+    "anchor_group_id": "note"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "task",
+    "spelling_chunks": [
+      "t",
+      "ta",
+      "task"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/task/task.master.svg",
+    "motionRecipePath": "motion_recipes/task.motion.json",
+    "audioSpecPath": "assets/audio_tts/task/task.full.mp3",
+    "assetStatus": "generated"
+  }
+}

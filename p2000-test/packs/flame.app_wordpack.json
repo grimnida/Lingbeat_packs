@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.flame.core.v1",
+  "word": "flame",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "불길",
+    "accepted_meanings_ko": [
+      "불길",
+      "화염",
+      "불꽃"
+    ],
+    "excluded_meanings_ko": [
+      "화재",
+      "불똥",
+      "연기",
+      "폭발",
+      "열"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "fleɪm",
+    "full_audio_asset_id": "assets/audio_tts/flame/flame.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "f",
+        "cumulative_spelling": "f",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "fleɪ",
+        "cumulative_spelling": "fla",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "fleɪm",
+        "cumulative_spelling": "flame",
+        "audio_asset_id": "assets/audio_tts/flame/flame.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/flame/flame.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "부엌: 가스레인지 위 검은 기름 냄비에서 연기가 조금 · 앞치마를 입은 사람이 뚜껑을 들고 섬 → 물방울 하나가 냄비 안으로 똑 → 떨어지자마자 불이 훅 치솟아 혀 모양 불이 후드까지 넘실 · 사람은 한 걸음 물러서 얼어붙음 (화면이 불길로 다가감 · 주황 톱니) → 불길이 같은 크기로 넘실 → 치솟은 불 전체 초록 윤곽 + \"불길\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "hood",
+          "stove"
+        ],
+        "description_ko": "부엌 가스레인지 · 냄비 · 후드",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "hood",
+          "stove",
+          "cook"
+        ],
+        "description_ko": "뚜껑을 든 채 물러선 사람",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "hood",
+          "stove",
+          "cook",
+          "flame",
+          "link"
+        ],
+        "description_ko": "냄비 위로 후드까지 치솟은 불길",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10250,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "훅 치솟은 불길!!!",
+    "anchor_group_id": "flame"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "flame",
+    "spelling_chunks": [
+      "f",
+      "fla",
+      "flame"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/flame/flame.master.svg",
+    "motionRecipePath": "motion_recipes/flame.motion.json",
+    "audioSpecPath": "assets/audio_tts/flame/flame.full.mp3",
+    "assetStatus": "generated"
+  }
+}

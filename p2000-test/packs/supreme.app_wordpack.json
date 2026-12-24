@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.supreme.core.v1",
+  "word": "supreme",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "최고의",
+    "accepted_meanings_ko": [
+      "최고의",
+      "최상의",
+      "가장 높은",
+      "으뜸가는",
+      "최고위의"
+    ],
+    "excluded_meanings_ko": [
+      "거대한",
+      "왕실의",
+      "비싼",
+      "평균의",
+      "자랑스러운"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "suːˈpriːm",
+    "full_audio_asset_id": "assets/audio_tts/supreme/supreme.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "suː",
+        "cumulative_spelling": "su",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "suːˈpriː",
+        "cumulative_spelling": "supre",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "suːˈpriːm",
+        "cumulative_spelling": "supreme",
+        "audio_asset_id": "assets/audio_tts/supreme/supreme.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/supreme/supreme.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "큰 돌계단 아래 왕관 쓴 왕 다섯이 서로 왕관을 치켜세우며 키를 잼 → 꼭대기 휘장이 걷히고 높은 의자에 세 겹 왕관 왕 → 다섯이 왕관을 벗어 가슴에 대고 고개를 숙임 (화면이 꼭대기 왕과 숙인 다섯 머리로 다가감) → 꼭대기 왕에 핑크 윤곽 → 왕에서 아래 다섯 왕까지 초록 막대 + \"최고의\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "stairs"
+        ],
+        "description_ko": "돌계단과 걷힌 휘장",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "stairs",
+          "cur"
+        ],
+        "description_ko": "고개 숙인 왕 다섯",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "stairs",
+          "cur",
+          "kings",
+          "king",
+          "link"
+        ],
+        "description_ko": "꼭대기의 세 겹 왕관 왕",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13300,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "왕들 위의 왕, 최고의!!!",
+    "anchor_group_id": "king"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "supreme",
+    "spelling_chunks": [
+      "su",
+      "supre",
+      "supreme"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/supreme/supreme.master.svg",
+    "motionRecipePath": "motion_recipes/supreme.motion.json",
+    "audioSpecPath": "assets/audio_tts/supreme/supreme.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.contend.core.v1",
+  "word": "contend",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "주장하다",
+    "accepted_meanings_ko": [
+      "주장하다",
+      "강력히 주장하다",
+      "내세우다",
+      "우기다",
+      "단언하다"
+    ],
+    "excluded_meanings_ko": [
+      "싸우다",
+      "제안하다",
+      "동의하다",
+      "불평하다",
+      "부인하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "kənˈtend",
+    "full_audio_asset_id": "assets/audio_tts/contend/contend.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "kən",
+        "cumulative_spelling": "con",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "kənˈte",
+        "cumulative_spelling": "conte",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "kənˈtend",
+        "cumulative_spelling": "contend",
+        "audio_asset_id": "assets/audio_tts/contend/contend.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/contend/contend.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "옆에서 본 교실, 마주 본 책상 둘 · 오른쪽 밤색 조끼 학생이 고개를 저으며 손바닥을 듦 → 왼쪽 남색 조끼 학생이 벌떡 일어섬 → 말풍선 \"급식에 과일을 더 넣어야 해요\" (사과 · 바나나 그림) → 검지를 세워 한 번 더, 말풍선 테두리가 두꺼워지며 커짐 → 맞은편이 다시 고개를 저어도 굽히지 않음 (화면이 다가감 · 흰 집중선) → 일어선 학생 핑크 → 곧은 초록 화살표 + \"주장하다\" → 말풍선 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "desk_l",
+          "desk_r"
+        ],
+        "description_ko": "교실 마주 본 책상",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "desk_l",
+          "desk_r",
+          "opp"
+        ],
+        "description_ko": "고개를 젓는 맞은편 학생",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "desk_l",
+          "desk_r",
+          "opp",
+          "stu",
+          "say",
+          "link"
+        ],
+        "description_ko": "일어서 굽히지 않고 말하는 학생과 말풍선",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14300,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "내 생각을 굽히지 않고 주장하다!!!",
+    "anchor_group_id": "say"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "contend",
+    "spelling_chunks": [
+      "con",
+      "conte",
+      "contend"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/contend/contend.master.svg",
+    "motionRecipePath": "motion_recipes/contend.motion.json",
+    "audioSpecPath": "assets/audio_tts/contend/contend.full.mp3",
+    "assetStatus": "generated"
+  }
+}

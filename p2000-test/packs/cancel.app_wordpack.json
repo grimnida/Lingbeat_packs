@@ -1,0 +1,188 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.cancel.core.v1",
+  "word": "cancel",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "취소하다",
+    "accepted_meanings_ko": [
+      "취소하다",
+      "취소",
+      "무산시키다",
+      "없던 일로 하다"
+    ],
+    "excluded_meanings_ko": [
+      "지우다",
+      "미루다",
+      "금지하다",
+      "거절하다",
+      "연기하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈkænsl",
+    "full_audio_asset_id": "assets/audio_tts/cancel/cancel.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈkæn",
+        "cumulative_spelling": "can",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈkæns",
+        "cumulative_spelling": "canc",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈkænsl",
+        "cumulative_spelling": "cancel",
+        "audio_asset_id": "assets/audio_tts/cancel/cancel.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/cancel/cancel.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 비 오는 야구장 정문 앞: 모자 그림 둘과 6/14 · 6:30 이 적힌 큰 흰 안내판, 철문 너머 텅 빈 야구장 → 비가 더 굵어지고 물웅덩이가 넓어짐 → 내 두 손이 남색 테이프를 왼쪽 위에서 오른쪽 아래로 붙임 → 잠깐 멈춘 뒤 오른쪽 위에서 왼쪽 아래로 쭉 — 안내판 전체를 덮는 큰 X (화면이 다가감) → 빗속 X 안내판과 빈 야구장 그대로 → 내 두 손과 테이프 롤 핑크 → 초록 화살표 + \"취소하다\" → 안내판 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "stadium",
+          "pud0",
+          "pud1",
+          "pud2",
+          "pud3",
+          "gate"
+        ],
+        "description_ko": "비 오는 날 텅 빈 야구장 정문",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "stadium",
+          "pud0",
+          "pud1",
+          "pud2",
+          "pud3",
+          "gate",
+          "rain1",
+          "rain2"
+        ],
+        "description_ko": "굵어진 빗줄기",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "stadium",
+          "pud0",
+          "pud1",
+          "pud2",
+          "pud3",
+          "gate",
+          "rain1",
+          "rain2",
+          "sign",
+          "digits",
+          "vinyl",
+          "drips",
+          "tape1",
+          "tape2",
+          "hands",
+          "link"
+        ],
+        "description_ko": "큰 남색 X 가 붙은 오늘 경기 안내판과 테이프 롤을 쥔 내 두 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12800,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "오늘 경기를 취소했어!!!",
+    "anchor_group_id": "sign"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "cancel",
+    "spelling_chunks": [
+      "can",
+      "canc",
+      "cancel"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/cancel/cancel.master.svg",
+    "motionRecipePath": "motion_recipes/cancel.motion.json",
+    "audioSpecPath": "assets/audio_tts/cancel/cancel.full.mp3",
+    "assetStatus": "generated"
+  }
+}

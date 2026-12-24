@@ -1,0 +1,165 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.accuse-a-of-b-a.core.v1",
+  "word": "accuse A of B",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "~했다고 비난하다",
+    "accepted_meanings_ko": [
+      "~했다고 비난하다",
+      "비난하다",
+      "탓하다",
+      "고발하다",
+      "나무라다",
+      "혐의를 씌우다"
+    ],
+    "excluded_meanings_ko": [
+      "혼내다",
+      "가리키다",
+      "말다툼하다",
+      "벌주다",
+      "꾸짖다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "əˈkjuːz eɪ əv biː",
+    "full_audio_asset_id": "assets/audio_tts/accuse-a-of-b-a/accuse-a-of-b-a.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "əˈkjuːz",
+        "cumulative_spelling": "accuse",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "əˈkjuːz eɪ əv",
+        "cumulative_spelling": "accuse A of",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "əˈkjuːz eɪ əv biː",
+        "cumulative_spelling": "accuse A of B",
+        "audio_asset_id": "assets/audio_tts/accuse-a-of-b-a/accuse-a-of-b-a.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/accuse-a-of-b-a/accuse-a-of-b-a.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "거실 바닥에 깨진 파란 꽃병 조각 · 형이 들어와 보고 동생이 서 있음 → 형 입에서 \"네가 깼지!\" → 형이 검지로 동생을 가리키자 바닥의 꽃병 조각들이 형 손끝으로 빨려 올라 금 간 꽃병 한 덩이로 뭉침 → 덩이가 손끝에서 날아가 동생 머리 위에 쿵 얹히고 동생 무릎이 휘청 굽음 → 멈춤 (화면이 다가감) → 동생이 두 손으로 밀어내려 하지만 안 떨어짐 → 형 핑크 → 형 손끝에서 동생 쪽으로 초록 화살표 + \"~했다고 비난하다\" → 동생 (머리 위 덩이 포함) 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "거실",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bro"
+        ],
+        "description_ko": "동생을 가리키는 형",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "bro",
+          "sis",
+          "lump",
+          "link"
+        ],
+        "description_ko": "머리에 꽃병 덩이를 인 동생",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14800,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "네가 깼다고 비난하다!!!",
+    "anchor_group_id": "lump"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "accuse A of B",
+    "spelling_chunks": [
+      "accuse",
+      "accuse A of",
+      "accuse A of B"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/accuse-a-of-b-a/accuse-a-of-b-a.master.svg",
+    "motionRecipePath": "motion_recipes/accuse-a-of-b-a.motion.json",
+    "audioSpecPath": "assets/audio_tts/accuse-a-of-b-a/accuse-a-of-b-a.full.mp3",
+    "assetStatus": "generated"
+  }
+}

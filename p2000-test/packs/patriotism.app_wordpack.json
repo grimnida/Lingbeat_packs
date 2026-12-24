@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.patriotism.core.v1",
+  "word": "patriotism",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "애국심",
+    "accepted_meanings_ko": [
+      "애국심",
+      "나라 사랑",
+      "조국애",
+      "애국"
+    ],
+    "excluded_meanings_ko": [
+      "자부심",
+      "충성",
+      "존경",
+      "용기",
+      "우정"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈpeɪtriətɪzəm",
+    "full_audio_asset_id": "assets/audio_tts/patriotism/patriotism.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈpeɪ",
+        "cumulative_spelling": "pa",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈpeɪtriə",
+        "cumulative_spelling": "patrio",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈpeɪtriətɪzəm",
+        "cumulative_spelling": "patriotism",
+        "audio_asset_id": "assets/audio_tts/patriotism/patriotism.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/patriotism/patriotism.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "경기장 응원석: 빨간 티셔츠 사람이 차분히 앉아 있고 가슴에 작은 분홍 심장이 비쳐 보임 → 맞은편 게양대로 태극기가 올라가고 사람이 벌떡 일어섬 → 태극기가 펄럭이자 심장이 쿵 커지며 태극 무늬로 바뀜 → 두 번째 펄럭임에 심장이 옷을 밀고 불룩 튀어나와 펄럭임 박자에 맞춰 쿵쿵 뜀 → 두 손으로 심장을 감싸 안음 (화면이 심장과 손으로 다가감) · 뭉클한 미소 → 태극 무늬 심장 + 감싼 손 초록 윤곽 + \"애국심\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "pole",
+          "flag"
+        ],
+        "description_ko": "경기장 게양대의 태극기",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "pole",
+          "flag",
+          "fan"
+        ],
+        "description_ko": "응원석에서 일어선 사람",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "pole",
+          "flag",
+          "fan",
+          "heart",
+          "hands",
+          "link"
+        ],
+        "description_ko": "가슴에서 불룩 뛰는 태극 무늬 심장과 감싼 두 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11050,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "가슴 뛰는 애국심!!!",
+    "anchor_group_id": "heart"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "patriotism",
+    "spelling_chunks": [
+      "pa",
+      "patrio",
+      "patriotism"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/patriotism/patriotism.master.svg",
+    "motionRecipePath": "motion_recipes/patriotism.motion.json",
+    "audioSpecPath": "assets/audio_tts/patriotism/patriotism.full.mp3",
+    "assetStatus": "generated"
+  }
+}

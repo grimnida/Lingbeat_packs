@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.dumb.core.v1",
+  "word": "dumb",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "dumb.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/dumb.motion.json",
+    "fallback_svg_path": "assets/images/dumb/dumb.master.svg",
+    "artboard": "dumb",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/dumb/dumb.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/dumb/dumb.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/dumb/dumb.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/dumb/dumb.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "dumb.app_wordpack.json",
+      "bytes": 4778,
+      "sha256": "d79422a2e0cbae0207a69362e63fa5ee634dc03d561fb2f3799088d0021465dc"
+    }
+  ]
+}

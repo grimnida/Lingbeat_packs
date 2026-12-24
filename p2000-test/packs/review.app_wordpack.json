@@ -1,0 +1,227 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.review.core.v1",
+  "word": "review",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "후기",
+    "accepted_meanings_ko": [
+      "후기",
+      "평",
+      "리뷰",
+      "평가",
+      "사용 후기",
+      "논평"
+    ],
+    "excluded_meanings_ko": [
+      "메뉴",
+      "별점",
+      "광고",
+      "영수증",
+      "댓글"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "rɪˈvjuː",
+    "full_audio_asset_id": "assets/audio_tts/review/review.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "rɪ",
+        "cumulative_spelling": "re",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "rɪˈv",
+        "cumulative_spelling": "rev",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "rɪˈvjuː",
+        "cumulative_spelling": "review",
+        "audio_asset_id": "assets/audio_tts/review/review.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/review/review.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "작은 떡볶이 가게 앞 · 나무 문 옆 넓은 맨 벽 → 문이 열리고 손님이 배를 쓰다듬으며 만족한 얼굴로 나옴 → 노란 쪽지 (별 다섯 · 떡볶이 그림 · 글 줄) 를 벽에 착 → 손님들이 줄줄이 나와 쪽지를 붙여 (별 다섯 · 넷 · 셋) 벽 전체를 덮음 → 지나가던 내가 멈춰 첫 쪽지 한 장을 들여다봄 (화면을 꽉 채움) → 살짝 물러나 쪽지로 덮인 벽 · 내 손이 문손잡이로 → 그 쪽지 초록 윤곽 + \"후기\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "wall"
+        ],
+        "description_ko": "떡볶이 가게 벽",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "wall",
+          "n00",
+          "n02",
+          "n11",
+          "n03",
+          "n10",
+          "n12",
+          "n21",
+          "n13",
+          "n20",
+          "n22",
+          "n31",
+          "n23",
+          "n30",
+          "n32",
+          "n41",
+          "n33",
+          "n40",
+          "n42",
+          "n51",
+          "n43",
+          "n50",
+          "n52",
+          "n61",
+          "n53",
+          "n60",
+          "n62",
+          "n71",
+          "n63",
+          "n70",
+          "n72",
+          "n73"
+        ],
+        "description_ko": "벽을 덮은 별 쪽지들",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "wall",
+          "n00",
+          "n02",
+          "n11",
+          "n03",
+          "n10",
+          "n12",
+          "n21",
+          "n13",
+          "n20",
+          "n22",
+          "n31",
+          "n23",
+          "n30",
+          "n32",
+          "n41",
+          "n33",
+          "n40",
+          "n42",
+          "n51",
+          "n43",
+          "n50",
+          "n52",
+          "n61",
+          "n53",
+          "n60",
+          "n62",
+          "n71",
+          "n63",
+          "n70",
+          "n72",
+          "n73",
+          "n01",
+          "link"
+        ],
+        "description_ko": "내가 들여다본 별 다섯 쪽지 한 장",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10450,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "맛있다는 후기가 벽 가득!!!",
+    "anchor_group_id": "n01"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "review",
+    "spelling_chunks": [
+      "re",
+      "rev",
+      "review"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/review/review.master.svg",
+    "motionRecipePath": "motion_recipes/review.motion.json",
+    "audioSpecPath": "assets/audio_tts/review/review.full.mp3",
+    "assetStatus": "generated"
+  }
+}

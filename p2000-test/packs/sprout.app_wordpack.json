@@ -1,0 +1,164 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.sprout.core.v1",
+  "word": "sprout",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "싹이 나다",
+    "accepted_meanings_ko": [
+      "싹이 나다",
+      "싹트다",
+      "발아하다",
+      "돋아나다",
+      "자라나다"
+    ],
+    "excluded_meanings_ko": [
+      "자라다",
+      "꽃이 피다",
+      "심다",
+      "퍼지다",
+      "오르다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "spraʊt",
+    "full_audio_asset_id": "assets/audio_tts/sprout/sprout.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "s",
+        "cumulative_spelling": "s",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "spr",
+        "cumulative_spelling": "spr",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "spraʊt",
+        "cumulative_spelling": "sprout",
+        "audio_asset_id": "assets/audio_tts/sprout/sprout.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/sprout/sprout.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "옆에서 자른 숲 바닥: 위는 낙엽과 나무 밑동 · 아래는 흙 · 흙 속에 세모난 갈색 열매 하나 → 빗방울 셋이 떨어지고 물이 흙 속으로 스며 열매에 닿음 → 열매가 부풀고 껍질이 갈라지며 하얀 뿌리가 내려감 → 고리처럼 굽은 줄기가 흙을 밀고 올라와 떡잎 두 장을 폄 (화면이 열매부터 줄기 끝까지 다가감) → 열매 핑크 → 열매 틈에서 떡잎 끝까지 초록 막대 + \"싹이 나다\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "숲 바닥 땅 단면 (흙)",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "trunk"
+        ],
+        "description_ko": "나무 밑동과 낙엽",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "trunk",
+          "nut",
+          "seed",
+          "link"
+        ],
+        "description_ko": "흙 속 갈라진 열매에서 솟아 떡잎을 편 어린 싹",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "열매에서 싹이 났어!!!",
+    "anchor_group_id": "seed"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "sprout",
+    "spelling_chunks": [
+      "s",
+      "spr",
+      "sprout"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/sprout/sprout.master.svg",
+    "motionRecipePath": "motion_recipes/sprout.motion.json",
+    "audioSpecPath": "assets/audio_tts/sprout/sprout.full.mp3",
+    "assetStatus": "generated"
+  }
+}

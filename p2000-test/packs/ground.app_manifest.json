@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.ground.core.v1",
+  "word": "ground",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "ground.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/ground.motion.json",
+    "fallback_svg_path": "assets/images/ground/ground.master.svg",
+    "artboard": "ground",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/ground/ground.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/ground/ground.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/ground/ground.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/ground/ground.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "ground.app_wordpack.json",
+      "bytes": 4663,
+      "sha256": "176fa9a5bfd17dfe102fc1b27b91615f806c3b86dfeae0a92bcfacd8468ae1f6"
+    }
+  ]
+}

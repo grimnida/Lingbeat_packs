@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.combine.core.v1",
+  "word": "combine",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "결합하다",
+    "accepted_meanings_ko": [
+      "결합하다",
+      "합치다",
+      "합체하다",
+      "조합하다",
+      "하나로 합치다"
+    ],
+    "excluded_meanings_ko": [
+      "섞다",
+      "붙이다",
+      "건너다",
+      "통합하다",
+      "연결하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "kəmˈbaɪn",
+    "full_audio_asset_id": "assets/audio_tts/combine/combine.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "kəm",
+        "cumulative_spelling": "com",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "kəmˈbaɪ",
+        "cumulative_spelling": "combi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "kəmˈbaɪn",
+        "cumulative_spelling": "combine",
+        "audio_asset_id": "assets/audio_tts/combine/combine.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/combine/combine.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 내려다본 공원 물놀이장: 오른손에 주황 장난감 자동차 · 왼손에 노란 고무 오리 → 자동차는 물가에서 앞바퀴가 잠겨 멈춤 → 오리는 물에 떠서 제자리 → 두 손이 오리를 자동차 위에 꾹 눌러 끼움 → 딸깍, 바퀴 달린 오리 한 몸 (화면이 다가감) → 놓아 주자 비탈을 달려 물길을 건너 건너편에 올라섬 → 내 두 손 핑크 → 초록 화살표 + \"결합하다\" → 바퀴 달린 오리 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "water"
+        ],
+        "description_ko": "공원 물놀이장의 타일 비탈과 물길",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "water",
+          "hl",
+          "hr"
+        ],
+        "description_ko": "화면 아래 펴 놓은 내 두 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "water",
+          "hl",
+          "hr",
+          "combo",
+          "link"
+        ],
+        "description_ko": "물길을 건넌 바퀴 달린 오리 한 몸",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14300,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "둘을 하나로 결합하다!!!",
+    "anchor_group_id": "combo"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "combine",
+    "spelling_chunks": [
+      "com",
+      "combi",
+      "combine"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/combine/combine.master.svg",
+    "motionRecipePath": "motion_recipes/combine.motion.json",
+    "audioSpecPath": "assets/audio_tts/combine/combine.full.mp3",
+    "assetStatus": "generated"
+  }
+}

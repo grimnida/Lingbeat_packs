@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.make-sense.core.v1",
+  "word": "make sense",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "make-sense.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/make-sense.motion.json",
+    "fallback_svg_path": "assets/images/make-sense/make-sense.master.svg",
+    "artboard": "make-sense",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/make-sense/make-sense.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/make-sense/make-sense.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/make-sense/make-sense.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/make-sense/make-sense.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "make-sense.app_wordpack.json",
+      "bytes": 5030,
+      "sha256": "628583cb0e95ebbc176c44e0c1e7988d4bd52d450f62ad03b73c2b982c80a214"
+    }
+  ]
+}

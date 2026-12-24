@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.typical.core.v1",
+  "word": "typical",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "전형적인",
+    "accepted_meanings_ko": [
+      "전형적인",
+      "대표적인",
+      "일반적인",
+      "전형의",
+      "특유의"
+    ],
+    "excluded_meanings_ko": [
+      "흔한",
+      "독특한",
+      "평소의",
+      "인기 있는",
+      "비슷한"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈtɪpɪkəl",
+    "full_audio_asset_id": "assets/audio_tts/typical/typical.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈtɪ",
+        "cumulative_spelling": "ty",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈtɪpɪ",
+        "cumulative_spelling": "typi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈtɪpɪkəl",
+        "cumulative_spelling": "typical",
+        "audio_asset_id": "assets/audio_tts/typical/typical.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/typical/typical.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "낮 돌바닥 시계탑 광장, 동네 사람들이 평범한 옷으로 바삐 지나감 → 반소매 · 맨머리 · 빈손인 한 사람이 걸어 들어와 광장 가운데 멈춰 시계탑을 올려다봄 → 0.7초 간격으로 밀짚모자 · 목에 건 사진기 · 활짝 편 큰 지도 · 꽃무늬 셔츠 + 허리 가방이 차례로 척 붙음 (마지막이 가장 크게) → 관광객 전신으로 다가감 (흰 집중선 · 둘레 회색) → 물러나 지도를 든 채 시계탑을 올려다봄 → 모두 멈춤 → 관광객 전신 핑크 윤곽 → 발 앞 바닥에서 몸 가운데까지 초록 막대 + \"전형적인\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "tower"
+        ],
+        "description_ko": "시계탑 광장",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "tower",
+          "loc_a",
+          "loc_b"
+        ],
+        "description_ko": "바삐 지나가는 동네 사람들",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "tower",
+          "loc_a",
+          "loc_b",
+          "tf",
+          "link"
+        ],
+        "description_ko": "관광객 특징을 다 갖춘 한 사람",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "보자마자 관광객, 전형적인 모습!!!",
+    "anchor_group_id": "tf"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "typical",
+    "spelling_chunks": [
+      "ty",
+      "typi",
+      "typical"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/typical/typical.master.svg",
+    "motionRecipePath": "motion_recipes/typical.motion.json",
+    "audioSpecPath": "assets/audio_tts/typical/typical.full.mp3",
+    "assetStatus": "generated"
+  }
+}

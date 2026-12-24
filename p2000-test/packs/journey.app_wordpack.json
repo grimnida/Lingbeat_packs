@@ -1,0 +1,177 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.journey.core.v1",
+  "word": "journey",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "여정",
+    "accepted_meanings_ko": [
+      "여정",
+      "여행",
+      "긴 여행",
+      "먼 길",
+      "항해"
+    ],
+    "excluded_meanings_ko": [
+      "짧은 여행",
+      "도착하다",
+      "모험",
+      "거리"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈdʒɜːrni",
+    "full_audio_asset_id": "assets/audio_tts/journey/journey.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈdʒɜːr",
+        "cumulative_spelling": "jour",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈdʒɜːrn",
+        "cumulative_spelling": "journ",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈdʒɜːrni",
+        "cumulative_spelling": "journey",
+        "audio_asset_id": "assets/audio_tts/journey/journey.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/journey/journey.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "시골 개울가 · 소년이 노란 종이배를 물에 내려놓음 → 손가락으로 톡 밀어 보냄 → 카메라가 배를 따라감: 개울이 강이 되어 돌다리 밑 → 큰 바다 · 고래 등 옆 파도를 넘음 → 야자수 모래 해변 (젖어 구겨진 배) · 지나온 물길에 점선 → 해변 아이가 배를 집어 듦 · 화면이 물러나 개울부터 해변까지 한 장 (흰 집중선) → 물길 + 종이배 초록 윤곽 + \"여정\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bridge",
+          "whale",
+          "wave",
+          "palm"
+        ],
+        "description_ko": "개울 · 강 · 바다 · 해변",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bridge",
+          "whale",
+          "wave",
+          "palm",
+          "boy",
+          "kid"
+        ],
+        "description_ko": "배를 띄운 소년 · 해변 아이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "bridge",
+          "whale",
+          "wave",
+          "palm",
+          "boy",
+          "kid",
+          "trail",
+          "boat1",
+          "link"
+        ],
+        "description_ko": "개울에서 바다 건너 해변까지 온 종이배의 물길",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12450,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "바다 건너 먼 여정!!!",
+    "anchor_group_id": "boat1"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "journey",
+    "spelling_chunks": [
+      "jour",
+      "journ",
+      "journey"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/journey/journey.master.svg",
+    "motionRecipePath": "motion_recipes/journey.motion.json",
+    "audioSpecPath": "assets/audio_tts/journey/journey.full.mp3",
+    "assetStatus": "generated"
+  }
+}

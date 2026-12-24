@@ -1,0 +1,176 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.formal.core.v1",
+  "word": "formal",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "공식적인",
+    "accepted_meanings_ko": [
+      "공식적인",
+      "정식의",
+      "정규의",
+      "형식을 갖춘",
+      "격식을 차린"
+    ],
+    "excluded_meanings_ko": [
+      "엄격한",
+      "바쁜",
+      "함께",
+      "평상시의",
+      "이른"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈfɔːrməl",
+    "full_audio_asset_id": "assets/audio_tts/formal/formal.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈfɔːr",
+        "cumulative_spelling": "for",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈfɔːrm",
+        "cumulative_spelling": "form",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈfɔːrməl",
+        "cumulative_spelling": "formal",
+        "audio_asset_id": "assets/audio_tts/formal/formal.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/formal/formal.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 거실: 탁자 위 휴대폰에 발차기 영상 → 영상을 보며 혼자 발차기 세 번, 높이도 방향도 제멋대로 → (장면 바뀜) 태권도장: 벽에 요일 · 시각 칸 시간표 판 · 출석판 · 바닥 칸 · 흰 도복 아이들이 칸마다 줄 서고 앞에 검은 띠 사범 → 이름표를 꽂음 → 호루라기 한 번에 줄 전체가 같은 박자로 같은 앞차기 세 번 (화면이 판과 줄로 다가감) → 줄 선 무리 핑크 윤곽 + 시간표 판 → 무리 초록 막대 + \"공식적인\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "dojang",
+          "attend",
+          "tag",
+          "master"
+        ],
+        "description_ko": "태권도장 출석판과 사범",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "dojang",
+          "attend",
+          "tag",
+          "master",
+          "board"
+        ],
+        "description_ko": "요일 · 시각 칸 시간표 판",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "dojang",
+          "attend",
+          "tag",
+          "master",
+          "board",
+          "kicka",
+          "kickb",
+          "kickc",
+          "kickd",
+          "kicke",
+          "link"
+        ],
+        "description_ko": "같은 박자로 같은 앞차기를 하는 줄 선 아이들",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14400,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "시간표대로 하는 공식적인 수업!!!",
+    "anchor_group_id": "kicka"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "formal",
+    "spelling_chunks": [
+      "for",
+      "form",
+      "formal"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/formal/formal.master.svg",
+    "motionRecipePath": "motion_recipes/formal.motion.json",
+    "audioSpecPath": "assets/audio_tts/formal/formal.full.mp3",
+    "assetStatus": "generated"
+  }
+}

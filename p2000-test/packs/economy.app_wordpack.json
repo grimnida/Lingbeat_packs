@@ -1,0 +1,185 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.economy.core.v1",
+  "word": "economy",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "경제",
+    "accepted_meanings_ko": [
+      "경제",
+      "경기",
+      "경제 체제",
+      "시장 경제"
+    ],
+    "excluded_meanings_ko": [
+      "돈",
+      "시장",
+      "무역",
+      "마을",
+      "사업"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ɪˈkɑːnəmi",
+    "full_audio_asset_id": "assets/audio_tts/economy/economy.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ɪ",
+        "cumulative_spelling": "e",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ɪˈkɑːnə",
+        "cumulative_spelling": "econo",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ɪˈkɑːnəmi",
+        "cumulative_spelling": "economy",
+        "audio_asset_id": "assets/audio_tts/economy/economy.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/economy/economy.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "위에서 본 작은 마을 (빵집 · 채소 가게 · 옷 가게 · 공장, 창 불은 반쯤 꺼짐) → 손님이 빵집에 금색 동전 하나를 냄 → 동전이 노란 점선 길을 따라 채소 가게 → 옷 가게 → 공장 → 다시 빵집으로 한 바퀴 (화면이 따라감) → 동전이 여러 개로 늘어 빨리 돌자 가게마다 불이 차례로 켜지고 손님이 늚 → 동전 고리가 마을을 감싼 채 모든 불이 켜짐 (화면이 다가감) → 가게 셋 · 공장 · 동전 초록 윤곽 + \"경제\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "fac",
+          "bak",
+          "veg",
+          "clo",
+          "lt_clo"
+        ],
+        "description_ko": "불이 반쯤 꺼진 작은 마을",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "fac",
+          "bak",
+          "veg",
+          "clo",
+          "lt_clo",
+          "cust"
+        ],
+        "description_ko": "빵집 앞 손님",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "fac",
+          "bak",
+          "veg",
+          "clo",
+          "lt_clo",
+          "lt_bak",
+          "lt_veg",
+          "lt_fac",
+          "loop",
+          "coin0",
+          "coin1",
+          "coin2",
+          "coin3",
+          "coin4",
+          "coin5",
+          "link"
+        ],
+        "description_ko": "마을을 도는 동전 고리와 켜진 불",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11650,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "돈이 돌며 마을이 사는 경제!!!",
+    "anchor_group_id": "coin0"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "economy",
+    "spelling_chunks": [
+      "e",
+      "econo",
+      "economy"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/economy/economy.master.svg",
+    "motionRecipePath": "motion_recipes/economy.motion.json",
+    "audioSpecPath": "assets/audio_tts/economy/economy.full.mp3",
+    "assetStatus": "generated"
+  }
+}

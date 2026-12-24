@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.mercy.core.v1",
+  "word": "mercy",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "자비",
+    "accepted_meanings_ko": [
+      "자비",
+      "자비심",
+      "관용",
+      "인정",
+      "너그러움",
+      "봐줌"
+    ],
+    "excluded_meanings_ko": [
+      "용서하다",
+      "풀어 주다",
+      "친절",
+      "동정",
+      "존경"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈmɜrsi",
+    "full_audio_asset_id": "assets/audio_tts/mercy/mercy.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈmɜr",
+        "cumulative_spelling": "mer",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈmɜrs",
+        "cumulative_spelling": "merc",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈmɜrsi",
+        "cumulative_spelling": "mercy",
+        "audio_asset_id": "assets/audio_tts/mercy/mercy.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/mercy/mercy.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "텃밭 · 반쯤 갉아먹힌 상추 줄 사이에서 회색 토끼가 오물오물 · 밀짚모자에 청색 작업복의 덩치 큰 농부가 다가옴 → 농부가 토끼 목덜미를 잡아 번쩍 듦 · 토끼가 버둥 → 토끼가 웅크려 떪 → 농부가 허리를 굽혀 토끼를 땅에 살며시 내려놓고 두 손을 활짝 폄 (화면이 다가감 · 노란 집중선 · 밭 회색) → 토끼가 숲 쪽으로 깡총 → 펴진 두 손과 토끼에 초록 윤곽 + \"자비\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "lettuce"
+        ],
+        "description_ko": "갉아먹힌 상추 줄",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "lettuce",
+          "farmer_r"
+        ],
+        "description_ko": "허리 굽혀 두 손을 편 농부",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "lettuce",
+          "farmer_r",
+          "rabbit",
+          "link"
+        ],
+        "description_ko": "놓아준 두 손 아래 무사한 토끼 — 자비",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10650,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "토끼를 놓아준 자비!!!",
+    "anchor_group_id": "rabbit"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "mercy",
+    "spelling_chunks": [
+      "mer",
+      "merc",
+      "mercy"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/mercy/mercy.master.svg",
+    "motionRecipePath": "motion_recipes/mercy.motion.json",
+    "audioSpecPath": "assets/audio_tts/mercy/mercy.full.mp3",
+    "assetStatus": "generated"
+  }
+}

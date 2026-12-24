@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.nervous.core.v1",
+  "word": "nervous",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "불안해하는",
+    "accepted_meanings_ko": [
+      "불안해하는",
+      "초조해하는",
+      "긴장한",
+      "조마조마한",
+      "떨리는"
+    ],
+    "excluded_meanings_ko": [
+      "무서워하는",
+      "수줍어하는",
+      "신이 난",
+      "화난",
+      "추운"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈnɜːrvəs",
+    "full_audio_asset_id": "assets/audio_tts/nervous/nervous.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈnɜːr",
+        "cumulative_spelling": "ner",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈnɜːrvə",
+        "cumulative_spelling": "nervo",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈnɜːrvəs",
+        "cumulative_spelling": "nervous",
+        "audio_asset_id": "assets/audio_tts/nervous/nervous.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/nervous/nervous.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "수영 경기장 출발대 옆 대기 의자, 노란 수영모 선수가 물컵을 두 손으로 쥐고 앉아 있고 뒤 관중석이 꽉 참 → 스피커가 울리고 관중들이 일제히 선수 쪽을 봄 → 컵 속 물이 잔물결에서 폭풍 파도로 휘몰아치고 선수 손도 함께 떨림 (화면이 선수와 컵으로 다가감) → 선수 핑크 윤곽 → 선수에서 관중석까지 초록 막대 + \"불안해하는\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "speaker",
+          "block"
+        ],
+        "description_ko": "수영 경기장 · 스피커 · 출발대",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "speaker",
+          "block",
+          "stands"
+        ],
+        "description_ko": "선수 쪽을 보는 관중들",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "speaker",
+          "block",
+          "stands",
+          "swimmer",
+          "cup",
+          "link"
+        ],
+        "description_ko": "떨리는 손의 선수와 컵 속 폭풍",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13400,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "모두가 나를 봐, 불안해하는!!!",
+    "anchor_group_id": "cup"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "nervous",
+    "spelling_chunks": [
+      "ner",
+      "nervo",
+      "nervous"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/nervous/nervous.master.svg",
+    "motionRecipePath": "motion_recipes/nervous.motion.json",
+    "audioSpecPath": "assets/audio_tts/nervous/nervous.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.narrow.core.v1",
+  "word": "narrow",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "narrow.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/narrow.motion.json",
+    "fallback_svg_path": "assets/images/narrow/narrow.master.svg",
+    "artboard": "narrow",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/narrow/narrow.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/narrow/narrow.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/narrow/narrow.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/narrow/narrow.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "narrow.app_wordpack.json",
+      "bytes": 5492,
+      "sha256": "0e53243358bceb92aa53b392c61c681367b36b01f31dbe9748d5f25b28db30e3"
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.equal.core.v1",
+  "word": "equal",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "평등한",
+    "accepted_meanings_ko": [
+      "평등한",
+      "똑같은",
+      "동등한",
+      "공평한",
+      "같은"
+    ],
+    "excluded_meanings_ko": [
+      "비슷한",
+      "가득 찬",
+      "균형 잡힌",
+      "충분한",
+      "다른"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈiːkwəl",
+    "full_audio_asset_id": "assets/audio_tts/equal/equal.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈiː",
+        "cumulative_spelling": "e",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈiːkw",
+        "cumulative_spelling": "equ",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈiːkwəl",
+        "cumulative_spelling": "equal",
+        "audio_asset_id": "assets/audio_tts/equal/equal.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/equal/equal.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 둥근 식탁, 친구 넷 앞 같은 유리컵의 주스 높이가 들쭉날쭉 (넘칠 듯 · 반 · 1/4 · 거의 빔) → 내 손이 넘칠 듯한 컵을 들어 거의 빈 컵에 덜어 부음 → 두 수면이 같은 높이 → 주전자로 나머지 두 컵을 채움 → 네 수면이 가로 한 줄 (흰 집중선) → 친구 네 손이 동시에 컵을 집음 → 컵 넷 윤곽 → 맨 왼쪽 수면에서 맨 오른쪽 수면까지 수평 막대 + \"평등한\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "table",
+          "front",
+          "cup0",
+          "cup1",
+          "cup2",
+          "cup3",
+          "jold"
+        ],
+        "description_ko": "높이가 들쭉날쭉한 주스 네 컵",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "table",
+          "front",
+          "cup0",
+          "cup1",
+          "cup2",
+          "cup3",
+          "jold"
+        ],
+        "description_ko": "높이가 들쭉날쭉한 주스 네 컵",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "table",
+          "front",
+          "cup0",
+          "cup1",
+          "cup2",
+          "cup3",
+          "jc0",
+          "jc1",
+          "jc2",
+          "jc3",
+          "fh0",
+          "fh1",
+          "fh2",
+          "fh3",
+          "link"
+        ],
+        "description_ko": "한 줄로 같아진 네 컵 · 컵을 집는 친구 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11400,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "모두 똑같이 나눈 평등한 몫!!!",
+    "anchor_group_id": "jc1"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "equal",
+    "spelling_chunks": [
+      "e",
+      "equ",
+      "equal"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/equal/equal.master.svg",
+    "motionRecipePath": "motion_recipes/equal.motion.json",
+    "audioSpecPath": "assets/audio_tts/equal/equal.full.mp3",
+    "assetStatus": "generated"
+  }
+}

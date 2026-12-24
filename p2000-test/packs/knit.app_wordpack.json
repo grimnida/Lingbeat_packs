@@ -1,0 +1,171 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.knit.core.v1",
+  "word": "knit",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "뜨개질하다",
+    "accepted_meanings_ko": [
+      "뜨개질하다",
+      "뜨다",
+      "짜다",
+      "엮다",
+      "털실로 뜨다"
+    ],
+    "excluded_meanings_ko": [
+      "바느질하다",
+      "베를 짜다",
+      "감다",
+      "묶다",
+      "실을 잣다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "nɪt",
+    "full_audio_asset_id": "assets/audio_tts/knit/knit.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "n",
+        "cumulative_spelling": "n",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "nɪ",
+        "cumulative_spelling": "ni",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "nɪt",
+        "cumulative_spelling": "knit",
+        "audio_asset_id": "assets/audio_tts/knit/knit.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/knit/knit.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 소파 무릎 위, 두 손에 나무 바늘 두 개 · 바늘에 빨간 털실 코 한 줄 · 옆에 큰 빨간 털실 공 → 오른쪽 바늘이 코에 쏙 들어가 실을 감아 빼냄 → 코 · 코 · 코 → 한 단이 착 완성되고 다시 한 단 · 또 한 단 — 다섯 단까지 빨간 목도리가 한 칸씩 아래로 자라고 털실 공은 작아짐 (화면이 바늘 끝과 막 생긴 단으로 다가감) → 두 손이 목도리를 살짝 들어 보임 → 두 손 + 바늘 핑크 → 초록 화살표 + \"뜨개질하다\" → 목도리 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "sofa"
+        ],
+        "description_ko": "소파 무릎 위",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "sofa",
+          "yarn"
+        ],
+        "description_ko": "바늘을 든 두 손과 털실 공",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "sofa",
+          "yarn",
+          "hands",
+          "row1",
+          "row2",
+          "row3",
+          "row4",
+          "row5",
+          "link"
+        ],
+        "description_ko": "다섯 단으로 자란 빨간 목도리",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13100,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "목도리를 뜨개질하다!!!",
+    "anchor_group_id": "row5"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "knit",
+    "spelling_chunks": [
+      "n",
+      "ni",
+      "knit"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/knit/knit.master.svg",
+    "motionRecipePath": "motion_recipes/knit.motion.json",
+    "audioSpecPath": "assets/audio_tts/knit/knit.full.mp3",
+    "assetStatus": "generated"
+  }
+}

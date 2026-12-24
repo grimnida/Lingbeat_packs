@@ -1,0 +1,177 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.society.core.v1",
+  "word": "society",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "사회",
+    "accepted_meanings_ko": [
+      "사회",
+      "공동체",
+      "세상",
+      "사회 집단"
+    ],
+    "excluded_meanings_ko": [
+      "시장",
+      "팀워크",
+      "가족",
+      "도시",
+      "거래"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "səˈsaɪəti",
+    "full_audio_asset_id": "assets/audio_tts/society/society.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "sə",
+        "cumulative_spelling": "so",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "səˈsaɪ",
+        "cumulative_spelling": "soci",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "səˈsaɪəti",
+        "cumulative_spelling": "society",
+        "audio_asset_id": "assets/audio_tts/society/society.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/society/society.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "이른 아침 시장 거리: 사람 여덟이 제자리 (농부 · 빵집 주인 · 우체부 · 버스 기사 · 의사 · 선생님 · 학생 둘) → 농부가 빵집에 밀 자루 (줄 하나) → 빵집 주인이 우체부 · 선생님에게 빵 (줄 둘) → 우체부 → 의사 편지 · 버스 → 학생 · 선생님 → 학생 책 (줄이 늘어) → 모두 이어져 거리 전체가 한 그물 (함께 부풀었다 가라앉음 · 흰 집중선) → 각자 일을 계속 → 사람들 초록 윤곽 + \"사회\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "street"
+        ],
+        "description_ko": "아침 시장 거리",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "street",
+          "farmer",
+          "baker",
+          "mail",
+          "doctor",
+          "teacher",
+          "students",
+          "bus"
+        ],
+        "description_ko": "각자 일하는 사람 여덟",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "street",
+          "farmer",
+          "baker",
+          "mail",
+          "doctor",
+          "teacher",
+          "students",
+          "bus",
+          "web",
+          "link"
+        ],
+        "description_ko": "주고받음 줄로 모두 이어진 한 그물 — 사회",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11450,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "서로 이어진 사회!!!",
+    "anchor_group_id": "web"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "society",
+    "spelling_chunks": [
+      "so",
+      "soci",
+      "society"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/society/society.master.svg",
+    "motionRecipePath": "motion_recipes/society.motion.json",
+    "audioSpecPath": "assets/audio_tts/society/society.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.anticipate.core.v1",
+  "word": "anticipate",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "anticipate.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/anticipate.motion.json",
+    "fallback_svg_path": "assets/images/anticipate/anticipate.master.svg",
+    "artboard": "anticipate",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/anticipate/anticipate.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/anticipate/anticipate.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/anticipate/anticipate.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/anticipate/anticipate.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "anticipate.app_wordpack.json",
+      "bytes": 5533,
+      "sha256": "7e0030bfe821d187120fa907df17ff191e62210b5c87966d930d307b1c3be9d5"
+    }
+  ]
+}

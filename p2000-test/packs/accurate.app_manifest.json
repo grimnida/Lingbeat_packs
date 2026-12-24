@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.accurate.core.v1",
+  "word": "accurate",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "accurate.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/accurate.motion.json",
+    "fallback_svg_path": "assets/images/accurate/accurate.master.svg",
+    "artboard": "accurate",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/accurate/accurate.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/accurate/accurate.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/accurate/accurate.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/accurate/accurate.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "accurate.app_wordpack.json",
+      "bytes": 4628,
+      "sha256": "5b0bdc106e682d842e9b9be64157fb4649fc28beb4898c9f07b7d178b6154f05"
+    }
+  ]
+}

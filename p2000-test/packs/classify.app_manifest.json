@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.classify.core.v1",
+  "word": "classify",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "classify.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/classify.motion.json",
+    "fallback_svg_path": "assets/images/classify/classify.master.svg",
+    "artboard": "classify",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/classify/classify.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/classify/classify.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/classify/classify.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/classify/classify.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "classify.app_wordpack.json",
+      "bytes": 5003,
+      "sha256": "3d89d67218891c4ff87c213ade32fd4c5b29ebb173cda5e39df77bfad5745df3"
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.entertain.core.v1",
+  "word": "entertain",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "즐겁게 하다",
+    "accepted_meanings_ko": [
+      "즐겁게 하다",
+      "재미있게 하다",
+      "웃기다",
+      "즐겁게 해 주다",
+      "흥겹게 하다"
+    ],
+    "excluded_meanings_ko": [
+      "끌다",
+      "위로하다",
+      "놀라게 하다",
+      "먹이다",
+      "깨우다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˌentərˈteɪn",
+    "full_audio_asset_id": "assets/audio_tts/entertain/entertain.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˌen",
+        "cumulative_spelling": "en",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˌentər",
+        "cumulative_spelling": "enter",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˌentərˈteɪn",
+        "cumulative_spelling": "entertain",
+        "audio_asset_id": "assets/audio_tts/entertain/entertain.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/entertain/entertain.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "거실 나무 마루, 치즈색 고양이가 눈을 반쯤 감고 꼬리를 늘어뜨린 채 납작 엎드림 → 등에 태엽 달린 회색 장난감 쥐가 또르르 굴러와 고양이 앞에 섬 → 쥐가 벌떡 서서 빨간 외발자전거를 타며 공 셋을 저글링 → 고양이가 귀 쫑긋 → 고개를 들고 눈이 반짝 → 벌러덩 뒹굴며 입을 벌려 웃음 (다가가지 않음, 노랑 집중선) → 쥐 핑크 → 초록 화살표 + \"즐겁게 하다\" → 고양이 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "거실 나무 마루",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "ball0",
+          "ball1",
+          "ball2"
+        ],
+        "description_ko": "저글링 공",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "ball0",
+          "ball1",
+          "ball2",
+          "mouse",
+          "cat",
+          "link"
+        ],
+        "description_ko": "저글링하는 태엽 쥐와 뒹굴며 웃는 고양이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 15000,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "쥐가 고양이를 즐겁게 하다!!!",
+    "anchor_group_id": "mouse"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "entertain",
+    "spelling_chunks": [
+      "en",
+      "enter",
+      "entertain"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/entertain/entertain.master.svg",
+    "motionRecipePath": "motion_recipes/entertain.motion.json",
+    "audioSpecPath": "assets/audio_tts/entertain/entertain.full.mp3",
+    "assetStatus": "generated"
+  }
+}

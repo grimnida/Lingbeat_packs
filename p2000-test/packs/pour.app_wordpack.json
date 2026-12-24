@@ -1,0 +1,171 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.pour.core.v1",
+  "word": "pour",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "붓다",
+    "accepted_meanings_ko": [
+      "붓다",
+      "따르다",
+      "쏟다",
+      "부어 넣다",
+      "따라 붓다"
+    ],
+    "excluded_meanings_ko": [
+      "채우다",
+      "마시다",
+      "흘리다",
+      "물을 주다",
+      "흔들다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "pɔːr",
+    "full_audio_asset_id": "assets/audio_tts/pour/pour.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "p",
+        "cumulative_spelling": "p",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "pɔː",
+        "cumulative_spelling": "pou",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "pɔːr",
+        "cumulative_spelling": "pour",
+        "audio_asset_id": "assets/audio_tts/pour/pour.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/pour/pour.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 식탁: 빈 키 큰 유리잔과 오렌지 주스가 가득 든 유리 주전자, 아래 주전자 손잡이를 쥔 내 오른손 → 손이 주전자를 들어 잔 위로 크게 기울임 → 주둥이에서 주스 줄기가 길게 흘러 잔이 아래부터 차오르고 주전자 주스는 줄어듦 (화면이 주둥이와 잔 입구로 다가감) → 주전자를 세움, 잔은 주스로 가득하고 위에 거품이 살짝 → 내 손 핑크 → 초록 화살표 + \"붓다\" → 잔 속 주스 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "glass"
+        ],
+        "description_ko": "식탁 위 빈 유리잔",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "glass",
+          "jug",
+          "jjl",
+          "hand"
+        ],
+        "description_ko": "주전자를 든 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "glass",
+          "jug",
+          "jjl",
+          "hand",
+          "gj5",
+          "foam",
+          "link"
+        ],
+        "description_ko": "주스로 가득 찬 잔",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14100,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "주스를 잔에 부었어!!!",
+    "anchor_group_id": "gj5"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "pour",
+    "spelling_chunks": [
+      "p",
+      "pou",
+      "pour"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/pour/pour.master.svg",
+    "motionRecipePath": "motion_recipes/pour.motion.json",
+    "audioSpecPath": "assets/audio_tts/pour/pour.full.mp3",
+    "assetStatus": "generated"
+  }
+}

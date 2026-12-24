@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.infant.core.v1",
+  "word": "infant",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "유아",
+    "accepted_meanings_ko": [
+      "유아",
+      "아기",
+      "갓난아기",
+      "젖먹이",
+      "영아",
+      "신생아"
+    ],
+    "excluded_meanings_ko": [
+      "어린이",
+      "걸음마쟁이",
+      "장난감",
+      "부모",
+      "십대"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈɪnfənt",
+    "full_audio_asset_id": "assets/audio_tts/infant/infant.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈɪn",
+        "cumulative_spelling": "in",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈɪnfə",
+        "cumulative_spelling": "infa",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈɪnfənt",
+        "cumulative_spelling": "infant",
+        "audio_asset_id": "assets/audio_tts/infant/infant.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/infant/infant.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 거실, 크림색 러그 위 흰 아기 의자에 하늘색 배냇옷의 갓난아기가 기대 앉아 있음 (무표정) → 남색 소매의 내 손이 노란 딸랑이를 아기 눈앞에서 딸랑 흔듦 → 딸랑이가 왼쪽에서 오른쪽으로 움직이자 아기가 눈 · 입을 동그랗게 하고 짧은 두 팔을 앞으로 버둥 뻗음 (의자에서 못 일어남) → 아기 얼굴과 뻗은 손에 화면이 다가감 → 아기 몸 초록 윤곽 + \"유아\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "seat"
+        ],
+        "description_ko": "거실과 아기 의자",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "seat",
+          "hand"
+        ],
+        "description_ko": "딸랑이를 든 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "seat",
+          "hand",
+          "baby",
+          "link"
+        ],
+        "description_ko": "딸랑이에 두 팔을 뻗는 갓난아기 — 유아",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 9850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "딸랑이에 손을 뻗는 유아!!!",
+    "anchor_group_id": "baby"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "infant",
+    "spelling_chunks": [
+      "in",
+      "infa",
+      "infant"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/infant/infant.master.svg",
+    "motionRecipePath": "motion_recipes/infant.motion.json",
+    "audioSpecPath": "assets/audio_tts/infant/infant.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.upcoming.core.v1",
+  "word": "upcoming",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "다가오는",
+    "accepted_meanings_ko": [
+      "다가오는",
+      "곧 있을",
+      "앞으로 있을",
+      "임박한",
+      "곧 다가올"
+    ],
+    "excluded_meanings_ko": [
+      "지난",
+      "해마다 하는",
+      "바쁜",
+      "신나는"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈʌpkʌmɪŋ",
+    "full_audio_asset_id": "assets/audio_tts/upcoming/upcoming.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈʌp",
+        "cumulative_spelling": "up",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈʌpkʌm",
+        "cumulative_spelling": "upcom",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈʌpkʌmɪŋ",
+        "cumulative_spelling": "upcoming",
+        "audio_asset_id": "assets/audio_tts/upcoming/upcoming.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/upcoming/upcoming.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "위에서 비스듬히 본 동네 길, 아래쪽 우리 집 앞에 축구공을 든 소년, 위쪽 멀리 바퀴 넷 달린 작은 축구 경기장, 집 대문에 작은 달력 → 달력이 한 장 넘어갈 때마다 경기장이 한 블록씩 굴러 내려오며 커짐 (세 번) → 마지막 장이 넘어가자 경기장이 집 바로 앞에 끽 멈춰 화면 위쪽을 꽉 채움, 소년은 공을 든 채 올려다봄 (화면이 다가감) → 경기장 문은 아직 닫혀 있음 → 경기장 핑크 + 초록 막대 + \"다가오는\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "house",
+          "cal",
+          "boy"
+        ],
+        "description_ko": "동네 길 · 우리 집과 대문 달력 · 공을 든 소년",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "house",
+          "cal",
+          "boy"
+        ],
+        "description_ko": "달력이 넘어갈 때마다 굴러오는 멀리 작은 경기장",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "stadium",
+          "house",
+          "cal",
+          "boy",
+          "link"
+        ],
+        "description_ko": "집 바로 앞에 멈춰 화면을 채운 문 닫힌 경기장",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "경기 날이 코앞까지 다가오는 중!!!",
+    "anchor_group_id": "stadium"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "upcoming",
+    "spelling_chunks": [
+      "up",
+      "upcom",
+      "upcoming"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/upcoming/upcoming.master.svg",
+    "motionRecipePath": "motion_recipes/upcoming.motion.json",
+    "audioSpecPath": "assets/audio_tts/upcoming/upcoming.full.mp3",
+    "assetStatus": "generated"
+  }
+}

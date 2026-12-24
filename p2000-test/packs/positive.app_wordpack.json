@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.positive.core.v1",
+  "word": "positive",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "긍정적인",
+    "accepted_meanings_ko": [
+      "긍정적인",
+      "좋은",
+      "희망적인",
+      "낙관적인",
+      "격려하는"
+    ],
+    "excluded_meanings_ko": [
+      "친절한",
+      "자신감 있는",
+      "자랑스러운",
+      "도움이 되는",
+      "차분한"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈpɑzətɪv",
+    "full_audio_asset_id": "assets/audio_tts/positive/positive.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈpɑz",
+        "cumulative_spelling": "pos",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈpɑzə",
+        "cumulative_spelling": "posi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈpɑzətɪv",
+        "cumulative_spelling": "positive",
+        "audio_asset_id": "assets/audio_tts/positive/positive.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/positive/positive.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 음악실, 옆자리 보라 카디건 친구가 리코더를 불다 삑 → 리코더를 내리고 등이 굽음 → 모두 멈춤, 내 말풍선 \"앞부분 소리 진짜 맑았어! 한 번 더!\" → 말풍선이 쿠션처럼 부풀어 친구 등 뒤로 가 받쳐 올림, 등이 펴짐 → 친구가 맑게 불어 냄, 음표 셋 (노란 집중선) → 쿠션이 등 뒤에 붙은 채 끝까지 붐 → 친구 + 쿠션 핑크 윤곽 → 내 쪽에서 친구 어깨까지 초록 막대 + \"긍정적인\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "desk",
+          "stand"
+        ],
+        "description_ko": "음악실",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "desk",
+          "stand",
+          "cushion"
+        ],
+        "description_ko": "친구 등 뒤의 말풍선 쿠션",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "desk",
+          "stand",
+          "cushion",
+          "friend",
+          "notes",
+          "link"
+        ],
+        "description_ko": "말을 받고 등을 펴 다시 부는 친구",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 15600,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "좋은 쪽으로 보는 긍정적인 말!!!",
+    "anchor_group_id": "friend"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "positive",
+    "spelling_chunks": [
+      "pos",
+      "posi",
+      "positive"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/positive/positive.master.svg",
+    "motionRecipePath": "motion_recipes/positive.motion.json",
+    "audioSpecPath": "assets/audio_tts/positive/positive.full.mp3",
+    "assetStatus": "generated"
+  }
+}

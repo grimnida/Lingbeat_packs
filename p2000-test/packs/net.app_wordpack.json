@@ -1,0 +1,176 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.net.core.v1",
+  "word": "net",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "순(純)",
+    "accepted_meanings_ko": [
+      "순(純)",
+      "순",
+      "최종적인",
+      "최종의",
+      "공제 후의",
+      "실질적인"
+    ],
+    "excluded_meanings_ko": [
+      "총",
+      "남은",
+      "전체의",
+      "저축한",
+      "뺀"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "nɛt",
+    "full_audio_asset_id": "assets/audio_tts/net/net.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "n",
+        "cumulative_spelling": "n",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "nɛ",
+        "cumulative_spelling": "ne",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "nɛt",
+        "cumulative_spelling": "net",
+        "audio_asset_id": "assets/audio_tts/net/net.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/net/net.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭, 레모네이드 가판 위 나무 돈통에 동전 10개가 두 줄, 옆에 재료값 영수증, 오른쪽에 10칸이 다 찬 세로 막대 → 내 오른손이 동전 하나를 집어 영수증 위로 옮김 → 동전이 하나씩 모두 6개 영수증 쪽으로 빠져나가고 빈 자리에 점선 동그라미, 막대가 4칸으로 내려감 → 돈통에 동전 4개만 남은 순간 모두 멈춤 (화면이 돈통과 막대로 다가감) → 내 손이 영수증 쪽 동전을 화면 밖으로 밀어 냄 → 남은 동전 4개 핑크 + 초록 막대 + \"순(純)\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "receipt",
+          "box",
+          "gauge"
+        ],
+        "description_ko": "가판 위 돈통 · 영수증 · 10칸 막대",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "receipt",
+          "box",
+          "gauge",
+          "dots"
+        ],
+        "description_ko": "동전이 빠져나간 빈 자리",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "receipt",
+          "box",
+          "gauge",
+          "dots",
+          "c5",
+          "c6",
+          "c7",
+          "c8",
+          "link"
+        ],
+        "description_ko": "돈통에 남은 동전 4개와 4칸 막대",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12600,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "다 빼고 남은 순(純) 수입!!!",
+    "anchor_group_id": "c5"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "net",
+    "spelling_chunks": [
+      "n",
+      "ne",
+      "net"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/net/net.master.svg",
+    "motionRecipePath": "motion_recipes/net.motion.json",
+    "audioSpecPath": "assets/audio_tts/net/net.full.mp3",
+    "assetStatus": "generated"
+  }
+}

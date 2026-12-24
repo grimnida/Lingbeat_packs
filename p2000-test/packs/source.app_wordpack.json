@@ -1,0 +1,188 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.source.core.v1",
+  "word": "source",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "원천",
+    "accepted_meanings_ko": [
+      "원천",
+      "근원",
+      "공급원",
+      "출처",
+      "근원지",
+      "발원지"
+    ],
+    "excluded_meanings_ko": [
+      "강",
+      "공급",
+      "오아시스",
+      "비",
+      "관"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "sɔːrs",
+    "full_audio_asset_id": "assets/audio_tts/source/source.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "s",
+        "cumulative_spelling": "s",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "sɔːr",
+        "cumulative_spelling": "sour",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "sɔːrs",
+        "cumulative_spelling": "source",
+        "audio_asset_id": "assets/audio_tts/source/source.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/source/source.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "조금 위에서 본 숲 비탈: 이끼 낀 큰 바위, 아래쪽 어두운 틈, 마른 땅 → 바위 틈에서 맑은 물이 퐁퐁 솟아 앞의 돌 웅덩이를 채움 → 웅덩이가 넘쳐 물줄기 → 굽이 냇물이 비탈 아래로 · 냇가 풀이 일어섬 → 사슴 · 새 · 다람쥐가 차례로 와서 물을 마심 (모두 바위 쪽을 향함) → 물이 솟는 바위 틈으로 화면이 다가감 → 바위 틈 샘 초록 윤곽 + \"원천\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "gu0",
+          "gu1",
+          "gu2",
+          "gu3"
+        ],
+        "description_ko": "숲 비탈과 냇가 풀",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "gu0",
+          "gu1",
+          "gu2",
+          "gu3",
+          "creek0",
+          "creek1",
+          "creek2",
+          "deer",
+          "bird",
+          "squirrel"
+        ],
+        "description_ko": "냇물과 물 마시는 동물들",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "gu0",
+          "gu1",
+          "gu2",
+          "gu3",
+          "creek0",
+          "creek1",
+          "creek2",
+          "deer",
+          "bird",
+          "squirrel",
+          "rock",
+          "pool",
+          "spout",
+          "link"
+        ],
+        "description_ko": "물이 솟는 바위 틈과 웅덩이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11050,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "모든 물이 나오는 원천!!!",
+    "anchor_group_id": "rock"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "source",
+    "spelling_chunks": [
+      "s",
+      "sour",
+      "source"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/source/source.master.svg",
+    "motionRecipePath": "motion_recipes/source.motion.json",
+    "audioSpecPath": "assets/audio_tts/source/source.full.mp3",
+    "assetStatus": "generated"
+  }
+}

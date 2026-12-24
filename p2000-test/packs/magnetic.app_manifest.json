@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.magnetic.core.v1",
+  "word": "magnetic",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "magnetic.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/magnetic.motion.json",
+    "fallback_svg_path": "assets/images/magnetic/magnetic.master.svg",
+    "artboard": "magnetic",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/magnetic/magnetic.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/magnetic/magnetic.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/magnetic/magnetic.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/magnetic/magnetic.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "magnetic.app_wordpack.json",
+      "bytes": 4961,
+      "sha256": "dff476727d8fc29a0bdebb1f89436433fc709863a144fb84d8e32e3e4d0b09e7"
+    }
+  ]
+}

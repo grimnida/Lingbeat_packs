@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.stand-up-for.core.v1",
+  "word": "stand up for",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "옹호하다",
+    "accepted_meanings_ko": [
+      "옹호하다",
+      "지지하다",
+      "편들다",
+      "지키다",
+      "감싸다",
+      "변호하다"
+    ],
+    "excluded_meanings_ko": [
+      "굴복하다",
+      "무시하다",
+      "도망치다",
+      "놀리다",
+      "참다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "stænd ʌp fɔːr",
+    "full_audio_asset_id": "assets/audio_tts/stand-up-for/stand-up-for.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "stænd",
+        "cumulative_spelling": "stand",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "stænd ʌp",
+        "cumulative_spelling": "stand up",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "stænd ʌp fɔːr",
+        "cumulative_spelling": "stand up for",
+        "audio_asset_id": "assets/audio_tts/stand-up-for/stand-up-for.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/stand-up-for/stand-up-for.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "미술관 흰 벽 맨 아래에 손톱만 한 금색 액자 그림 (빨간 꽃) · 그 옆에 붓을 든 생쥐 → 나비넥타이를 맨 큰 개 셋이 다가와 그림을 내려다보며 앞발로 '내려라' 손짓 → 생쥐가 두 발로 벌떡 섬 → 그림 앞으로 걸어 나와 두 팔을 쫙 벌림 → 말풍선 \"이건 좋은 그림이야\" → 화면이 생쥐와 등 뒤 그림으로 다가가고 개 셋이 한 걸음 물러섬 → 생쥐 핑크 → 짧은 초록 화살표 + \"옹호하다\" → 작은 그림 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "painting"
+        ],
+        "description_ko": "미술관 벽의 작은 그림",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "painting",
+          "dogs"
+        ],
+        "description_ko": "그림을 내리라는 큰 개 셋",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "painting",
+          "dogs",
+          "mouse",
+          "link"
+        ],
+        "description_ko": "팔을 벌려 제 그림을 막아선 생쥐",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 16000,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "내 그림을 옹호해!!!",
+    "anchor_group_id": "painting"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "stand up for",
+    "spelling_chunks": [
+      "stand",
+      "stand up",
+      "stand up for"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/stand-up-for/stand-up-for.master.svg",
+    "motionRecipePath": "motion_recipes/stand-up-for.motion.json",
+    "audioSpecPath": "assets/audio_tts/stand-up-for/stand-up-for.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.deny.core.v1",
+  "word": "deny",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "부인하다",
+    "accepted_meanings_ko": [
+      "부인하다",
+      "부정하다",
+      "아니라고 하다",
+      "잡아떼다",
+      "인정하지 않다"
+    ],
+    "excluded_meanings_ko": [
+      "거절하다",
+      "인정하다",
+      "숨기다",
+      "탓하다",
+      "무시하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "dɪˈnaɪ",
+    "full_audio_asset_id": "assets/audio_tts/deny/deny.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "d",
+        "cumulative_spelling": "d",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "dɪ",
+        "cumulative_spelling": "de",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "dɪˈnaɪ",
+        "cumulative_spelling": "deny",
+        "audio_asset_id": "assets/audio_tts/deny/deny.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/deny/deny.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈높이로 본 부엌 식탁, 내 손이 은박 칸이 다 빈 빨강 초콜릿 상자를 식탁 가운데로 밂 → 식탁 건너 입가와 손가락에 초콜릿이 묻은 노랑 줄무늬 동생 \"나 아니야!\" → 두 손을 등 뒤로 숨기고 눈을 질끈 감고 고개를 세차게 세 번 저음 (화면이 얼굴과 빈 상자로 다가감) → 팔짱 끼고 고개를 홱 → 동생 핑크 → 초록 화살표 + \"부인하다\" → 빈 상자 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "table"
+        ],
+        "description_ko": "부엌 식탁",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "table",
+          "box"
+        ],
+        "description_ko": "은박 칸이 다 빈 초콜릿 상자",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "table",
+          "box",
+          "bro",
+          "link"
+        ],
+        "description_ko": "입가에 초콜릿을 묻힌 채 고개를 저은 동생",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 16000,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "먹은 걸 부인했어!!!",
+    "anchor_group_id": "box"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "deny",
+    "spelling_chunks": [
+      "d",
+      "de",
+      "deny"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/deny/deny.master.svg",
+    "motionRecipePath": "motion_recipes/deny.motion.json",
+    "audioSpecPath": "assets/audio_tts/deny/deny.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.force.core.v1",
+  "word": "force",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "힘",
+    "accepted_meanings_ko": [
+      "힘",
+      "물리력",
+      "작용하는 힘",
+      "당기는 힘"
+    ],
+    "excluded_meanings_ko": [
+      "물살",
+      "중력",
+      "파도",
+      "래프팅",
+      "사과"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "fɔːrs",
+    "full_audio_asset_id": "assets/audio_tts/force/force.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "f",
+        "cumulative_spelling": "f",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "fɔːr",
+        "cumulative_spelling": "for",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "fɔːrs",
+        "cumulative_spelling": "force",
+        "audio_asset_id": "assets/audio_tts/force/force.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/force/force.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "언덕 위 사과나무: 빨간 사과가 가지 끝에서 흔들리다 떨어지며 공중에 잠깐 멈춤 → 땅에서 물빛 투명한 큰 손이 솟아 사과를 쥠 → 땅 쪽으로 쭉 끌어내림 → 풀밭에 툭 닿고 손은 땅으로 스며듦 (흰 집중선) → 같은 손이 옆 가지 사과 둘에도 손가락을 뻗음 → 투명 손 초록 윤곽 + \"힘\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "tree"
+        ],
+        "description_ko": "언덕 위 사과나무",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "tree"
+        ],
+        "description_ko": "풀밭에 떨어진 사과",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "tree",
+          "apple",
+          "hreach",
+          "link"
+        ],
+        "description_ko": "사과를 끌어내리는 보이지 않는 손 — 힘",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10950,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "사과를 끌어당기는 힘!!!",
+    "anchor_group_id": "hreach"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "force",
+    "spelling_chunks": [
+      "f",
+      "for",
+      "force"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/force/force.master.svg",
+    "motionRecipePath": "motion_recipes/force.motion.json",
+    "audioSpecPath": "assets/audio_tts/force/force.full.mp3",
+    "assetStatus": "generated"
+  }
+}

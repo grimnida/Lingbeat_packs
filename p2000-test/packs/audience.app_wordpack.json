@@ -1,0 +1,173 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.audience.core.v1",
+  "word": "audience",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "관중",
+    "accepted_meanings_ko": [
+      "관중",
+      "청중",
+      "관객",
+      "시청자",
+      "객석",
+      "보는 사람들"
+    ],
+    "excluded_meanings_ko": [
+      "군중",
+      "무대",
+      "연주자",
+      "팬",
+      "음악회"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈɔːdiəns",
+    "full_audio_asset_id": "assets/audio_tts/audience/audience.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈɔː",
+        "cumulative_spelling": "au",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈɔːdi",
+        "cumulative_spelling": "audi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈɔːdiəns",
+        "cumulative_spelling": "audience",
+        "audio_asset_id": "assets/audio_tts/audience/audience.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/audience/audience.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 학교 강당 무대 위 피아노 의자: 내 두 손이 무릎 위 · 앞은 닫힌 붉은 커튼 → 커튼이 양쪽으로 열림 → 어둡던 객석에 빛이 퍼지며 앞줄 · 가운데 · 뒷줄이 차례로 드러남, 의자에 앉은 사람들이 모두 이쪽을 봄 (화면이 객석 전체로 다가감) · 내 손가락이 살짝 떨림 → 앞줄 아이 하나가 몸을 앞으로 기울임 → 객석 사람들 무리 초록 윤곽 + \"관중\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "cur",
+          "piano"
+        ],
+        "description_ko": "강당 무대 커튼과 피아노",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "cur",
+          "piano",
+          "hands"
+        ],
+        "description_ko": "무릎 위 내 두 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "cur",
+          "piano",
+          "hands",
+          "row_b",
+          "row_m",
+          "row_f",
+          "kid",
+          "link"
+        ],
+        "description_ko": "줄지어 앉아 이쪽을 보는 객석 사람들",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10050,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "모두 나를 보는 관중!!!",
+    "anchor_group_id": "row_f"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "audience",
+    "spelling_chunks": [
+      "au",
+      "audi",
+      "audience"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/audience/audience.master.svg",
+    "motionRecipePath": "motion_recipes/audience.motion.json",
+    "audioSpecPath": "assets/audio_tts/audience/audience.full.mp3",
+    "assetStatus": "generated"
+  }
+}

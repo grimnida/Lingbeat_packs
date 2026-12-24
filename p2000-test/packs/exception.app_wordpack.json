@@ -1,0 +1,188 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.exception.core.v1",
+  "word": "exception",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "예외",
+    "accepted_meanings_ko": [
+      "예외",
+      "예외적인 것",
+      "특례",
+      "예외적인 경우"
+    ],
+    "excluded_meanings_ko": [
+      "차이",
+      "허락",
+      "배제",
+      "규칙",
+      "사고"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ɪkˈsɛpʃən",
+    "full_audio_asset_id": "assets/audio_tts/exception/exception.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ɪk",
+        "cumulative_spelling": "ex",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ɪkˈsɛp",
+        "cumulative_spelling": "excep",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ɪkˈsɛpʃən",
+        "cumulative_spelling": "exception",
+        "audio_asset_id": "assets/audio_tts/exception/exception.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/exception/exception.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "긴 나무 탁자 위에 똑같은 빨간 도미노 15개가 한 줄 · 화면 아래 내 검지 → 검지가 첫 도미노를 톡 → 도미노가 차례로 탁 탁 쓰러짐 · 아홉째만 처음 모습 그대로 꼿꼿이 서 있고 물결은 열째로 넘어가 끝까지 → 누운 14개 사이에 선 한 개로 화면이 다가감 (흰 집중선) → 물러나 줄 — 누운 줄 가운데 하나만 서 있음 → 서 있는 도미노 초록 윤곽 + \"예외\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "빈 나무 탁자",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "dom_dn_01",
+          "dom_dn_02",
+          "dom_dn_03",
+          "dom_dn_04",
+          "dom_dn_05",
+          "dom_dn_06",
+          "dom_dn_07",
+          "dom_dn_08",
+          "dom_dn_10",
+          "dom_dn_11",
+          "dom_dn_12",
+          "dom_dn_13",
+          "dom_dn_14",
+          "dom_dn_15"
+        ],
+        "description_ko": "쓰러진 도미노 줄",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "dom_dn_01",
+          "dom_dn_02",
+          "dom_dn_03",
+          "dom_dn_04",
+          "dom_dn_05",
+          "dom_dn_06",
+          "dom_dn_07",
+          "dom_dn_08",
+          "dom_dn_10",
+          "dom_dn_11",
+          "dom_dn_12",
+          "dom_dn_13",
+          "dom_dn_14",
+          "dom_dn_15",
+          "dom_up_09",
+          "link"
+        ],
+        "description_ko": "누운 줄 가운데 혼자 서 있는 도미노 하나 — 예외",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11050,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "혼자 서 있는 예외!!!",
+    "anchor_group_id": "dom_up_09"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "exception",
+    "spelling_chunks": [
+      "ex",
+      "excep",
+      "exception"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/exception/exception.master.svg",
+    "motionRecipePath": "motion_recipes/exception.motion.json",
+    "audioSpecPath": "assets/audio_tts/exception/exception.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.be-responsible-for.core.v1",
+  "word": "be responsible for",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "책임이 있다",
+    "accepted_meanings_ko": [
+      "책임이 있다",
+      "책임지다",
+      "맡고 있다",
+      "책임을 지다",
+      "~의 원인이 되다"
+    ],
+    "excluded_meanings_ko": [
+      "돌보다",
+      "치우다",
+      "탓하다",
+      "사과하다",
+      "산책시키다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "bi rɪˈspɑːnsəbəl fɔːr",
+    "full_audio_asset_id": "assets/audio_tts/be-responsible-for/be-responsible-for.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "bi rɪ",
+        "cumulative_spelling": "be re",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "bi rɪˈspɑːnsəbəl",
+        "cumulative_spelling": "be responsible",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "bi rɪˈspɑːnsəbəl fɔːr",
+        "cumulative_spelling": "be responsible for",
+        "audio_asset_id": "assets/audio_tts/be-responsible-for/be-responsible-for.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/be-responsible-for/be-responsible-for.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "집 앞 골목, 엄마가 강아지 목줄을 소녀에게 건네고 들어감 → 강아지가 이웃집 화분으로 달려가 넘어뜨려 흙이 쏟아짐 → 이웃 아주머니가 창문에서 내다봄 → 소녀가 화분으로 가 쪼그려 앉아 두 손으로 흙을 담아 화분을 세움 (화면이 소녀 손 · 화분 · 강아지로 다가감) → 소녀가 일어나 고개 숙여 인사, 강아지는 소녀 발 옆에 앉음 → 목줄 쥔 소녀 손 핑크 → 초록 화살표 + \"책임이 있다\" → 강아지 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "win"
+        ],
+        "description_ko": "집 앞 골목과 이웃집 창문",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "win",
+          "pot"
+        ],
+        "description_ko": "다시 세운 이웃집 화분",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "win",
+          "pot",
+          "girl",
+          "dog",
+          "link"
+        ],
+        "description_ko": "목줄을 쥔 소녀와 그 옆에 앉은 강아지",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13100,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "강아지는 내가 책임이 있어!!!",
+    "anchor_group_id": "dog"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "be responsible for",
+    "spelling_chunks": [
+      "be re",
+      "be responsible",
+      "be responsible for"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/be-responsible-for/be-responsible-for.master.svg",
+    "motionRecipePath": "motion_recipes/be-responsible-for.motion.json",
+    "audioSpecPath": "assets/audio_tts/be-responsible-for/be-responsible-for.full.mp3",
+    "assetStatus": "generated"
+  }
+}

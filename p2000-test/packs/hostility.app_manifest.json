@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.hostility.core.v1",
+  "word": "hostility",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "hostility.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/hostility.motion.json",
+    "fallback_svg_path": "assets/images/hostility/hostility.master.svg",
+    "artboard": "hostility",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/hostility/hostility.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/hostility/hostility.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/hostility/hostility.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/hostility/hostility.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "hostility.app_wordpack.json",
+      "bytes": 4875,
+      "sha256": "96d6140bba39649771d1379ec5da587d8331517729684d9c690d908cd835d0f6"
+    }
+  ]
+}

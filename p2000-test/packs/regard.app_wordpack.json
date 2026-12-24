@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.regard.core.v1",
+  "word": "regarding",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "~에 관하여",
+    "accepted_meanings_ko": [
+      "~에 관하여",
+      "~에 대하여",
+      "~에 관해서",
+      "~에 관한",
+      "~와 관련하여"
+    ],
+    "excluded_meanings_ko": [
+      "~ 때문에",
+      "~ 대신에",
+      "전달하다",
+      "보고하다",
+      "첨부하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "rɪˈɡɑːrdɪŋ",
+    "full_audio_asset_id": "assets/audio_tts/regard/regard.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "rɪ",
+        "cumulative_spelling": "re",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "rɪˈɡɑːr",
+        "cumulative_spelling": "regar",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "rɪˈɡɑːrdɪŋ",
+        "cumulative_spelling": "regarding",
+        "audio_asset_id": "assets/audio_tts/regard/regard.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/regard/regard.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 내 책상 위, 크림색 빈 편지지 (가로줄 4개) 옆에 앞바퀴가 빠진 빨간 자전거 사진 → 내 손 쪽에서 말풍선 \"이 일 때문에 쓴다\" → 내 손이 사진을 집어 편지지 맨 위에 은색 클립으로 꽂음 → 편지지의 줄 4개가 위에서부터 하나씩 채워지고 줄마다 끝에 작은 자전거 · 빠진 바퀴 그림이 붙음 → 사진과 편지 줄들 (화면이 다가감) → 편지지 핑크 → 편지지에서 사진 속 자전거까지 초록 막대 + \"~에 관하여\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "책상",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "letter"
+        ],
+        "description_ko": "빈 편지지",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "letter",
+          "photo",
+          "clip",
+          "ln0",
+          "ln1",
+          "ln2",
+          "ln3",
+          "ic0",
+          "ic1",
+          "ic2",
+          "ic3",
+          "link"
+        ],
+        "description_ko": "자전거 사진을 꽂고 줄마다 자전거 일로 채운 편지",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14400,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "자전거 일에 관하여 쓴 편지!!!",
+    "anchor_group_id": "photo"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "regarding",
+    "spelling_chunks": [
+      "re",
+      "regar",
+      "regarding"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/regard/regard.master.svg",
+    "motionRecipePath": "motion_recipes/regard.motion.json",
+    "audioSpecPath": "assets/audio_tts/regard/regard.full.mp3",
+    "assetStatus": "generated"
+  }
+}

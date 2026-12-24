@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.latter.core.v1",
+  "word": "latter",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "후자",
+    "accepted_meanings_ko": [
+      "후자",
+      "후자의",
+      "둘째 것",
+      "나중 것",
+      "뒤의 것"
+    ],
+    "excluded_meanings_ko": [
+      "전자",
+      "첫째",
+      "전체",
+      "고르다",
+      "둘 다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈlætər",
+    "full_audio_asset_id": "assets/audio_tts/latter/latter.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈlæ",
+        "cumulative_spelling": "la",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈlæt",
+        "cumulative_spelling": "lat",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈlætər",
+        "cumulative_spelling": "latter",
+        "audio_asset_id": "assets/audio_tts/latter/latter.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/latter/latter.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "작은 무대, 마술사 앞에 검은 모자 → 첫째로 하얀 비둘기가 모자에서 나와 왼쪽 횃대에 앉음 (작은 1) → 둘째로 모자에서 코끼리 코 · 머리 · 몸 전체가 차례로 나와 오른쪽에 섬 (작은 2) → 모두 멈춤, 마술사 말풍선에 비둘기 그림과 코끼리 그림이 차례로 뜨고 비둘기 그림은 흐려지고 코끼리 그림만 또렷 → 지팡이가 실제 코끼리를 톡 (화면이 다가감) → 실제 코끼리 초록 윤곽 + \"후자\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "mag",
+          "hat"
+        ],
+        "description_ko": "무대의 마술사와 검은 모자",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "mag",
+          "hat",
+          "dove"
+        ],
+        "description_ko": "첫째로 나온 비둘기 (1)",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "mag",
+          "hat",
+          "dove",
+          "eleph",
+          "bubble",
+          "pdove",
+          "peleph",
+          "link"
+        ],
+        "description_ko": "둘째로 나온 코끼리 (2) · 말풍선 둘째 그림만 또렷",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10650,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "둘 중 뒤에 말한 것, 후자!!!",
+    "anchor_group_id": "eleph"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "latter",
+    "spelling_chunks": [
+      "la",
+      "lat",
+      "latter"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/latter/latter.master.svg",
+    "motionRecipePath": "motion_recipes/latter.motion.json",
+    "audioSpecPath": "assets/audio_tts/latter/latter.full.mp3",
+    "assetStatus": "generated"
+  }
+}

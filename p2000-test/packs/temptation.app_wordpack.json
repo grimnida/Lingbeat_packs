@@ -1,0 +1,171 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.temptation.core.v1",
+  "word": "temptation",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "유혹",
+    "accepted_meanings_ko": [
+      "유혹",
+      "유혹하는 것",
+      "끌림",
+      "꾐",
+      "미끼"
+    ],
+    "excluded_meanings_ko": [
+      "주의 산만",
+      "욕구",
+      "중독",
+      "호기심",
+      "망설임"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˌtɛmpˈteɪʃən",
+    "full_audio_asset_id": "assets/audio_tts/temptation/temptation.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈtɛmp",
+        "cumulative_spelling": "temp",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˌtɛmpˈteɪ",
+        "cumulative_spelling": "tempta",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˌtɛmpˈteɪʃən",
+        "cumulative_spelling": "temptation",
+        "audio_asset_id": "assets/audio_tts/temptation/temptation.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/temptation/temptation.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 책상: 내 오른손이 연필로 문제집을 풂 · 오른쪽 위에 엎어진 휴대폰 → 휴대폰이 뒤집혀 켜지고 화면에서 말랑한 주황 빛 밧줄이 쑥 뻗어 나옴 → 밧줄이 내 손목을 감아 휴대폰 쪽으로 당김 · 연필이 빠져 떨어지고 왼손이 책상 모서리를 꽉 잡음 → 밧줄이 팽팽 · 손끝이 화면 한 뼘 앞에서 멈춤 (화면이 다가감 · 주황 톱니) → 팽팽한 밧줄과 버티는 왼손 → 휴대폰 + 빛 밧줄 초록 윤곽 + \"유혹\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "book",
+          "pencil"
+        ],
+        "description_ko": "책상 위 문제집 · 떨어진 연필",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "book",
+          "pencil",
+          "hgrip"
+        ],
+        "description_ko": "책상 모서리를 꽉 잡은 왼손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "book",
+          "pencil",
+          "hgrip",
+          "hpull",
+          "rope",
+          "phone",
+          "link"
+        ],
+        "description_ko": "손목을 감아 당기는 켜진 휴대폰과 빛 밧줄 — 유혹",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10250,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "손을 끌어당기는 휴대폰의 유혹!!!",
+    "anchor_group_id": "phone"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "temptation",
+    "spelling_chunks": [
+      "temp",
+      "tempta",
+      "temptation"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/temptation/temptation.master.svg",
+    "motionRecipePath": "motion_recipes/temptation.motion.json",
+    "audioSpecPath": "assets/audio_tts/temptation/temptation.full.mp3",
+    "assetStatus": "generated"
+  }
+}

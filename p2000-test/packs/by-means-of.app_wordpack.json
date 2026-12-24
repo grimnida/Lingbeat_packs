@@ -1,0 +1,176 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.by-means-of.core.v1",
+  "word": "by means of",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adverb",
+    "core_meaning_ko": "~의 도움으로",
+    "accepted_meanings_ko": [
+      "~의 도움으로",
+      "~을 써서",
+      "~으로",
+      "~에 의해",
+      "~을 통해",
+      "~을 이용해"
+    ],
+    "excluded_meanings_ko": [
+      "~덕분에",
+      "~위에",
+      "~에도 불구하고",
+      "~대신에",
+      "~앞에"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "baɪ miːnz əv",
+    "full_audio_asset_id": "assets/audio_tts/by-means-of/by-means-of.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "baɪ",
+        "cumulative_spelling": "by",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "baɪ miːnz",
+        "cumulative_spelling": "by means",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "baɪ miːnz əv",
+        "cumulative_spelling": "by means of",
+        "audio_asset_id": "assets/audio_tts/by-means-of/by-means-of.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/by-means-of/by-means-of.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "부엌: 높은 선반 위 쿠키 유리병 · 아이가 까치발로 손을 쭉 뻗지만 손끝과 병 사이가 크게 빔 → 폴짝 뛰어도 안 닿음 → 기린이 긴 목을 들이밀고 머리를 바닥까지 낮춤 → 아이가 기린 머리 위 뿔 사이에 올라앉음 → 기린이 목을 천천히 세우고 아이가 승강기처럼 올라가 빈틈이 없어지며 손이 병을 잡음 (화면이 기린 목 · 아이 · 병으로 다가감) → 아이가 병을 안음 → 아이 핑크 → 아이에서 기린 목까지 초록 막대 + \"~의 도움으로\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "sky",
+          "window",
+          "counter",
+          "shelf"
+        ],
+        "description_ko": "부엌 창 · 조리대 · 높은 선반",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "sky",
+          "window",
+          "counter",
+          "shelf",
+          "gir"
+        ],
+        "description_ko": "곧게 선 기린 목",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "sky",
+          "window",
+          "counter",
+          "shelf",
+          "gir",
+          "kid",
+          "link"
+        ],
+        "description_ko": "기린 머리에 올라앉아 쿠키 병을 안은 아이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13700,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "기린의 도움으로 쿠키 병을 잡았어!!!",
+    "anchor_group_id": "gir"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "by means of",
+    "spelling_chunks": [
+      "by",
+      "by means",
+      "by means of"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/by-means-of/by-means-of.master.svg",
+    "motionRecipePath": "motion_recipes/by-means-of.motion.json",
+    "audioSpecPath": "assets/audio_tts/by-means-of/by-means-of.full.mp3",
+    "assetStatus": "generated"
+  }
+}

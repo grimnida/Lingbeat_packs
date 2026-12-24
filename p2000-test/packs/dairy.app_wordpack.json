@@ -1,0 +1,178 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.dairy.core.v1",
+  "word": "dairy",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "유제품의",
+    "accepted_meanings_ko": [
+      "유제품의",
+      "우유로 만든",
+      "낙농의",
+      "낙농업의",
+      "유제품"
+    ],
+    "excluded_meanings_ko": [
+      "냉동의",
+      "유기농의",
+      "신선한",
+      "달콤한",
+      "통조림의"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈdɛri",
+    "full_audio_asset_id": "assets/audio_tts/dairy/dairy.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈdɛ",
+        "cumulative_spelling": "dai",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈdɛr",
+        "cumulative_spelling": "dair",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈdɛri",
+        "cumulative_spelling": "dairy",
+        "audio_asset_id": "assets/audio_tts/dairy/dairy.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/dairy/dairy.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "마트, 1인칭 화면 아래 카트와 내 손, 채소 칸 · 생선 칸을 지나 맨 뒤 흰 냉장 진열대 (위에 작은 젖소 그림) 앞에 섬 → 우유 한 통을 카트에 담음 → 구멍 난 치즈 → 은박 버터 → 요거트 넷 묶음, 담을 때마다 우유 방울 무늬가 퐁 → 카트 속 네 가지 위에 같은 우유 방울이 동시에 뜸 (화면이 다가감) → 네 가지 핑크 윤곽 → 아래 초록 막대 + \"유제품의\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "shelf",
+          "cart"
+        ],
+        "description_ko": "마트 냉장 진열대와 카트",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "shelf",
+          "cart",
+          "dmilk",
+          "dcheese",
+          "dbutter",
+          "dyog"
+        ],
+        "description_ko": "담을 때마다 뜨는 우유 방울",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "shelf",
+          "cart",
+          "dmilk",
+          "dcheese",
+          "dbutter",
+          "dyog",
+          "milk",
+          "cheese",
+          "butter",
+          "yog",
+          "link"
+        ],
+        "description_ko": "우유 · 치즈 · 버터 · 요거트 네 가지",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13400,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "모두 우유로 만든, 유제품의!!!",
+    "anchor_group_id": "milk"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "dairy",
+    "spelling_chunks": [
+      "dai",
+      "dair",
+      "dairy"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/dairy/dairy.master.svg",
+    "motionRecipePath": "motion_recipes/dairy.motion.json",
+    "audioSpecPath": "assets/audio_tts/dairy/dairy.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.liable.core.v1",
+  "word": "liable",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "책임이 있는",
+    "accepted_meanings_ko": [
+      "책임이 있는",
+      "법적 책임이 있는",
+      "책임져야 하는",
+      "배상 책임이 있는",
+      "변상할 책임이 있는",
+      "책임 있는"
+    ],
+    "excluded_meanings_ko": [
+      "미안한",
+      "부주의한",
+      "가난한",
+      "친절한",
+      "화난"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈlaɪəbəl",
+    "full_audio_asset_id": "assets/audio_tts/liable/liable.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈlaɪ",
+        "cumulative_spelling": "li",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈlaɪə",
+        "cumulative_spelling": "lia",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈlaɪəbəl",
+        "cumulative_spelling": "liable",
+        "audio_asset_id": "assets/audio_tts/liable/liable.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/liable/liable.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "강변 잔디밭 옆모습: 청년이 빨간 목줄을 쥐고 큰 개와 걷고, 앞 돗자리에 아주머니가 케이크 상자를 펴 놓음 → 개가 줄을 팽팽히 당기며 뛰어들어 케이크를 엎음 (청년은 케이크에 안 닿음) → 아주머니가 가리키고 화면이 케이크 → 개 → 줄 → 청년 손으로 따라감 → 청년이 고개를 숙이고 줄을 쥔 채 다가가 아주머니 손바닥에 지폐를 건넴, 개는 옆에 앉아 딴청 (화면이 두 손으로 다가감 · 흰 집중선) → 청년 핑크 + 아래 막대 + \"책임이 있는\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "cake",
+          "woman"
+        ],
+        "description_ko": "엎어진 케이크 · 돗자리의 아주머니",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "cake",
+          "woman",
+          "dog",
+          "leash"
+        ],
+        "description_ko": "앉은 개와 빨간 목줄",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "cake",
+          "woman",
+          "dog",
+          "leash",
+          "man",
+          "link"
+        ],
+        "description_ko": "줄을 쥔 채 지폐를 건네는 청년",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13900,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "줄을 쥔 내가 물어 줘야지, 책임이 있는!!!",
+    "anchor_group_id": "man"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "liable",
+    "spelling_chunks": [
+      "li",
+      "lia",
+      "liable"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/liable/liable.master.svg",
+    "motionRecipePath": "motion_recipes/liable.motion.json",
+    "audioSpecPath": "assets/audio_tts/liable/liable.full.mp3",
+    "assetStatus": "generated"
+  }
+}

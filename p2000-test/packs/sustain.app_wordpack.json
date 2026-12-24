@@ -1,0 +1,174 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.sustain.core.v1",
+  "word": "sustain",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "지속시키다",
+    "accepted_meanings_ko": [
+      "지속시키다",
+      "유지하다",
+      "계속하게 하다",
+      "이어 가다",
+      "지탱하다"
+    ],
+    "excluded_meanings_ko": [
+      "시작하다",
+      "빠르게 하다",
+      "치다",
+      "균형을 잡다",
+      "구하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "səˈsteɪn",
+    "full_audio_asset_id": "assets/audio_tts/sustain/sustain.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "sə",
+        "cumulative_spelling": "su",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "səs",
+        "cumulative_spelling": "sus",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "səˈsteɪn",
+        "cumulative_spelling": "sustain",
+        "audio_asset_id": "assets/audio_tts/sustain/sustain.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/sustain/sustain.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 빈 무대 (회색 커튼): 가는 은색 막대 여섯 개 위에서 흰 접시가 돎 → 왼쪽 접시 셋이 느려지며 기울어 흔들림 → 내 오른손이 막대 셋을 톡 톡 톡 → 셋이 다시 곧게 돎 → 오른쪽 셋이 흔들림 → 손이 톡 톡 톡 → 여섯 접시가 모두 나란히 계속 돎, 하나도 떨어지지 않음 (흰 집중선) → 내 손 핑크 → 초록 화살표 + \"지속시키다\" → 접시 여섯 개 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "curtain",
+          "poles"
+        ],
+        "description_ko": "빈 무대와 막대",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "curtain",
+          "poles",
+          "hand"
+        ],
+        "description_ko": "왼쪽 접시 셋",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "curtain",
+          "poles",
+          "hand",
+          "p0",
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "link"
+        ],
+        "description_ko": "손으로 톡톡 쳐서 계속 돌게 한 접시 여섯 개와 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 18300,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "접시 돌기를 지속시켰어!!!",
+    "anchor_group_id": "p3"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "sustain",
+    "spelling_chunks": [
+      "su",
+      "sus",
+      "sustain"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/sustain/sustain.master.svg",
+    "motionRecipePath": "motion_recipes/sustain.motion.json",
+    "audioSpecPath": "assets/audio_tts/sustain/sustain.full.mp3",
+    "assetStatus": "generated"
+  }
+}

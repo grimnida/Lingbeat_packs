@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.trigger.core.v1",
+  "word": "trigger",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "촉발시키다",
+    "accepted_meanings_ko": [
+      "촉발시키다",
+      "일으키다",
+      "유발하다",
+      "촉발하다",
+      "불러일으키다"
+    ],
+    "excluded_meanings_ko": [
+      "재채기하다",
+      "불다",
+      "간지럽히다",
+      "퍼뜨리다",
+      "원인이 되다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈtrɪɡər",
+    "full_audio_asset_id": "assets/audio_tts/trigger/trigger.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈtrɪɡ",
+        "cumulative_spelling": "trig",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈtrɪɡə",
+        "cumulative_spelling": "trigge",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈtrɪɡər",
+        "cumulative_spelling": "trigger",
+        "audio_asset_id": "assets/audio_tts/trigger/trigger.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/trigger/trigger.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "옆에서 본 식탁: 연보라 셔츠 소년이 수프 그릇 앞에서 은색 후추통을 흔들어 검은 가루를 뿌림 → 검은 가루 한 점 (작은 흰 고리) 이 둥실 떠올라 코끝으로 → 코끝에 닿자 눈을 감고 고개가 뒤로 젖혀짐 → 입에서 큰 재채기 바람이 확 터져 나와 냅킨 · 빵 부스러기가 앞으로 날아감 → 코끝의 아주 작은 점과 화면 반을 덮은 바람 덩어리 (화면이 다가감) → 후춧가루 한 점 핑크 → 초록 화살표 + \"촉발시키다\" → 재채기 바람 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bowl",
+          "table"
+        ],
+        "description_ko": "식탁과 수프 그릇",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bowl",
+          "table",
+          "boy"
+        ],
+        "description_ko": "식탁에 앉은 소년",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "bowl",
+          "table",
+          "boy",
+          "napkin",
+          "crumb",
+          "wind",
+          "speck",
+          "link"
+        ],
+        "description_ko": "코끝의 작은 후춧가루 한 점과 입에서 터져 나온 큰 재채기 바람",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13100,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "작은 가루가 큰 재채기를 촉발시켰어!!!",
+    "anchor_group_id": "wind"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "trigger",
+    "spelling_chunks": [
+      "trig",
+      "trigge",
+      "trigger"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/trigger/trigger.master.svg",
+    "motionRecipePath": "motion_recipes/trigger.motion.json",
+    "audioSpecPath": "assets/audio_tts/trigger/trigger.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.instant.core.v1",
+  "word": "instant",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "instant.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/instant.motion.json",
+    "fallback_svg_path": "assets/images/instant/instant.master.svg",
+    "artboard": "instant",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/instant/instant.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/instant/instant.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/instant/instant.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/instant/instant.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "instant.app_wordpack.json",
+      "bytes": 4656,
+      "sha256": "caf8eeb27613ad01490c685a3e2d41908c6eff74e9a7f90e8ba73034182a3864"
+    }
+  ]
+}

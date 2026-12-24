@@ -1,0 +1,175 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.boast.core.v1",
+  "word": "boast",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "자랑하다",
+    "accepted_meanings_ko": [
+      "자랑하다",
+      "뽐내다",
+      "자랑스럽게 말하다",
+      "으스대다"
+    ],
+    "excluded_meanings_ko": [
+      "보여 주다",
+      "칭찬하다",
+      "과장하다",
+      "이기다",
+      "축하하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "boʊst",
+    "full_audio_asset_id": "assets/audio_tts/boast/boast.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "b",
+        "cumulative_spelling": "b",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "boʊ",
+        "cumulative_spelling": "boa",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "boʊst",
+        "cumulative_spelling": "boast",
+        "audio_asset_id": "assets/audio_tts/boast/boast.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/boast/boast.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "동네 카페 야외 나무 탁자: 주황 카디건 엄마와 이웃 아주머니 둘이 앉아 이야기함 · 엄마 옆에 아이 체육복 가방 → 엄마가 가방에서 리본 달린 금메달을 꺼내 높이 듦 → 말풍선 \"우리 애가 1등 했잖아요~!\" → 엄마가 벌떡 일어나 가슴을 펴고 메달을 이웃에게 한 번씩 돌려 보임 · 반짝임 한 점 (화면이 엄마 얼굴과 메달로 다가감) → 엄마 핑크 → 초록 화살표 + \"자랑하다\" → 메달 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "table",
+          "bag",
+          "nb_a",
+          "nb_b"
+        ],
+        "description_ko": "카페 탁자와 이웃 둘",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "table",
+          "bag",
+          "nb_a",
+          "nb_b",
+          "mom"
+        ],
+        "description_ko": "일어선 엄마",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "table",
+          "bag",
+          "nb_a",
+          "nb_b",
+          "mom",
+          "medal",
+          "spark",
+          "link"
+        ],
+        "description_ko": "엄마가 높이 든 아이의 금메달",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 15700,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "아이 메달을 자랑했어!!!",
+    "anchor_group_id": "medal"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "boast",
+    "spelling_chunks": [
+      "b",
+      "boa",
+      "boast"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/boast/boast.master.svg",
+    "motionRecipePath": "motion_recipes/boast.motion.json",
+    "audioSpecPath": "assets/audio_tts/boast/boast.full.mp3",
+    "assetStatus": "generated"
+  }
+}

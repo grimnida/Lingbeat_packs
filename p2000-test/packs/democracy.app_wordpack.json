@@ -1,0 +1,189 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.democracy.core.v1",
+  "word": "democracy",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "민주주의",
+    "accepted_meanings_ko": [
+      "민주주의",
+      "민주 정치",
+      "민주 국가",
+      "국민 주권",
+      "민주제"
+    ],
+    "excluded_meanings_ko": [
+      "선거",
+      "평등",
+      "공동체",
+      "자유",
+      "정부"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "dɪˈmɑːkrəsi",
+    "full_audio_asset_id": "assets/audio_tts/democracy/democracy.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "dɪ",
+        "cumulative_spelling": "de",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "dɪˈmɑːk",
+        "cumulative_spelling": "democ",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "dɪˈmɑːkrəsi",
+        "cumulative_spelling": "democracy",
+        "audio_asset_id": "assets/audio_tts/democracy/democracy.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/democracy/democracy.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "정면, 돌계단 위 높은 왕좌에 큰 금빛 왕관 · 붉은 망토의 왕이 앉아 있고 계단 아래 차림이 서로 다른 8명이 고개를 숙이고 섬 → 8명이 고개를 들고 한 사람씩 손을 높이 듦 → 왕 머리 위 왕관이 떠올라 톡톡 갈라지고 조각들이 날아가 사람들 머리 위에 똑같은 작은 금빛 왕관으로 내려앉음 · 왕은 맨머리로 내려와 줄 끝에 섬 → 작은 왕관을 쓴 9명이 같은 높이에 나란히, 빈 왕좌는 회색 (화면이 다가감) → 서로 끄덕임 → 작은 왕관을 쓴 9명 무리 초록 윤곽 + 위에 \"민주주의\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "throne"
+        ],
+        "description_ko": "돌계단 위 왕좌",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "throne",
+          "p0",
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p6",
+          "p7"
+        ],
+        "description_ko": "계단 아래 사람들",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "throne",
+          "p0",
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p6",
+          "p7",
+          "king",
+          "cr0",
+          "cr1",
+          "cr2",
+          "cr3",
+          "cr4",
+          "cr5",
+          "cr6",
+          "cr7",
+          "cr8",
+          "link"
+        ],
+        "description_ko": "똑같은 작은 왕관을 쓰고 나란히 선 9명",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11350,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "모두가 주인인 민주주의!!!",
+    "anchor_group_id": "king"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "democracy",
+    "spelling_chunks": [
+      "de",
+      "democ",
+      "democracy"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/democracy/democracy.master.svg",
+    "motionRecipePath": "motion_recipes/democracy.motion.json",
+    "audioSpecPath": "assets/audio_tts/democracy/democracy.full.mp3",
+    "assetStatus": "generated"
+  }
+}

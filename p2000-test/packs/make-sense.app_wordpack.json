@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.make-sense.core.v1",
+  "word": "make sense",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "의미가 통하다",
+    "accepted_meanings_ko": [
+      "의미가 통하다",
+      "말이 되다",
+      "타당하다",
+      "앞뒤가 맞다",
+      "이치에 맞다"
+    ],
+    "excluded_meanings_ko": [
+      "이해하다",
+      "설명하다",
+      "동의하다",
+      "풀다",
+      "혼란스럽게 하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "meɪk sens",
+    "full_audio_asset_id": "assets/audio_tts/make-sense/make-sense.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "meɪk",
+        "cumulative_spelling": "make",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "meɪk sen",
+        "cumulative_spelling": "make sen",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "meɪk sens",
+        "cumulative_spelling": "make sense",
+        "audio_asset_id": "assets/audio_tts/make-sense/make-sense.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/make-sense/make-sense.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "빈 교실, 왼쪽 흰 보드 앞에 마커를 든 친구 · 오른쪽 책상에 앉은 나 (머리 위 굽은 물음표) → 친구가 보드 첫 칸에 구름 · 둘째 칸에 빗방울 · 셋째 칸에 물웅덩이 진 운동장을 차례로 그림 → 셋째 칸이 다 그려지자 내 머리 위 물음표가 펴져 느낌표가 되고 고개를 크게 끄덕임 (화면이 보드 셋째 칸과 내 머리로 다가감) → 내가 공책에 같은 세 칸을 따라 그림 → 보드 세 칸 그림 핑크 윤곽 → 보드 셋째 칸에서 내 머리까지 초록 막대 + \"의미가 통하다\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "friend"
+        ],
+        "description_ko": "빈 교실과 마커를 든 친구",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "friend"
+        ],
+        "description_ko": "빈 교실과 친구",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "friend",
+          "board",
+          "me",
+          "bang",
+          "link"
+        ],
+        "description_ko": "구름 · 빗방울 · 젖은 운동장 세 칸 그림 보드와 느낌표가 뜬 채 따라 그리는 나",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12400,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "아하, 의미가 통해!!!",
+    "anchor_group_id": "bang"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "make sense",
+    "spelling_chunks": [
+      "make",
+      "make sen",
+      "make sense"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/make-sense/make-sense.master.svg",
+    "motionRecipePath": "motion_recipes/make-sense.motion.json",
+    "audioSpecPath": "assets/audio_tts/make-sense/make-sense.full.mp3",
+    "assetStatus": "generated"
+  }
+}

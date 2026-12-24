@@ -1,0 +1,171 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.dense.core.v1",
+  "word": "dense",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "밀도 높은",
+    "accepted_meanings_ko": [
+      "밀도 높은",
+      "빽빽한",
+      "촘촘한",
+      "꽉 찬",
+      "조밀한"
+    ],
+    "excluded_meanings_ko": [
+      "달콤한",
+      "큰",
+      "가벼운",
+      "딱딱한",
+      "비싼"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "dens",
+    "full_audio_asset_id": "assets/audio_tts/dense/dense.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "de",
+        "cumulative_spelling": "de",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "den",
+        "cumulative_spelling": "den",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "dens",
+        "cumulative_spelling": "dense",
+        "audio_asset_id": "assets/audio_tts/dense/dense.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/dense/dense.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "놀이터 빨간 시소, 왼쪽 끝에 커다란 수박 한 통이 앉아 왼쪽이 내려가 있고 오른쪽 끝은 비어 들려 있음 → 위에서 손끝이 내려와 손톱만 한 초콜릿 한 조각을 오른쪽 끝에 올려놓음 → 시소가 묵직하게 오른쪽으로 기울고 수박이 위로 들림 → 초콜릿 속이 펼쳐져 보임: 견과 · 곡물 · 설탕 알갱이가 틈 하나 없이 꽉 맞물려 있음 → 모두 멈춤 (화면이 초콜릿으로 다가감) → 초콜릿 조각에 핑크 윤곽 → 속 단면 위 초록 막대 + \"밀도 높은\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "pivot",
+          "board"
+        ],
+        "description_ko": "놀이터와 기운 시소",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "pivot",
+          "board",
+          "melon"
+        ],
+        "description_ko": "공중에 들린 커다란 수박",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "pivot",
+          "board",
+          "melon",
+          "beam",
+          "choco",
+          "cut",
+          "link"
+        ],
+        "description_ko": "내려앉은 작은 초콜릿 조각과 꽉 찬 속 단면",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11900,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "작아도 속이 틈 없이 꽉 찬, 밀도 높은!!!",
+    "anchor_group_id": "choco"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "dense",
+    "spelling_chunks": [
+      "de",
+      "den",
+      "dense"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/dense/dense.master.svg",
+    "motionRecipePath": "motion_recipes/dense.motion.json",
+    "audioSpecPath": "assets/audio_tts/dense/dense.full.mp3",
+    "assetStatus": "generated"
+  }
+}

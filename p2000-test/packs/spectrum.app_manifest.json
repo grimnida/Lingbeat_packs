@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.spectrum.core.v1",
+  "word": "spectrum",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "spectrum.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/spectrum.motion.json",
+    "fallback_svg_path": "assets/images/spectrum/spectrum.master.svg",
+    "artboard": "spectrum",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/spectrum/spectrum.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/spectrum/spectrum.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/spectrum/spectrum.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/spectrum/spectrum.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "spectrum.app_wordpack.json",
+      "bytes": 4930,
+      "sha256": "6c9ace58dd72aebd9a5c7a649e3cf1a4d6fd0f865adc7209590e505a10af71e5"
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.faith.core.v1",
+  "word": "faith",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "믿음",
+    "accepted_meanings_ko": [
+      "믿음",
+      "신뢰",
+      "믿는 마음",
+      "확신",
+      "신념"
+    ],
+    "excluded_meanings_ko": [
+      "용기",
+      "도움",
+      "희망",
+      "균형",
+      "두려움"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "feɪθ",
+    "full_audio_asset_id": "assets/audio_tts/faith/faith.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "f",
+        "cumulative_spelling": "f",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "feɪ",
+        "cumulative_spelling": "fai",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "feɪθ",
+        "cumulative_spelling": "faith",
+        "audio_asset_id": "assets/audio_tts/faith/faith.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/faith/faith.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "체육관, 낮은 단 위 노랑 체육복 소녀가 친구들을 등지고 섬, 뒤쪽에 친구 넷이 마주 서서 팔을 맞대고 기다림 → 소녀가 팔짱을 끼고 눈을 감은 채 숨을 들이쉼 → 돌아보지 않고 몸을 곧게 뒤로 기울여 천천히 넘어감 → 친구들 맞댄 팔 위에 폭 받쳐짐 (화면이 다가감) → 눈 감은 채 작은 미소 → 소녀와 받친 친구들 초록 윤곽 + \"믿음\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "체육관 바닥",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "step"
+        ],
+        "description_ko": "낮은 단",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "step",
+          "caught",
+          "link"
+        ],
+        "description_ko": "뒤로 넘어져 친구들 팔에 받쳐진 소녀",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11050,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "친구들을 향한 믿음!!!",
+    "anchor_group_id": "caught"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "faith",
+    "spelling_chunks": [
+      "f",
+      "fai",
+      "faith"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/faith/faith.master.svg",
+    "motionRecipePath": "motion_recipes/faith.motion.json",
+    "audioSpecPath": "assets/audio_tts/faith/faith.full.mp3",
+    "assetStatus": "generated"
+  }
+}

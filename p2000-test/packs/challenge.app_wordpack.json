@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.challenge.core.v1",
+  "word": "challenge",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "도전",
+    "accepted_meanings_ko": [
+      "도전",
+      "어려운 과제",
+      "난관",
+      "힘든 일",
+      "과제"
+    ],
+    "excluded_meanings_ko": [
+      "퍼즐",
+      "노력",
+      "엉망",
+      "목표",
+      "무거운"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈtʃælɪndʒ",
+    "full_audio_asset_id": "assets/audio_tts/challenge/challenge.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈtʃæl",
+        "cumulative_spelling": "chal",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈtʃælɪn",
+        "cumulative_spelling": "challen",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈtʃælɪndʒ",
+        "cumulative_spelling": "challenge",
+        "audio_asset_id": "assets/audio_tts/challenge/challenge.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/challenge/challenge.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "소풍 돗자리 끝 흙 위 · 작은 개미 굴에서 개미 한 마리가 빈손으로 나옴 → 개미 앞에 제 몸 수십 배 수박 조각이 툭 떨어짐 (그림자가 개미를 덮음) → 개미가 고개를 젖혀 수박 꼭대기를 올려다보고 작은 굴을 돌아봄 → 개미 · 수박 · 작은 굴이 한 화면 (흰 집중선) → 개미가 앞다리를 문지르고 껍질 끝을 꽉 물고 버팀 · 수박은 꿈쩍 안 함 → 수박 조각 초록 윤곽 + 아래 \"도전\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "mat",
+          "hole"
+        ],
+        "description_ko": "소풍 돗자리 끝 · 작은 개미 굴",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "mat",
+          "hole",
+          "ant4"
+        ],
+        "description_ko": "껍질을 물고 버티는 개미",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "mat",
+          "hole",
+          "ant4",
+          "melon",
+          "link"
+        ],
+        "description_ko": "제 몸 수십 배 수박 조각",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10750,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "개미에게 수박은 큰 도전!!!",
+    "anchor_group_id": "melon"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "challenge",
+    "spelling_chunks": [
+      "chal",
+      "challen",
+      "challenge"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/challenge/challenge.master.svg",
+    "motionRecipePath": "motion_recipes/challenge.motion.json",
+    "audioSpecPath": "assets/audio_tts/challenge/challenge.full.mp3",
+    "assetStatus": "generated"
+  }
+}

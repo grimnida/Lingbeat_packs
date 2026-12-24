@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.in-terms-of.core.v1",
+  "word": "in terms of",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "~의 면에서",
+    "accepted_meanings_ko": [
+      "~의 면에서",
+      "~에 관하여",
+      "~의 관점에서",
+      "~에 있어서",
+      "~ 측면에서"
+    ],
+    "excluded_meanings_ko": [
+      "비교하다",
+      "재다",
+      "~에 달려 있다",
+      "~ 때문에",
+      "~ 대신에"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ɪn tɜːrmz əv",
+    "full_audio_asset_id": "assets/audio_tts/in-terms-of/in-terms-of.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ɪn",
+        "cumulative_spelling": "in",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ɪn tɜːrmz",
+        "cumulative_spelling": "in terms",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ɪn tɜːrmz əv",
+        "cumulative_spelling": "in terms of",
+        "audio_asset_id": "assets/audio_tts/in-terms-of/in-terms-of.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/in-terms-of/in-terms-of.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "커다란 주사위 꼴 무대 위에 기린 · 치타 · 코끼리가 나란히 섬, 무대 앞면엔 발자국 다섯 개 그림 → 치타가 혼자 앞으로 쭉 나옴 → 무대가 쿵 하고 한 면 돌아 앞면이 세로 노란 키 재기 자 그림으로 바뀜 → 동물들이 줄을 다시 서서 기린이 목을 펴며 맨 앞으로, 치타는 뒤로 (화면이 자 그림과 기린으로 다가감) → 무대 앞면 자 그림 핑크 → 자에서 기린까지 초록 막대 + \"~의 면에서\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "무대",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "cheetah",
+          "elephant"
+        ],
+        "description_ko": "치타와 코끼리",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "cheetah",
+          "elephant",
+          "cube",
+          "giraffe",
+          "link"
+        ],
+        "description_ko": "키 재기 자 면이 앞에 온 무대와 맨 앞으로 나온 기린",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "키의 면에서 1등!!!",
+    "anchor_group_id": "giraffe"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "in terms of",
+    "spelling_chunks": [
+      "in",
+      "in terms",
+      "in terms of"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/in-terms-of/in-terms-of.master.svg",
+    "motionRecipePath": "motion_recipes/in-terms-of.motion.json",
+    "audioSpecPath": "assets/audio_tts/in-terms-of/in-terms-of.full.mp3",
+    "assetStatus": "generated"
+  }
+}

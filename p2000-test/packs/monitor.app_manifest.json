@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.monitor.core.v1",
+  "word": "monitor",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "monitor.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/monitor.motion.json",
+    "fallback_svg_path": "assets/images/monitor/monitor.master.svg",
+    "artboard": "monitor",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/monitor/monitor.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/monitor/monitor.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/monitor/monitor.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/monitor/monitor.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "monitor.app_wordpack.json",
+      "bytes": 5035,
+      "sha256": "89d3ca58bd0250092441527220757ed51a31d180f28aec93d9665c6f4152f909"
+    }
+  ]
+}

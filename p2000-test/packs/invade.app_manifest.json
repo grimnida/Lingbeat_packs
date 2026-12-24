@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.invade.core.v1",
+  "word": "invade",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "invade.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/invade.motion.json",
+    "fallback_svg_path": "assets/images/invade/invade.master.svg",
+    "artboard": "invade",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/invade/invade.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/invade/invade.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/invade/invade.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/invade/invade.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "invade.app_wordpack.json",
+      "bytes": 4986,
+      "sha256": "3bc22bb75544ffda27d5e781a00fe5f7d70f60e9f24fe6be6150d23e964c7e0a"
+    }
+  ]
+}

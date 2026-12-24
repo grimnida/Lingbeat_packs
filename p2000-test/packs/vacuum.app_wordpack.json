@@ -1,0 +1,175 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.vacuum.core.v1",
+  "word": "vacuum",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "진공청소기",
+    "accepted_meanings_ko": [
+      "진공청소기",
+      "청소기",
+      "진공",
+      "무선 청소기",
+      "스틱 청소기"
+    ],
+    "excluded_meanings_ko": [
+      "빗자루",
+      "대걸레",
+      "선풍기",
+      "먼지",
+      "청소"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈvækjuəm",
+    "full_audio_asset_id": "assets/audio_tts/vacuum/vacuum.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈvæk",
+        "cumulative_spelling": "vac",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈvækju",
+        "cumulative_spelling": "vacu",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈvækjuəm",
+        "cumulative_spelling": "vacuum",
+        "audio_asset_id": "assets/audio_tts/vacuum/vacuum.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/vacuum/vacuum.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "거실 · 남색 소파 밑 어두운 틈에 회색 먼지 뭉치들 · 유리구슬 · 빨간 단추 · 소파 앞 바닥에 스틱 청소기 머리 → 단추 딸깍 · 입구 앞 공기가 작은 소용돌이 → 먼지 뭉치들이 줄지어 날아와 입구로 쏙쏙 빨려 듦 (구슬 · 단추는 그대로) → 마지막 큰 먼지 뭉치가 반쯤 들어간 순간 멈춤 (화면이 입구로 다가감 · 흰 집중선) → 소파 밑이 비고 구슬 · 단추만 → 청소기 전체 초록 윤곽 + \"진공청소기\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "gap",
+          "sofa",
+          "marble",
+          "button"
+        ],
+        "description_ko": "거실 소파 밑 구슬 · 단추",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "gap",
+          "sofa",
+          "marble",
+          "button",
+          "swirl"
+        ],
+        "description_ko": "입구 앞 소용돌이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "gap",
+          "sofa",
+          "marble",
+          "button",
+          "swirl",
+          "vac",
+          "link"
+        ],
+        "description_ko": "먼지를 빨아들인 스틱 청소기 — 진공청소기",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10450,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "먼지를 빨아들이는 진공청소기!!!",
+    "anchor_group_id": "vac"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "vacuum",
+    "spelling_chunks": [
+      "vac",
+      "vacu",
+      "vacuum"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/vacuum/vacuum.master.svg",
+    "motionRecipePath": "motion_recipes/vacuum.motion.json",
+    "audioSpecPath": "assets/audio_tts/vacuum/vacuum.full.mp3",
+    "assetStatus": "generated"
+  }
+}

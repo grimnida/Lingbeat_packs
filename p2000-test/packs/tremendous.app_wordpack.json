@@ -1,0 +1,171 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.tremendous.core.v1",
+  "word": "tremendous",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "엄청난",
+    "accepted_meanings_ko": [
+      "엄청난",
+      "굉장한",
+      "거대한",
+      "어마어마한",
+      "막대한"
+    ],
+    "excluded_meanings_ko": [
+      "갑작스러운",
+      "무거운",
+      "수많은",
+      "끔찍한",
+      "차가운"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "trəˈmendəs",
+    "full_audio_asset_id": "assets/audio_tts/tremendous/tremendous.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "trə",
+        "cumulative_spelling": "tre",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "trəˈmen",
+        "cumulative_spelling": "tremen",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "trəˈmendəs",
+        "cumulative_spelling": "tremendous",
+        "audio_asset_id": "assets/audio_tts/tremendous/tremendous.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/tremendous/tremendous.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 겨울 아침 현관 안쪽: 손에 작은 파랑 눈삽 · 문 아래 틈에 눈가루 → 손이 문고리를 돌려 문을 엶 → 문틀 꼭대기까지 하얀 눈벽이 꽉 차 있고 눈덩이가 현관 안으로 와르르 무릎까지 쏟아짐 (화면이 눈벽과 눈삽으로 다가감) → 눈 더미 핑크 윤곽 → 눈 더미에서 눈삽까지 초록 막대 + \"엄청난\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "sky",
+          "wall",
+          "door"
+        ],
+        "description_ko": "현관 벽과 문틀",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "sky",
+          "wall",
+          "door",
+          "panel"
+        ],
+        "description_ko": "활짝 열린 문짝",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "sky",
+          "wall",
+          "door",
+          "panel",
+          "snow",
+          "pile",
+          "hand",
+          "link"
+        ],
+        "description_ko": "문틀 가득 눈벽 · 쏟아진 눈 더미와 작은 눈삽을 든 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "눈삽으로는 어림없는 엄청난 눈!!!",
+    "anchor_group_id": "snow"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "tremendous",
+    "spelling_chunks": [
+      "tre",
+      "tremen",
+      "tremendous"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/tremendous/tremendous.master.svg",
+    "motionRecipePath": "motion_recipes/tremendous.motion.json",
+    "audioSpecPath": "assets/audio_tts/tremendous/tremendous.full.mp3",
+    "assetStatus": "generated"
+  }
+}

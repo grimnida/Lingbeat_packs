@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.jury.core.v1",
+  "word": "jury",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "jury.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/jury.motion.json",
+    "fallback_svg_path": "assets/images/jury/jury.master.svg",
+    "artboard": "jury",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/jury/jury.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/jury/jury.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/jury/jury.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/jury/jury.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "jury.app_wordpack.json",
+      "bytes": 5427,
+      "sha256": "724dc9dcefcdf6d8103f4452f26b9777b9157be3687fcb50bf97b6e2b0aafdc6"
+    }
+  ]
+}

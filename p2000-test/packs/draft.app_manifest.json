@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.draft.core.v1",
+  "word": "draft",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "draft.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/draft.motion.json",
+    "fallback_svg_path": "assets/images/draft/draft.master.svg",
+    "artboard": "draft",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/draft/draft.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/draft/draft.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/draft/draft.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/draft/draft.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "draft.app_wordpack.json",
+      "bytes": 4868,
+      "sha256": "d016d091da2a5f1f2745e91c1ef611039b6b14745ea08689de4358246811f4c8"
+    }
+  ]
+}

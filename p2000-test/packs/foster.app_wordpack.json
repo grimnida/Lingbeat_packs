@@ -1,0 +1,183 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.foster.core.v1",
+  "word": "foster",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "발전시키다",
+    "accepted_meanings_ko": [
+      "발전시키다",
+      "기르다",
+      "조성하다",
+      "육성하다",
+      "키우다",
+      "촉진하다"
+    ],
+    "excluded_meanings_ko": [
+      "가르치다",
+      "단결시키다",
+      "격려하다",
+      "보호하다",
+      "모으다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈfɑːstər",
+    "full_audio_asset_id": "assets/audio_tts/foster/foster.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈfɑːs",
+        "cumulative_spelling": "fos",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈfɑːstə",
+        "cumulative_spelling": "foste",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈfɑːstər",
+        "cumulative_spelling": "foster",
+        "audio_asset_id": "assets/audio_tts/foster/foster.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/foster/foster.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "도서관 열람 탁자에 하늘색 옷 아이 넷이 둘러앉아 각자 책만 봄 · 가운데 성냥불만 한 주황 불씨가 흔들림 → 자주색 카디건 사서 선생님이 다가와 두 손으로 불씨를 감쌈 → 불씨가 촛불만큼 · 아이 하나 고개 듦 → 선생님이 책을 가운데로 모아 줌 → 불빛이 손바닥만큼 · 셋이 봄 → 불빛이 등불만큼 커지며 아이 넷이 몸을 앞으로 기울임 (화면이 다가감) → 감싼 두 손 핑크 → 초록 화살표 + \"발전시키다\" → 불빛 + 아이 넷 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "shelf",
+          "table"
+        ],
+        "description_ko": "도서관 탁자와 책장",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "shelf",
+          "table",
+          "b1",
+          "b2",
+          "b3",
+          "b4",
+          "lib"
+        ],
+        "description_ko": "사서 선생님과 가운데로 모은 책",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "shelf",
+          "table",
+          "b1",
+          "b2",
+          "b3",
+          "b4",
+          "lib",
+          "glow",
+          "flame",
+          "ka",
+          "kb",
+          "kc",
+          "kd",
+          "link"
+        ],
+        "description_ko": "커진 불빛과 몸을 기울인 아이 넷",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 15700,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "작은 불씨를 감싸 크게 발전시켰어!!!",
+    "anchor_group_id": "flame"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "foster",
+    "spelling_chunks": [
+      "fos",
+      "foste",
+      "foster"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/foster/foster.master.svg",
+    "motionRecipePath": "motion_recipes/foster.motion.json",
+    "audioSpecPath": "assets/audio_tts/foster/foster.full.mp3",
+    "assetStatus": "generated"
+  }
+}

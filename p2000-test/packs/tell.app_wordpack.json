@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.tell.core.v1",
+  "word": "tell",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "말하다",
+    "accepted_meanings_ko": [
+      "말하다",
+      "알려 주다",
+      "전하다",
+      "이야기하다",
+      "알리다"
+    ],
+    "excluded_meanings_ko": [
+      "대화하다",
+      "명령하다",
+      "속삭이다",
+      "설명하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "tɛl",
+    "full_audio_asset_id": "assets/audio_tts/tell/tell.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "t",
+        "cumulative_spelling": "t",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "tɛ",
+        "cumulative_spelling": "te",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "tɛl",
+        "cumulative_spelling": "tell",
+        "audio_asset_id": "assets/audio_tts/tell/tell.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/tell/tell.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "거실, 주황 티셔츠 소년이 소파에서 블록을 맞추고 뒤에서 엄마가 통화 중 → 엄마가 통화를 끊고 걸어와 소년 쪽으로 몸을 숙임 → 모두 멈추고 엄마 입에서 말풍선 (그림만: 여행 가방 + 비행기) → 말풍선이 사라지고 같은 그림이 소년 머리 위에 켜짐 → 소년이 눈이 커져 엄마를 올려다봄 (화면이 두 얼굴로 다가감) → 엄마 핑크 → 초록 화살표 + \"말하다\" → 소년 (머리 위 그림째) 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "sofa"
+        ],
+        "description_ko": "거실 소파",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "sofa",
+          "mom"
+        ],
+        "description_ko": "몸을 숙인 엄마",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "sofa",
+          "mom",
+          "boy",
+          "icon_h",
+          "link"
+        ],
+        "description_ko": "엄마 말을 듣고 머리 위에 소식 그림이 켜진 아들",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 15500,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "엄마가 소식을 말하다!!!",
+    "anchor_group_id": "boy"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "tell",
+    "spelling_chunks": [
+      "t",
+      "te",
+      "tell"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/tell/tell.master.svg",
+    "motionRecipePath": "motion_recipes/tell.motion.json",
+    "audioSpecPath": "assets/audio_tts/tell/tell.full.mp3",
+    "assetStatus": "generated"
+  }
+}

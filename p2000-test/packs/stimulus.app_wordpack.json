@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.stimulus.core.v1",
+  "word": "stimulus",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "자극",
+    "accepted_meanings_ko": [
+      "자극",
+      "자극제",
+      "자극물",
+      "감각 자극",
+      "계기",
+      "촉발 요인"
+    ],
+    "excluded_meanings_ko": [
+      "반응",
+      "신호",
+      "놀람",
+      "촉감",
+      "감각"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈstɪmjələs",
+    "full_audio_asset_id": "assets/audio_tts/stimulus/stimulus.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈstɪ",
+        "cumulative_spelling": "sti",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈstɪmjə",
+        "cumulative_spelling": "stimu",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈstɪmjələs",
+        "cumulative_spelling": "stimulus",
+        "audio_asset_id": "assets/audio_tts/stimulus/stimulus.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/stimulus/stimulus.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "숲속 풀밭 · 화면을 거의 채운 큰 갈색 곰이 엎드려 잠 · 배가 천천히 오르내림 · 작은 흰 깃털 하나가 살랑살랑 떨어짐 → 깃털이 곰 코끝에 살짝 닿음 → 닿자마자 코가 씰룩 · 온몸 털이 쭈뼛 곤두서 곰이 부푼 듯 · 눈이 번쩍 (자세는 그대로) → 코끝 깃털과 털이 선 곰 (화면이 다가감 · 흰 집중선 · 숲 회색) → 머묾 → 코끝 깃털에 초록 윤곽 + \"자극\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "meadow"
+        ],
+        "description_ko": "숲속 풀밭 · 나무 밑동",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "meadow",
+          "bear_b"
+        ],
+        "description_ko": "털이 곤두서고 눈을 번쩍 뜬 곰",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "meadow",
+          "bear_b",
+          "feather",
+          "link"
+        ],
+        "description_ko": "곰 코끝에 닿은 깃털 하나 — 자극",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10450,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "코끝에 닿은 자극!!!",
+    "anchor_group_id": "feather"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "stimulus",
+    "spelling_chunks": [
+      "sti",
+      "stimu",
+      "stimulus"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/stimulus/stimulus.master.svg",
+    "motionRecipePath": "motion_recipes/stimulus.motion.json",
+    "audioSpecPath": "assets/audio_tts/stimulus/stimulus.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.treaty.core.v1",
+  "word": "treaty",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "조약",
+    "accepted_meanings_ko": [
+      "조약",
+      "협정",
+      "국가 간 약속",
+      "협약",
+      "조약문"
+    ],
+    "excluded_meanings_ko": [
+      "편지",
+      "시험지",
+      "회의",
+      "계약금",
+      "신문"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈtriːti",
+    "full_audio_asset_id": "assets/audio_tts/treaty/treaty.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈtriː",
+        "cumulative_spelling": "trea",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈtriːt",
+        "cumulative_spelling": "treat",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈtriːti",
+        "cumulative_spelling": "treaty",
+        "audio_asset_id": "assets/audio_tts/treaty/treaty.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/treaty/treaty.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "둥근 짙은 나무 탁자, 가운데 큰 흰 종이 한 장, 둘레에 옷차림이 서로 다른 대표 네 명과 무늬가 다른 작은 탁상 깃발 → 첫째 대표가 펜으로 종이에 이름을 씀 → 둘째 · 셋째 · 넷째 대표가 차례로 같은 종이에 이름을 씀, 이름 줄이 하나씩 늚 → 종이 아래에 붉은 밀랍 도장이 쿵 찍힘 (화면이 종이로 다가감) → 이름 넷과 도장이 있는 종이 한 장에 초록 윤곽 + \"조약\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "table"
+        ],
+        "description_ko": "둥근 탁자와 탁상 깃발",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "table",
+          "r0",
+          "r1",
+          "r2",
+          "r3",
+          "pen",
+          "blank"
+        ],
+        "description_ko": "네 나라 대표와 펜",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "table",
+          "r0",
+          "r1",
+          "r2",
+          "r3",
+          "pen",
+          "blank",
+          "doc",
+          "sig0",
+          "sig1",
+          "sig2",
+          "sig3",
+          "link"
+        ],
+        "description_ko": "네 대표가 이름을 쓰고 도장을 찍은 종이 한 장",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11250,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "나라끼리 맺는 조약!!!",
+    "anchor_group_id": "doc"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "treaty",
+    "spelling_chunks": [
+      "trea",
+      "treat",
+      "treaty"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/treaty/treaty.master.svg",
+    "motionRecipePath": "motion_recipes/treaty.motion.json",
+    "audioSpecPath": "assets/audio_tts/treaty/treaty.full.mp3",
+    "assetStatus": "generated"
+  }
+}

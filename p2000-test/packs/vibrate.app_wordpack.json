@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.vibrate.core.v1",
+  "word": "vibrate",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "진동하다",
+    "accepted_meanings_ko": [
+      "진동하다",
+      "떨리다",
+      "떨다",
+      "흔들리다",
+      "울리다"
+    ],
+    "excluded_meanings_ko": [
+      "흔들다",
+      "튕기다",
+      "늘이다",
+      "연주하다",
+      "튀다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈvaɪbreɪt",
+    "full_audio_asset_id": "assets/audio_tts/vibrate/vibrate.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈvaɪ",
+        "cumulative_spelling": "vi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈvaɪbr",
+        "cumulative_spelling": "vibr",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈvaɪbreɪt",
+        "cumulative_spelling": "vibrate",
+        "audio_asset_id": "assets/audio_tts/vibrate/vibrate.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/vibrate/vibrate.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈높이, 무릎 위 통기타 · 줄들이 가만히 곧게 뻗어 있음 → 화면 아래 내 검지가 가장 굵은 줄을 걸어 살짝 당겼다 탁 놓고 바로 내려감 → 화면이 그 줄로 다가감 · 줄이 제자리에서 아주 빠르게 왔다 갔다 (가운데가 가장 넓은 흐린 띠 · 양 끝 고정) · 몸통 판도 잘게 들썩 · 소리 물결선 세 줄 → 빠른 떨림이 이어짐 → 그 줄 핑크 → 줄 옆에 나란히 초록 막대 + \"진동하다\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "kneel",
+          "kneer"
+        ],
+        "description_ko": "무릎",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "kneel",
+          "kneer",
+          "guitar"
+        ],
+        "description_ko": "무릎 위 통기타",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "kneel",
+          "kneer",
+          "guitar",
+          "string",
+          "link"
+        ],
+        "description_ko": "빠르게 떨리는 기타 줄 한 가닥",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "기타 줄이 진동했어!!!",
+    "anchor_group_id": "string"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "vibrate",
+    "spelling_chunks": [
+      "vi",
+      "vibr",
+      "vibrate"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/vibrate/vibrate.master.svg",
+    "motionRecipePath": "motion_recipes/vibrate.motion.json",
+    "audioSpecPath": "assets/audio_tts/vibrate/vibrate.full.mp3",
+    "assetStatus": "generated"
+  }
+}

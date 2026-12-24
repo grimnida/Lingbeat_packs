@@ -1,0 +1,176 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.organ.core.v1",
+  "word": "organ",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "장기",
+    "accepted_meanings_ko": [
+      "장기",
+      "기관",
+      "신체 기관",
+      "내장",
+      "내장 기관"
+    ],
+    "excluded_meanings_ko": [
+      "심장",
+      "몸",
+      "근육",
+      "세포",
+      "뼈대"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈɔːrɡən",
+    "full_audio_asset_id": "assets/audio_tts/organ/organ.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈɔːr",
+        "cumulative_spelling": "or",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈɔːrɡə",
+        "cumulative_spelling": "orga",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈɔːrɡən",
+        "cumulative_spelling": "organ",
+        "audio_asset_id": "assets/audio_tts/organ/organ.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/organ/organ.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 과학실 책상: 살구색 매끈한 사람 반신 모형 → 내 손이 가슴 · 배 덮개와 머리 덮개를 열어 옆에 내려놓음 → 안에 분홍 뇌 · 빨간 심장 · 연분홍 폐 둘 · 주황 위가 꼭 맞게 들어 있음 → 내 손이 빨간 심장을 들어 올림 · 가슴에 그 모양 빈 자리 (화면이 다가감) → 심장을 제자리에 딱 끼움 → 뇌 · 심장 · 폐 · 위 초록 윤곽 + \"장기\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "torso",
+          "cover_b",
+          "cover_h"
+        ],
+        "description_ko": "과학실 책상 위 인체 반신 모형과 열어 놓은 덮개",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "torso",
+          "cover_b",
+          "cover_h",
+          "hand"
+        ],
+        "description_ko": "화면 아래 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "torso",
+          "cover_b",
+          "cover_h",
+          "hand",
+          "brain",
+          "heart",
+          "lung1",
+          "lung2",
+          "stomach",
+          "link"
+        ],
+        "description_ko": "모형 안의 뇌 · 심장 · 폐 둘 · 위",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 9750,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "몸 안의 장기!!!",
+    "anchor_group_id": "heart"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "organ",
+    "spelling_chunks": [
+      "or",
+      "orga",
+      "organ"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/organ/organ.master.svg",
+    "motionRecipePath": "motion_recipes/organ.motion.json",
+    "audioSpecPath": "assets/audio_tts/organ/organ.full.mp3",
+    "assetStatus": "generated"
+  }
+}

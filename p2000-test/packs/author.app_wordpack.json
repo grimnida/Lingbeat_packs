@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.author.core.v1",
+  "word": "author",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "작가",
+    "accepted_meanings_ko": [
+      "작가",
+      "저자",
+      "글쓴이",
+      "소설가",
+      "지은이"
+    ],
+    "excluded_meanings_ko": [
+      "독자",
+      "출판하다",
+      "편집자",
+      "도서관",
+      "선생님"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈɔːθər",
+    "full_audio_asset_id": "assets/audio_tts/author/author.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈɔː",
+        "cumulative_spelling": "au",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈɔːθ",
+        "cumulative_spelling": "auth",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈɔːθər",
+        "cumulative_spelling": "author",
+        "audio_asset_id": "assets/audio_tts/author/author.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/author/author.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "작은 서재: 안경 쓴 여자가 책상에서 펜으로 원고를 씀 · 옆에 다 쓴 원고 더미 → 펜을 내려놓고 원고 더미를 툭툭 맞춤 → 바닥에 택배 상자가 놓임 → 여자가 상자를 열어 새 책을 꺼냄 → 표지에 자기 얼굴이 그려진 책을 가슴 앞에 듦 (화면이 얼굴과 표지로 다가가 멈춤) → 첫 장을 펼쳐 사인 → 책을 든 여자 초록 윤곽 + \"작가\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "desk"
+        ],
+        "description_ko": "서재 · 책상",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "desk",
+          "pile"
+        ],
+        "description_ko": "다 쓴 원고 더미",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "desk",
+          "pile",
+          "w_sign",
+          "link"
+        ],
+        "description_ko": "자기 얼굴이 표지인 책을 든 여자",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "책을 쓴 작가!!!",
+    "anchor_group_id": "w_sign"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "author",
+    "spelling_chunks": [
+      "au",
+      "auth",
+      "author"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/author/author.master.svg",
+    "motionRecipePath": "motion_recipes/author.motion.json",
+    "audioSpecPath": "assets/audio_tts/author/author.full.mp3",
+    "assetStatus": "generated"
+  }
+}

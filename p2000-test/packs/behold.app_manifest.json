@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.behold.core.v1",
+  "word": "behold",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "behold.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/behold.motion.json",
+    "fallback_svg_path": "assets/images/behold/behold.master.svg",
+    "artboard": "behold",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/behold/behold.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/behold/behold.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/behold/behold.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/behold/behold.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "behold.app_wordpack.json",
+      "bytes": 4872,
+      "sha256": "f82deb9c68b734fdbcd937defa296faebf6b6908162c6b73d8722d379687e846"
+    }
+  ]
+}

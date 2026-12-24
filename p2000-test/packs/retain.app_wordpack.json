@@ -1,0 +1,176 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.retain.core.v1",
+  "word": "retain",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "보유하다",
+    "accepted_meanings_ko": [
+      "보유하다",
+      "유지하다",
+      "간직하다",
+      "계속 지니다",
+      "지키다"
+    ],
+    "excluded_meanings_ko": [
+      "쥐다",
+      "남다",
+      "보호하다",
+      "놓아주다",
+      "잃다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "rɪˈteɪn",
+    "full_audio_asset_id": "assets/audio_tts/retain/retain.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "rɪ",
+        "cumulative_spelling": "re",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "rɪˈteɪ",
+        "cumulative_spelling": "retai",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "rɪˈteɪn",
+        "cumulative_spelling": "retain",
+        "audio_asset_id": "assets/audio_tts/retain/retain.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/retain/retain.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 축제 거리, 내 손이 빨간 풍선 줄을 쥐고 옆 아이 넷도 각자 파랑 · 노랑 · 보라 · 주황 풍선을 듦 → 갑자기 센 바람에 나뭇잎 · 깃발 줄이 쏠림 → 아이들 풍선이 줄째 하나씩 하늘로 날아감 · 내 풍선도 크게 휘청이지만 내 손 안에 그대로 → 빈 하늘에 내 풍선 하나 (화면이 다가감) → 내 손 핑크 → 초록 화살표 + \"보유하다\" → 빨간 풍선 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "branch",
+          "kids"
+        ],
+        "description_ko": "축제 거리와 아이들",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "branch",
+          "kids",
+          "kb0",
+          "kb1",
+          "kb2",
+          "kb3"
+        ],
+        "description_ko": "아이들이 든 풍선 넷",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "branch",
+          "kids",
+          "kb0",
+          "kb1",
+          "kb2",
+          "kb3",
+          "red",
+          "hand",
+          "link"
+        ],
+        "description_ko": "돌풍 뒤에도 내 손에 남은 빨간 풍선",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13100,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "바람에도 내 풍선을 보유하다!!!",
+    "anchor_group_id": "red"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "retain",
+    "spelling_chunks": [
+      "re",
+      "retai",
+      "retain"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/retain/retain.master.svg",
+    "motionRecipePath": "motion_recipes/retain.motion.json",
+    "audioSpecPath": "assets/audio_tts/retain/retain.full.mp3",
+    "assetStatus": "generated"
+  }
+}

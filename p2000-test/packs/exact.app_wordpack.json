@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.exact.core.v1",
+  "word": "exact",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "정확한",
+    "accepted_meanings_ko": [
+      "정확한",
+      "정밀한",
+      "꼭 맞는",
+      "틀림없는",
+      "딱 맞는"
+    ],
+    "excluded_meanings_ko": [
+      "긴",
+      "올바른",
+      "같은",
+      "날카로운",
+      "곧은"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ɪɡˈzækt",
+    "full_audio_asset_id": "assets/audio_tts/exact/exact.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ɪɡ",
+        "cumulative_spelling": "ex",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ɪɡˈzæ",
+        "cumulative_spelling": "exa",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ɪɡˈzækt",
+        "cumulative_spelling": "exact",
+        "audio_asset_id": "assets/audio_tts/exact/exact.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/exact/exact.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 책상: 길쭉한 연노랑 종이띠 · 옆에 투명 자 → 내 손뼘으로 띠 길이를 대충 재니 손끝이 띠 끝을 넘었다 못 미쳤다 흔들림 → 손이 자를 띠 옆에 나란히 댐 → 화면이 띠 끝으로 다가가 띠 끝선과 눈금 한 줄이 틈 없이 한 줄로 겹침 (흰 집중선) → 눈금 핑크 윤곽 + 눈금 ↔ 띠 끝 초록 막대 + \"정확한\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "strip"
+        ],
+        "description_ko": "책상 위 종이띠",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "strip",
+          "hand"
+        ],
+        "description_ko": "손뼘으로 대충 재는 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "strip",
+          "hand",
+          "ruler",
+          "link"
+        ],
+        "description_ko": "띠 끝과 딱 맞은 자 눈금",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13700,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "눈금에 딱 맞는 정확한 길이!!!",
+    "anchor_group_id": "ruler"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "exact",
+    "spelling_chunks": [
+      "ex",
+      "exa",
+      "exact"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/exact/exact.master.svg",
+    "motionRecipePath": "motion_recipes/exact.motion.json",
+    "audioSpecPath": "assets/audio_tts/exact/exact.full.mp3",
+    "assetStatus": "generated"
+  }
+}

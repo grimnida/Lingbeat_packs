@@ -1,0 +1,163 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.dissolve.core.v1",
+  "word": "dissolve",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "용해되다",
+    "accepted_meanings_ko": [
+      "용해되다",
+      "녹다",
+      "용해하다",
+      "녹아 없어지다",
+      "풀리다"
+    ],
+    "excluded_meanings_ko": [
+      "녹아내리다",
+      "섞다",
+      "사라지다",
+      "가라앉다",
+      "흡수하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "dɪˈzɑːlv",
+    "full_audio_asset_id": "assets/audio_tts/dissolve/dissolve.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "dɪˈz",
+        "cumulative_spelling": "dis",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "dɪˈzɑː",
+        "cumulative_spelling": "disso",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "dɪˈzɑːlv",
+        "cumulative_spelling": "dissolve",
+        "audio_asset_id": "assets/audio_tts/dissolve/dissolve.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/dissolve/dissolve.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "부엌 식탁, 맑은 물이 3분의 2쯤 담긴 투명 유리컵 · 옆에 흰 소금이 수북한 숟가락 → 숟가락이 기울어 소금을 물에 쏟고 흰 가루 더미가 컵 바닥에 가라앉음 → 가루가 흐린 흰 실처럼 물속으로 퍼지며 더미가 점점 작아져 사라짐, 숟가락이 한 번 저음 → 물이 다시 맑아진 빈 바닥의 컵으로 화면이 다가감 → 물 높이와 맑기는 처음과 같음 → 소금이 사라진 바닥 자리 핑크 → 컵 바닥에서 물 가운데로 초록 막대 + \"용해되다\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "부엌 식탁",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "spoon"
+        ],
+        "description_ko": "빈 숟가락",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "spoon",
+          "glass",
+          "link"
+        ],
+        "description_ko": "소금이 녹아 사라지고 다시 맑아진 컵의 물",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12300,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "소금이 물에 용해되었어!!!",
+    "anchor_group_id": "glass"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "dissolve",
+    "spelling_chunks": [
+      "dis",
+      "disso",
+      "dissolve"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/dissolve/dissolve.master.svg",
+    "motionRecipePath": "motion_recipes/dissolve.motion.json",
+    "audioSpecPath": "assets/audio_tts/dissolve/dissolve.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.global.core.v1",
+  "word": "global",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "세계적인",
+    "accepted_meanings_ko": [
+      "세계적인",
+      "지구의",
+      "전 세계의",
+      "지구 전체의",
+      "세계의"
+    ],
+    "excluded_meanings_ko": [
+      "지역의",
+      "뜨거운",
+      "거대한",
+      "자연의",
+      "위험한"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈɡloʊbəl",
+    "full_audio_asset_id": "assets/audio_tts/global/global.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈɡloʊ",
+        "cumulative_spelling": "glo",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈɡloʊb",
+        "cumulative_spelling": "glob",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈɡloʊbəl",
+        "cumulative_spelling": "global",
+        "audio_asset_id": "assets/audio_tts/global/global.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/global/global.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "우주에 뜬 지구: 한 대륙의 작은 굴뚝 셋이 회색 연기 → 연기가 위로 모여 붉은 털담요가 되어 내려옴 → 담요가 지구를 통째로 감싸고 둘레 모든 방향에서 붉은 아지랑이 · 극 얼음 줄어듦 → 싸인 지구 전체가 크게 → 지구 겉 열기 핑크 윤곽 + 굴뚝 대륙 → 지구 둘레 초록 막대 + \"세계적인\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "우주의 지구와 한 대륙의 굴뚝",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "chim"
+        ],
+        "description_ko": "지구를 통째로 감싼 붉은 담요",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "chim",
+          "earth",
+          "blanket",
+          "haze",
+          "link"
+        ],
+        "description_ko": "지구 둘레 모든 방향의 붉은 열기",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12000,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "한 곳이 아니라 세계적인 문제!!!",
+    "anchor_group_id": "blanket"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "global",
+    "spelling_chunks": [
+      "glo",
+      "glob",
+      "global"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/global/global.master.svg",
+    "motionRecipePath": "motion_recipes/global.motion.json",
+    "audioSpecPath": "assets/audio_tts/global/global.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.reluctant.core.v1",
+  "word": "reluctant",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "꺼리는",
+    "accepted_meanings_ko": [
+      "꺼리는",
+      "마지못한",
+      "내키지 않는",
+      "주저하는",
+      "망설이는"
+    ],
+    "excluded_meanings_ko": [
+      "열렬한",
+      "두려워하는",
+      "게으른",
+      "추운",
+      "고집 센"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "rɪˈlʌktənt",
+    "full_audio_asset_id": "assets/audio_tts/reluctant/reluctant.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "rɪ",
+        "cumulative_spelling": "re",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "rɪˈlʌk",
+        "cumulative_spelling": "reluc",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "rɪˈlʌktənt",
+        "cumulative_spelling": "reluctant",
+        "audio_asset_id": "assets/audio_tts/reluctant/reluctant.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/reluctant/reluctant.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "실내 수영장, 친구들은 물속에서 들어오라고 손짓, 수영모를 쓴 소년이 가장자리에 섬 → 소년이 발끝을 물에 댔다가 바로 빼고 한 걸음 물러섬 → 친구가 다시 손짓, 한 발 나오다 또 멈춤 → 얼굴은 물 쪽인데 상체와 엉덩이는 뒤로 빠지고 두 손은 가슴 앞에 웅크림 (화면이 다가감) → 겨우 가장자리에 걸터앉아 한 발만 물에 담금 → 소년 핑크 + 물 쪽 초록 막대 + \"꺼리는\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "pool"
+        ],
+        "description_ko": "실내 수영장 물",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "pool",
+          "friends"
+        ],
+        "description_ko": "물속에서 손짓하는 친구들",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "pool",
+          "friends",
+          "boy",
+          "link"
+        ],
+        "description_ko": "몸을 뒤로 빼다 겨우 걸터앉은 소년",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11400,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "물에 들어가기를 꺼리는 소년!!!",
+    "anchor_group_id": "boy"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "reluctant",
+    "spelling_chunks": [
+      "re",
+      "reluc",
+      "reluctant"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/reluctant/reluctant.master.svg",
+    "motionRecipePath": "motion_recipes/reluctant.motion.json",
+    "audioSpecPath": "assets/audio_tts/reluctant/reluctant.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.insist.core.v1",
+  "word": "insist",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "고집하다",
+    "accepted_meanings_ko": [
+      "고집하다",
+      "주장하다",
+      "우기다",
+      "끝까지 하겠다고 하다",
+      "고집부리다"
+    ],
+    "excluded_meanings_ko": [
+      "거절하다",
+      "요구하다",
+      "논쟁하다",
+      "선호하다",
+      "소리치다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ɪnˈsɪst",
+    "full_audio_asset_id": "assets/audio_tts/insist/insist.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ɪn",
+        "cumulative_spelling": "in",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ɪns",
+        "cumulative_spelling": "ins",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ɪnˈsɪst",
+        "cumulative_spelling": "insist",
+        "audio_asset_id": "assets/audio_tts/insist/insist.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/insist/insist.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "욕실 세면대: 발판 위 여섯 살 아이가 칫솔을 쥠 · 뒤에 아빠 → 아빠 손이 칫솔 쪽으로 뻗음 → 모두 멈추고 아이 말풍선 \"내가 할래!\" → 아이가 칫솔을 가슴으로 꽉 쥠 · 아빠 손이 또 뻗음 → 더 큰 말풍선 \"내가!!\" · 아이 발이 발판을 쿵 → 칫솔을 꽉 쥔 손과 입 굳게 다문 얼굴 (화면이 다가감) → 아빠 손이 물러나고 아이가 스스로 이를 닦음 → 아이 핑크 → 초록 화살표 + \"고집하다\" → 칫솔 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "sink"
+        ],
+        "description_ko": "욕실 세면대",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "sink",
+          "dad"
+        ],
+        "description_ko": "뒤에 선 아빠",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "sink",
+          "dad",
+          "kid",
+          "link"
+        ],
+        "description_ko": "칫솔을 놓지 않고 스스로 닦는 아이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 15700,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "내가 하겠다고 고집하다!!!",
+    "anchor_group_id": "kid"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "insist",
+    "spelling_chunks": [
+      "in",
+      "ins",
+      "insist"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/insist/insist.master.svg",
+    "motionRecipePath": "motion_recipes/insist.motion.json",
+    "audioSpecPath": "assets/audio_tts/insist/insist.full.mp3",
+    "assetStatus": "generated"
+  }
+}

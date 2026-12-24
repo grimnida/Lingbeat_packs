@@ -1,0 +1,163 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.drop-out.core.v1",
+  "word": "drop out",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "중퇴하다",
+    "accepted_meanings_ko": [
+      "중퇴하다",
+      "학교를 그만두다",
+      "탈퇴하다",
+      "도중에 그만두다",
+      "빠지다"
+    ],
+    "excluded_meanings_ko": [
+      "졸업하다",
+      "등록하다",
+      "나타나다",
+      "따라잡다",
+      "결석하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "drɑːp aʊt",
+    "full_audio_asset_id": "assets/audio_tts/drop-out/drop-out.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "drɑːp",
+        "cumulative_spelling": "drop",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "drɑːp aʊ",
+        "cumulative_spelling": "drop ou",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "drɑːp aʊt",
+        "cumulative_spelling": "drop out",
+        "audio_asset_id": "assets/audio_tts/drop-out/drop-out.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/drop-out/drop-out.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "옆에서 본 수업 중인 고등학교 교실, 선생님은 판서 · 학생 다섯이 필기 · 창가 학생만 따로 → 그 학생이 일어나 재킷을 의자에 걸고 학생증을 책상에 탁 내려놓음 (누구도 내보내지 않음) → 책상을 한 번 내려다봄 → 가방을 메고 교실을 나감 → 화면이 학교 바깥으로 · 학생이 교문 밖으로 걸어 나감 (흰 집중선) → 학교를 등지고 한 걸음 → 학생 핑크 → 초록 선 + \"중퇴하다\" → 교문과 학교 건물 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "길과 하늘",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "school"
+        ],
+        "description_ko": "학교 건물과 교문",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "school",
+          "stu",
+          "link"
+        ],
+        "description_ko": "교문 밖으로 걸어 나간 학생",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14000,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "학교를 중퇴했어!!!",
+    "anchor_group_id": "stu"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "drop out",
+    "spelling_chunks": [
+      "drop",
+      "drop ou",
+      "drop out"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/drop-out/drop-out.master.svg",
+    "motionRecipePath": "motion_recipes/drop-out.motion.json",
+    "audioSpecPath": "assets/audio_tts/drop-out/drop-out.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.neglect.core.v1",
+  "word": "neglect",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "소홀히 하다",
+    "accepted_meanings_ko": [
+      "소홀히 하다",
+      "방치하다",
+      "돌보지 않다",
+      "무시하다",
+      "게을리하다",
+      "내버려 두다"
+    ],
+    "excluded_meanings_ko": [
+      "버리다",
+      "파괴하다",
+      "잊다",
+      "피하다",
+      "고치다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "nɪˈɡlekt",
+    "full_audio_asset_id": "assets/audio_tts/neglect/neglect.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "nɪ",
+        "cumulative_spelling": "ne",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "nɪˈɡle",
+        "cumulative_spelling": "negle",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "nɪˈɡlekt",
+        "cumulative_spelling": "neglect",
+        "audio_asset_id": "assets/audio_tts/neglect/neglect.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/neglect/neglect.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "마을 길가: 흰 벽 · 파란 문 · 종탑의 깨끗한 집 · 문 옆에 빗자루를 든 관리인 아저씨 → 아저씨가 빨간 라디오를 귀에 대고 등을 돌려 지나감 → 낙엽 · 얼룩 → 다시 고개를 돌린 채 지나감 → 칠 벗겨짐 · 창 금 · 문 기울어짐 → 또 길 건너편으로 지나감 → 덩굴 · 지붕 구멍 · 종 기울어짐 · 문 바램 → 망가진 집과 등 돌린 아저씨 (화면이 다가감) · 빗자루는 깨끗 → 아저씨 핑크 → 초록 화살표 + \"소홀히 하다\" → 종탑 집 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "마을 길",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "마을 길",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "keeper",
+          "h3",
+          "link"
+        ],
+        "description_ko": "등 돌린 관리인과 망가진 종탑 집",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 17300,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "집을 소홀히 했어!!!",
+    "anchor_group_id": "h3"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "neglect",
+    "spelling_chunks": [
+      "ne",
+      "negle",
+      "neglect"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/neglect/neglect.master.svg",
+    "motionRecipePath": "motion_recipes/neglect.motion.json",
+    "audioSpecPath": "assets/audio_tts/neglect/neglect.full.mp3",
+    "assetStatus": "generated"
+  }
+}

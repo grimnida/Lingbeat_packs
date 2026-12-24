@@ -1,0 +1,178 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.shallow.core.v1",
+  "word": "shallow",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "얕은",
+    "accepted_meanings_ko": [
+      "얕은",
+      "깊지 않은",
+      "야트막한",
+      "바닥이 가까운",
+      "수심이 낮은"
+    ],
+    "excluded_meanings_ko": [
+      "깊은",
+      "넓은",
+      "차가운",
+      "짠",
+      "맑은"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈʃæloʊ",
+    "full_audio_asset_id": "assets/audio_tts/shallow/shallow.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ʃæ",
+        "cumulative_spelling": "sha",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈʃæl",
+        "cumulative_spelling": "shall",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈʃæloʊ",
+        "cumulative_spelling": "shallow",
+        "audio_asset_id": "assets/audio_tts/shallow/shallow.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/shallow/shallow.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "수평선까지 짙푸른 넓은 바다 → 분홍 플라밍고 한 마리가 하늘에서 내려와 바다 한가운데 내려앉음 → 가라앉지 않고 긴 다리로 섬, 뒤로 플라밍고들이 수평선까지 서 있음 → 물속 단면이 올라옴: 넓은 바다가 발목 깊이뿐이고 바로 아래가 모래 바닥 → 모두 멈춤 (화면이 다리와 물 층으로 다가감) → 단면이 머묾 → 얇은 물 층에 핑크 윤곽 → 물 층 아래 초록 막대 + \"얕은\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "sea"
+        ],
+        "description_ko": "수평선까지 넓은 바다",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "sea",
+          "f0",
+          "f1",
+          "f2",
+          "f3",
+          "f4",
+          "f5",
+          "stand"
+        ],
+        "description_ko": "바다 한가운데 선 플라밍고들",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "sea",
+          "f0",
+          "f1",
+          "f2",
+          "f3",
+          "f4",
+          "f5",
+          "stand",
+          "section",
+          "link"
+        ],
+        "description_ko": "발목 깊이뿐인 얇은 물 층과 모래 바닥 단면",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11500,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "바닥이 바로 아래, 깊지 않고 얕은!!!",
+    "anchor_group_id": "section"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "shallow",
+    "spelling_chunks": [
+      "sha",
+      "shall",
+      "shallow"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/shallow/shallow.master.svg",
+    "motionRecipePath": "motion_recipes/shallow.motion.json",
+    "audioSpecPath": "assets/audio_tts/shallow/shallow.full.mp3",
+    "assetStatus": "generated"
+  }
+}

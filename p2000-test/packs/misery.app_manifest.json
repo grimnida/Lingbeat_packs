@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.misery.core.v1",
+  "word": "misery",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "misery.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/misery.motion.json",
+    "fallback_svg_path": "assets/images/misery/misery.master.svg",
+    "artboard": "misery",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/misery/misery.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/misery/misery.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/misery/misery.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/misery/misery.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "misery.app_wordpack.json",
+      "bytes": 4647,
+      "sha256": "d60a7aeaa8b23fb2febfa07402a5886d56c6ce5ebdc0bfd1b566025d97053d3b"
+    }
+  ]
+}

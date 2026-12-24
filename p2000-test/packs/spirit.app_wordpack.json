@@ -1,0 +1,163 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.spirit.core.v1",
+  "word": "spirit",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "정신",
+    "accepted_meanings_ko": [
+      "정신",
+      "팀 정신",
+      "기상",
+      "사기",
+      "단결심"
+    ],
+    "excluded_meanings_ko": [
+      "팀",
+      "열정",
+      "영혼",
+      "에너지",
+      "응원"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈspɪrɪt",
+    "full_audio_asset_id": "assets/audio_tts/spirit/spirit.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈspɪ",
+        "cumulative_spelling": "spi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈspɪr",
+        "cumulative_spelling": "spir",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈspɪrɪt",
+        "cumulative_spelling": "spirit",
+        "audio_asset_id": "assets/audio_tts/spirit/spirit.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/spirit/spirit.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "위에서 본 운동장 계주 출발선 옆: 빨간 재킷 친구 다섯이 둥글게 모여 저마다 다른 데를 봄 → 한 친구가 가운데로 손을 쭉 내밂 → 다른 손들이 하나씩 포개지고 마지막으로 내 손이 맨 위에 · 얼굴이 하나씩 가운데를 봄 (화면이 손 더미로 다가감) → 손 더미가 꾹 눌렸다가 다 같이 번쩍 → 다시 포갠 손 → 손 더미 초록 윤곽 + \"정신\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "운동장 흙바닥",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "hud_c"
+        ],
+        "description_ko": "둥글게 모여 가운데를 보는 친구들",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "hud_c",
+          "stack",
+          "link"
+        ],
+        "description_ko": "하나로 포갠 손 더미",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10050,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "하나로 모인 팀 정신!!!",
+    "anchor_group_id": "stack"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "spirit",
+    "spelling_chunks": [
+      "spi",
+      "spir",
+      "spirit"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/spirit/spirit.master.svg",
+    "motionRecipePath": "motion_recipes/spirit.motion.json",
+    "audioSpecPath": "assets/audio_tts/spirit/spirit.full.mp3",
+    "assetStatus": "generated"
+  }
+}

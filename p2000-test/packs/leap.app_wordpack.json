@@ -1,0 +1,184 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.leap.core.v1",
+  "word": "leap",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "도약",
+    "accepted_meanings_ko": [
+      "도약",
+      "큰 도약",
+      "비약",
+      "뛰어오름",
+      "급등"
+    ],
+    "excluded_meanings_ko": [
+      "점프",
+      "걸음",
+      "진보",
+      "튀어 오름",
+      "오르기"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "liːp",
+    "full_audio_asset_id": "assets/audio_tts/leap/leap.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "l",
+        "cumulative_spelling": "l",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "liː",
+        "cumulative_spelling": "lea",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "liːp",
+        "cumulative_spelling": "leap",
+        "audio_asset_id": "assets/audio_tts/leap/leap.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/leap/leap.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "옆에서 본 강가, 낮은 징검돌 위를 빨간 티셔츠 소년이 콩 콩 콩 작게 세 번 건넘 → 넷째 돌 앞에서 멈춤, 그 뒤로 넓은 물과 건너편 높은 흙둑 → 웅크렸다 힘차게 디딤 → 넓은 물 위로 높고 큰 활을 그리며 날아 건너가고 흰 궤적이 남음 → 둑 위에 착지 (노랑 집중선 · 작은 뜀 셋과 큰 활이 나란히) → 큰 활 궤적 초록 윤곽 + \"도약\" · 소년은 회색 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bank",
+          "st0",
+          "st1",
+          "st2",
+          "st3"
+        ],
+        "description_ko": "강가 징검돌과 건너편 높은 둑",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bank",
+          "st0",
+          "st1",
+          "st2",
+          "st3",
+          "boy",
+          "hop0",
+          "hop1",
+          "hop2"
+        ],
+        "description_ko": "작은 뜀 셋을 지나 둑 위에 선 소년",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "bank",
+          "st0",
+          "st1",
+          "st2",
+          "st3",
+          "boy",
+          "hop0",
+          "hop1",
+          "hop2",
+          "trail",
+          "link"
+        ],
+        "description_ko": "넓은 물을 한 번에 건넌 큰 활 궤적",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11450,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "한 번에 크게 도약!!!",
+    "anchor_group_id": "trail"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "leap",
+    "spelling_chunks": [
+      "l",
+      "lea",
+      "leap"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/leap/leap.master.svg",
+    "motionRecipePath": "motion_recipes/leap.motion.json",
+    "audioSpecPath": "assets/audio_tts/leap/leap.full.mp3",
+    "assetStatus": "generated"
+  }
+}

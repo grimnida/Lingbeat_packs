@@ -1,0 +1,165 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.amuse.core.v1",
+  "word": "amuse",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "재미있게 하다",
+    "accepted_meanings_ko": [
+      "재미있게 하다",
+      "즐겁게 하다",
+      "웃기다",
+      "즐겁게 해 주다"
+    ],
+    "excluded_meanings_ko": [
+      "웃다",
+      "위로하다",
+      "놀다",
+      "놀라게 하다",
+      "간지럽히다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "əˈmjuːz",
+    "full_audio_asset_id": "assets/audio_tts/amuse/amuse.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ə",
+        "cumulative_spelling": "a",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "əˈmjuː",
+        "cumulative_spelling": "amu",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "əˈmjuːz",
+        "cumulative_spelling": "amuse",
+        "audio_asset_id": "assets/audio_tts/amuse/amuse.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/amuse/amuse.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 병원 대기실: 옆 의자의 6살 동생이 턱을 괴고 다리를 흔들며 지루한 얼굴 → 내 손이 손가락 인형을 낌 → 인형이 꾸벅 인사하고 씰룩씰룩 춤 → 동생이 살짝 웃음 → 인형이 코를 톡 → 입을 가리고 킥킥 → 몸을 뒤로 젖히며 깔깔 (화면이 동생으로 다가감) → 인형 낀 내 손 핑크 → 초록 화살표 + \"재미있게 하다\" → 동생 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "chairs"
+        ],
+        "description_ko": "병원 대기실 의자",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "chairs",
+          "hand"
+        ],
+        "description_ko": "손가락 인형을 낀 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "chairs",
+          "hand",
+          "sib",
+          "link"
+        ],
+        "description_ko": "깔깔 웃는 동생",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14900,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "인형으로 동생을 재미있게 했어!!!",
+    "anchor_group_id": "sib"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "amuse",
+    "spelling_chunks": [
+      "a",
+      "amu",
+      "amuse"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/amuse/amuse.master.svg",
+    "motionRecipePath": "motion_recipes/amuse.motion.json",
+    "audioSpecPath": "assets/audio_tts/amuse/amuse.full.mp3",
+    "assetStatus": "generated"
+  }
+}

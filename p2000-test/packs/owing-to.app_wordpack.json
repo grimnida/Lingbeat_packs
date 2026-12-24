@@ -1,0 +1,175 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.owing-to.core.v1",
+  "word": "owing to",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "~ 때문에",
+    "accepted_meanings_ko": [
+      "~ 때문에",
+      "~ 덕분에",
+      "~로 인해",
+      "~ 탓에",
+      "~의 결과로"
+    ],
+    "excluded_meanings_ko": [
+      "~이지만",
+      "~ 대신에",
+      "일으키다",
+      "불다",
+      "~에도 불구하고"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈoʊɪŋ tuː",
+    "full_audio_asset_id": "assets/audio_tts/owing-to/owing-to.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈoʊ",
+        "cumulative_spelling": "ow",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈoʊɪŋ",
+        "cumulative_spelling": "owing",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈoʊɪŋ tuː",
+        "cumulative_spelling": "owing to",
+        "audio_asset_id": "assets/audio_tts/owing-to/owing-to.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/owing-to/owing-to.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 비 오는 길, 내 오른손에 펼친 노란 우산 · 앞에 가로수 → 화면 왼쪽에서 주황 갈색 나뭇잎 떼와 흰 바람 줄기가 휘몰아쳐 들어옴 → 바람이 닿자마자 우산이 확 뒤집혀 나팔꽃 꼴, 내 손이 뒤로 끌려감 → 뒤집힌 우산과 둘레 나뭇잎 (화면이 다가감) → 바람이 지나가고 우산은 뒤집힌 채 → 나뭇잎 떼 핑크 → 초록 막대 + \"~ 때문에\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "rain",
+          "tree"
+        ],
+        "description_ko": "비 오는 길과 가로수",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "rain",
+          "tree",
+          "wind"
+        ],
+        "description_ko": "흰 바람 줄기",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "rain",
+          "tree",
+          "wind",
+          "leaf1",
+          "leaf2",
+          "leaf3",
+          "leaf4",
+          "leaf5",
+          "leaf6",
+          "umb",
+          "link"
+        ],
+        "description_ko": "바람에 날려 온 나뭇잎 떼와 뒤집힌 우산",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12100,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "바람 때문에 뒤집혔어!!!",
+    "anchor_group_id": "umb"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "owing to",
+    "spelling_chunks": [
+      "ow",
+      "owing",
+      "owing to"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/owing-to/owing-to.master.svg",
+    "motionRecipePath": "motion_recipes/owing-to.motion.json",
+    "audioSpecPath": "assets/audio_tts/owing-to/owing-to.full.mp3",
+    "assetStatus": "generated"
+  }
+}

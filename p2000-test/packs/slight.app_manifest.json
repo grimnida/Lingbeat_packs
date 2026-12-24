@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.slight.core.v1",
+  "word": "slight",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "slight.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/slight.motion.json",
+    "fallback_svg_path": "assets/images/slight/slight.master.svg",
+    "artboard": "slight",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/slight/slight.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/slight/slight.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/slight/slight.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/slight/slight.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "slight.app_wordpack.json",
+      "bytes": 4664,
+      "sha256": "cede3053fd49637da8750686cb470cfe6d4c23aec682ca9cca7175005da9b4d1"
+    }
+  ]
+}

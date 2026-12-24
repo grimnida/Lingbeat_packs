@@ -1,0 +1,176 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.inhabit.core.v1",
+  "word": "inhabit",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "~에 살다",
+    "accepted_meanings_ko": [
+      "~에 살다",
+      "살다",
+      "거주하다",
+      "서식하다",
+      "깃들어 살다"
+    ],
+    "excluded_meanings_ko": [
+      "방문하다",
+      "모이다",
+      "탐험하다",
+      "채우다",
+      "숨다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ɪnˈhæbɪt",
+    "full_audio_asset_id": "assets/audio_tts/inhabit/inhabit.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ɪn",
+        "cumulative_spelling": "in",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ɪnˈhæ",
+        "cumulative_spelling": "inha",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ɪnˈhæbɪt",
+        "cumulative_spelling": "inhabit",
+        "audio_asset_id": "assets/audio_tts/inhabit/inhabit.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/inhabit/inhabit.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "바닷속 옆모습: 주황 · 노랑 산호, 굴 셋이 뚫린 돌, 바다풀, 모래, 빈 소라가 있는 텅 빈 산호초 구역 → 왼쪽에서 알록달록한 물고기 무리와 작은 게가 들어옴 → 줄무늬 물고기는 굴로, 납작한 물고기는 모래에, 게는 소라 앞에, 작은 떼는 바다풀 둘레를 맴돌고, 둥근 물고기도 굴로, 긴 물고기는 산호 위에 자리 잡음 (화면이 다가감) → 물고기 무리 핑크 → 초록 화살표 + \"~에 살다\" → 산호초 구역 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "reef",
+          "shell"
+        ],
+        "description_ko": "텅 빈 산호초 구역",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "reef",
+          "shell"
+        ],
+        "description_ko": "텅 빈 산호초 구역",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "reef",
+          "shell",
+          "striped",
+          "flat",
+          "crab",
+          "roundf",
+          "longf",
+          "schoola",
+          "schoolb",
+          "schoolc",
+          "schoold",
+          "schoole",
+          "link"
+        ],
+        "description_ko": "굴 · 모래 · 바다풀마다 자리 잡은 물고기 무리",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14300,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "물고기들이 산호초에 살다!!!",
+    "anchor_group_id": "reef"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "inhabit",
+    "spelling_chunks": [
+      "in",
+      "inha",
+      "inhabit"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/inhabit/inhabit.master.svg",
+    "motionRecipePath": "motion_recipes/inhabit.motion.json",
+    "audioSpecPath": "assets/audio_tts/inhabit/inhabit.full.mp3",
+    "assetStatus": "generated"
+  }
+}

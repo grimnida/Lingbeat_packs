@@ -1,0 +1,175 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.prime.core.v1",
+  "word": "prime",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "주된",
+    "accepted_meanings_ko": [
+      "주된",
+      "주요한",
+      "가장 중요한",
+      "으뜸가는",
+      "최고의",
+      "주요"
+    ],
+    "excluded_meanings_ko": [
+      "사소한",
+      "유일한",
+      "강한",
+      "동등한",
+      "거대한"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "praɪm",
+    "full_audio_asset_id": "assets/audio_tts/prime/prime.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "pr",
+        "cumulative_spelling": "pr",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "praɪ",
+        "cumulative_spelling": "pri",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "praɪm",
+        "cumulative_spelling": "prime",
+        "audio_asset_id": "assets/audio_tts/prime/prime.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/prime/prime.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "하늘에 뜬 작은 오두막: 지붕에 작은 풍선 묶음들 (줄이 늘어짐) 과 집보다 큰 빨간 풍선 하나 (줄 팽팽) → 할아버지가 지붕 창에서 빨간 풍선 고리를 품 → 빨간 풍선이 솟고 작은 풍선 줄이 팽팽해져도 집이 가라앉음 → 다시 고리를 걸자 집이 멈추고 떠오름 · 작은 풍선 줄은 다시 늘어짐 (화면이 다가감 · 흰 집중선) → 빨간 풍선 핑크 + 위 막대 + \"주된\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "cabin",
+          "hook",
+          "gp"
+        ],
+        "description_ko": "하늘에 뜬 오두막과 할아버지",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "cabin",
+          "hook",
+          "gp",
+          "bs0",
+          "bs1"
+        ],
+        "description_ko": "줄이 늘어진 작은 풍선 묶음",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "cabin",
+          "hook",
+          "gp",
+          "bs0",
+          "bs1",
+          "big",
+          "link"
+        ],
+        "description_ko": "집을 띄우는 거대한 빨간 풍선",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 16000,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "집을 띄우는 건 이 풍선, 주된 힘!!!",
+    "anchor_group_id": "big"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "prime",
+    "spelling_chunks": [
+      "pr",
+      "pri",
+      "prime"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/prime/prime.master.svg",
+    "motionRecipePath": "motion_recipes/prime.motion.json",
+    "audioSpecPath": "assets/audio_tts/prime/prime.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.constitution.core.v1",
+  "word": "constitution",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "헌법",
+    "accepted_meanings_ko": [
+      "헌법",
+      "헌장",
+      "나라의 기본법",
+      "최고법"
+    ],
+    "excluded_meanings_ko": [
+      "법",
+      "조약",
+      "계약",
+      "선언",
+      "사전"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˌkɑːnstɪˈtuːʃən",
+    "full_audio_asset_id": "assets/audio_tts/constitution/constitution.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˌkɑːn",
+        "cumulative_spelling": "con",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˌkɑːnstɪˈtuː",
+        "cumulative_spelling": "constitu",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˌkɑːnstɪˈtuːʃən",
+        "cumulative_spelling": "constitution",
+        "audio_asset_id": "assets/audio_tts/constitution/constitution.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/constitution/constitution.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "회의장 벽에 새 깃발 (파랑 바탕 흰 별 하나) · 긴 탁자에 대표 다섯 · 탁자 가운데 펼친 크고 두꺼운 책 → 가운데 대표가 깃펜으로 빈 쪽에 줄을 써 내려감 → 책을 덮음 (표지에 흰 별 + 저울) → 모두 일어나고 책이 깃발 바로 아래 받침대에 세워짐 (화면이 깃발과 책으로 다가감) → 대표들이 책을 올려다봄 → 받침대 위 책 초록 윤곽 + \"헌법\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "pedestal",
+          "dtable"
+        ],
+        "description_ko": "회의장 받침대와 긴 탁자",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "pedestal",
+          "dtable",
+          "people"
+        ],
+        "description_ko": "일어서서 올려다보는 대표 다섯",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "pedestal",
+          "dtable",
+          "people",
+          "flag",
+          "book",
+          "link"
+        ],
+        "description_ko": "깃발 바로 아래 받침대에 세운 별 · 저울 책",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10950,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "나라의 헌법!!!",
+    "anchor_group_id": "book"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "constitution",
+    "spelling_chunks": [
+      "con",
+      "constitu",
+      "constitution"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/constitution/constitution.master.svg",
+    "motionRecipePath": "motion_recipes/constitution.motion.json",
+    "audioSpecPath": "assets/audio_tts/constitution/constitution.full.mp3",
+    "assetStatus": "generated"
+  }
+}

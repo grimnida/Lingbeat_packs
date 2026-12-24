@@ -1,0 +1,171 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.guideline.core.v1",
+  "word": "guideline",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "지침",
+    "accepted_meanings_ko": [
+      "지침",
+      "가이드라인",
+      "안내",
+      "지도 방침",
+      "안내 지침"
+    ],
+    "excluded_meanings_ko": [
+      "표지판",
+      "운동",
+      "대회",
+      "지도",
+      "일정"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈɡaɪdlaɪn",
+    "full_audio_asset_id": "assets/audio_tts/guideline/guideline.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈɡaɪd",
+        "cumulative_spelling": "guide",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈɡaɪdlaɪ",
+        "cumulative_spelling": "guideli",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈɡaɪdlaɪn",
+        "cumulative_spelling": "guideline",
+        "audio_asset_id": "assets/audio_tts/guideline/guideline.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/guideline/guideline.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "요리 대회장: 참가자가 탁자 앞에 섬 · 탁자 위 접힌 종이 → 종이가 펼쳐지며 그림 항목 띠 셋 (앞치마 · 손 씻기 · 접시 하나) 이 풀려 나와 참가자 손 앞 공중에 뜸 → 앞치마를 매자 첫째 띠가 종이에 착 붙음 → 손을 씻자 둘째 띠가 붙음 → 접시 하나에 담자 셋째 띠가 붙음 → 세 줄이 붙은 종이가 크게 펼쳐짐 (화면이 다가감) → 종이 초록 윤곽 + \"지침\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "table"
+        ],
+        "description_ko": "요리 대회장과 탁자",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "table",
+          "cook",
+          "plate"
+        ],
+        "description_ko": "앞치마 차림 참가자와 접시 하나",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "table",
+          "cook",
+          "plate",
+          "paper",
+          "s1",
+          "s2",
+          "s3",
+          "link"
+        ],
+        "description_ko": "세 항목이 붙은 안내문",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12250,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "하나씩 따라 하는 지침!!!",
+    "anchor_group_id": "paper"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "guideline",
+    "spelling_chunks": [
+      "guide",
+      "guideli",
+      "guideline"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/guideline/guideline.master.svg",
+    "motionRecipePath": "motion_recipes/guideline.motion.json",
+    "audioSpecPath": "assets/audio_tts/guideline/guideline.full.mp3",
+    "assetStatus": "generated"
+  }
+}

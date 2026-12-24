@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.disorder.core.v1",
+  "word": "disorder",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "장애",
+    "accepted_meanings_ko": [
+      "장애",
+      "수면 장애",
+      "질환",
+      "이상",
+      "병",
+      "무질서",
+      "혼란"
+    ],
+    "excluded_meanings_ko": [
+      "스트레스",
+      "악몽",
+      "혼돈",
+      "피로",
+      "두통"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "dɪsˈɔːrdər",
+    "full_audio_asset_id": "assets/audio_tts/disorder/disorder.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "dɪs",
+        "cumulative_spelling": "dis",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "dɪsˈɔːr",
+        "cumulative_spelling": "disor",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "dɪsˈɔːrdər",
+        "cumulative_spelling": "disorder",
+        "audio_asset_id": "assets/audio_tts/disorder/disorder.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/disorder/disorder.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "침대에 누운 사람 머리 위에 작은 울타리가 떠 있고 하얀 양이 하나씩 폴짝 넘음 → 양 셋이 가지런히 넘고 눈꺼풀이 내려옴 → 넷째 양이 울타리에 걸려 뒤집히고 양 떼가 엉켜 뒤죽박죽 한 덩이로 돎 · 울타리가 쓰러짐 → 사람이 번쩍 일어나 앉아 두 손으로 머리를 감쌈 (화면이 다가감, 주황 톱니) → 엉킨 양 떼가 천천히 돎 → 엉킨 양 떼 + 쓰러진 울타리 초록 윤곽 + \"장애\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "방",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "ssit"
+        ],
+        "description_ko": "침대에서 머리를 감싼 사람",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "ssit",
+          "fence",
+          "tangle",
+          "link"
+        ],
+        "description_ko": "머리 위에서 뒤엉킨 양 떼와 쓰러진 울타리",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "잠을 못 자는 장애!!!",
+    "anchor_group_id": "tangle"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "disorder",
+    "spelling_chunks": [
+      "dis",
+      "disor",
+      "disorder"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/disorder/disorder.master.svg",
+    "motionRecipePath": "motion_recipes/disorder.motion.json",
+    "audioSpecPath": "assets/audio_tts/disorder/disorder.full.mp3",
+    "assetStatus": "generated"
+  }
+}

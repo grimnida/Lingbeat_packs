@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.lung.core.v1",
+  "word": "lung",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "lung.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/lung.motion.json",
+    "fallback_svg_path": "assets/images/lung/lung.master.svg",
+    "artboard": "lung",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/lung/lung.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/lung/lung.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/lung/lung.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/lung/lung.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "lung.app_wordpack.json",
+      "bytes": 4700,
+      "sha256": "b4ae2f58b8e1680075ac3f4cf9e05009a9e7ea85f5826a9369ec29d390a3cfd0"
+    }
+  ]
+}

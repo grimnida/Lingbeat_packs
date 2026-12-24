@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.have-something-to-do-with.core.v1",
+  "word": "have (something) to do with",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "관계가 있다",
+    "accepted_meanings_ko": [
+      "관계가 있다",
+      "관련이 있다",
+      "상관이 있다",
+      "연관되어 있다",
+      "관계있다"
+    ],
+    "excluded_meanings_ko": [
+      "연결하다",
+      "일으키다",
+      "어울리다",
+      "달려 있다",
+      "속하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "hæv tə duː wɪð",
+    "full_audio_asset_id": "assets/audio_tts/have-something-to-do-with/have-something-to-do-with.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "hæv",
+        "cumulative_spelling": "have",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "hæv tə duː",
+        "cumulative_spelling": "have to do",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "hæv ˈsʌmθɪŋ tə duː wɪð",
+        "cumulative_spelling": "have (something) to do with",
+        "audio_asset_id": "assets/audio_tts/have-something-to-do-with/have-something-to-do-with.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/have-something-to-do-with/have-something-to-do-with.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "흙 마당, 왼쪽 붉은 벽돌 벽에 은색 수도꼭지 · 오른쪽 끝에 고개 숙인 해바라기 · 둘 사이엔 아무것도 안 보임 → 손이 수도꼭지를 끽 돌림 → 땅이 비쳐 땅속 주황 호스가 수도꼭지에서 해바라기 뿌리까지 이어져 있음이 드러남 → 파란 물이 호스를 따라 흘러 뿌리에 닿자 해바라기가 고개를 번쩍 듦 (화면이 다가감) → 수도꼭지 핑크 → 호스 길 따라 해바라기 뿌리까지 초록 막대 + \"관계가 있다\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "wall"
+        ],
+        "description_ko": "마당과 벽",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "wall"
+        ],
+        "description_ko": "마당과 벽",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "wall",
+          "hose",
+          "water",
+          "pipe",
+          "tap",
+          "sunflower",
+          "link"
+        ],
+        "description_ko": "땅속 호스로 이어진 수도꼭지와 고개 든 해바라기",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13000,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "수도꼭지와 해바라기는 관계가 있어!!!",
+    "anchor_group_id": "sunflower"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "have (something) to do with",
+    "spelling_chunks": [
+      "have",
+      "have to do",
+      "have (something) to do with"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/have-something-to-do-with/have-something-to-do-with.master.svg",
+    "motionRecipePath": "motion_recipes/have-something-to-do-with.motion.json",
+    "audioSpecPath": "assets/audio_tts/have-something-to-do-with/have-something-to-do-with.full.mp3",
+    "assetStatus": "generated"
+  }
+}

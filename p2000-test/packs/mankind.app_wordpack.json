@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.mankind.core.v1",
+  "word": "mankind",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "인류",
+    "accepted_meanings_ko": [
+      "인류",
+      "인간",
+      "모든 사람",
+      "인간 전체",
+      "사람"
+    ],
+    "excluded_meanings_ko": [
+      "사람들",
+      "세계",
+      "군중",
+      "인구",
+      "단결"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "mænˈkaɪnd",
+    "full_audio_asset_id": "assets/audio_tts/mankind/mankind.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "mæn",
+        "cumulative_spelling": "man",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "mænˈkaɪn",
+        "cumulative_spelling": "mankin",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "mænˈkaɪnd",
+        "cumulative_spelling": "mankind",
+        "audio_asset_id": "assets/audio_tts/mankind/mankind.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/mankind/mankind.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 책상 위 지구본 · 화면 아래 내 손 → 내 검지가 지구본을 툭 밂 → 지구본 둘레에 작은 사람이 하나씩 일어섬 (한복 · 정장 · 아이 · 농부 · 아기 안은 엄마 · 노인 · 작업복 · 사리 — 피부색과 옷이 모두 다름) · 손을 뻗어 맞잡으며 한 바퀴 → 마지막 두 손이 맞닿아 고리가 닫힘 (화면이 고리로 다가감) → 끊김 없는 사람 고리 · 차분한 표정 → 사람 고리 초록 윤곽 + 위에 \"인류\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "globe"
+        ],
+        "description_ko": "책상 위 지구본",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "globe",
+          "hanbok"
+        ],
+        "description_ko": "지구본 앞에 일어선 첫 사람",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "globe",
+          "hanbok",
+          "suit",
+          "orange",
+          "farmer",
+          "mom",
+          "grandpa",
+          "worker",
+          "sari",
+          "link"
+        ],
+        "description_ko": "지구본 둘레를 손잡고 빙 두른 서로 다른 사람 8명",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "모든 사람, 인류!!!",
+    "anchor_group_id": "hanbok"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "mankind",
+    "spelling_chunks": [
+      "man",
+      "mankin",
+      "mankind"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/mankind/mankind.master.svg",
+    "motionRecipePath": "motion_recipes/mankind.motion.json",
+    "audioSpecPath": "assets/audio_tts/mankind/mankind.full.mp3",
+    "assetStatus": "generated"
+  }
+}

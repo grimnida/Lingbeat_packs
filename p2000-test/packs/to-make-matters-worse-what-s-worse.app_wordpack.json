@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.to-make-matters-worse-what-s-worse.core.v1",
+  "word": "to make matters worse",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adverb",
+    "core_meaning_ko": "설상가상으로",
+    "accepted_meanings_ko": [
+      "설상가상으로",
+      "엎친 데 덮친 격으로",
+      "게다가 더 나쁜 것은",
+      "더 나쁘게도",
+      "설상가상"
+    ],
+    "excluded_meanings_ko": [
+      "그 결과",
+      "반면에",
+      "갑자기",
+      "다시 말해",
+      "다행히"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "tə meɪk ˈmætərz wɜːrs",
+    "full_audio_asset_id": "assets/audio_tts/to-make-matters-worse-what-s-worse/to-make-matters-worse-what-s-worse.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "tə meɪk",
+        "cumulative_spelling": "to make",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "tə meɪk ˈmætərz",
+        "cumulative_spelling": "to make matters",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "tə meɪk ˈmætərz wɜːrs",
+        "cumulative_spelling": "to make matters worse",
+        "audio_asset_id": "assets/audio_tts/to-make-matters-worse-what-s-worse/to-make-matters-worse-what-s-worse.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/to-make-matters-worse-what-s-worse/to-make-matters-worse-what-s-worse.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "비 오는 길가, 큰 물웅덩이 옆으로 노란 우산을 쓴 학생이 걸어옴 → 바람에 우산이 퍽 뒤집혀 비를 그대로 맞고 어깨를 움츠림 → 왼쪽에서 파란 트럭이 들어와 물웅덩이를 밟음 → 학생 키보다 큰 흙탕물 벽이 촤악 학생을 덮침 (화면이 다가감) → 트럭은 지나가고 학생은 흠뻑 젖어 팔이 축 처짐 → 뒤집힌 우산 핑크 → 물벽이 멈춘 채 다시 보이고 우산과 물벽 사이 초록 막대 + \"설상가상으로\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "puddle",
+          "rain",
+          "truck"
+        ],
+        "description_ko": "비 오는 길과 물웅덩이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "puddle",
+          "rain",
+          "truck",
+          "wall2"
+        ],
+        "description_ko": "멈춘 채 다시 보이는 흙탕물 벽",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "puddle",
+          "rain",
+          "truck",
+          "wall2",
+          "girl_s",
+          "link"
+        ],
+        "description_ko": "뒤집힌 우산을 든 채 흠뻑 젖은 학생",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13400,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "우산이 뒤집혔는데 설상가상으로 물벼락!!!",
+    "anchor_group_id": "girl_s"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "to make matters worse",
+    "spelling_chunks": [
+      "to make",
+      "to make matters",
+      "to make matters worse"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/to-make-matters-worse-what-s-worse/to-make-matters-worse-what-s-worse.master.svg",
+    "motionRecipePath": "motion_recipes/to-make-matters-worse-what-s-worse.motion.json",
+    "audioSpecPath": "assets/audio_tts/to-make-matters-worse-what-s-worse/to-make-matters-worse-what-s-worse.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.hypothesis.core.v1",
+  "word": "hypothesis",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "가설",
+    "accepted_meanings_ko": [
+      "가설",
+      "가정",
+      "작업 가설"
+    ],
+    "excluded_meanings_ko": [
+      "이론",
+      "실험",
+      "예측",
+      "증거",
+      "추측"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "haɪˈpɑːθəsɪs",
+    "full_audio_asset_id": "assets/audio_tts/hypothesis/hypothesis.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "haɪ",
+        "cumulative_spelling": "hy",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "haɪˈpɑːθ",
+        "cumulative_spelling": "hypoth",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "haɪˈpɑːθəsɪs",
+        "cumulative_spelling": "hypothesis",
+        "audio_asset_id": "assets/audio_tts/hypothesis/hypothesis.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/hypothesis/hypothesis.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 부엌 식탁: 같은 각얼음이 든 흰 접시 둘 · 소금 통 → 내 손이 오른쪽 얼음에만 소금을 톡톡 → 내 손이 연필로 쪽지에 그림을 그림 (왼쪽 얼음 그대로 · 오른쪽 물웅덩이) → 쪽지를 두 접시 앞에 세움 → 화면이 쪽지와 접시로 다가감 · 얼음은 아직 하나도 안 녹음 → 모래시계가 뒤집힘 → 쪽지 초록 윤곽 + \"가설\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "plate_l",
+          "plate_r",
+          "shaker"
+        ],
+        "description_ko": "부엌 식탁 · 얼음 두 접시 · 소금 통",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "plate_l",
+          "plate_r",
+          "shaker",
+          "hourglass"
+        ],
+        "description_ko": "모래시계",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "plate_l",
+          "plate_r",
+          "shaker",
+          "hourglass",
+          "note",
+          "link"
+        ],
+        "description_ko": "접시 앞에 세운 예상 그림 쪽지",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "확인을 기다리는 가설!!!",
+    "anchor_group_id": "note"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "hypothesis",
+    "spelling_chunks": [
+      "hy",
+      "hypoth",
+      "hypothesis"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/hypothesis/hypothesis.master.svg",
+    "motionRecipePath": "motion_recipes/hypothesis.motion.json",
+    "audioSpecPath": "assets/audio_tts/hypothesis/hypothesis.full.mp3",
+    "assetStatus": "generated"
+  }
+}

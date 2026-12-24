@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.overcome.core.v1",
+  "word": "overcome",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "극복하다",
+    "accepted_meanings_ko": [
+      "극복하다",
+      "이겨 내다",
+      "이기다",
+      "넘어서다",
+      "헤쳐 나가다"
+    ],
+    "excluded_meanings_ko": [
+      "견디다",
+      "저항하다",
+      "타다",
+      "피하다",
+      "도착하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˌoʊvərˈkʌm",
+    "full_audio_asset_id": "assets/audio_tts/overcome/overcome.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "oʊ",
+        "cumulative_spelling": "o",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˌoʊvər",
+        "cumulative_spelling": "over",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˌoʊvərˈkʌm",
+        "cumulative_spelling": "overcome",
+        "audio_asset_id": "assets/audio_tts/overcome/overcome.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/overcome/overcome.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "옆에서 본 강변 길, 빨간 바람막이 소녀가 하늘색 자전거로 들어옴 → 오른쪽에서 센 바람 줄기와 낙엽 무리가 몰아쳐 몸이 뒤로 젖혀지고 거의 멈춤 → 핸들 쪽으로 낮게 숙여 이를 악묾 → 페달을 한 번 · 두 번 · 세 번 꾹 밟을 때마다 한 칸씩 → 넷째에 바람이 양옆으로 쫙 갈라지고 쭉 나아감 (화면이 다가감) → 바람 속을 꼿꼿이 달림 → 소녀와 자전거 핑크 → 초록 화살표 + \"극복하다\" → 바람 줄기와 낙엽 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "강변 길",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "wind_u",
+          "wind_d",
+          "leaves"
+        ],
+        "description_ko": "몰아치는 바람 줄기와 낙엽",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "wind_u",
+          "wind_d",
+          "leaves",
+          "girl",
+          "link"
+        ],
+        "description_ko": "바람을 가르고 나아가는 소녀와 자전거",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14100,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "맞바람을 극복했어!!!",
+    "anchor_group_id": "girl"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "overcome",
+    "spelling_chunks": [
+      "o",
+      "over",
+      "overcome"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/overcome/overcome.master.svg",
+    "motionRecipePath": "motion_recipes/overcome.motion.json",
+    "audioSpecPath": "assets/audio_tts/overcome/overcome.full.mp3",
+    "assetStatus": "generated"
+  }
+}

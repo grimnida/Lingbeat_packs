@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.reject.core.v1",
+  "word": "reject",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "거절하다",
+    "accepted_meanings_ko": [
+      "거절하다",
+      "거부하다",
+      "받지 않다",
+      "사양하다",
+      "퇴짜 놓다"
+    ],
+    "excluded_meanings_ko": [
+      "받아들이다",
+      "밀다",
+      "돌려주다",
+      "받다",
+      "던지다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "rɪˈdʒekt",
+    "full_audio_asset_id": "assets/audio_tts/reject/reject.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "rɪ",
+        "cumulative_spelling": "re",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "rɪˈdʒek",
+        "cumulative_spelling": "rejec",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "rɪˈdʒekt",
+        "cumulative_spelling": "reject",
+        "audio_asset_id": "assets/audio_tts/reject/reject.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/reject/reject.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 뜨거운 여름 시장 노점: 내 왼손에 녹는 아이스크림 · 상인이 두꺼운 빨강 · 흰 줄무늬 털모자를 내 코앞까지 쑥 내밂 → 내 오른손이 잠깐 멈춤 → 내 오른손바닥이 세워져 털모자에 닿음 → 손바닥이 털모자를 천천히 상인 쪽으로 되밀고 모자는 상인 가슴 앞으로 돌아감 · 손과 모자 사이 빈 틈 (화면이 다가감) → 상인은 차분히 모자를 든 채 · 내 손바닥 핑크 → 초록 화살표 + \"거절하다\" → 털모자 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "stall"
+        ],
+        "description_ko": "여름 시장 노점",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "stall",
+          "vendor",
+          "ice"
+        ],
+        "description_ko": "털모자를 내민 상인과 아이스크림을 든 내 왼손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "stall",
+          "vendor",
+          "ice",
+          "hat",
+          "palm",
+          "link"
+        ],
+        "description_ko": "세운 내 손바닥과 되돌아간 털모자",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12700,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "내민 털모자를 거절했어!!!",
+    "anchor_group_id": "hat"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "reject",
+    "spelling_chunks": [
+      "re",
+      "rejec",
+      "reject"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/reject/reject.master.svg",
+    "motionRecipePath": "motion_recipes/reject.motion.json",
+    "audioSpecPath": "assets/audio_tts/reject/reject.full.mp3",
+    "assetStatus": "generated"
+  }
+}

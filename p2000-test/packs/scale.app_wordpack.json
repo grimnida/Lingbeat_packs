@@ -1,0 +1,176 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.scale.core.v1",
+  "word": "scale",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "규모",
+    "accepted_meanings_ko": [
+      "규모",
+      "범위",
+      "대규모",
+      "스케일",
+      "큰 규모"
+    ],
+    "excluded_meanings_ko": [
+      "크기",
+      "양",
+      "들판",
+      "증가",
+      "수준"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "skeɪl",
+    "full_audio_asset_id": "assets/audio_tts/scale/scale.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "s",
+        "cumulative_spelling": "s",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "skeɪ",
+        "cumulative_spelling": "sca",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "skeɪl",
+        "cumulative_spelling": "scale",
+        "audio_asset_id": "assets/audio_tts/scale/scale.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/scale/scale.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "가까이에서 본 텃밭, 보라 스웨터 할머니가 밀 한 고랑에서 작은 낫으로 밀 한 줌을 베고 옆에 작은 바구니 → 카메라가 천천히 계속 뒤로 · 위로 물러남 → 텃밭 옆으로 금빛 밀밭이 지평선까지 이어지고 빨간 수확기 여섯 대가 나란히 늘어섬 (할머니 텃밭은 화면 아래 구석에 점처럼 작음) → 수확기들이 같은 박자로 밀을 베며 나아감 → 거대한 밀밭 전체 초록 윤곽 + \"규모\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "granny",
+          "patch",
+          "basket"
+        ],
+        "description_ko": "할머니의 작은 텃밭",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "granny",
+          "patch",
+          "basket"
+        ],
+        "description_ko": "할머니의 작은 텃밭",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "granny",
+          "patch",
+          "basket",
+          "field",
+          "hv0",
+          "hv1",
+          "hv2",
+          "hv3",
+          "hv4",
+          "hv5",
+          "link"
+        ],
+        "description_ko": "수확기 여섯 대가 일하는 지평선까지의 밀밭",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11250,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "어마어마한 규모!!!",
+    "anchor_group_id": "field"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "scale",
+    "spelling_chunks": [
+      "s",
+      "sca",
+      "scale"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/scale/scale.master.svg",
+    "motionRecipePath": "motion_recipes/scale.motion.json",
+    "audioSpecPath": "assets/audio_tts/scale/scale.full.mp3",
+    "assetStatus": "generated"
+  }
+}

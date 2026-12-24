@@ -1,0 +1,184 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.bias.core.v1",
+  "word": "bias",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "편향",
+    "accepted_meanings_ko": [
+      "편향",
+      "편견",
+      "치우침",
+      "선입견",
+      "편애"
+    ],
+    "excluded_meanings_ko": [
+      "균형",
+      "호의",
+      "실수",
+      "선호",
+      "무게"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈbaɪəs",
+    "full_audio_asset_id": "assets/audio_tts/bias/bias.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈbaɪ",
+        "cumulative_spelling": "bi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈbaɪə",
+        "cumulative_spelling": "bia",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈbaɪəs",
+        "cumulative_spelling": "bias",
+        "audio_asset_id": "assets/audio_tts/bias/bias.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/bias/bias.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 교실 심사: 칠판 앞에 똑같은 해바라기 포스터 두 장 · 왼쪽 옆 하늘색 팔찌 단짝 · 오른쪽 옆 처음 보는 아이 · 내 책상 위 빈 칩 판 → 내 시선 (핑크 점선) 이 왼쪽 포스터에 오래 머물고 오른쪽엔 스침 → 내 손이 노란 칩을 왼쪽 칸에 차곡차곡 높이 · 오른쪽 칸엔 두 개 → 똑같은 두 포스터와 크게 다른 두 칩 기둥이 한 화면 (주황 톱니 · 나머지 회색) → 오른쪽 아이 어깨가 처짐 → 두 칩 기둥 초록 윤곽 + \"편향\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "poster_l",
+          "poster_r",
+          "desk"
+        ],
+        "description_ko": "칠판 앞 똑같은 두 포스터 · 두 아이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "poster_l",
+          "poster_r",
+          "desk",
+          "friend",
+          "kid_sad"
+        ],
+        "description_ko": "책상 위 빈 칩 판",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "poster_l",
+          "poster_r",
+          "desk",
+          "friend",
+          "kid_sad",
+          "tray",
+          "chipl0",
+          "chipl1",
+          "chipl2",
+          "chipl3",
+          "chipl4",
+          "chipl5",
+          "chipl6",
+          "chipl7",
+          "chipr0",
+          "chipr1",
+          "link"
+        ],
+        "description_ko": "왼쪽 높이 · 오른쪽 낮은 칩 기둥 — 한쪽으로 기운 판단",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10050,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "한쪽으로 기운 편향!!!",
+    "anchor_group_id": "chipl0"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "bias",
+    "spelling_chunks": [
+      "bi",
+      "bia",
+      "bias"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/bias/bias.master.svg",
+    "motionRecipePath": "motion_recipes/bias.motion.json",
+    "audioSpecPath": "assets/audio_tts/bias/bias.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.frankly-speaking.core.v1",
+  "word": "frankly speaking",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adverb",
+    "core_meaning_ko": "솔직히 말해서",
+    "accepted_meanings_ko": [
+      "솔직히 말해서",
+      "솔직히",
+      "솔직하게 말하면",
+      "터놓고 말해서",
+      "까놓고 말해서",
+      "정직하게 말해서"
+    ],
+    "excluded_meanings_ko": [
+      "일반적으로 말해서",
+      "사실은",
+      "불평하다",
+      "내 생각에는",
+      "그런데"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈfræŋkli ˈspiːkɪŋ",
+    "full_audio_asset_id": "assets/audio_tts/frankly-speaking/frankly-speaking.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈfræŋk",
+        "cumulative_spelling": "frank",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈfræŋkli",
+        "cumulative_spelling": "frankly",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈfræŋkli ˈspiːkɪŋ",
+        "cumulative_spelling": "frankly speaking",
+        "audio_asset_id": "assets/audio_tts/frankly-speaking/frankly-speaking.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/frankly-speaking/frankly-speaking.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "친구네 부엌: 앞치마 친구가 국그릇을 내밀고 기대하는 얼굴 · 아이가 한 숟갈 떠먹음 → 아이 입이 순간 오므라들었다가 예의 바른 웃음 + 엄지 → 모두 멈추고 아이 \"음… 근데 있잖아\" → 웃음을 거두고 한 손을 가슴에 얹음 → 아이 입에서 반듯한 말풍선이 곧게 커지며 나옴 — 안에 소금이 수북한 숟가락 그림 (화면이 입과 말풍선으로 다가감) → 친구가 작게 \"아\" → 아이 핑크 → 입 옆에서 말풍선까지 초록 막대 + \"솔직히 말해서\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "table"
+        ],
+        "description_ko": "부엌 식탁과 냄비",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "table",
+          "friend"
+        ],
+        "description_ko": "국그릇을 내민 친구",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "table",
+          "friend",
+          "kid",
+          "bub",
+          "spoon",
+          "link"
+        ],
+        "description_ko": "손을 가슴에 얹은 아이와 입에서 나온 말풍선 (소금 수북한 숟가락)",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 15000,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "솔직히 말해서, 너무 짜!!!",
+    "anchor_group_id": "spoon"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "frankly speaking",
+    "spelling_chunks": [
+      "frank",
+      "frankly",
+      "frankly speaking"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/frankly-speaking/frankly-speaking.master.svg",
+    "motionRecipePath": "motion_recipes/frankly-speaking.motion.json",
+    "audioSpecPath": "assets/audio_tts/frankly-speaking/frankly-speaking.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.department.core.v1",
+  "word": "department",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "부서",
+    "accepted_meanings_ko": [
+      "부서",
+      "과",
+      "학과",
+      "부",
+      "국"
+    ],
+    "excluded_meanings_ko": [
+      "사무실",
+      "층",
+      "팀",
+      "회사",
+      "건물"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "dɪˈpɑːrtmənt",
+    "full_audio_asset_id": "assets/audio_tts/department/department.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "dɪ",
+        "cumulative_spelling": "de",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "dɪˈpɑːrt",
+        "cumulative_spelling": "depart",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "dɪˈpɑːrtmənt",
+        "cumulative_spelling": "department",
+        "audio_asset_id": "assets/audio_tts/department/department.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/department/department.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "앞이 열린 3층 회사 단면: 1층 전화 · 상자 · 2층 포스터 · 3층 서류 — 층마다 다른 일 → 1층에 노랑 넥타이 신입이 함께 전화 → 상자를 들고 계단으로 2층에 올라감 → 2층 칸 책상에 상자를 놓음 (화면이 2층 칸으로 다가감 · 다른 층 회색) → 2층 칸 초록 윤곽 + \"부서\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bld_top",
+          "bld_bot",
+          "w1a",
+          "w1b",
+          "w3a",
+          "w3b"
+        ],
+        "description_ko": "1층 · 3층 — 다른 일을 하는 칸",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bld_top",
+          "bld_bot",
+          "w1a",
+          "w1b",
+          "w3a",
+          "w3b",
+          "bld_mid",
+          "w2a",
+          "w2b"
+        ],
+        "description_ko": "2층 칸 — 포스터 붙이는 사람들",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "bld_top",
+          "bld_bot",
+          "w1a",
+          "w1b",
+          "w3a",
+          "w3b",
+          "bld_mid",
+          "w2a",
+          "w2b",
+          "nb_box",
+          "link"
+        ],
+        "description_ko": "신입이 들어간 2층 칸 = 한 부서",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "신입이 들어간 부서!!!",
+    "anchor_group_id": "nb_box"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "department",
+    "spelling_chunks": [
+      "de",
+      "depart",
+      "department"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/department/department.master.svg",
+    "motionRecipePath": "motion_recipes/department.motion.json",
+    "audioSpecPath": "assets/audio_tts/department/department.full.mp3",
+    "assetStatus": "generated"
+  }
+}

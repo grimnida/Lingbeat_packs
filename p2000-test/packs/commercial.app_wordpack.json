@@ -1,0 +1,175 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.commercial.core.v1",
+  "word": "commercial",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "상업의",
+    "accepted_meanings_ko": [
+      "상업의",
+      "상업적인",
+      "영리의",
+      "판매용의",
+      "장사의"
+    ],
+    "excluded_meanings_ko": [
+      "비싼",
+      "산업의",
+      "인기 있는",
+      "사적인",
+      "예술의"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "kəˈmɜːrʃəl",
+    "full_audio_asset_id": "assets/audio_tts/commercial/commercial.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "kə",
+        "cumulative_spelling": "com",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "kəˈmɜːr",
+        "cumulative_spelling": "commer",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "kəˈmɜːrʃəl",
+        "cumulative_spelling": "commercial",
+        "audio_asset_id": "assets/audio_tts/commercial/commercial.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/commercial/commercial.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 내 방, 내 손이 크레파스 주황 고양이 그림을 벽에 붙임 → 정장 차림 사람이 지폐를 내밀고 그 그림을 집어 감 → 가게로 넘어감: 내 고양이 그림이 찍힌 하늘색 머그컵이 진열대에 줄줄이, 하나마다 노란 가격표 → 손님이 하나 집고 계산대 동전 통에 동전이 떨어져 쌓임 → 머그컵 줄과 동전 통이 함께 멈춤 (흰 집중선) → 머그컵 줄 핑크 윤곽 → 동전 통까지 초록 막대 + \"상업의\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "wallpic",
+          "shelf",
+          "counter"
+        ],
+        "description_ko": "가게 진열대와 계산대",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "wallpic",
+          "shelf",
+          "counter",
+          "cust"
+        ],
+        "description_ko": "손님 · 동전 통",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "wallpic",
+          "shelf",
+          "counter",
+          "cust",
+          "mug0",
+          "mug1",
+          "mug2",
+          "coins",
+          "link"
+        ],
+        "description_ko": "내 그림이 찍혀 가격표가 달린 머그컵 줄",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "팔아서 돈을 버는, 상업의!!!",
+    "anchor_group_id": "mug0"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "commercial",
+    "spelling_chunks": [
+      "com",
+      "commer",
+      "commercial"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/commercial/commercial.master.svg",
+    "motionRecipePath": "motion_recipes/commercial.motion.json",
+    "audioSpecPath": "assets/audio_tts/commercial/commercial.full.mp3",
+    "assetStatus": "generated"
+  }
+}

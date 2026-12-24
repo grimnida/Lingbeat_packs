@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.shield.core.v1",
+  "word": "shield",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "보호하다",
+    "accepted_meanings_ko": [
+      "보호하다",
+      "막아 주다",
+      "지키다",
+      "가리다",
+      "감싸다"
+    ],
+    "excluded_meanings_ko": [
+      "숨기다",
+      "막다",
+      "구하다",
+      "데우다",
+      "나르다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ʃiːld",
+    "full_audio_asset_id": "assets/audio_tts/shield/shield.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ʃ",
+        "cumulative_spelling": "sh",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ʃiː",
+        "cumulative_spelling": "shie",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ʃiːld",
+        "cumulative_spelling": "shield",
+        "audio_asset_id": "assets/audio_tts/shield/shield.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/shield/shield.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "마당: 아이가 초 하나 꽂힌 작은 케이크 접시를 들고 걸어 나옴 · 불꽃이 곧게 탐 → 왼쪽에서 바람 (흰 줄 셋) 이 불어와 불꽃이 납작 눕고 꺼질 듯 · 아이 눈이 커짐 → 오므린 손을 바람과 불꽃 사이에 세움 → 바람 줄이 손등에 부딪혀 위아래로 갈라지고 손 안쪽에서 불꽃이 다시 곧게 일어섬 (화면이 손과 불꽃으로 다가감) → 바람은 계속 불어도 불꽃은 곧음 → 오므린 손 핑크 → 초록 화살표 + \"보호하다\" → 불꽃 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "바람 부는 마당",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "kid",
+          "wind2",
+          "split"
+        ],
+        "description_ko": "케이크 접시를 든 아이와 바람 줄",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "kid",
+          "wind2",
+          "split",
+          "hand",
+          "flame",
+          "link"
+        ],
+        "description_ko": "바람을 막아 선 오므린 손과 다시 곧게 선 불꽃",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13100,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "손이 불꽃을 보호했어!!!",
+    "anchor_group_id": "flame"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "shield",
+    "spelling_chunks": [
+      "sh",
+      "shie",
+      "shield"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/shield/shield.master.svg",
+    "motionRecipePath": "motion_recipes/shield.motion.json",
+    "audioSpecPath": "assets/audio_tts/shield/shield.full.mp3",
+    "assetStatus": "generated"
+  }
+}

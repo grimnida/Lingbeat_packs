@@ -1,0 +1,175 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.can-t-help-ing.core.v1",
+  "word": "can't help -ing",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "~하지 않을 수 없다",
+    "accepted_meanings_ko": [
+      "~하지 않을 수 없다",
+      "~할 수밖에 없다",
+      "참을 수 없이 ~하다",
+      "~하지 않고는 못 배기다",
+      "저절로 ~하다"
+    ],
+    "excluded_meanings_ko": [
+      "~에 익숙하다",
+      "~을 그만두다",
+      "~하고 싶다",
+      "~을 고대하다",
+      "~하느라 바쁘다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "kænt help ˈɪŋ",
+    "full_audio_asset_id": "assets/audio_tts/can-t-help-ing/can-t-help-ing.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "kænt",
+        "cumulative_spelling": "can't",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "kænt help",
+        "cumulative_spelling": "can't help",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "kænt help ˈɪŋ",
+        "cumulative_spelling": "can't help -ing",
+        "audio_asset_id": "assets/audio_tts/can-t-help-ing/can-t-help-ing.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/can-t-help-ing/can-t-help-ing.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "조용한 도서관 열람실: 책을 읽는 학생 · 벽에 \"쉿\" 손가락 표지 · 맞은편 친구는 책 뒤에 숨음 → 친구가 책 위로 사팔눈에 볼 부풀린 얼굴을 쑥 → 학생이 두 손으로 입을 막고 참음 → 볼이 부풀고 어깨가 들썩 · 눈물 → 손가락 사이로 \"풉\" → 두 손이 튕겨 벌어지고 입에서 웃음 물결 세 겹이 터져 나옴 (화면이 다가감) → 학생이 계속 웃음 → 학생 핑크 → 초록 화살표 + \"~하지 않을 수 없다\" → 웃음 물결 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "shelf",
+          "sign",
+          "desk"
+        ],
+        "description_ko": "조용한 도서관",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "shelf",
+          "sign",
+          "desk",
+          "friend"
+        ],
+        "description_ko": "웃긴 얼굴을 내민 친구",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "shelf",
+          "sign",
+          "desk",
+          "friend",
+          "kid",
+          "wave0",
+          "wave1",
+          "wave2",
+          "link"
+        ],
+        "description_ko": "참다가 터진 학생의 웃음 물결",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14500,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "웃지 않을 수 없었어!!!",
+    "anchor_group_id": "kid"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "can't help -ing",
+    "spelling_chunks": [
+      "can't",
+      "can't help",
+      "can't help -ing"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/can-t-help-ing/can-t-help-ing.master.svg",
+    "motionRecipePath": "motion_recipes/can-t-help-ing.motion.json",
+    "audioSpecPath": "assets/audio_tts/can-t-help-ing/can-t-help-ing.full.mp3",
+    "assetStatus": "generated"
+  }
+}

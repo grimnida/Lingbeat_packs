@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.submarine.core.v1",
+  "word": "submarine",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "submarine.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/submarine.motion.json",
+    "fallback_svg_path": "assets/images/submarine/submarine.master.svg",
+    "artboard": "submarine",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/submarine/submarine.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/submarine/submarine.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/submarine/submarine.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/submarine/submarine.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "submarine.app_wordpack.json",
+      "bytes": 5089,
+      "sha256": "6d07d37fc581936762e0fe77283b1d8dcf1123ad2bb0172bb8f5549aff3f0073"
+    }
+  ]
+}

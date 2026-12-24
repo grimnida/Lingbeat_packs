@@ -1,0 +1,165 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.as-a-result.core.v1",
+  "word": "as a result",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adverb",
+    "core_meaning_ko": "결과적으로",
+    "accepted_meanings_ko": [
+      "결과적으로",
+      "그 결과",
+      "그 결과로",
+      "따라서",
+      "그래서",
+      "결국"
+    ],
+    "excluded_meanings_ko": [
+      "왜냐하면",
+      "마침내",
+      "대신에",
+      "예를 들어",
+      "게다가"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "æz ə rɪˈzʌlt",
+    "full_audio_asset_id": "assets/audio_tts/as-a-result/as-a-result.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "æz",
+        "cumulative_spelling": "as",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "æz ə",
+        "cumulative_spelling": "as a",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "æz ə rɪˈzʌlt",
+        "cumulative_spelling": "as a result",
+        "audio_asset_id": "assets/audio_tts/as-a-result/as-a-result.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/as-a-result/as-a-result.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 책상 위, 왼쪽에 물이 가득 든 유리컵 · 가운데에 파란 글줄로 두 쪽이 꽉 찬 공책 · 내 손이 연필을 내려놓음 → 내 팔이 옆으로 나가 컵을 툭 쳐 컵이 넘어지고 물이 공책 쪽으로 쏟아짐 → 물이 공책 위로 번지며 글줄이 한 줄씩 파랗게 번져 알아볼 수 없게 됨 → 넘어진 컵과 번진 공책이 함께 멈춤 (화면이 다가감) → 넘어진 컵 핑크 → 컵에서 공책까지 초록 막대 + \"결과적으로\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "책상",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "nb"
+        ],
+        "description_ko": "글줄로 꽉 찬 공책",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "nb",
+          "cup_f",
+          "nbw",
+          "link"
+        ],
+        "description_ko": "넘어진 컵과 물에 번진 공책",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12600,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "컵이 넘어졌고, 결과적으로 공책이 번졌어!!!",
+    "anchor_group_id": "nbw"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "as a result",
+    "spelling_chunks": [
+      "as",
+      "as a",
+      "as a result"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/as-a-result/as-a-result.master.svg",
+    "motionRecipePath": "motion_recipes/as-a-result.motion.json",
+    "audioSpecPath": "assets/audio_tts/as-a-result/as-a-result.full.mp3",
+    "assetStatus": "generated"
+  }
+}

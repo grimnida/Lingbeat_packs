@@ -1,0 +1,165 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.translate.core.v1",
+  "word": "translate",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "번역하다",
+    "accepted_meanings_ko": [
+      "번역하다",
+      "통역하다",
+      "옮기다",
+      "다른 말로 옮기다",
+      "해석하다"
+    ],
+    "excluded_meanings_ko": [
+      "베끼다",
+      "바꾸다",
+      "설명하다",
+      "쓰다",
+      "복사하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "trænsˈleɪt",
+    "full_audio_asset_id": "assets/audio_tts/translate/translate.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "træns",
+        "cumulative_spelling": "trans",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "trænsˈleɪ",
+        "cumulative_spelling": "transla",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "trænsˈleɪt",
+        "cumulative_spelling": "translate",
+        "audio_asset_id": "assets/audio_tts/translate/translate.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/translate/translate.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 위에서 본 책상: 왼쪽 펼친 동화책 (파란 고래 + 세모 기호 줄 3) · 오른쪽 빈 공책 → 왼손 검지가 첫 줄을 짚고 빨간 펜 쥔 오른손이 공책 위로 → 검지가 세모 줄을 짚을 때마다 펜이 공책에 같은 길이의 동그라미 줄을 씀 (세 줄) · 내 쪽 작은 말풍선 세모 → 동그라미 → 펜이 같은 고래를 따라 그림 → 두 쪽 나란히 (흰 집중선) → 펜 쥔 내 손 핑크 → 동화책에서 손을 지나 공책으로 초록 화살표 + \"번역하다\" → 동화책 · 공책 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "책상과 세모 기호 동화책",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "point"
+        ],
+        "description_ko": "줄을 짚는 왼손 검지",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "point",
+          "book",
+          "notebook",
+          "pen",
+          "link"
+        ],
+        "description_ko": "같은 고래 · 동그라미 기호 줄로 옮겨 쓴 공책과 펜 쥔 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "동화책을 번역했어!!!",
+    "anchor_group_id": "notebook"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "translate",
+    "spelling_chunks": [
+      "trans",
+      "transla",
+      "translate"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/translate/translate.master.svg",
+    "motionRecipePath": "motion_recipes/translate.motion.json",
+    "audioSpecPath": "assets/audio_tts/translate/translate.full.mp3",
+    "assetStatus": "generated"
+  }
+}

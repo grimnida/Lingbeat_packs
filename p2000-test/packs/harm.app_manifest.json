@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.harm.core.v1",
+  "word": "harm",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "harm.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/harm.motion.json",
+    "fallback_svg_path": "assets/images/harm/harm.master.svg",
+    "artboard": "harm",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/harm/harm.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/harm/harm.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/harm/harm.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/harm/harm.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "harm.app_wordpack.json",
+      "bytes": 4926,
+      "sha256": "fe7f83f5804e13b1437984a397178bc1514abd2168a380aaf9f72f9c731a3514"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.patient.core.v1",
+  "word": "patient",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "patient.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/patient.motion.json",
+    "fallback_svg_path": "assets/images/patient/patient.master.svg",
+    "artboard": "patient",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/patient/patient.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/patient/patient.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/patient/patient.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/patient/patient.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "patient.app_wordpack.json",
+      "bytes": 4655,
+      "sha256": "2cdb61d8d15a749a27d9c9a56539b3b90fd64194365c185c791533682784e298"
+    }
+  ]
+}

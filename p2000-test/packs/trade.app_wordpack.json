@@ -1,0 +1,190 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.trade.core.v1",
+  "word": "trade",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "무역",
+    "accepted_meanings_ko": [
+      "무역",
+      "교역",
+      "거래",
+      "통상",
+      "국제 무역"
+    ],
+    "excluded_meanings_ko": [
+      "교환",
+      "수출",
+      "운송",
+      "시장",
+      "나눔"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "treɪd",
+    "full_audio_asset_id": "assets/audio_tts/trade/trade.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "tr",
+        "cumulative_spelling": "tr",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "treɪ",
+        "cumulative_spelling": "tra",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "treɪd",
+        "cumulative_spelling": "trade",
+        "audio_asset_id": "assets/audio_tts/trade/trade.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/trade/trade.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "바다를 사이에 둔 두 항구: 더운 항구엔 바나나 상자 · 추운 항구엔 털옷 상자 → 빨간 배에 바나나 · 파란 배에 털옷이 실림 → 뱃고동 · 두 배가 동시에 떠나 바다 가운데서 엇갈림 (흰 집중선) → 맞은편 항구에 닿아 짐을 내림 · 두 항구에 두 상자가 고루 → 오간 두 배 초록 윤곽 + \"무역\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "portw",
+          "portc",
+          "b0",
+          "b1",
+          "b2",
+          "k0",
+          "k1",
+          "k2"
+        ],
+        "description_ko": "두 항구와 상자 더미",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "portw",
+          "portc",
+          "b0",
+          "b1",
+          "b2",
+          "k0",
+          "k1",
+          "k2",
+          "cb",
+          "ck"
+        ],
+        "description_ko": "맞은편으로 간 상자",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "portw",
+          "portc",
+          "b0",
+          "b1",
+          "b2",
+          "k0",
+          "k1",
+          "k2",
+          "cb",
+          "ck",
+          "red",
+          "blue",
+          "link"
+        ],
+        "description_ko": "물건을 싣고 서로 오가는 두 배 — 무역",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11550,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "서로 오가는 무역!!!",
+    "anchor_group_id": "red"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "trade",
+    "spelling_chunks": [
+      "tr",
+      "tra",
+      "trade"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/trade/trade.master.svg",
+    "motionRecipePath": "motion_recipes/trade.motion.json",
+    "audioSpecPath": "assets/audio_tts/trade/trade.full.mp3",
+    "assetStatus": "generated"
+  }
+}

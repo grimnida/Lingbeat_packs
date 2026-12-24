@@ -1,0 +1,162 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.aspire.core.v1",
+  "word": "aspire",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "열망하다",
+    "accepted_meanings_ko": [
+      "열망하다",
+      "갈망하다",
+      "동경하다",
+      "간절히 바라다",
+      "포부를 갖다"
+    ],
+    "excluded_meanings_ko": [
+      "감탄하다",
+      "닿다",
+      "꿈꾸다",
+      "뻗다",
+      "이루다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "əˈspaɪər",
+    "full_audio_asset_id": "assets/audio_tts/aspire/aspire.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ə",
+        "cumulative_spelling": "a",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "əˈspaɪ",
+        "cumulative_spelling": "aspi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "əˈspaɪər",
+        "cumulative_spelling": "aspire",
+        "audio_asset_id": "assets/audio_tts/aspire/aspire.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/aspire/aspire.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "미술관 넓은 벽 높은 곳에 금테 두른 커다란 풍경화 (보라회색 산 · 파란 호수) → 붓을 든 작은 아이가 걸어 들어와 멈추고 그림을 올려다봄 (핑크 점선 시선) → 모두 멈추고 아이가 \"나도 언젠가 저렇게!\" → 아이가 붓 든 손을 그림 쪽으로 높이 뻗고 발끝을 들어 온몸을 쭉 뻗음, 손끝과 그림 사이에 아직 큰 빈 거리 (노랑 집중선) → 닿지 않은 채 그대로 → 아이 핑크 → 초록 화살표 + \"열망하다\" → 그림 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "미술관 벽",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "높이 걸린 금테 풍경화",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "painting",
+          "kid",
+          "link"
+        ],
+        "description_ko": "그림을 향해 온몸을 뻗는 꼬마 화가",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 16500,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "저 그림처럼 되기를 열망해!!!",
+    "anchor_group_id": "kid"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "aspire",
+    "spelling_chunks": [
+      "a",
+      "aspi",
+      "aspire"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/aspire/aspire.master.svg",
+    "motionRecipePath": "motion_recipes/aspire.motion.json",
+    "audioSpecPath": "assets/audio_tts/aspire/aspire.full.mp3",
+    "assetStatus": "generated"
+  }
+}

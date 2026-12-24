@@ -1,0 +1,163 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.electronic.core.v1",
+  "word": "electronic",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "전자의",
+    "accepted_meanings_ko": [
+      "전자의",
+      "전자적인",
+      "전자 장치의",
+      "디지털의",
+      "전자식의"
+    ],
+    "excluded_meanings_ko": [
+      "기계의",
+      "전기의",
+      "플라스틱의",
+      "고장 난",
+      "인공의"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ɪˌlekˈtrɑːnɪk",
+    "full_audio_asset_id": "assets/audio_tts/electronic/electronic.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ɪˌlek",
+        "cumulative_spelling": "elec",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ɪˌlekˈtrɑː",
+        "cumulative_spelling": "electro",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ɪˌlekˈtrɑːnɪk",
+        "cumulative_spelling": "electronic",
+        "audio_asset_id": "assets/audio_tts/electronic/electronic.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/electronic/electronic.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 · 책상 위 꺼진 계산기 → 내 손가락이 단추를 누르자 화면에 노란 불빛이 켜짐 → 계산기를 뒤집어 드라이버로 뒤판을 딸깍 엶 → 뒤판이 들리며 남색 회로판 · 검은 칩 둘 · 금빛 선이 드러남 → 모두 멈춤 (화면이 다가감) → 계산기 껍데기 핑크 → 껍데기에서 안쪽 칩까지 초록 막대 + \"전자의\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "책상",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "cover"
+        ],
+        "description_ko": "떼어 낸 뒤판",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "cover",
+          "calc",
+          "link"
+        ],
+        "description_ko": "회로판 · 칩이 드러난 계산기",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12700,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "안에 회로와 칩이 든, 전자의!!!",
+    "anchor_group_id": "calc"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "electronic",
+    "spelling_chunks": [
+      "elec",
+      "electro",
+      "electronic"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/electronic/electronic.master.svg",
+    "motionRecipePath": "motion_recipes/electronic.motion.json",
+    "audioSpecPath": "assets/audio_tts/electronic/electronic.full.mp3",
+    "assetStatus": "generated"
+  }
+}

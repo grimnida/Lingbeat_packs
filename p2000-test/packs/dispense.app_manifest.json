@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.dispense.core.v1",
+  "word": "dispense",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "dispense.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/dispense.motion.json",
+    "fallback_svg_path": "assets/images/dispense/dispense.master.svg",
+    "artboard": "dispense",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/dispense/dispense.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/dispense/dispense.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/dispense/dispense.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/dispense/dispense.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "dispense.app_wordpack.json",
+      "bytes": 5127,
+      "sha256": "c180d0baa35ecdf91b53b78bb30b36ecf0844b518325a128b8c78bac84541189"
+    }
+  ]
+}

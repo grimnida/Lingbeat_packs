@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.export.core.v1",
+  "word": "export",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "export.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/export.motion.json",
+    "fallback_svg_path": "assets/images/export/export.master.svg",
+    "artboard": "export",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/export/export.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/export/export.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/export/export.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/export/export.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "export.app_wordpack.json",
+      "bytes": 5121,
+      "sha256": "f9af91ef3577ec3708d7a84f48b659ce35b81a8eeaa3833d2e1d6888fc063d6b"
+    }
+  ]
+}

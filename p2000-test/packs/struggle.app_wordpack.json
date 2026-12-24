@@ -1,0 +1,165 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.struggle.core.v1",
+  "word": "struggle",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "고군분투하다",
+    "accepted_meanings_ko": [
+      "고군분투하다",
+      "애쓰다",
+      "힘겹게 애쓰다",
+      "분투하다",
+      "버둥거리다",
+      "몸부림치다"
+    ],
+    "excluded_meanings_ko": [
+      "나르다",
+      "견디다",
+      "미끄러지다",
+      "서두르다",
+      "쉬다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈstrʌɡəl",
+    "full_audio_asset_id": "assets/audio_tts/struggle/struggle.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "st",
+        "cumulative_spelling": "st",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈstrʌɡ",
+        "cumulative_spelling": "strug",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈstrʌɡəl",
+        "cumulative_spelling": "struggle",
+        "audio_asset_id": "assets/audio_tts/struggle/struggle.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/struggle/struggle.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "바닥에 붙은 낮은 시점, 돌계단 한 칸 아래 검은 개미가 제 몸 스무 배 과자를 등에 짐 · 계단 위 개미집 구멍 → 벽을 오르다 과자 무게에 미끄러짐 → 다시 붙다 또 미끄러짐 → 여섯 다리를 벽에 박고 밀어 올려 과자 끝이 모서리에 겨우 걸림 (화면이 다가감) → 다리가 떨림 · 집 구멍은 아직 저쪽 → 개미 (과자째) 핑크 → 개미집 구멍 아래까지 초록 막대 + \"고군분투하다\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "낮은 시점의 바닥",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "step"
+        ],
+        "description_ko": "돌계단과 위쪽 개미집 구멍",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "step",
+          "ant",
+          "cracker",
+          "link"
+        ],
+        "description_ko": "과자를 밀어 올리며 벽에 매달린 개미",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13000,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "과자를 지고 고군분투했어!!!",
+    "anchor_group_id": "ant"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "struggle",
+    "spelling_chunks": [
+      "st",
+      "strug",
+      "struggle"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/struggle/struggle.master.svg",
+    "motionRecipePath": "motion_recipes/struggle.motion.json",
+    "audioSpecPath": "assets/audio_tts/struggle/struggle.full.mp3",
+    "assetStatus": "generated"
+  }
+}

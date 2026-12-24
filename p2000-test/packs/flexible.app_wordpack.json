@@ -1,0 +1,163 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.flexible.core.v1",
+  "word": "flexible",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "융통성 있는",
+    "accepted_meanings_ko": [
+      "융통성 있는",
+      "유연한",
+      "탄력적인",
+      "적응력 있는",
+      "융통성이 있는"
+    ],
+    "excluded_meanings_ko": [
+      "부드러운",
+      "빠른",
+      "움직이다",
+      "젖은",
+      "영리한"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈfleksəbəl",
+    "full_audio_asset_id": "assets/audio_tts/flexible/flexible.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈfle",
+        "cumulative_spelling": "fle",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈfleksə",
+        "cumulative_spelling": "flexi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈfleksəbəl",
+        "cumulative_spelling": "flexible",
+        "audio_asset_id": "assets/audio_tts/flexible/flexible.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/flexible/flexible.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "마루 위 보라 방석에서 주황 줄무늬 고양이가 동그랗게 말려 잠 → 고양이가 옆으로 폴짝, 내 손이 방석을 치우고 네모난 종이 상자를 놓음 → 고양이가 상자에 쏙, 몸이 네모로 꼭 맞음 → 고양이가 나오고 손이 상자를 치우고 길쭉한 투명 꽃병을 놓음 → 고양이가 꽃병에 쏙, 몸이 병 모양으로 길쭉해지고 편안히 눈 감음 (노랑 집중선 · 반짝임) → 고양이 핑크 → 꽃병 옆 초록 막대 + \"융통성 있는\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "마루와 벽",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "vase"
+        ],
+        "description_ko": "길쭉한 투명 꽃병",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "vase",
+          "cat",
+          "link"
+        ],
+        "description_ko": "꽃병 모양으로 몸을 바꾼 고양이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13400,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "그릇이 바뀌면 바로 맞춰, 융통성 있는 고양이!!!",
+    "anchor_group_id": "cat"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "flexible",
+    "spelling_chunks": [
+      "fle",
+      "flexi",
+      "flexible"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/flexible/flexible.master.svg",
+    "motionRecipePath": "motion_recipes/flexible.motion.json",
+    "audioSpecPath": "assets/audio_tts/flexible/flexible.full.mp3",
+    "assetStatus": "generated"
+  }
+}

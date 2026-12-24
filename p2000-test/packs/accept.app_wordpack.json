@@ -1,0 +1,178 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.accept.core.v1",
+  "word": "accept",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "받아들이다",
+    "accepted_meanings_ko": [
+      "받아들이다",
+      "인정하다",
+      "수용하다",
+      "받아 주다"
+    ],
+    "excluded_meanings_ko": [
+      "거절하다",
+      "받다",
+      "동의하다",
+      "배우다",
+      "시인하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "əkˈsept",
+    "full_audio_asset_id": "assets/audio_tts/accept/accept.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ək",
+        "cumulative_spelling": "ac",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "əkˈse",
+        "cumulative_spelling": "acce",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "əkˈsept",
+        "cumulative_spelling": "accept",
+        "audio_asset_id": "assets/audio_tts/accept/accept.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/accept/accept.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 초등 교실, 붙은 두 책상 · 내 공책의 빈 '내 생각' 칸 · 맞은편 짝 → 짝 입 앞에 고래가 새끼에게 젖을 먹이는 그림 말풍선 → 말풍선이 단단한 덩이로 굳어 이음 선을 넘어 내 공책 옆에 멈춤 → 내 손끝이 툭 되돌려 보냄 → 짝이 그림책의 같은 고래 그림을 보임 → \"음… 받아들일게\" → 내 손바닥이 덩이를 끌어당겨 칸 위에 내려놓음 → 덩이가 종이에 스며들고 주황 그림이 내 파란 연필 그림으로 바뀌고 '고래는 포유류' 글씨가 생김 (화면이 칸으로 다가감) → 내 오른손 핑크 → 초록 화살표 + \"받아들이다\" → 칸 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "board",
+          "desk",
+          "kid1"
+        ],
+        "description_ko": "초등 교실 — 칠판과 맞은편 짝, 붙은 두 책상",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "board",
+          "desk",
+          "kid1",
+          "nb"
+        ],
+        "description_ko": "내 쪽에 펼친 공책",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "board",
+          "desk",
+          "kid1",
+          "nb",
+          "cell",
+          "wb0",
+          "wb1",
+          "wb2",
+          "wb3",
+          "wb4",
+          "wt",
+          "hr",
+          "link"
+        ],
+        "description_ko": "짝의 생각이 내 파란 연필 그림과 글씨가 된 내 생각 칸과 내 오른손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 20000,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "짝의 생각을 받아들이다!!!",
+    "anchor_group_id": "cell"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "accept",
+    "spelling_chunks": [
+      "ac",
+      "acce",
+      "accept"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/accept/accept.master.svg",
+    "motionRecipePath": "motion_recipes/accept.motion.json",
+    "audioSpecPath": "assets/audio_tts/accept/accept.full.mp3",
+    "assetStatus": "generated"
+  }
+}

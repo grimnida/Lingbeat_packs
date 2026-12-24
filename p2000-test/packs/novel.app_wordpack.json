@@ -1,0 +1,163 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.novel.core.v1",
+  "word": "novel",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "소설",
+    "accepted_meanings_ko": [
+      "소설",
+      "장편 소설",
+      "이야기책",
+      "소설책",
+      "픽션"
+    ],
+    "excluded_meanings_ko": [
+      "책",
+      "이야기",
+      "일기",
+      "잡지",
+      "시"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈnɑːvəl",
+    "full_audio_asset_id": "assets/audio_tts/novel/novel.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈnɑː",
+        "cumulative_spelling": "no",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈnɑːv",
+        "cumulative_spelling": "nov",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈnɑːvəl",
+        "cumulative_spelling": "novel",
+        "audio_asset_id": "assets/audio_tts/novel/novel.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/novel/novel.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "소녀의 방, 노란 티셔츠 소녀가 의자에 앉아 두꺼운 책을 펼침 · 뒤는 흰 벽 → 한 장 넘기자 벽이 잔잔한 바다의 흰 돛단배 장면 → 또 한 장, 높은 파도에 기운 배 (소녀 조마조마) → 또 한 장, 야자수 섬에 닿은 배 (소녀 활짝) → 책을 덮자 벽 장면이 책 속으로 쏙 빨려 들어감 (화면이 책으로 다가감) → 덮인 두꺼운 책 초록 윤곽 + \"소설\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "소녀의 방 흰 벽",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "girl"
+        ],
+        "description_ko": "책을 읽는 소녀",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "girl",
+          "book",
+          "link"
+        ],
+        "description_ko": "이야기가 담긴 덮인 두꺼운 책",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10450,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "이야기가 펼쳐지는 소설!!!",
+    "anchor_group_id": "book"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "novel",
+    "spelling_chunks": [
+      "no",
+      "nov",
+      "novel"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/novel/novel.master.svg",
+    "motionRecipePath": "motion_recipes/novel.motion.json",
+    "audioSpecPath": "assets/audio_tts/novel/novel.full.mp3",
+    "assetStatus": "generated"
+  }
+}

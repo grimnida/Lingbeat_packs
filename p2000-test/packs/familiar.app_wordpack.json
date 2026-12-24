@@ -1,0 +1,173 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.familiar.core.v1",
+  "word": "familiar",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "익숙한",
+    "accepted_meanings_ko": [
+      "익숙한",
+      "낯익은",
+      "친숙한",
+      "잘 아는",
+      "눈에 익은"
+    ],
+    "excluded_meanings_ko": [
+      "낯선",
+      "특별한",
+      "편안한",
+      "유명한",
+      "비슷한"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "fəˈmɪliər",
+    "full_audio_asset_id": "assets/audio_tts/familiar/familiar.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "fə",
+        "cumulative_spelling": "fa",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "fəˈmɪ",
+        "cumulative_spelling": "fami",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "fəˈmɪliər",
+        "cumulative_spelling": "familiar",
+        "audio_asset_id": "assets/audio_tts/familiar/familiar.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/familiar/familiar.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 공항 도착 문 앞, 화면 아래 내 손이 캐리어 손잡이를 꽉 쥐고 있고 앞에 낯선 어른들이 줄지어 섬 → 핑크 점선 눈길이 얼굴들을 훑다 줄 끝 한 얼굴에서 멈춤 → 둘레 얼굴이 흐려지고 붉은 카디건 할머니가 손을 흔듦, 내 손이 손잡이를 놓음 (화면이 할머니 얼굴로 다가감) → 할머니 얼굴 핑크 윤곽 → 아래 가운데에서 얼굴까지 초록 막대 + \"익숙한\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "door",
+          "case"
+        ],
+        "description_ko": "공항 도착 문 앞",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "door",
+          "case",
+          "crowd",
+          "rl",
+          "rr"
+        ],
+        "description_ko": "흐려진 낯선 어른들 · 손잡이를 놓은 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "door",
+          "case",
+          "crowd",
+          "rl",
+          "rr",
+          "grandma",
+          "link"
+        ],
+        "description_ko": "손을 흔드는 할머니 — 알아보는 얼굴",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12400,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "한눈에 알아보는 얼굴, 익숙한!!!",
+    "anchor_group_id": "grandma"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "familiar",
+    "spelling_chunks": [
+      "fa",
+      "fami",
+      "familiar"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/familiar/familiar.master.svg",
+    "motionRecipePath": "motion_recipes/familiar.motion.json",
+    "audioSpecPath": "assets/audio_tts/familiar/familiar.full.mp3",
+    "assetStatus": "generated"
+  }
+}

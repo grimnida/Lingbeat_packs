@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.matter.core.v1",
+  "word": "matter",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "matter.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/matter.motion.json",
+    "fallback_svg_path": "assets/images/matter/matter.master.svg",
+    "artboard": "matter",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/matter/matter.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/matter/matter.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/matter/matter.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/matter/matter.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "matter.app_wordpack.json",
+      "bytes": 4824,
+      "sha256": "decc49fc20f78139383ff1ac56e8aed70fb90c739a4e9a9bc24bb7f1db5b52da"
+    }
+  ]
+}

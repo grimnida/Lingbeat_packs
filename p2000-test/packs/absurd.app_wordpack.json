@@ -1,0 +1,171 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.absurd.core.v1",
+  "word": "absurd",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "터무니없는",
+    "accepted_meanings_ko": [
+      "터무니없는",
+      "불합리한",
+      "말도 안 되는",
+      "어처구니없는",
+      "황당한",
+      "어리석은"
+    ],
+    "excluded_meanings_ko": [
+      "불공평한",
+      "불가능한",
+      "엄격한",
+      "웃긴",
+      "이상한"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "əbˈsɜːrd",
+    "full_audio_asset_id": "assets/audio_tts/absurd/absurd.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "əb",
+        "cumulative_spelling": "ab",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "əbˈsɜːr",
+        "cumulative_spelling": "absur",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "əbˈsɜːrd",
+        "cumulative_spelling": "absurd",
+        "audio_asset_id": "assets/audio_tts/absurd/absurd.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/absurd/absurd.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "비 오는 날 학교 현관, 창밖에 빗줄기 · 교복 소년이 가방을 머리에 얹고 뛰어 들어와 벽의 무료 우산함 (우산 가득) 에 손을 뻗음 → 자물쇠가 철컥 잠기고 위에서 표지판이 툭 내려옴 (비 구름 + 우산 + 빨간 금지 동그라미) → 소년이 표지판과 창밖 비를 번갈아 보다 두 손바닥을 위로 듦 (화면이 표지판으로 다가감) → 표지판 핑크 → 표지판 옆 초록 막대 + \"터무니없는\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "window",
+          "rain"
+        ],
+        "description_ko": "비 오는 날 학교 현관과 빗줄기 창",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "window",
+          "rain",
+          "boy"
+        ],
+        "description_ko": "우산함 앞의 소년",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "window",
+          "rain",
+          "boy",
+          "ubox",
+          "sign",
+          "link"
+        ],
+        "description_ko": "비 올 때 우산 금지 표지판",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13700,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "비 오는데 우산 금지라니, 터무니없는!!!",
+    "anchor_group_id": "sign"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "absurd",
+    "spelling_chunks": [
+      "ab",
+      "absur",
+      "absurd"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/absurd/absurd.master.svg",
+    "motionRecipePath": "motion_recipes/absurd.motion.json",
+    "audioSpecPath": "assets/audio_tts/absurd/absurd.full.mp3",
+    "assetStatus": "generated"
+  }
+}

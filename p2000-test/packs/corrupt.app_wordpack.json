@@ -1,0 +1,180 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.corrupt.core.v1",
+  "word": "corrupt",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "부패한",
+    "accepted_meanings_ko": [
+      "부패한",
+      "타락한",
+      "썩은",
+      "뇌물을 받는",
+      "부정한"
+    ],
+    "excluded_meanings_ko": [
+      "욕심 많은",
+      "불공평한",
+      "유죄의",
+      "정직하지 못한",
+      "상한"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "kəˈrʌpt",
+    "full_audio_asset_id": "assets/audio_tts/corrupt/corrupt.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "kə",
+        "cumulative_spelling": "co",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "kəˈrʌ",
+        "cumulative_spelling": "corru",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "kəˈrʌpt",
+        "cumulative_spelling": "corrupt",
+        "audio_asset_id": "assets/audio_tts/corrupt/corrupt.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/corrupt/corrupt.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "관청 창구: 사람 셋이 서류를 들고 줄 섬 → 줄 밖 금시계 남자가 몸을 낮추고 책상 아래로 두툼한 돈 봉투를 내밂 → 관리가 받아 서랍 앞으로 → 관리 가슴의 금색 배지가 가장자리부터 갈색으로 썩어 들고 넥타이에 얼룩이 번짐 → 관리가 아무렇지 않게 도장 쾅, 도장 손잡이도 갈색 (화면이 배지 · 도장 · 봉투로 다가감 · 주황 톱니) → 줄 선 사람들 어깨 처짐 → 관리 상반신 핑크 윤곽 → 관리 손에서 봉투까지 초록 막대 + \"부패한\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "q0",
+          "q1",
+          "q2",
+          "man"
+        ],
+        "description_ko": "줄 선 사람들과 줄 밖 남자",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "q0",
+          "q1",
+          "q2",
+          "man",
+          "off",
+          "offb",
+          "env"
+        ],
+        "description_ko": "창구 관리와 돈 봉투",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "q0",
+          "q1",
+          "q2",
+          "man",
+          "off",
+          "offb",
+          "env",
+          "tie",
+          "badge",
+          "link"
+        ],
+        "description_ko": "갈색으로 썩은 배지와 얼룩진 넥타이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12400,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "돈 봉투에 썩어 버린 부패한!!!",
+    "anchor_group_id": "off"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "corrupt",
+    "spelling_chunks": [
+      "co",
+      "corru",
+      "corrupt"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/corrupt/corrupt.master.svg",
+    "motionRecipePath": "motion_recipes/corrupt.motion.json",
+    "audioSpecPath": "assets/audio_tts/corrupt/corrupt.full.mp3",
+    "assetStatus": "generated"
+  }
+}

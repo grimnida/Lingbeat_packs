@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.drive.core.v1",
+  "word": "drive",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "drive.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/drive.motion.json",
+    "fallback_svg_path": "assets/images/drive/drive.master.svg",
+    "artboard": "drive",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/drive/drive.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/drive/drive.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/drive/drive.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/drive/drive.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "drive.app_wordpack.json",
+      "bytes": 4838,
+      "sha256": "a7ea1d1c3d50733705873af8009863342c1426ebdb19ee6004bcaeb5a8172c31"
+    }
+  ]
+}

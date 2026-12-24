@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.commercial.core.v1",
+  "word": "commercial",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "commercial.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/commercial.motion.json",
+    "fallback_svg_path": "assets/images/commercial/commercial.master.svg",
+    "artboard": "commercial",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/commercial/commercial.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/commercial/commercial.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/commercial/commercial.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/commercial/commercial.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "commercial.app_wordpack.json",
+      "bytes": 5041,
+      "sha256": "0f33355640ac1cfd37dd64b629a9794480bcc698ea6fecdd3d30cc642500a704"
+    }
+  ]
+}

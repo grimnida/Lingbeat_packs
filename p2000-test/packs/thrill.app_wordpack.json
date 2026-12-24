@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.thrill.core.v1",
+  "word": "thrilled",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "몹시 신이 난",
+    "accepted_meanings_ko": [
+      "몹시 신이 난",
+      "아주 신난",
+      "들뜬",
+      "흥분한",
+      "몹시 기쁜",
+      "짜릿한"
+    ],
+    "excluded_meanings_ko": [
+      "행복한",
+      "놀란",
+      "안도한",
+      "자랑스러운",
+      "지루한"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "θrɪld",
+    "full_audio_asset_id": "assets/audio_tts/thrill/thrill.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "θ",
+        "cumulative_spelling": "th",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "θrɪ",
+        "cumulative_spelling": "thri",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "θrɪld",
+        "cumulative_spelling": "thrilled",
+        "audio_asset_id": "assets/audio_tts/thrill/thrill.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/thrill/thrill.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "거실 · 하늘색 티셔츠 소녀가 겨자색 소파에 축 늘어져 누워 입을 삐죽 → 엄마가 와서 놀이공원 이용권 두 장을 눈앞에 흔들어 보임 → 소녀가 벌떡 일어나 소파 위에서 두 주먹을 번쩍 들고 콩콩 뜀 (발끝이 뜬 순간 소녀에게 화면이 다가감 · 노랑 집중선 · 반짝임) → 이용권을 가슴에 꼭 안고 두 번 콩콩 → 소녀 핑크 윤곽 + 옆 초록 세로 막대 + \"몹시 신이 난\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "sofa"
+        ],
+        "description_ko": "거실 소파",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "sofa",
+          "mom"
+        ],
+        "description_ko": "이용권을 내민 엄마",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "sofa",
+          "mom",
+          "girl",
+          "link"
+        ],
+        "description_ko": "이용권을 안고 콩콩 뛰는 소녀 — 몹시 신이 난",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12500,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "이용권을 받고 몹시 신이 난!!!",
+    "anchor_group_id": "girl"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "thrilled",
+    "spelling_chunks": [
+      "th",
+      "thri",
+      "thrilled"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/thrill/thrill.master.svg",
+    "motionRecipePath": "motion_recipes/thrill.motion.json",
+    "audioSpecPath": "assets/audio_tts/thrill/thrill.full.mp3",
+    "assetStatus": "generated"
+  }
+}

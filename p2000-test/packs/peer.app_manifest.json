@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.peer.core.v1",
+  "word": "peer",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "peer.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/peer.motion.json",
+    "fallback_svg_path": "assets/images/peer/peer.master.svg",
+    "artboard": "peer",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/peer/peer.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/peer/peer.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/peer/peer.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/peer/peer.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "peer.app_wordpack.json",
+      "bytes": 4930,
+      "sha256": "a580d0ecacb9ec0d74533321ec5d086e139702d864368f0952c454ffe852f838"
+    }
+  ]
+}

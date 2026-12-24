@@ -1,0 +1,181 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.possess.core.v1",
+  "word": "possess",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "지니다",
+    "accepted_meanings_ko": [
+      "지니다",
+      "가지고 있다",
+      "소유하다",
+      "보유하다",
+      "갖추다"
+    ],
+    "excluded_meanings_ko": [
+      "포함하다",
+      "얻다",
+      "부족하다",
+      "물려받다",
+      "받을 만하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "pəˈzes",
+    "full_audio_asset_id": "assets/audio_tts/possess/possess.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "pə",
+        "cumulative_spelling": "po",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "pəˈze",
+        "cumulative_spelling": "posse",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "pəˈzes",
+        "cumulative_spelling": "possess",
+        "audio_asset_id": "assets/audio_tts/possess/possess.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/possess/possess.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "전등이 켜진 방에 열 살 아이 다섯이 한 줄로 섬, 가운데 주황 옷 아이만 눈동자가 노랗고 동공이 고양이처럼 세로로 긺 → 전등이 깜빡하고 꺼져 방이 깜깜해짐 → 가운데 아이의 두 눈에 둥근 노란 빛 → 다른 넷은 두 손을 내밀고 더듬다 하나는 의자에 부딪힘 → 가운데 아이가 고개를 왼쪽 · 오른쪽으로 돌려 둘러보고 정면을 봄 (화면이 얼굴로 다가감) → 멈춘 넷과 빛나는 눈으로 가만히 선 아이 → 아이 핑크 → 초록 화살표 + \"지니다\" → 빛나는 두 눈 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "lamp",
+          "chair1",
+          "chair2"
+        ],
+        "description_ko": "전등이 달린 방과 의자 둘",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "lamp",
+          "chair1",
+          "chair2",
+          "k1",
+          "k2",
+          "k4",
+          "k5",
+          "dark"
+        ],
+        "description_ko": "어둠 속에서 손을 내밀고 더듬는 네 아이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "lamp",
+          "chair1",
+          "chair2",
+          "k1",
+          "k2",
+          "k4",
+          "k5",
+          "dark",
+          "star",
+          "eyes",
+          "link"
+        ],
+        "description_ko": "빛나는 고양이 같은 두 눈을 지닌 가운데 아이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13900,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "특별한 눈을 지녔어!!!",
+    "anchor_group_id": "star"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "possess",
+    "spelling_chunks": [
+      "po",
+      "posse",
+      "possess"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/possess/possess.master.svg",
+    "motionRecipePath": "motion_recipes/possess.motion.json",
+    "audioSpecPath": "assets/audio_tts/possess/possess.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.look-after.core.v1",
+  "word": "look after",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "돌보다",
+    "accepted_meanings_ko": [
+      "돌보다",
+      "보살피다",
+      "맡아 돌보다",
+      "챙기다",
+      "아기를 보다"
+    ],
+    "excluded_meanings_ko": [
+      "먹이다",
+      "보호하다",
+      "기르다",
+      "안아 주다",
+      "입양하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "lʊk ˈæftər",
+    "full_audio_asset_id": "assets/audio_tts/look-after/look-after.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "lʊk",
+        "cumulative_spelling": "look",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "lʊk ˈæf",
+        "cumulative_spelling": "look af",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "lʊk ˈæftər",
+        "cumulative_spelling": "look after",
+        "audio_asset_id": "assets/audio_tts/look-after/look-after.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/look-after/look-after.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 아기방, 남색 외투의 엄마가 문간에서 손을 흔들고 나감 · 흰 아기 침대 속 아기 동생이 칭얼댐 → 내 손 (하늘색 소매) 이 젖병을 아기 입에 물림 · 칭얼 멈춤 → 아기가 뒤집다 난간 쪽으로 기울자 내 손바닥이 머리 쪽을 받쳐 줌 → 살구색 담요를 덮어 주고 배를 토닥토닥 · 아기가 잠듦 (화면이 담요 위 손과 아기로 다가감) → 내 손 핑크 → 손에서 아기로 초록 화살표 + \"돌보다\" → 아기 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "아기방과 문간",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "door"
+        ],
+        "description_ko": "아기 침대 속 아기 동생",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "door",
+          "crib1",
+          "hpat",
+          "link"
+        ],
+        "description_ko": "담요 위에 얹힌 내 손과 잠든 아기",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13700,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "엄마 대신 동생을 돌보다!!!",
+    "anchor_group_id": "hpat"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "look after",
+    "spelling_chunks": [
+      "look",
+      "look af",
+      "look after"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/look-after/look-after.master.svg",
+    "motionRecipePath": "motion_recipes/look-after.motion.json",
+    "audioSpecPath": "assets/audio_tts/look-after/look-after.full.mp3",
+    "assetStatus": "generated"
+  }
+}

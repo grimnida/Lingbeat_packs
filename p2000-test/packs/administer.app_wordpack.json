@@ -1,0 +1,181 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.administer.core.v1",
+  "word": "administer",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "운영하다",
+    "accepted_meanings_ko": [
+      "운영하다",
+      "관리하다",
+      "경영하다",
+      "집행하다",
+      "시행하다",
+      "투여하다"
+    ],
+    "excluded_meanings_ko": [
+      "조직하다",
+      "통제하다",
+      "지시하다",
+      "정리하다",
+      "짓다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ədˈmɪnɪstər",
+    "full_audio_asset_id": "assets/audio_tts/administer/administer.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "əd",
+        "cumulative_spelling": "ad",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ədˈmɪnɪ",
+        "cumulative_spelling": "admini",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ədˈmɪnɪstər",
+        "cumulative_spelling": "administer",
+        "audio_asset_id": "assets/audio_tts/administer/administer.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/administer/administer.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "앞면이 열린 3층 건물 단면, 방 여섯 칸마다 작은 사람과 놋쇠 톱니가 있지만 모두 멈춰 있음 · 옆에 큰 놋쇠 손잡이와 회청색 정장 담당자 → 담당자가 손잡이를 쥐고 돌림 → 1층 톱니가 돌며 사람들이 일하기 시작 → 2층 → 3층까지 여섯 칸이 한 박자로 돌아감 · 작은 상자가 칸에서 칸으로 (화면이 다가감) → 담당자 손 핑크 → 초록 화살표 + \"운영하다\" → 건물 전체 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bldg"
+        ],
+        "description_ko": "멈춰 있는 건물 단면",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bldg",
+          "crank",
+          "admin"
+        ],
+        "description_ko": "손잡이를 쥔 담당자",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "bldg",
+          "crank",
+          "admin",
+          "g00",
+          "g01",
+          "g10",
+          "g11",
+          "g20",
+          "g21",
+          "w00",
+          "w01",
+          "w10",
+          "w11",
+          "w20",
+          "w21",
+          "box",
+          "link"
+        ],
+        "description_ko": "여섯 칸이 한 박자로 돌아가는 건물",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13700,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "손잡이 하나로 건물 전체를 운영했어!!!",
+    "anchor_group_id": "bldg"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "administer",
+    "spelling_chunks": [
+      "ad",
+      "admini",
+      "administer"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/administer/administer.master.svg",
+    "motionRecipePath": "motion_recipes/administer.motion.json",
+    "audioSpecPath": "assets/audio_tts/administer/administer.full.mp3",
+    "assetStatus": "generated"
+  }
+}

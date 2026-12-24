@@ -1,0 +1,185 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.command.core.v1",
+  "word": "command",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "명령",
+    "accepted_meanings_ko": [
+      "명령",
+      "지시",
+      "호령",
+      "명령하기",
+      "분부"
+    ],
+    "excluded_meanings_ko": [
+      "신호",
+      "속임수",
+      "수업",
+      "칭찬",
+      "외침"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "kəˈmænd",
+    "full_audio_asset_id": "assets/audio_tts/command/command.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "kə",
+        "cumulative_spelling": "com",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "kəˈmæn",
+        "cumulative_spelling": "comman",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "kəˈmænd",
+        "cumulative_spelling": "command",
+        "audio_asset_id": "assets/audio_tts/command/command.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/command/command.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "빈 연습실: 그랜드 피아노 앞에 장군 모자 · 금빛 견장 · 연미복 피아니스트가 꼿꼿이 섬 · 건반들은 납작하게 누워 있음 → 지휘봉으로 건반을 한 번 가리키며 입에서 뾰족 말풍선 (나팔 기호 · 느낌표, 글자 없음) → 흰 · 검은 건반이 병정처럼 한 칸씩 벌떡 일어서 줄을 맞추고 가리킨 차례대로 스스로 쿵 눌림 (손은 닿지 않음) → 위 말풍선과 아래 차려 선 건반 줄 (화면이 다가감) → 말풍선 초록 윤곽 + \"명령\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "piano",
+          "k0",
+          "k1",
+          "k2",
+          "k3",
+          "k4",
+          "k5"
+        ],
+        "description_ko": "연습실 피아노와 누운 건반",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "piano",
+          "k0",
+          "k1",
+          "k2",
+          "k3",
+          "k4",
+          "k5",
+          "p1"
+        ],
+        "description_ko": "지휘봉으로 가리키는 장군 피아니스트",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "piano",
+          "k0",
+          "k1",
+          "k2",
+          "k3",
+          "k4",
+          "k5",
+          "p1",
+          "bub",
+          "tr",
+          "link"
+        ],
+        "description_ko": "나팔 기호 뾰족 말풍선과 차려 선 건반 줄",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12350,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "한마디 명령에 건반이 따라!!!",
+    "anchor_group_id": "tr"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "command",
+    "spelling_chunks": [
+      "com",
+      "comman",
+      "command"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/command/command.master.svg",
+    "motionRecipePath": "motion_recipes/command.motion.json",
+    "audioSpecPath": "assets/audio_tts/command/command.full.mp3",
+    "assetStatus": "generated"
+  }
+}

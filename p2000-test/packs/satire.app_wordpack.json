@@ -1,0 +1,165 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.satire.core.v1",
+  "word": "satire",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "풍자",
+    "accepted_meanings_ko": [
+      "풍자",
+      "풍자화",
+      "풍자 작품",
+      "비꼼",
+      "풍자극"
+    ],
+    "excluded_meanings_ko": [
+      "초상화",
+      "연설",
+      "뉴스",
+      "칭찬",
+      "낙서"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈsætaɪər",
+    "full_audio_asset_id": "assets/audio_tts/satire/satire.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈsæt",
+        "cumulative_spelling": "sat",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈsætaɪər",
+        "cumulative_spelling": "satire",
+        "audio_asset_id": "assets/audio_tts/satire/satire.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/satire/satire.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "화실, TV 속에서 정장 차림 시장이 검지를 세우고 연설: \"아껴 씁시다!\" (시장 뒤에 금화 자루 더미) → 이젤 앞 베레모 화가가 TV 를 힐끗 보고 붓을 듦 → 세 번 쓱쓱 → 캔버스에 제 몸보다 큰 금화 자루를 끌어안고 입을 크게 벌린 작은 시장 그림이 완성됨 (화면이 그림으로 다가감) → TV 는 회색, 캔버스 그림에 초록 윤곽 + \"풍자\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "tv",
+          "sacks",
+          "mayor"
+        ],
+        "description_ko": "TV 속에서 아껴 쓰자고 연설하는 시장",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "tv",
+          "sacks",
+          "mayor",
+          "easel",
+          "artist"
+        ],
+        "description_ko": "이젤과 베레모 화가",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "tv",
+          "sacks",
+          "mayor",
+          "easel",
+          "artist",
+          "cartoon",
+          "link"
+        ],
+        "description_ko": "시장을 비꼬아 그린 캔버스 그림",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12550,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "비꼬아 그리는 풍자!!!",
+    "anchor_group_id": "cartoon"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "satire",
+    "spelling_chunks": [
+      "sat",
+      "satire"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/satire/satire.master.svg",
+    "motionRecipePath": "motion_recipes/satire.motion.json",
+    "audioSpecPath": "assets/audio_tts/satire/satire.full.mp3",
+    "assetStatus": "generated"
+  }
+}

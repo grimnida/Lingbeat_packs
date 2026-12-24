@@ -1,0 +1,174 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.reproduce.core.v1",
+  "word": "reproduce",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "복제하다",
+    "accepted_meanings_ko": [
+      "복제하다",
+      "복사하다",
+      "똑같이 만들다",
+      "재현하다",
+      "베끼다"
+    ],
+    "excluded_meanings_ko": [
+      "그리다",
+      "흉내 내다",
+      "창조하다",
+      "따라 그리다",
+      "기억하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˌriːprəˈduːs",
+    "full_audio_asset_id": "assets/audio_tts/reproduce/reproduce.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˌriː",
+        "cumulative_spelling": "re",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˌriːprə",
+        "cumulative_spelling": "repro",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˌriːprəˈduːs",
+        "cumulative_spelling": "reproduce",
+        "audio_asset_id": "assets/audio_tts/reproduce/reproduce.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/reproduce/reproduce.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 책상, 왼쪽에 그림 한 장 (빨강흰줄 등대 · 갈매기 · 파란 파도) · 오른쪽에 같은 크기의 빈 흰 종이 → 연필을 쥔 내 손이 빈 종이 위로 오고 핑크 점선 시선이 왼쪽 그림에서 빈 종이로 → 빈 종이에 등대 · 갈매기 · 파도가 같은 자리 같은 모양으로 차례로 생기고 마지막에 색이 한꺼번에 차오름 → 두 장이 똑같이 나란히 (화면이 다가감) → 내 손 핑크 → 초록 화살표 + \"복제하다\" → 오른쪽 새 그림 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "paper_l",
+          "paper_r"
+        ],
+        "description_ko": "책상 위 그림과 빈 종이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "paper_l",
+          "paper_r",
+          "hand"
+        ],
+        "description_ko": "연필을 쥔 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "paper_l",
+          "paper_r",
+          "hand",
+          "o0",
+          "o1",
+          "o2",
+          "c0",
+          "c1",
+          "c2",
+          "link"
+        ],
+        "description_ko": "왼쪽 그림과 똑같이 그려진 오른쪽 새 그림",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13100,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "그림을 똑같이 복제했어!!!",
+    "anchor_group_id": "c0"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "reproduce",
+    "spelling_chunks": [
+      "re",
+      "repro",
+      "reproduce"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/reproduce/reproduce.master.svg",
+    "motionRecipePath": "motion_recipes/reproduce.motion.json",
+    "audioSpecPath": "assets/audio_tts/reproduce/reproduce.full.mp3",
+    "assetStatus": "generated"
+  }
+}

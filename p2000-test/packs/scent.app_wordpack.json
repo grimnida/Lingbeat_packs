@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.scent.core.v1",
+  "word": "scent",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "향기",
+    "accepted_meanings_ko": [
+      "향기",
+      "향",
+      "냄새",
+      "좋은 냄새",
+      "방향"
+    ],
+    "excluded_meanings_ko": [
+      "연기",
+      "악취",
+      "맛",
+      "숨",
+      "김"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "sɛnt",
+    "full_audio_asset_id": "assets/audio_tts/scent/scent.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "s",
+        "cumulative_spelling": "s",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "sɛ",
+        "cumulative_spelling": "sce",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "sɛnt",
+        "cumulative_spelling": "scent",
+        "audio_asset_id": "assets/audio_tts/scent/scent.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/scent/scent.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "낮의 정원: 활짝 핀 분홍 장미 한 송이 · 노란 원피스 소녀가 걸어옴 → 소녀가 허리를 숙여 장미에 코를 가까이 댐 → 꽃잎 사이에서 연분홍 물결 줄기가 천천히 피어올라 굽이치며 소녀의 코로 쭉 들어감 (장미와 코를 잇는 줄기로 다가감 · 작은 노란 반짝임 · 나머지 회색) → 소녀가 눈을 감고 숨을 깊이 들이쉼 · 줄기는 이어져 있음 → 꽃에서 코까지 이어진 물결 줄기 초록 윤곽 + \"향기\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "rose"
+        ],
+        "description_ko": "정원의 분홍 장미",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "rose",
+          "g_bend",
+          "h_calm"
+        ],
+        "description_ko": "허리를 숙인 소녀",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "rose",
+          "g_bend",
+          "h_calm",
+          "wave",
+          "link"
+        ],
+        "description_ko": "꽃에서 코로 이어진 연분홍 물결 — 향기",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10250,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "장미의 향기!!!",
+    "anchor_group_id": "wave"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "scent",
+    "spelling_chunks": [
+      "s",
+      "sce",
+      "scent"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/scent/scent.master.svg",
+    "motionRecipePath": "motion_recipes/scent.motion.json",
+    "audioSpecPath": "assets/audio_tts/scent/scent.full.mp3",
+    "assetStatus": "generated"
+  }
+}

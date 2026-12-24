@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.keep-on-ing.core.v1",
+  "word": "keep on -ing",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "계속해서 하다",
+    "accepted_meanings_ko": [
+      "계속해서 하다",
+      "계속하다",
+      "계속 ~하다",
+      "멈추지 않고 하다",
+      "이어서 하다"
+    ],
+    "excluded_meanings_ko": [
+      "반복하다",
+      "멈추다",
+      "무시하다",
+      "연습하다",
+      "포기하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "kiːp ɑn ˈɪŋ",
+    "full_audio_asset_id": "assets/audio_tts/keep-on-ing/keep-on-ing.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "kiːp",
+        "cumulative_spelling": "keep",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "kiːp ɑn",
+        "cumulative_spelling": "keep on",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "kiːp ɑn ɪŋ",
+        "cumulative_spelling": "keep on -ing",
+        "audio_asset_id": "assets/audio_tts/keep-on-ing/keep-on-ing.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/keep-on-ing/keep-on-ing.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "나무 무대 위 피아노 앞 아이 (옆모습), 건반을 누를 때마다 손 위로 음표가 하나씩 떠 줄을 이룸 (1 · 2 · 3) → 한 건반에서 삐끗, 회색 찌그러진 음표 · 객석 쪽 작은 회색 웃음 물결 → 손이 잠깐 굳음 → 멈추지 않고 다시 눌러 음표가 4 · 5 · 6 · 7 · 8 로 이어지고 웃음 물결은 작아져 사라짐 → 여덟째 음표 (화면이 다가감) → 아이 두 손 핑크 → 손에서 줄 끝까지 초록 막대 + \"계속해서 하다\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "무대",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "무대",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "kid",
+          "note0",
+          "note1",
+          "note2",
+          "nb",
+          "note4",
+          "note5",
+          "note6",
+          "note7",
+          "note8",
+          "link"
+        ],
+        "description_ko": "틀린 음 뒤에도 끊기지 않고 길게 이어진 음표 줄과 건반 위 두 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14000,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "틀려도 계속해서 연주해!!!",
+    "anchor_group_id": "note8"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "keep on -ing",
+    "spelling_chunks": [
+      "keep",
+      "keep on",
+      "keep on -ing"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/keep-on-ing/keep-on-ing.master.svg",
+    "motionRecipePath": "motion_recipes/keep-on-ing.motion.json",
+    "audioSpecPath": "assets/audio_tts/keep-on-ing/keep-on-ing.full.mp3",
+    "assetStatus": "generated"
+  }
+}

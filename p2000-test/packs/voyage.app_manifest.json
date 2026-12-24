@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.voyage.core.v1",
+  "word": "voyage",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "voyage.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/voyage.motion.json",
+    "fallback_svg_path": "assets/images/voyage/voyage.master.svg",
+    "artboard": "voyage",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/voyage/voyage.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/voyage/voyage.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/voyage/voyage.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/voyage/voyage.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "voyage.app_wordpack.json",
+      "bytes": 4705,
+      "sha256": "16fdd58974987a321da782aefba833d37c586482e6771b46ef152c72b217d68c"
+    }
+  ]
+}

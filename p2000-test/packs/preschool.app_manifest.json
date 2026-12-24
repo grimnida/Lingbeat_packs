@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.preschool.core.v1",
+  "word": "preschool",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "preschool.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/preschool.motion.json",
+    "fallback_svg_path": "assets/images/preschool/preschool.master.svg",
+    "artboard": "preschool",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/preschool/preschool.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/preschool/preschool.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/preschool/preschool.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/preschool/preschool.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "preschool.app_wordpack.json",
+      "bytes": 4997,
+      "sha256": "bf6a4686d3c3a7e43ef211b594aa7ad04cb884ff86463cc34d253e9f2b5fc41c"
+    }
+  ]
+}

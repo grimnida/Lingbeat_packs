@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.mixture.core.v1",
+  "word": "mixture",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "mixture.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/mixture.motion.json",
+    "fallback_svg_path": "assets/images/mixture/mixture.master.svg",
+    "artboard": "mixture",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/mixture/mixture.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/mixture/mixture.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/mixture/mixture.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/mixture/mixture.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "mixture.app_wordpack.json",
+      "bytes": 4925,
+      "sha256": "ad0af311bfc1a875e4ea61587676015a7eff3bfe130a854b815940816bf3491f"
+    }
+  ]
+}

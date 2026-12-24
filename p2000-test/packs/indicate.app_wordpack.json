@@ -1,0 +1,164 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.indicate.core.v1",
+  "word": "indicate",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "나타내다",
+    "accepted_meanings_ko": [
+      "나타내다",
+      "가리키다",
+      "보여 주다",
+      "알리다",
+      "표시하다"
+    ],
+    "excluded_meanings_ko": [
+      "경고하다",
+      "바꾸다",
+      "재다",
+      "드러내다",
+      "결정하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈɪndɪkeɪt",
+    "full_audio_asset_id": "assets/audio_tts/indicate/indicate.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈɪn",
+        "cumulative_spelling": "in",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈɪndɪ",
+        "cumulative_spelling": "indi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈɪndɪkeɪt",
+        "cumulative_spelling": "indicate",
+        "audio_asset_id": "assets/audio_tts/indicate/indicate.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/indicate/indicate.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 주방 탁자: 흰 머그컵 겉 가운데 굵은 파란 띠 · 내 왼손이 은색 주전자를 듦 → 김이 나는 뜨거운 물을 컵에 붓고 주전자를 내려놓음 → 잠깐 그대로 → 파란 띠가 천천히 빨갛게 바뀜 → 내 오른손이 손잡이 쪽으로 다가가다 빨간 띠 앞에서 멈춤 (화면이 다가감) → 빨간 띠 핑크 → 위로 짧은 초록 화살표 + \"나타내다\" → 컵 속 뜨거운 물 (김째) 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "주방 탁자",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "hand"
+        ],
+        "description_ko": "다가가다 멈춘 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "hand",
+          "mug",
+          "steam",
+          "link"
+        ],
+        "description_ko": "빨갛게 바뀐 띠와 김 나는 뜨거운 물",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "빨간 띠가 뜨거움을 나타내다!!!",
+    "anchor_group_id": "mug"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "indicate",
+    "spelling_chunks": [
+      "in",
+      "indi",
+      "indicate"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/indicate/indicate.master.svg",
+    "motionRecipePath": "motion_recipes/indicate.motion.json",
+    "audioSpecPath": "assets/audio_tts/indicate/indicate.full.mp3",
+    "assetStatus": "generated"
+  }
+}

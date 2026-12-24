@@ -1,0 +1,163 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.frame.core.v1",
+  "word": "frame",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "틀",
+    "accepted_meanings_ko": [
+      "틀",
+      "액자",
+      "테두리",
+      "뼈대",
+      "액자 틀"
+    ],
+    "excluded_meanings_ko": [
+      "그림",
+      "가장자리",
+      "창문",
+      "모서리",
+      "초점"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "freɪm",
+    "full_audio_asset_id": "assets/audio_tts/frame/frame.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "fr",
+        "cumulative_spelling": "fr",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "freɪ",
+        "cumulative_spelling": "fra",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "freɪm",
+        "cumulative_spelling": "frame",
+        "audio_asset_id": "assets/audio_tts/frame/frame.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/frame/frame.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 거실 흰 벽 앞, 내 왼손에 모서리가 말린 바닷가 가족 사진 → 사진이 흐느적거림 → 내 오른손이 굵은 나무 테두리를 들고 와 사진 위에 딱 씌움 → 테두리가 네 변을 감싸 사진이 반듯해지고 두 손이 벽 못에 걺 → 벽에 걸린 액자 (흰 집중선) → 나무 테두리 초록 윤곽 + \"틀\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "거실 흰 벽",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "wall"
+        ],
+        "description_ko": "작은 못",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "wall",
+          "ff",
+          "link"
+        ],
+        "description_ko": "사진을 감싼 나무 테두리",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11150,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "사진을 감싼 나무 틀!!!",
+    "anchor_group_id": "ff"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "frame",
+    "spelling_chunks": [
+      "fr",
+      "fra",
+      "frame"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/frame/frame.master.svg",
+    "motionRecipePath": "motion_recipes/frame.motion.json",
+    "audioSpecPath": "assets/audio_tts/frame/frame.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.dread.core.v1",
+  "word": "dread",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "두려움",
+    "accepted_meanings_ko": [
+      "두려움",
+      "공포",
+      "불안",
+      "걱정",
+      "두려워함",
+      "무서움"
+    ],
+    "excluded_meanings_ko": [
+      "떨림",
+      "어둠",
+      "공황",
+      "추위",
+      "슬픔"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "dred",
+    "full_audio_asset_id": "assets/audio_tts/dread/dread.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "d",
+        "cumulative_spelling": "d",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "dre",
+        "cumulative_spelling": "dre",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "dred",
+        "cumulative_spelling": "dread",
+        "audio_asset_id": "assets/audio_tts/dread/dread.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/dread/dread.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "시골 버스 안, 겨자색 후드티 소년이 창가 좌석에 편히 앉아 있고 창밖 앞쪽에 산 아래 캄캄한 터널 입구 → 실내등이 틱 꺼지고 터널 입구가 점점 커짐 (아직 안 들어감) → 푸르스름한 그늘이 소년 발끝에서 무릎 · 가슴 · 어깨로 차오르고 소년이 어깨를 움츠리며 두 팔로 몸을 감쌈 → 그늘이 목까지 닿은 순간 몸이 떨림 (화면이 상반신으로 다가감) → 소년은 떨며 굳어 있음 → 그늘에 덮인 소년 초록 윤곽 + \"두려움\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "outside",
+          "tunnel",
+          "bus",
+          "frame"
+        ],
+        "description_ko": "어두워지는 버스와 다가오는 터널",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "outside",
+          "tunnel",
+          "bus",
+          "frame",
+          "boy"
+        ],
+        "description_ko": "몸을 감싸고 움츠린 소년",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "outside",
+          "tunnel",
+          "bus",
+          "frame",
+          "boy",
+          "boysh",
+          "link"
+        ],
+        "description_ko": "그늘이 목까지 차오른 소년",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10450,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "몸에 퍼지는 두려움!!!",
+    "anchor_group_id": "boy"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "dread",
+    "spelling_chunks": [
+      "d",
+      "dre",
+      "dread"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/dread/dread.master.svg",
+    "motionRecipePath": "motion_recipes/dread.motion.json",
+    "audioSpecPath": "assets/audio_tts/dread/dread.full.mp3",
+    "assetStatus": "generated"
+  }
+}

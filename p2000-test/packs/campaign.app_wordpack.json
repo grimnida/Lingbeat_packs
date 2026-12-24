@@ -1,0 +1,177 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.campaign.core.v1",
+  "word": "campaign",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "캠페인",
+    "accepted_meanings_ko": [
+      "캠페인",
+      "운동",
+      "사회 운동",
+      "홍보 활동",
+      "계몽 운동"
+    ],
+    "excluded_meanings_ko": [
+      "포스터",
+      "광고",
+      "선거",
+      "재활용",
+      "행진"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "kæmˈpeɪn",
+    "full_audio_asset_id": "assets/audio_tts/campaign/campaign.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "kæm",
+        "cumulative_spelling": "cam",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "kæmˈpeɪ",
+        "cumulative_spelling": "campai",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "kæmˈpeɪn",
+        "cumulative_spelling": "campaign",
+        "audio_asset_id": "assets/audio_tts/campaign/campaign.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/campaign/campaign.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "아침 학교 정문 · 쓰레기통에 플라스틱 컵이 넘침 · 등교하는 학생들 손에 플라스틱 컵 → 노란 어깨띠 학생 셋이 정문 기둥에 \"컵 ✗ · 텀블러\" 포스터를 붙임 → 지나가는 학생들에게 텀블러를 건넴 → 달력 한 장 · 포스터가 정문 · 담장 · 게시판 세 곳 · 텀블러 든 학생 절반 → 달력 한 장 더 · 행렬 모두 텀블러 · 쓰레기통이 빔 (흰 집중선) → 포스터 · 어깨띠 셋 · 텀블러 행렬 초록 윤곽 + \"캠페인\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "gate",
+          "bine"
+        ],
+        "description_ko": "학교 정문과 쓰레기통",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "gate",
+          "bine",
+          "post0",
+          "trio"
+        ],
+        "description_ko": "어깨띠 셋이 붙인 첫 포스터",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "gate",
+          "bine",
+          "post0",
+          "trio",
+          "post1",
+          "post2",
+          "wt0",
+          "wt1",
+          "wt2",
+          "wt3",
+          "wt4",
+          "link"
+        ],
+        "description_ko": "세 곳의 포스터와 텀블러 행렬 — 함께 퍼진 운동",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12750,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "모두 함께 하는 캠페인!!!",
+    "anchor_group_id": "post1"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "campaign",
+    "spelling_chunks": [
+      "cam",
+      "campai",
+      "campaign"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/campaign/campaign.master.svg",
+    "motionRecipePath": "motion_recipes/campaign.motion.json",
+    "audioSpecPath": "assets/audio_tts/campaign/campaign.full.mp3",
+    "assetStatus": "generated"
+  }
+}

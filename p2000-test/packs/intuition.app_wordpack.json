@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.intuition.core.v1",
+  "word": "intuition",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "직감",
+    "accepted_meanings_ko": [
+      "직감",
+      "직관",
+      "직관력",
+      "감",
+      "육감"
+    ],
+    "excluded_meanings_ko": [
+      "선택",
+      "추측",
+      "생각",
+      "방향",
+      "기억"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˌɪntuˈɪʃn",
+    "full_audio_asset_id": "assets/audio_tts/intuition/intuition.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˌɪn",
+        "cumulative_spelling": "in",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˌɪntu",
+        "cumulative_spelling": "intu",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˌɪntuˈɪʃn",
+        "cumulative_spelling": "intuition",
+        "audio_asset_id": "assets/audio_tts/intuition/intuition.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/intuition/intuition.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "숲속 세 갈래 흙길 앞: 배낭 멘 등산객이 종이 지도를 펴려다 손이 멈춤 → 배 · 가슴 쪽에서 흰빛 노랑 빛이 \"둥\" 하고 한 번 고동침 → 지도를 접어 한 손에 내려 들고 다른 팔을 망설임 없이 오른쪽 길로 곧게 뻗어 가리킴 → 빛과 곧은 팔에서 멈춤 (화면이 상반신으로 다가감 · 흰 집중선 · 나머지 회색) → 가슴 빛 + 가리키는 팔 초록 윤곽 + \"직감\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "fork"
+        ],
+        "description_ko": "숲속 세 갈래 길",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "fork",
+          "glow"
+        ],
+        "description_ko": "지도를 접어 들고 길을 가리키는 등산객",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "fork",
+          "glow",
+          "h_point",
+          "link"
+        ],
+        "description_ko": "가슴에서 고동친 빛 — 자료 없이 길을 정한 감",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10450,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "길을 정한 직감!!!",
+    "anchor_group_id": "glow"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "intuition",
+    "spelling_chunks": [
+      "in",
+      "intu",
+      "intuition"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/intuition/intuition.master.svg",
+    "motionRecipePath": "motion_recipes/intuition.motion.json",
+    "audioSpecPath": "assets/audio_tts/intuition/intuition.full.mp3",
+    "assetStatus": "generated"
+  }
+}

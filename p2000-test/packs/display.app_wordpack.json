@@ -1,0 +1,165 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.display.core.v1",
+  "word": "display",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "전시하다",
+    "accepted_meanings_ko": [
+      "전시하다",
+      "진열하다",
+      "보여 주다",
+      "내걸다",
+      "전시해 두다"
+    ],
+    "excluded_meanings_ko": [
+      "보관하다",
+      "숨기다",
+      "선물하다",
+      "장식하다",
+      "배달하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "dɪˈspleɪ",
+    "full_audio_asset_id": "assets/audio_tts/display/display.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "dɪ",
+        "cumulative_spelling": "di",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "dɪs",
+        "cumulative_spelling": "dis",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "dɪˈspleɪ",
+        "cumulative_spelling": "display",
+        "audio_asset_id": "assets/audio_tts/display/display.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/display/display.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 학교 복도: 문이 열린 유리 진열장 · 가운데 칸 흰 받침대가 비어 있고 다른 칸엔 친구들 작품 (회색 톤) · 내 두 손에 닫힌 종이 상자 → 상자를 엶 → 빨강 · 흰 줄무늬 종이 등대를 꺼내 받침대로 옮김 → 등대가 받침대 가운데 '톡' 섬 · 손이 물러남 (화면이 등대로 다가감 · 흰 집중선) → 내 손이 유리문을 닫음 → 유리 너머 등대가 그대로 → 내 손 핑크 → 초록 화살표 + \"전시하다\" → 등대 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "case"
+        ],
+        "description_ko": "학교 복도 유리 진열장",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "case"
+        ],
+        "description_ko": "상자를 든 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "case",
+          "hand",
+          "lh",
+          "link"
+        ],
+        "description_ko": "진열장 가운데 받침대 위에 선 종이 등대",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13300,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "내 작품을 전시했어!!!",
+    "anchor_group_id": "lh"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "display",
+    "spelling_chunks": [
+      "di",
+      "dis",
+      "display"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/display/display.master.svg",
+    "motionRecipePath": "motion_recipes/display.motion.json",
+    "audioSpecPath": "assets/audio_tts/display/display.full.mp3",
+    "assetStatus": "generated"
+  }
+}

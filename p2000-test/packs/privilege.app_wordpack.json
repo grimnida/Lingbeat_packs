@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.privilege.core.v1",
+  "word": "privilege",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "특권",
+    "accepted_meanings_ko": [
+      "특권",
+      "특혜",
+      "전용 통로",
+      "나만의 길",
+      "특별한 권리"
+    ],
+    "excluded_meanings_ko": [
+      "회원 자격",
+      "우선순위",
+      "이점",
+      "할인",
+      "보상"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈprɪvəlɪdʒ",
+    "full_audio_asset_id": "assets/audio_tts/privilege/privilege.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈprɪ",
+        "cumulative_spelling": "pri",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈprɪvə",
+        "cumulative_spelling": "privi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈprɪvəlɪdʒ",
+        "cumulative_spelling": "privilege",
+        "audio_asset_id": "assets/audio_tts/privilege/privilege.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/privilege/privilege.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "지하철 출구 긴 계단: 사람들이 빽빽이 한 칸씩 천천히 오름 → 화면 아래에서 내 손이 금색 회원증을 벽 쪽으로 들어 보임 → 잠깐 → 한 사람 폭 에스컬레이터가 두루마리 풀리듯 아래에서 꼭대기까지 쭉 펼쳐지고 나 혼자 올라섬 (혼자 미끄러져 오르는 나와 옆 계단의 빽빽한 사람들이 한 화면 · 흰 집중선) → 나는 꼭대기에 닿고 에스컬레이터 아래 끝이 다시 말려 들어감 → 전용 에스컬레이터 초록 윤곽 + \"특권\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "stairs"
+        ],
+        "description_ko": "빽빽한 계단",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "stairs",
+          "me"
+        ],
+        "description_ko": "혼자 오르는 나",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "stairs",
+          "me",
+          "esc",
+          "link"
+        ],
+        "description_ko": "나에게만 펼쳐진 좁은 에스컬레이터 — 특권",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11150,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "나만 누리는 특권!!!",
+    "anchor_group_id": "esc"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "privilege",
+    "spelling_chunks": [
+      "pri",
+      "privi",
+      "privilege"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/privilege/privilege.master.svg",
+    "motionRecipePath": "motion_recipes/privilege.motion.json",
+    "audioSpecPath": "assets/audio_tts/privilege/privilege.full.mp3",
+    "assetStatus": "generated"
+  }
+}

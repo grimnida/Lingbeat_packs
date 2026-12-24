@@ -1,0 +1,177 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.unique.core.v1",
+  "word": "unique",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "독특한",
+    "accepted_meanings_ko": [
+      "독특한",
+      "유일한",
+      "하나뿐인",
+      "특유의",
+      "고유한"
+    ],
+    "excluded_meanings_ko": [
+      "다른",
+      "특별한",
+      "이상한",
+      "드문",
+      "새로운"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "juˈnik",
+    "full_audio_asset_id": "assets/audio_tts/unique/unique.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ju",
+        "cumulative_spelling": "u",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "juˈni",
+        "cumulative_spelling": "uni",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "juˈnik",
+        "cumulative_spelling": "unique",
+        "audio_asset_id": "assets/audio_tts/unique/unique.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/unique/unique.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 도자기 공방 작업대, 내 손이 동그란 나무 틀로 흰 찰흙을 탁탁 찍어 똑같은 동그란 펜던트 여덟이 한 줄 (가운데 빈 자리) → 찰흙 한 덩이를 꼬집어 고래 꼬리 모양을 빚음 → 빈 자리에 톡 → 화면이 고래 꼬리로 다가감, 동그란 여덟은 회색 (노란 집중선) → 물러나 줄 전체 → 고래 꼬리 핑크 윤곽 → 고래 꼬리 ↔ 동그란 무리 초록 막대 + \"독특한\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "공방 작업대",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "r0",
+          "r1",
+          "r2",
+          "r3",
+          "r5",
+          "r6",
+          "r7",
+          "r8"
+        ],
+        "description_ko": "똑같은 동그란 펜던트 여덟",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "r0",
+          "r1",
+          "r2",
+          "r3",
+          "r5",
+          "r6",
+          "r7",
+          "r8",
+          "whale",
+          "link"
+        ],
+        "description_ko": "줄 가운데 하나뿐인 고래 꼬리 펜던트",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12600,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "하나만 달라, 독특한!!!",
+    "anchor_group_id": "whale"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "unique",
+    "spelling_chunks": [
+      "u",
+      "uni",
+      "unique"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/unique/unique.master.svg",
+    "motionRecipePath": "motion_recipes/unique.motion.json",
+    "audioSpecPath": "assets/audio_tts/unique/unique.full.mp3",
+    "assetStatus": "generated"
+  }
+}

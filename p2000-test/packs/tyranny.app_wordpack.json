@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.tyranny.core.v1",
+  "word": "tyranny",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "폭정",
+    "accepted_meanings_ko": [
+      "폭정",
+      "압제",
+      "독재",
+      "포악한 정치",
+      "전제 정치"
+    ],
+    "excluded_meanings_ko": [
+      "축제",
+      "보호",
+      "선거",
+      "날씨",
+      "건축"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈtɪrəni",
+    "full_audio_asset_id": "assets/audio_tts/tyranny/tyranny.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈtɪr",
+        "cumulative_spelling": "tyr",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈtɪrə",
+        "cumulative_spelling": "tyra",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈtɪrəni",
+        "cumulative_spelling": "tyranny",
+        "audio_asset_id": "assets/audio_tts/tyranny/tyranny.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/tyranny/tyranny.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "흐린 하늘, 언덕 위 돌 성 발코니에 검붉은 망토와 금관의 남자, 아래에는 지붕들이 둘러싼 작은 도시와 광장의 사람들 → 남자가 손바닥을 아래로 펴 내밈 → 그 손의 그림자가 거대하게 커지며 도시 위에 드리워 지붕과 광장을 덮고 내리누름, 그림자 아래 사람들이 머리를 감싸고 웅크림 → 모두 멈춤 (화면이 남자와 손 그림자로 다가감) → 발코니 남자와 도시를 덮은 손 그림자에 초록 윤곽 + \"폭정\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "castle",
+          "city"
+        ],
+        "description_ko": "돌 성과 작은 도시",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "castle",
+          "city",
+          "people"
+        ],
+        "description_ko": "광장에 웅크린 사람들",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "castle",
+          "city",
+          "people",
+          "ruler",
+          "shadow",
+          "link"
+        ],
+        "description_ko": "금관의 남자와 도시를 내리누르는 거대한 손 그림자",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "힘으로 내리누르는 폭정!!!",
+    "anchor_group_id": "shadow"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "tyranny",
+    "spelling_chunks": [
+      "tyr",
+      "tyra",
+      "tyranny"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/tyranny/tyranny.master.svg",
+    "motionRecipePath": "motion_recipes/tyranny.motion.json",
+    "audioSpecPath": "assets/audio_tts/tyranny/tyranny.full.mp3",
+    "assetStatus": "generated"
+  }
+}

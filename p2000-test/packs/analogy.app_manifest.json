@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.analogy.core.v1",
+  "word": "analogy",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "analogy.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/analogy.motion.json",
+    "fallback_svg_path": "assets/images/analogy/analogy.master.svg",
+    "artboard": "analogy",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/analogy/analogy.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/analogy/analogy.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/analogy/analogy.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/analogy/analogy.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "analogy.app_wordpack.json",
+      "bytes": 4957,
+      "sha256": "95d0ffa4eb00102c456bf3d4ee86c684eb4113568d13eeceb2bfb6c4f3bfb48c"
+    }
+  ]
+}

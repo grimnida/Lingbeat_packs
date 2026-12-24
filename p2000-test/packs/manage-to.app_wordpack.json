@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.manage-to.core.v1",
+  "word": "manage to",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "간신히 ~하다",
+    "accepted_meanings_ko": [
+      "간신히 ~하다",
+      "용케 ~하다",
+      "가까스로 ~하다",
+      "겨우 ~하다",
+      "해내다"
+    ],
+    "excluded_meanings_ko": [
+      "~하려고 애쓰다",
+      "~하지 못하다",
+      "서둘러 ~하다",
+      "~하기로 하다",
+      "우연히 ~하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈmænɪdʒ tuː",
+    "full_audio_asset_id": "assets/audio_tts/manage-to/manage-to.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈmæn",
+        "cumulative_spelling": "man",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈmænɪdʒ",
+        "cumulative_spelling": "manage",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈmænɪdʒ tuː",
+        "cumulative_spelling": "manage to",
+        "audio_asset_id": "assets/audio_tts/manage-to/manage-to.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/manage-to/manage-to.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "옆에서 본 지하철 승강장, 열차 문이 열려 있고 문 위 등이 깜빡임 · 왼쪽 계단에서 빨간 가방 학생이 뛰어 내려옴 → 문을 향해 전력 질주 → 문이 양쪽에서 천천히 닫혀 어깨 폭만 남음 → 학생이 몸을 틀어 좁은 틈으로 쏙 들어가고 바로 뒤에서 문이 탁 닫힘 (닿지 않음) → 닫힌 문 안쪽 학생 (화면이 다가감) → 문 유리 안에서 무릎을 짚고 헉헉 → 학생 핑크 → 초록 화살표 + \"간신히 ~하다\" → 올라탄 열차 칸 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "stairs"
+        ],
+        "description_ko": "승강장과 계단",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "stairs",
+          "inside",
+          "student"
+        ],
+        "description_ko": "문 안쪽에서 헉헉대는 학생",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "stairs",
+          "inside",
+          "student",
+          "train",
+          "door_l",
+          "door_r",
+          "link"
+        ],
+        "description_ko": "학생이 간신히 올라탄 열차 칸",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13500,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "간신히 열차를 탔어!!!",
+    "anchor_group_id": "train"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "manage to",
+    "spelling_chunks": [
+      "man",
+      "manage",
+      "manage to"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/manage-to/manage-to.master.svg",
+    "motionRecipePath": "motion_recipes/manage-to.motion.json",
+    "audioSpecPath": "assets/audio_tts/manage-to/manage-to.full.mp3",
+    "assetStatus": "generated"
+  }
+}

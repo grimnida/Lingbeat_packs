@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.count-on.core.v1",
+  "word": "count on",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "의지하다",
+    "accepted_meanings_ko": [
+      "의지하다",
+      "믿고 기대다",
+      "기대다",
+      "믿다",
+      "의존하다",
+      "기대를 걸다"
+    ],
+    "excluded_meanings_ko": [
+      "돕다",
+      "받아 주다",
+      "돌보다",
+      "우연히 만나다",
+      "넘어지다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈkaʊnt ɒn",
+    "full_audio_asset_id": "assets/audio_tts/count-on/count-on.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈkaʊ",
+        "cumulative_spelling": "cou",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈkaʊnt",
+        "cumulative_spelling": "count",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈkaʊnt ɒn",
+        "cumulative_spelling": "count on",
+        "audio_asset_id": "assets/audio_tts/count-on/count-on.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/count-on/count-on.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "체육관, 무릎 높이 뜀틀 위에 빨간 체육복 아이가 등을 돌리고 섬 · 그 뒤 아래에 친구 다섯이 팔을 엇갈려 엮어 그물을 만듦 · 바닥 매트 → 아이가 어깨 너머로 친구들을 한 번 보고 친구들이 끄덕 → 아이가 눈을 감고 팔짱 → 통나무처럼 곧게 뒤로 기울어 천천히 넘어감, 손으로 짚지 않음 → 등이 팔 그물에 닿자 그물이 한 뼘 꺼졌다 받쳐 올림 (화면이 다가감) → 친구들이 살짝 들어 올림, 아이는 눈 감은 채 입꼬리만 올라감 → 누운 아이 핑크 → 등에서 팔 그물로 초록 화살표 + \"의지하다\" → 친구 다섯 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "vault"
+        ],
+        "description_ko": "체육관 뜀틀과 매트",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "vault",
+          "net"
+        ],
+        "description_ko": "팔을 엮어 그물을 만든 친구 다섯",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "vault",
+          "net",
+          "kid",
+          "link"
+        ],
+        "description_ko": "눈 감고 몸을 다 맡겨 팔 그물에 누운 아이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13300,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "친구들에게 의지했어!!!",
+    "anchor_group_id": "kid"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "count on",
+    "spelling_chunks": [
+      "cou",
+      "count",
+      "count on"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/count-on/count-on.master.svg",
+    "motionRecipePath": "motion_recipes/count-on.motion.json",
+    "audioSpecPath": "assets/audio_tts/count-on/count-on.full.mp3",
+    "assetStatus": "generated"
+  }
+}

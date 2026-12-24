@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.debate.core.v1",
+  "word": "debate",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "debate.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/debate.motion.json",
+    "fallback_svg_path": "assets/images/debate/debate.master.svg",
+    "artboard": "debate",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/debate/debate.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/debate/debate.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/debate/debate.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/debate/debate.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "debate.app_wordpack.json",
+      "bytes": 5082,
+      "sha256": "9691f85cae781cf5b4142e7fbe9e10113fe3b0e65f3602fac13cda77bc0ceee2"
+    }
+  ]
+}

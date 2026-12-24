@@ -1,0 +1,182 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.proficient.core.v1",
+  "word": "proficient",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "능숙한",
+    "accepted_meanings_ko": [
+      "능숙한",
+      "숙달한",
+      "능란한",
+      "솜씨 좋은",
+      "숙련된",
+      "잘하는"
+    ],
+    "excluded_meanings_ko": [
+      "조심스러운",
+      "서투른",
+      "빠른",
+      "호기심 많은",
+      "참을성 있는"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "prəˈfɪʃənt",
+    "full_audio_asset_id": "assets/audio_tts/proficient/proficient.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "prə",
+        "cumulative_spelling": "pro",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "prəˈfɪ",
+        "cumulative_spelling": "profi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "prəˈfɪʃənt",
+        "cumulative_spelling": "proficient",
+        "audio_asset_id": "assets/audio_tts/proficient/proficient.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/proficient/proficient.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "낮은 놀이 탁자, 어른과 아기 앞에 같은 콩 접시 · 같은 빈 유리병 · 같은 젓가락 → 어른이 콩을 집다가 두 번 떨어뜨려 콩이 굴러감 → 아기가 젓가락을 바르게 쥠 → 아기가 콩을 톡톡톡 하나씩 빠르게 병에 옮겨 병이 가득 참, 하나도 흘리지 않음 (화면이 아기와 병으로 다가감) → 어른 병엔 콩 두 알 → 아기 핑크 + 초록 막대 + \"능숙한\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "adult",
+          "baby",
+          "table",
+          "ajar0",
+          "bjar0",
+          "aplate",
+          "bplate"
+        ],
+        "description_ko": "같은 콩 접시와 빈 병 앞의 어른과 아기",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "adult",
+          "baby",
+          "table",
+          "ajar",
+          "bjar0",
+          "aplate",
+          "bplate"
+        ],
+        "description_ko": "콩을 떨어뜨린 어른 (병에 두 알)",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "adult",
+          "baby",
+          "table",
+          "ajar",
+          "bjar",
+          "aplate",
+          "bplate",
+          "link"
+        ],
+        "description_ko": "젓가락으로 콩을 옮겨 병을 가득 채운 아기",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11600,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "젓가락질이 정말 능숙한 아기!!!",
+    "anchor_group_id": "baby"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "proficient",
+    "spelling_chunks": [
+      "pro",
+      "profi",
+      "proficient"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/proficient/proficient.master.svg",
+    "motionRecipePath": "motion_recipes/proficient.motion.json",
+    "audioSpecPath": "assets/audio_tts/proficient/proficient.full.mp3",
+    "assetStatus": "generated"
+  }
+}

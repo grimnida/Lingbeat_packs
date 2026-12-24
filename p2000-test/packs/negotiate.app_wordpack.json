@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.negotiate.core.v1",
+  "word": "negotiate",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "협상하다",
+    "accepted_meanings_ko": [
+      "협상하다",
+      "교섭하다",
+      "타협하다",
+      "절충하다",
+      "흥정하다"
+    ],
+    "excluded_meanings_ko": [
+      "동의하다",
+      "다투다",
+      "거래하다",
+      "협력하다",
+      "양보하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "nɪˈɡoʊʃieɪt",
+    "full_audio_asset_id": "assets/audio_tts/negotiate/negotiate.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "nɪ",
+        "cumulative_spelling": "ne",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "nɪˈɡoʊ",
+        "cumulative_spelling": "nego",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "nɪˈɡoʊʃieɪt",
+        "cumulative_spelling": "negotiate",
+        "audio_asset_id": "assets/audio_tts/negotiate/negotiate.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/negotiate/negotiate.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 식탁, 맞은편에 주황 옷 동생 · 가운데 꺼진 게임기 · 그 앞 긴 나무 홈 막대 양 끝에 파란 말 (내 쪽) 과 주황 말 (동생 쪽) → 동생이 주황 말을 한 칸 밀고 → 내 손이 파란 말을 한 칸 밀고 → 동생이 갸웃하다 또 한 칸 → 나도 또 한 칸 → 두 말이 홈 가운데에서 딱 맞닿음 → 그 위에서 내 손과 동생 손이 마주 잡음 (화면이 다가감 · 흰 집중선) → 동생이 차분히 끄덕 → 내 손 핑크 → 두 말 위를 지나는 초록 막대 + \"협상하다\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "table",
+          "groove"
+        ],
+        "description_ko": "식탁 위 꺼진 게임기와 긴 홈 막대",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "table",
+          "groove",
+          "console"
+        ],
+        "description_ko": "양 끝에서 한 칸씩 다가온 두 말",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "table",
+          "groove",
+          "console",
+          "sib",
+          "opeg",
+          "bpeg",
+          "mshake",
+          "link"
+        ],
+        "description_ko": "가운데서 맞닿은 두 말 위에서 맞잡은 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14800,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "한 칸씩 주고받으며 협상하다!!!",
+    "anchor_group_id": "mshake"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "negotiate",
+    "spelling_chunks": [
+      "ne",
+      "nego",
+      "negotiate"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/negotiate/negotiate.master.svg",
+    "motionRecipePath": "motion_recipes/negotiate.motion.json",
+    "audioSpecPath": "assets/audio_tts/negotiate/negotiate.full.mp3",
+    "assetStatus": "generated"
+  }
+}

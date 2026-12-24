@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.celebrate.core.v1",
+  "word": "celebrate",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "기념하다",
+    "accepted_meanings_ko": [
+      "기념하다",
+      "축하하다",
+      "경축하다",
+      "기리다",
+      "맞이하다"
+    ],
+    "excluded_meanings_ko": [
+      "장식하다",
+      "축하 인사를 하다",
+      "열다",
+      "즐기다",
+      "초대하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈselɪbreɪt",
+    "full_audio_asset_id": "assets/audio_tts/celebrate/celebrate.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈsel",
+        "cumulative_spelling": "cel",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈselɪ",
+        "cumulative_spelling": "cele",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈselɪbreɪt",
+        "cumulative_spelling": "celebrate",
+        "audio_asset_id": "assets/audio_tts/celebrate/celebrate.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/celebrate/celebrate.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "낮 작은 빵집 정면: 차양 위 벽에 흰 둥근 판 하나 · 판에 큰 숫자 \"10\" (꾸밈 없음) · 앞에 흰 앞치마 주인과 하늘색 셔츠 직원 둘 → 판 양옆에 리본 줄과 풍선 다발이 매어짐 → 세 사람이 판에서 늘어진 끈을 함께 당김 → 판 위 둥근 종이 박이 펑 열리며 꽃가루가 쏟아지고 \"10\" 둘레에 노란 빛 테두리가 켜짐 (화면이 판과 손으로 다가감) → 세 사람이 두 팔 들어 박수 → 세 사람 핑크 → 손에서 위로 초록 화살표 + \"기념하다\" → \"10\" 판 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bakery"
+        ],
+        "description_ko": "빵집 정면",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bakery",
+          "crew"
+        ],
+        "description_ko": "빵집 앞 세 사람",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "bakery",
+          "crew",
+          "ribbon",
+          "ring",
+          "plate",
+          "ten",
+          "kl",
+          "kr",
+          "conf",
+          "link"
+        ],
+        "description_ko": "꽃가루 · 리본 · 빛 테두리로 둘러싸인 \"10\" 판",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13500,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "가게 10주년을 기념했어!!!",
+    "anchor_group_id": "plate"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "celebrate",
+    "spelling_chunks": [
+      "cel",
+      "cele",
+      "celebrate"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/celebrate/celebrate.master.svg",
+    "motionRecipePath": "motion_recipes/celebrate.motion.json",
+    "audioSpecPath": "assets/audio_tts/celebrate/celebrate.full.mp3",
+    "assetStatus": "generated"
+  }
+}

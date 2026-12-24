@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.wealth.core.v1",
+  "word": "wealth",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "부 (재산)",
+    "accepted_meanings_ko": [
+      "부 (재산)",
+      "부",
+      "재산",
+      "재물",
+      "부유함",
+      "큰돈"
+    ],
+    "excluded_meanings_ko": [
+      "돈",
+      "보물",
+      "금",
+      "가격",
+      "사치"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "wɛlθ",
+    "full_audio_asset_id": "assets/audio_tts/wealth/wealth.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "w",
+        "cumulative_spelling": "w",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "wɛl",
+        "cumulative_spelling": "weal",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "wɛlθ",
+        "cumulative_spelling": "wealth",
+        "audio_asset_id": "assets/audio_tts/wealth/wealth.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/wealth/wealth.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "옛 항구: 언덕 위 작은 돌 성 · 그 아래 작은 집들 · 흰 돛배가 들어와 닿고 옆구리 문이 열림 → 금화 · 비단 · 상자가 와르르 쏟아져 성 쪽으로만 흘러감 → 성 밑에 금화 산이 쌓이며 성이 쑥 들어 올려짐 (화면이 다가가 멈춤) → 한 번 더 쏟아 산이 더 높아지고 성이 높이 솟음 · 아래 집들은 그대로 → 성 밑 산 초록 윤곽 + \"부 (재산)\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "houses",
+          "castle"
+        ],
+        "description_ko": "옛 항구 · 언덕 위 작은 성 · 아래 작은 집들",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "houses",
+          "castle",
+          "ship_o"
+        ],
+        "description_ko": "항구에 닿아 문이 열린 돛배",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "houses",
+          "castle",
+          "ship_o",
+          "pile_b",
+          "link"
+        ],
+        "description_ko": "성 밑에 높이 쌓인 금화 · 비단 · 상자 산",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "산처럼 쌓인 부!!!",
+    "anchor_group_id": "pile_b"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "wealth",
+    "spelling_chunks": [
+      "w",
+      "weal",
+      "wealth"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/wealth/wealth.master.svg",
+    "motionRecipePath": "motion_recipes/wealth.motion.json",
+    "audioSpecPath": "assets/audio_tts/wealth/wealth.full.mp3",
+    "assetStatus": "generated"
+  }
+}

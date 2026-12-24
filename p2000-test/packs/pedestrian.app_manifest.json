@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.pedestrian.core.v1",
+  "word": "pedestrian",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "pedestrian.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/pedestrian.motion.json",
+    "fallback_svg_path": "assets/images/pedestrian/pedestrian.master.svg",
+    "artboard": "pedestrian",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/pedestrian/pedestrian.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/pedestrian/pedestrian.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/pedestrian/pedestrian.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/pedestrian/pedestrian.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "pedestrian.app_wordpack.json",
+      "bytes": 4953,
+      "sha256": "b0046e87c60a51d9682b6c805577fed2e4dd2ce0951dc6382a92a8265b40d4b6"
+    }
+  ]
+}

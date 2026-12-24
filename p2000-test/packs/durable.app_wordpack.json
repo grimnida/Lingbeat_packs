@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.durable.core.v1",
+  "word": "durable",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "오래 가는",
+    "accepted_meanings_ko": [
+      "오래 가는",
+      "내구성 있는",
+      "튼튼한",
+      "질긴",
+      "오래 쓰는",
+      "망가지지 않는"
+    ],
+    "excluded_meanings_ko": [
+      "깨지기 쉬운",
+      "힘센",
+      "새로운",
+      "딱딱한",
+      "무거운"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈdʊrəbəl",
+    "full_audio_asset_id": "assets/audio_tts/durable/durable.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈdʊ",
+        "cumulative_spelling": "du",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈdʊrə",
+        "cumulative_spelling": "dura",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈdʊrəbəl",
+        "cumulative_spelling": "durable",
+        "audio_asset_id": "assets/audio_tts/durable/durable.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/durable/durable.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "거실 바닥, 아래에서 올라온 내 손이 갈색 강아지 앞에 노랑 곰 인형과 빨간 고무 뼈다귀를 나란히 놓음 → 강아지가 곰 인형을 물고 흔들자 솔기가 터져 솜이 나오고 인형이 날아가 떨어짐 → 강아지가 뼈다귀를 물고 세게 당김 → 벽 달력이 한 장씩 세 장 넘어가는 동안 강아지가 뼈다귀를 씹고 던지고, 뼈다귀는 매번 통통 튀었다가 처음 모습 그대로 → 이빨 자국 하나 없는 뼈다귀 (화면이 다가감) · 곰 인형은 납작한 천 → 뼈다귀 핑크 윤곽 → 아래 초록 막대 + \"오래 가는\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "cal",
+          "page"
+        ],
+        "description_ko": "거실 벽 달력",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "cal",
+          "page",
+          "pup",
+          "bear"
+        ],
+        "description_ko": "강아지와 망가진 곰 인형",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "cal",
+          "page",
+          "pup",
+          "bear",
+          "bone",
+          "link"
+        ],
+        "description_ko": "여러 날 물어도 그대로인 빨간 고무 뼈다귀",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14600,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "여러 날 물어도 그대로, 오래 가는!!!",
+    "anchor_group_id": "bone"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "durable",
+    "spelling_chunks": [
+      "du",
+      "dura",
+      "durable"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/durable/durable.master.svg",
+    "motionRecipePath": "motion_recipes/durable.motion.json",
+    "audioSpecPath": "assets/audio_tts/durable/durable.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.authority.core.v1",
+  "word": "authority",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "권한",
+    "accepted_meanings_ko": [
+      "권한",
+      "권위",
+      "결정권",
+      "지휘권",
+      "권한을 가진 사람"
+    ],
+    "excluded_meanings_ko": [
+      "힘",
+      "복종하다",
+      "허락하다",
+      "지도자",
+      "규칙"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "əˈθɔːrəti",
+    "full_audio_asset_id": "assets/audio_tts/authority/authority.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ə",
+        "cumulative_spelling": "au",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "əˈθɔːr",
+        "cumulative_spelling": "autho",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "əˈθɔːrəti",
+        "cumulative_spelling": "authority",
+        "audio_asset_id": "assets/audio_tts/authority/authority.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/authority/authority.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "학교 운동장 축구: 빨강 유니폼 선수와 파랑 유니폼 선수가 공을 두고 밀치며 다툼 · 옆에 검은 옷 심판 (노란 완장 · 호루라기) → 심판이 호루라기를 짧게 붊 (물결선) → 심판이 노란 카드를 머리 위로 곧게 들고 두 선수가 밀치던 손을 딱 멈춤 → 높이 든 카드와 팔로 화면이 다가감 (흰 집중선 · 선수 회색) → 두 선수가 한 걸음씩 물러남 → 든 손 + 노란 카드 초록 윤곽 + \"권한\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "ball"
+        ],
+        "description_ko": "흙 운동장과 축구공",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "ball",
+          "red_b",
+          "blue_b"
+        ],
+        "description_ko": "한 걸음씩 물러선 두 선수",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "ball",
+          "red_b",
+          "blue_b",
+          "ref_c",
+          "link"
+        ],
+        "description_ko": "노란 카드를 높이 든 심판 — 정하고 시키는 권한",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 9850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "심판의 권한!!!",
+    "anchor_group_id": "ref_c"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "authority",
+    "spelling_chunks": [
+      "au",
+      "autho",
+      "authority"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/authority/authority.master.svg",
+    "motionRecipePath": "motion_recipes/authority.motion.json",
+    "audioSpecPath": "assets/audio_tts/authority/authority.full.mp3",
+    "assetStatus": "generated"
+  }
+}

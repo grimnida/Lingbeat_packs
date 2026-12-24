@@ -1,0 +1,175 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.appetite.core.v1",
+  "word": "appetite",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "식욕",
+    "accepted_meanings_ko": [
+      "식욕",
+      "입맛",
+      "먹고 싶은 마음",
+      "먹성",
+      "욕구"
+    ],
+    "excluded_meanings_ko": [
+      "배고픔",
+      "위장",
+      "디저트",
+      "탐욕",
+      "맛"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈæpəˌtaɪt",
+    "full_audio_asset_id": "assets/audio_tts/appetite/appetite.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈæp",
+        "cumulative_spelling": "ap",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈæpə",
+        "cumulative_spelling": "appe",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈæpəˌtaɪt",
+        "cumulative_spelling": "appetite",
+        "audio_asset_id": "assets/audio_tts/appetite/appetite.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/appetite/appetite.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 식탁 · 싹 비운 접시 · 내 배 앞 둥근 창 속에 작은 위장이 입을 다물고 꾸벅 졺 → 딸기 케이크 · 푸딩 수레가 옆에 와 멈춤 → 위장이 번쩍 눈을 뜨고 세 번에 걸쳐 커지며 입을 쩍 벌림 (마지막이 가장 큼) → 입 벌린 위장으로 다가감 (흰 집중선) → 내 손이 숟가락을 집어 듦 → 입 벌린 위장 초록 윤곽 + \"식욕\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "plate",
+          "cart",
+          "belly",
+          "win"
+        ],
+        "description_ko": "빈 접시 · 디저트 수레 · 내 배의 둥근 창",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "plate",
+          "cart",
+          "belly",
+          "win",
+          "hand"
+        ],
+        "description_ko": "숟가락을 든 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "plate",
+          "cart",
+          "belly",
+          "win",
+          "hand",
+          "st_open",
+          "link"
+        ],
+        "description_ko": "입을 쩍 벌린 위장 — 식욕",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10250,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "배불러도 또 생기는 식욕!!!",
+    "anchor_group_id": "st_open"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "appetite",
+    "spelling_chunks": [
+      "ap",
+      "appe",
+      "appetite"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/appetite/appetite.master.svg",
+    "motionRecipePath": "motion_recipes/appetite.motion.json",
+    "audioSpecPath": "assets/audio_tts/appetite/appetite.full.mp3",
+    "assetStatus": "generated"
+  }
+}

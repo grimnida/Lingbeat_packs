@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.mortal.core.v1",
+  "word": "mortal",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "죽을 운명의",
+    "accepted_meanings_ko": [
+      "죽을 운명의",
+      "언젠가 죽는",
+      "유한한",
+      "인간의",
+      "치명적인"
+    ],
+    "excluded_meanings_ko": [
+      "영원한",
+      "나이 든",
+      "신성한",
+      "연약한",
+      "피곤한"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈmɔːrtl",
+    "full_audio_asset_id": "assets/audio_tts/mortal/mortal.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈmɔːr",
+        "cumulative_spelling": "mor",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈmɔːrt",
+        "cumulative_spelling": "mort",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈmɔːrtl",
+        "cumulative_spelling": "mortal",
+        "audio_asset_id": "assets/audio_tts/mortal/mortal.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/mortal/mortal.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "광장, 아이 · 어른 · 노인 머리 위에 각자 작은 모래시계가 떠 있고 돌 신상 머리 위에는 아무것도 없음 → 카메라가 아이 (가득) → 어른 (반) → 노인 (거의 바닥) 모래시계를 훑음 → 노인 모래가 다 떨어지고 노인이 벤치에서 조용히 눈을 감음, 모래시계가 흐려짐 → 광장 전체 (사람마다 모래시계 ↔ 신상 빈 자리, 화면이 다가감) → 모두 멈춤 → 사람들 핑크 윤곽 → 사람들 아래 초록 막대 + \"죽을 운명의\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "god"
+        ],
+        "description_ko": "광장의 돌 신상",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "god",
+          "hg_child",
+          "hg_adult",
+          "hg_elder"
+        ],
+        "description_ko": "머리 위에 떠서 흐르는 모래시계들",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "god",
+          "hg_child",
+          "hg_adult",
+          "hg_elder",
+          "child",
+          "adult",
+          "elder",
+          "link"
+        ],
+        "description_ko": "모래시계를 이고 사는 아이 · 어른 · 노인",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12800,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "누구나 끝이 있는, 죽을 운명의!!!",
+    "anchor_group_id": "elder"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "mortal",
+    "spelling_chunks": [
+      "mor",
+      "mort",
+      "mortal"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/mortal/mortal.master.svg",
+    "motionRecipePath": "motion_recipes/mortal.motion.json",
+    "audioSpecPath": "assets/audio_tts/mortal/mortal.full.mp3",
+    "assetStatus": "generated"
+  }
+}

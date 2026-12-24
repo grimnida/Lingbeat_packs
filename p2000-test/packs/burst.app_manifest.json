@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.burst.core.v1",
+  "word": "burst",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "burst.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/burst.motion.json",
+    "fallback_svg_path": "assets/images/burst/burst.master.svg",
+    "artboard": "burst",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/burst/burst.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/burst/burst.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/burst/burst.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/burst/burst.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "burst.app_wordpack.json",
+      "bytes": 4958,
+      "sha256": "48d7ab0d60887e938a05ecbe90bbbd97ea58a28e477caaacaa23b13e66dcbc5c"
+    }
+  ]
+}

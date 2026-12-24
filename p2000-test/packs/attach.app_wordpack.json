@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.attach.core.v1",
+  "word": "attach",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "붙이다",
+    "accepted_meanings_ko": [
+      "붙이다",
+      "부착하다",
+      "달다",
+      "끼우다",
+      "고정하다",
+      "첨부하다"
+    ],
+    "excluded_meanings_ko": [
+      "넣다",
+      "합치다",
+      "걸다",
+      "들어 올리다",
+      "감싸다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "əˈtætʃ",
+    "full_audio_asset_id": "assets/audio_tts/attach/attach.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ə",
+        "cumulative_spelling": "a",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "əˈtæt",
+        "cumulative_spelling": "att",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "əˈtætʃ",
+        "cumulative_spelling": "attach",
+        "audio_asset_id": "assets/audio_tts/attach/attach.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/attach/attach.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 바닷가 평평한 바위 위: 은색 막대가 서 있고 옆에 작은 노란 방수 카메라가 따로 놓여 있음 · 멀리 바다 띠 → 내 손이 카메라를 집어 막대 끝 나사 고리에 대고 딸깍 끼움 → 손가락이 나사를 세 번 돌려 꽉 조이고 떨어짐 → 다른 손이 막대를 들어 올려 흔들어도 카메라가 막대 끝에 붙은 채 함께 흔들림 (화면이 이음매로 다가감) → 내 손 핑크 → 초록 화살표 + \"붙이다\" → 카메라 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "rock"
+        ],
+        "description_ko": "바닷가 바위",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "rock",
+          "pole"
+        ],
+        "description_ko": "세워 둔 은색 막대",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "rock",
+          "pole",
+          "cam",
+          "grip",
+          "link"
+        ],
+        "description_ko": "막대 끝에 붙인 카메라와 막대를 든 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13500,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "카메라를 막대에 붙였어!!!",
+    "anchor_group_id": "cam"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "attach",
+    "spelling_chunks": [
+      "a",
+      "att",
+      "attach"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/attach/attach.master.svg",
+    "motionRecipePath": "motion_recipes/attach.motion.json",
+    "audioSpecPath": "assets/audio_tts/attach/attach.full.mp3",
+    "assetStatus": "generated"
+  }
+}

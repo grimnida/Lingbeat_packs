@@ -1,0 +1,171 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.distinct.core.v1",
+  "word": "distinct",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "독특한",
+    "accepted_meanings_ko": [
+      "독특한",
+      "뚜렷한",
+      "구별되는",
+      "별개의",
+      "다른",
+      "특이한"
+    ],
+    "excluded_meanings_ko": [
+      "특별한",
+      "이상한",
+      "외로운",
+      "밝은",
+      "같은"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "dɪˈstɪŋkt",
+    "full_audio_asset_id": "assets/audio_tts/distinct/distinct.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "dɪ",
+        "cumulative_spelling": "dis",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "dɪˈstɪŋ",
+        "cumulative_spelling": "distin",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "dɪˈstɪŋkt",
+        "cumulative_spelling": "distinct",
+        "audio_asset_id": "assets/audio_tts/distinct/distinct.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/distinct/distinct.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "공장 컨베이어 벨트에 똑같은 갈색 네모 상자가 줄지어 가고 가운데 하나만 별 모양 상자 → 큰 집게 팔이 내려와 다섯 개를 한꺼번에 집음 → 네모 넷은 한 덩어리로 들려 올라가는데 별 상자만 갈라져 미끄러져 벨트 위에 홀로 남음, 다시 집어도 또 떨어짐 (화면이 별 상자와 덩어리로 다가감) → 별 상자 핑크 윤곽 → 별 상자에서 네모 덩어리까지 초록 막대 + \"독특한\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "belt"
+        ],
+        "description_ko": "공장 컨베이어 벨트",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "belt",
+          "claw"
+        ],
+        "description_ko": "상자를 집어 올린 집게 팔",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "belt",
+          "claw",
+          "sq0",
+          "sq1",
+          "sq2",
+          "sq3",
+          "star",
+          "link"
+        ],
+        "description_ko": "한 덩어리로 들린 네모 상자 넷과 벨트 위에 홀로 남은 별 모양 상자",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12600,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "섞이지 않고 혼자 달라, 독특한!!!",
+    "anchor_group_id": "star"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "distinct",
+    "spelling_chunks": [
+      "dis",
+      "distin",
+      "distinct"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/distinct/distinct.master.svg",
+    "motionRecipePath": "motion_recipes/distinct.motion.json",
+    "audioSpecPath": "assets/audio_tts/distinct/distinct.full.mp3",
+    "assetStatus": "generated"
+  }
+}

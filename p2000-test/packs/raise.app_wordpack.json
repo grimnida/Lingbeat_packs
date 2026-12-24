@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.raise.core.v1",
+  "word": "raise",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "기르다",
+    "accepted_meanings_ko": [
+      "기르다",
+      "키우다",
+      "양육하다",
+      "길러 내다"
+    ],
+    "excluded_meanings_ko": [
+      "먹이다",
+      "들어 올리다",
+      "입양하다",
+      "훈련시키다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "reɪz",
+    "full_audio_asset_id": "assets/audio_tts/raise/raise.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "r",
+        "cumulative_spelling": "r",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "reɪ",
+        "cumulative_spelling": "rai",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "reɪz",
+        "cumulative_spelling": "raise",
+        "audio_asset_id": "assets/audio_tts/raise/raise.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/raise/raise.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 거실 바닥, 하늘색 줄무늬 작은 담요 위에 손바닥만 한 갈색 강아지 · 벽에 달력 → 내 손이 흰 밥그릇을 내려놓고 강아지가 먹음 → 달력 한 장이 넘어가고 강아지가 한 뼘 자람 → 내 손이 쓰다듬고 달력이 넘어가며 무릎 높이로 자람 → 내 손이 빨간 목줄을 채워 주고 달력이 넘어가며 담요보다 훨씬 큰 다 큰 개가 됨 (화면이 다가감) → 개가 내 손에 머리를 댐 → 내 손 핑크 → 초록 화살표 + \"기르다\" → 다 큰 개 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "cal",
+          "blanket"
+        ],
+        "description_ko": "거실 벽 달력과 작은 담요",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "cal",
+          "blanket",
+          "hand"
+        ],
+        "description_ko": "돌봐 준 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "cal",
+          "blanket",
+          "hand",
+          "dog",
+          "link"
+        ],
+        "description_ko": "작은 담요보다 훨씬 크게 자란 개",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 15000,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "돌봐서 크게 기르다!!!",
+    "anchor_group_id": "dog"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "raise",
+    "spelling_chunks": [
+      "r",
+      "rai",
+      "raise"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/raise/raise.master.svg",
+    "motionRecipePath": "motion_recipes/raise.motion.json",
+    "audioSpecPath": "assets/audio_tts/raise/raise.full.mp3",
+    "assetStatus": "generated"
+  }
+}

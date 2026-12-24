@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.curiosity.core.v1",
+  "word": "curiosity",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "curiosity.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/curiosity.motion.json",
+    "fallback_svg_path": "assets/images/curiosity/curiosity.master.svg",
+    "artboard": "curiosity",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/curiosity/curiosity.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/curiosity/curiosity.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/curiosity/curiosity.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/curiosity/curiosity.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "curiosity.app_wordpack.json",
+      "bytes": 4837,
+      "sha256": "9a36abe6b751a71373aee841fe9109828a79192873da6b53b4fc3b2647fca87b"
+    }
+  ]
+}

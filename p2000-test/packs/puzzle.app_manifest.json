@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.puzzle.core.v1",
+  "word": "puzzle",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "puzzle.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/puzzle.motion.json",
+    "fallback_svg_path": "assets/images/puzzle/puzzle.master.svg",
+    "artboard": "puzzle",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/puzzle/puzzle.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/puzzle/puzzle.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/puzzle/puzzle.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/puzzle/puzzle.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "puzzle.app_wordpack.json",
+      "bytes": 4509,
+      "sha256": "2e1c1c508475e2346b2da35b403868eed32639dfb918072107b5d9d24d0e3448"
+    }
+  ]
+}

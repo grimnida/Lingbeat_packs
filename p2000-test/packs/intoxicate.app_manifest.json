@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.intoxicate.core.v1",
+  "word": "intoxicate",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "intoxicate.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/intoxicate.motion.json",
+    "fallback_svg_path": "assets/images/intoxicate/intoxicate.master.svg",
+    "artboard": "intoxicate",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/intoxicate/intoxicate.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/intoxicate/intoxicate.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/intoxicate/intoxicate.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/intoxicate/intoxicate.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "intoxicate.app_wordpack.json",
+      "bytes": 4962,
+      "sha256": "71e6b8c82ea77368cbf1ac10899358fe5a3853451388dfb19aae843388b56389"
+    }
+  ]
+}

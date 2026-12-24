@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.now-that.core.v1",
+  "word": "now (that)",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adverb",
+    "core_meaning_ko": "이제 ~이니까",
+    "accepted_meanings_ko": [
+      "이제 ~이니까",
+      "~이므로",
+      "~이기 때문에",
+      "~이니까",
+      "이제 ~하므로",
+      "~인 이상"
+    ],
+    "excluded_meanings_ko": [
+      "~한 뒤에",
+      "마침내",
+      "~하지 않으면",
+      "비록 ~일지라도",
+      "~하는 동안"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "naʊ ðæt",
+    "full_audio_asset_id": "assets/audio_tts/now-that/now-that.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "naʊ",
+        "cumulative_spelling": "now",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "naʊ ð",
+        "cumulative_spelling": "now (th",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "naʊ ðæt",
+        "cumulative_spelling": "now (that)",
+        "audio_asset_id": "assets/audio_tts/now-that/now-that.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/now-that/now-that.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 책상: 왼쪽에 공책 세 권 더미 (맨 위만 펼침) · 오른쪽 끝에 게임기 → 아래에서 올라온 내 오른손 연필이 마지막 줄을 긋고 공책을 탁 → 더미 옆구리에 큰 주황 체크가 하나 · 둘 · 셋 붙음 → 모두 멈춤 (화면이 더미와 게임기로 다가감 · 흰 선) → 손이 연필을 내려놓고 곧장 두 손으로 게임기를 집어 듦 → 체크 셋 붙은 공책 더미 핑크 → 더미에서 게임기 쥔 손까지 초록 막대 + \"이제 ~이니까\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "pile"
+        ],
+        "description_ko": "책상 위 공책 더미",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "pile"
+        ],
+        "description_ko": "책상 위 공책 더미",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "pile",
+          "chk1",
+          "chk2",
+          "chk3",
+          "hands",
+          "link"
+        ],
+        "description_ko": "체크 셋이 붙은 다 끝낸 숙제 더미와 게임기를 집어 든 내 두 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12800,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "이제 숙제 끝났으니까 게임!!!",
+    "anchor_group_id": "pile"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "now (that)",
+    "spelling_chunks": [
+      "now",
+      "now (th",
+      "now (that)"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/now-that/now-that.master.svg",
+    "motionRecipePath": "motion_recipes/now-that.motion.json",
+    "audioSpecPath": "assets/audio_tts/now-that/now-that.full.mp3",
+    "assetStatus": "generated"
+  }
+}

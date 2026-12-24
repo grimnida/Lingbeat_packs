@@ -1,0 +1,174 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.give-way-to.core.v1",
+  "word": "give way to",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "~로 바뀌다",
+    "accepted_meanings_ko": [
+      "~로 바뀌다",
+      "바뀌다",
+      "대체되다",
+      "자리를 내주다",
+      "무너지다",
+      "양보하다"
+    ],
+    "excluded_meanings_ko": [
+      "대체하다",
+      "바꾸다",
+      "붕괴하다",
+      "변하다",
+      "사라지다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ɡɪv weɪ tuː",
+    "full_audio_asset_id": "assets/audio_tts/give-way-to/give-way-to.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ɡɪv",
+        "cumulative_spelling": "give",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ɡɪv weɪ",
+        "cumulative_spelling": "give way",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ɡɪv weɪ tuː",
+        "cumulative_spelling": "give way to",
+        "audio_asset_id": "assets/audio_tts/give-way-to/give-way-to.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/give-way-to/give-way-to.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "거리 한 칸, 회색 가게 둘 사이 벽돌색 작은 동네 서점 (창에 책 줄) → 서점 지붕 위로 갈색 택배 상자 하나가 툭 떨어져 앉음 → 서점이 카드처럼 뒤로 천천히 접혀 눕고, 그 자리 땅에서 택배 상자들이 한 층씩 차곡차곡 솟아 서점만 한 탑이 됨 → 누운 서점 지붕 끝과 상자 탑 (화면이 다가감) → 상자 탑이 옛 서점 자리를 채운 채 서 있음 → 누운 서점 핑크 → 초록 화살표 + \"~로 바뀌다\" → 상자 탑 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "shop_l",
+          "shop_r",
+          "ground"
+        ],
+        "description_ko": "거리와 회색 가게",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "shop_l",
+          "shop_r",
+          "ground",
+          "top"
+        ],
+        "description_ko": "떨어진 택배 상자 하나",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "shop_l",
+          "shop_r",
+          "ground",
+          "top",
+          "store",
+          "tower",
+          "link"
+        ],
+        "description_ko": "뒤로 접혀 누운 동네 서점과 그 자리를 채운 택배 상자 탑",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13100,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "서점이 상자 탑으로 바뀌다!!!",
+    "anchor_group_id": "tower"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "give way to",
+    "spelling_chunks": [
+      "give",
+      "give way",
+      "give way to"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/give-way-to/give-way-to.master.svg",
+    "motionRecipePath": "motion_recipes/give-way-to.motion.json",
+    "audioSpecPath": "assets/audio_tts/give-way-to/give-way-to.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.income.core.v1",
+  "word": "income",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "수입",
+    "accepted_meanings_ko": [
+      "수입",
+      "소득",
+      "벌이",
+      "번 돈",
+      "들어온 돈"
+    ],
+    "excluded_meanings_ko": [
+      "돈",
+      "월급",
+      "저축",
+      "이익",
+      "임금"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈɪnkʌm",
+    "full_audio_asset_id": "assets/audio_tts/income/income.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈɪn",
+        "cumulative_spelling": "in",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈɪnkʌ",
+        "cumulative_spelling": "inco",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈɪnkʌm",
+        "cumulative_spelling": "income",
+        "audio_asset_id": "assets/audio_tts/income/income.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/income/income.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 · 방 가운데 빨간 제자리 자전거 · 핸들 앞 투명 관이 구부러져 열린 빈 갈색 지갑에 이어짐 → 내 오른발이 흰 운동화로 페달을 한 바퀴 꾹 → 관 속으로 지폐 한 장이 흘러 지갑에 쏙 · 페달이 멈추자 관도 멈춤 → 더 세게 밟자 지폐가 줄지어 흘러 들어와 지갑이 두툼해짐 (마지막이 가장 큼) → 지갑 속 지폐 묶음과 관 끝으로 화면이 다가감 (흰 집중선) → 페달 · 관 멈춤 · 이마에서 땀 한 방울 → 지갑 속 지폐 묶음 초록 윤곽 + 아래 \"수입\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bike",
+          "tube_e"
+        ],
+        "description_ko": "제자리 자전거와 관",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bike",
+          "tube_e",
+          "wallet",
+          "foot"
+        ],
+        "description_ko": "빈 지갑과 페달 밟는 내 발",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "bike",
+          "tube_e",
+          "wallet",
+          "foot",
+          "bills",
+          "link"
+        ],
+        "description_ko": "일해서 들어온 지폐 묶음 — 수입",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12050,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "일해서 들어온 수입!!!",
+    "anchor_group_id": "bills"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "income",
+    "spelling_chunks": [
+      "in",
+      "inco",
+      "income"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/income/income.master.svg",
+    "motionRecipePath": "motion_recipes/income.motion.json",
+    "audioSpecPath": "assets/audio_tts/income/income.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.recover.core.v1",
+  "word": "recover",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "recover.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/recover.motion.json",
+    "fallback_svg_path": "assets/images/recover/recover.master.svg",
+    "artboard": "recover",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/recover/recover.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/recover/recover.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/recover/recover.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/recover/recover.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "recover.app_wordpack.json",
+      "bytes": 4797,
+      "sha256": "505b46f3596f10858d4c6d2a8779de9e72647aa754fcd14e2f1b561d2cf10b9c"
+    }
+  ]
+}

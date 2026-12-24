@@ -1,0 +1,179 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.edit.core.v1",
+  "word": "edit",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "편집하다",
+    "accepted_meanings_ko": [
+      "편집하다",
+      "수정하다",
+      "잘라 붙이다",
+      "다듬다",
+      "고치다"
+    ],
+    "excluded_meanings_ko": [
+      "지우다",
+      "자르다",
+      "녹화하다",
+      "정리하다",
+      "배열하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈedɪt",
+    "full_audio_asset_id": "assets/audio_tts/edit/edit.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "e",
+        "cumulative_spelling": "e",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈedɪ",
+        "cumulative_spelling": "edi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈedɪt",
+        "cumulative_spelling": "edit",
+        "audio_asset_id": "assets/audio_tts/edit/edit.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/edit/edit.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 책상 위 노트북: 위 화면에 강아지가 공을 쫓다 흔들리며 넘어지는 영상, 아래에 사진 칸 8개 영상 띠 → 내 오른손이 마우스로 흐린 칸 두 개를 감쌈 → 두 칸이 쏙 빠져 아래로 떨어져 사라지고 띠에 틈 → 마우스를 끌어 오른쪽 칸들을 왼쪽으로 밂 → 칸들이 미끄러져 와 틈 없이 딱 이어 붙음 (흰 집중선) → 영상이 다시 흐르고 강아지가 넘어지지 않고 공을 묾 → 내 손 + 마우스 핑크 → 초록 화살표 + \"편집하다\" → 이어진 띠 한 줄 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "laptop",
+          "vbg",
+          "vdog"
+        ],
+        "description_ko": "책상 위 노트북과 재생 화면",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "laptop",
+          "vbg",
+          "vdog",
+          "f0",
+          "f1",
+          "f2"
+        ],
+        "description_ko": "영상 띠 앞쪽 칸들",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "laptop",
+          "vbg",
+          "vdog",
+          "f0",
+          "f1",
+          "f2",
+          "f5",
+          "f6",
+          "f7",
+          "hand",
+          "link"
+        ],
+        "description_ko": "흐린 칸을 잘라내고 이어 붙인 띠와 마우스를 쥔 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 16200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "영상을 편집했어!!!",
+    "anchor_group_id": "f5"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "edit",
+    "spelling_chunks": [
+      "e",
+      "edi",
+      "edit"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/edit/edit.master.svg",
+    "motionRecipePath": "motion_recipes/edit.motion.json",
+    "audioSpecPath": "assets/audio_tts/edit/edit.full.mp3",
+    "assetStatus": "generated"
+  }
+}

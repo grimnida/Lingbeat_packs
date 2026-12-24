@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.glance.core.v1",
+  "word": "glance",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "힐끗 보다",
+    "accepted_meanings_ko": [
+      "힐끗 보다",
+      "흘끗 보다",
+      "훑어보다",
+      "얼핏 보다",
+      "잠깐 보다",
+      "힐끗 봄"
+    ],
+    "excluded_meanings_ko": [
+      "응시하다",
+      "지켜보다",
+      "확인하다",
+      "알아채다",
+      "엿보다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ɡlæns",
+    "full_audio_asset_id": "assets/audio_tts/glance/glance.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ɡlæ",
+        "cumulative_spelling": "gla",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ɡlæn",
+        "cumulative_spelling": "glan",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ɡlæns",
+        "cumulative_spelling": "glance",
+        "audio_asset_id": "assets/audio_tts/glance/glance.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/glance/glance.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "거실 · 노란 원피스 소녀가 피아노를 치는 중 (손 계속 움직임) · 오른쪽 위 벽에 숫자 없는 둥근 벽시계 → 손은 계속 치고 고개는 그대로, 눈동자만 오른쪽 위로 휙 → 소녀 눈으로 본 화면: 아래 건반 위 두 손 · 핑크 점선 눈길이 벽시계에 0.8초 머묾 → 눈길이 건반으로 휙 돌아옴 → 다시 바깥에서 본 소녀 · 눈이 벌써 건반 · 화면이 얼굴과 시계로 다가감 (흰 집중선 · 거실 회색) → 아무 일 없던 듯 계속 침 → 소녀 얼굴 핑크 → 눈에서 시계로 초록 화살표 + \"힐끗 보다\" → 시계 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "piano"
+        ],
+        "description_ko": "거실 피아노",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "piano",
+          "girl"
+        ],
+        "description_ko": "피아노 치는 소녀",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "piano",
+          "girl",
+          "clock",
+          "link"
+        ],
+        "description_ko": "잠깐 본 벽시계 — 힐끗 보다",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12000,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "시계를 힐끗 봤어!!!",
+    "anchor_group_id": "clock"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "glance",
+    "spelling_chunks": [
+      "gla",
+      "glan",
+      "glance"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/glance/glance.master.svg",
+    "motionRecipePath": "motion_recipes/glance.motion.json",
+    "audioSpecPath": "assets/audio_tts/glance/glance.full.mp3",
+    "assetStatus": "generated"
+  }
+}

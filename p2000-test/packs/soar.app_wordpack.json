@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.soar.core.v1",
+  "word": "soar",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "치솟다",
+    "accepted_meanings_ko": [
+      "치솟다",
+      "솟아오르다",
+      "높이 날아오르다",
+      "급등하다",
+      "솟구치다"
+    ],
+    "excluded_meanings_ko": [
+      "날다",
+      "미끄러지듯 날다",
+      "증가하다",
+      "떠다니다",
+      "뛰어오르다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "sɔːr",
+    "full_audio_asset_id": "assets/audio_tts/soar/soar.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "s",
+        "cumulative_spelling": "s",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "sɔː",
+        "cumulative_spelling": "soa",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "sɔːr",
+        "cumulative_spelling": "soar",
+        "audio_asset_id": "assets/audio_tts/soar/soar.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/soar/soar.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "산도 나무도 없는 넓은 금빛 밀밭 위를 매 한 마리가 낮게 낢 · 밭 가운데서 반투명 아지랑이가 기둥처럼 오름 → 매가 기둥 안으로 들어가 날개를 활짝 펴고 날갯짓을 멈춤 → 날개 편 그대로 크게 원을 그리며 쭉 솟아오름 (카메라가 따라가다 물러남 · 밀밭이 작아짐) → 위 끝 매 · 아래 끝 작은 밀밭 · 그 사이 빈 하늘 (멈춤) → 매 핑크 → 매에서 밀밭 출발 자리까지 초록 막대 + \"치솟다\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "field"
+        ],
+        "description_ko": "넓은 금빛 밀밭",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "field",
+          "haze"
+        ],
+        "description_ko": "밀밭에서 오르는 아지랑이 기둥",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "field",
+          "haze",
+          "hawk",
+          "link"
+        ],
+        "description_ko": "하늘 높이 치솟은 매",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12800,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "하늘 높이 치솟았어!!!",
+    "anchor_group_id": "hawk"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "soar",
+    "spelling_chunks": [
+      "s",
+      "soa",
+      "soar"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/soar/soar.master.svg",
+    "motionRecipePath": "motion_recipes/soar.motion.json",
+    "audioSpecPath": "assets/audio_tts/soar/soar.full.mp3",
+    "assetStatus": "generated"
+  }
+}

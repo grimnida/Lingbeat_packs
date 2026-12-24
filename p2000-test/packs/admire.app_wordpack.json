@@ -1,0 +1,162 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.admire.core.v1",
+  "word": "admire",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "존경하다",
+    "accepted_meanings_ko": [
+      "존경하다",
+      "감탄하다",
+      "우러러보다",
+      "찬탄하다",
+      "높이 평가하다"
+    ],
+    "excluded_meanings_ko": [
+      "칭찬하다",
+      "부러워하다",
+      "보다",
+      "듣다",
+      "끌다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ədˈmaɪər",
+    "full_audio_asset_id": "assets/audio_tts/admire/admire.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "əd",
+        "cumulative_spelling": "ad",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ədˈmaɪ",
+        "cumulative_spelling": "admi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ədˈmaɪər",
+        "cumulative_spelling": "admire",
+        "audio_asset_id": "assets/audio_tts/admire/admire.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/admire/admire.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "옆에서 본 작은 공연장, 앞줄 객석에 악보 가방을 멘 소년이 무심히 앉아 있고 한 계단 높은 무대 위 피아니스트가 연주 → 두 손이 건반 위를 빠르게 넘나듦 (손 클로즈업) → 소년 눈 시점: 핑크 점선이 손가락 → 얼굴에 머묾 → 소년이 앞으로 기울고 턱을 들고 입을 벌리며 두 손을 가슴 앞에 꼭 쥠 — 넋을 놓고 올려다봄 (화면이 소년 얼굴과 무대 위 손으로 다가감) → 연주가 멈춤 → 소년 얼굴 핑크 → 초록 화살표 + \"존경하다\" → 피아니스트 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "작은 공연장",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "무대 위에서 연주하는 피아니스트",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "pn",
+          "boy",
+          "link"
+        ],
+        "description_ko": "넋을 놓고 올려다보는 객석 소년",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14100,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "연주자를 존경하다!!!",
+    "anchor_group_id": "boy"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "admire",
+    "spelling_chunks": [
+      "ad",
+      "admi",
+      "admire"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/admire/admire.master.svg",
+    "motionRecipePath": "motion_recipes/admire.motion.json",
+    "audioSpecPath": "assets/audio_tts/admire/admire.full.mp3",
+    "assetStatus": "generated"
+  }
+}

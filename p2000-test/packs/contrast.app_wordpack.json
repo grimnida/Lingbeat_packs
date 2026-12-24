@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.contrast.core.v1",
+  "word": "contrast",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "대조",
+    "accepted_meanings_ko": [
+      "대조",
+      "대비",
+      "차이",
+      "뚜렷한 차이",
+      "대조적으로",
+      "정반대"
+    ],
+    "excluded_meanings_ko": [
+      "균형",
+      "비교",
+      "혼합",
+      "선택",
+      "무늬"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈkɑːntræst",
+    "full_audio_asset_id": "assets/audio_tts/contrast/contrast.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈkɑːn",
+        "cumulative_spelling": "con",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈkɑːntrə",
+        "cumulative_spelling": "contra",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈkɑːntræst",
+        "cumulative_spelling": "contrast",
+        "audio_asset_id": "assets/audio_tts/contrast/contrast.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/contrast/contrast.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈높이로 본 방, 같은 모양 문짝 두 개 붙박이 옷장 (닫힘) → 내 오른손이 왼쪽 문을 엶 — 검정 · 회색 옷만 같은 간격으로 반듯 → 오른쪽 문을 천천히 엶 — 빨강 · 노랑 · 파랑 · 분홍 · 주황 옷이 빼곡 → 정반대 두 칸이 처음 나란히 (화면이 두 칸으로 다가감) → 두 칸 각각 초록 윤곽 + 위에 \"대조\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "hand"
+        ],
+        "description_ko": "방의 닫힌 옷장과 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "hand",
+          "dl",
+          "dr"
+        ],
+        "description_ko": "검정 · 회색 옷이 반듯한 왼쪽 칸",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "hand",
+          "dl",
+          "dr",
+          "lo",
+          "ro",
+          "link"
+        ],
+        "description_ko": "원색 옷이 빼곡한 오른쪽 칸 — 정반대 두 칸이 나란히",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 9650,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "무채색과 원색, 뚜렷한 대조!!!",
+    "anchor_group_id": "ro"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "contrast",
+    "spelling_chunks": [
+      "con",
+      "contra",
+      "contrast"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/contrast/contrast.master.svg",
+    "motionRecipePath": "motion_recipes/contrast.motion.json",
+    "audioSpecPath": "assets/audio_tts/contrast/contrast.full.mp3",
+    "assetStatus": "generated"
+  }
+}

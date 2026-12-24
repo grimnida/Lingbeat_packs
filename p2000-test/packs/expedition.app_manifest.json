@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.expedition.core.v1",
+  "word": "expedition",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "expedition.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/expedition.motion.json",
+    "fallback_svg_path": "assets/images/expedition/expedition.master.svg",
+    "artboard": "expedition",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/expedition/expedition.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/expedition/expedition.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/expedition/expedition.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/expedition/expedition.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "expedition.app_wordpack.json",
+      "bytes": 5015,
+      "sha256": "b53ece24174c7f6003350fdcad3fe8ea5d35927f7311ee4cd0cc160f948e31ed"
+    }
+  ]
+}

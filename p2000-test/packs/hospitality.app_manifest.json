@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.hospitality.core.v1",
+  "word": "hospitality",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "hospitality.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/hospitality.motion.json",
+    "fallback_svg_path": "assets/images/hospitality/hospitality.master.svg",
+    "artboard": "hospitality",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/hospitality/hospitality.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/hospitality/hospitality.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/hospitality/hospitality.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/hospitality/hospitality.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "hospitality.app_wordpack.json",
+      "bytes": 4807,
+      "sha256": "5338d414ef89bf5b9917544e45b6fbf4aa61ff0b90c0fa180497f1917b319de0"
+    }
+  ]
+}

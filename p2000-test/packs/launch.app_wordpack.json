@@ -1,0 +1,177 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.launch.core.v1",
+  "word": "launch",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "출시하다",
+    "accepted_meanings_ko": [
+      "출시하다",
+      "내놓다",
+      "발매하다",
+      "선보이다",
+      "시작하다"
+    ],
+    "excluded_meanings_ko": [
+      "제공하다",
+      "팔다",
+      "배달하다",
+      "열다",
+      "광고하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "lɔːntʃ",
+    "full_audio_asset_id": "assets/audio_tts/launch/launch.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "l",
+        "cumulative_spelling": "l",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "lɔː",
+        "cumulative_spelling": "lau",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "lɔːntʃ",
+        "cumulative_spelling": "launch",
+        "audio_asset_id": "assets/audio_tts/launch/launch.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/launch/launch.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "왼쪽 벽돌 운동화 공장 옥상 작은 은색 발사대 위에 덮개 씌운 운동화 · 오른쪽 멀리 낮은 도시 건물 한가운데 높고 가는 흰 탑 (꼭대기 받침은 비어 있음) → 덮개가 벗겨져 흰 바탕 주황 줄 새 운동화가 드러나고 발사대 아래 불꽃 → 새 운동화가 로켓처럼 솟아 도시 위를 날아가 탑 꼭대기 받침에 착 꽂힘 (흰 집중선) → 거리의 작은 사람들이 일제히 탑을 올려다봄 → 공장 핑크 → 초록 화살표 + \"출시하다\" → 탑 꼭대기 새 운동화 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "city",
+          "tower",
+          "pp0",
+          "pp1",
+          "pp2"
+        ],
+        "description_ko": "도시와 빈 탑",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "city",
+          "tower",
+          "pp0",
+          "pp1",
+          "pp2"
+        ],
+        "description_ko": "도시와 빈 탑",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "city",
+          "tower",
+          "pp0",
+          "pp1",
+          "pp2",
+          "factory",
+          "sneaker",
+          "link"
+        ],
+        "description_ko": "공장이 내놓아 탑 꼭대기에 선 새 운동화",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13800,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "공장이 새 운동화를 출시했어!!!",
+    "anchor_group_id": "sneaker"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "launch",
+    "spelling_chunks": [
+      "l",
+      "lau",
+      "launch"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/launch/launch.master.svg",
+    "motionRecipePath": "motion_recipes/launch.motion.json",
+    "audioSpecPath": "assets/audio_tts/launch/launch.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.surround.core.v1",
+  "word": "surround",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "둘러싸다",
+    "accepted_meanings_ko": [
+      "둘러싸다",
+      "에워싸다",
+      "빙 둘러싸다",
+      "둘러서다",
+      "포위하다"
+    ],
+    "excluded_meanings_ko": [
+      "모이다",
+      "돌다",
+      "끌어당기다",
+      "보호하다",
+      "함께하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "səˈraʊnd",
+    "full_audio_asset_id": "assets/audio_tts/surround/surround.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "sə",
+        "cumulative_spelling": "sur",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "səˈr",
+        "cumulative_spelling": "surr",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "səˈraʊnd",
+        "cumulative_spelling": "surround",
+        "audio_asset_id": "assets/audio_tts/surround/surround.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/surround/surround.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "살짝 높은 곳에서 본 흙 운동장, 가운데 손수건으로 눈 가린 술래 아이 혼자 · 둘레는 텅 빔 → 아이들이 위 · 아래 · 왼 · 오른쪽에서 달려 들어옴 → 둘레에 손잡고 뒤쪽 반원 → 앞쪽 반원 · 마지막 한 칸이 비어 있음 → 마지막 아이가 손을 맞잡아 고리가 딱 닫힘 (화면이 고리로 다가감) → 빈틈없는 고리 한가운데 술래 → 고리 핑크 → 초록 화살표 + \"둘러싸다\" → 술래 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "lines"
+        ],
+        "description_ko": "흙 운동장",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "lines",
+          "kid"
+        ],
+        "description_ko": "눈 가린 술래 아이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "lines",
+          "kid",
+          "back",
+          "front",
+          "last",
+          "link"
+        ],
+        "description_ko": "빈틈없이 손잡고 술래를 둘러싼 아이들 고리",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13700,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "아이들이 술래를 둘러쌌어!!!",
+    "anchor_group_id": "back"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "surround",
+    "spelling_chunks": [
+      "sur",
+      "surr",
+      "surround"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/surround/surround.master.svg",
+    "motionRecipePath": "motion_recipes/surround.motion.json",
+    "audioSpecPath": "assets/audio_tts/surround/surround.full.mp3",
+    "assetStatus": "generated"
+  }
+}

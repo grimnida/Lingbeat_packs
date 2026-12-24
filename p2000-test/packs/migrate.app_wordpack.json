@@ -1,0 +1,173 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.migrate.core.v1",
+  "word": "migrate",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "이동하다",
+    "accepted_meanings_ko": [
+      "이동하다",
+      "이주하다",
+      "옮겨 가다",
+      "철 따라 옮겨 가다",
+      "건너가다"
+    ],
+    "excluded_meanings_ko": [
+      "날다",
+      "달아나다",
+      "모이다",
+      "도착하다",
+      "떠돌다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈmaɪɡreɪt",
+    "full_audio_asset_id": "assets/audio_tts/migrate/migrate.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈmaɪ",
+        "cumulative_spelling": "mi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈmaɪɡreɪ",
+        "cumulative_spelling": "migra",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈmaɪɡreɪt",
+        "cumulative_spelling": "migrate",
+        "audio_asset_id": "assets/audio_tts/migrate/migrate.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/migrate/migrate.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "옆에서 가까이 본 호수: 회갈색 기러기 떼가 물 위에 떠 있음 → 눈발이 날리고 호수가 가장자리부터 하얗게 얼어붙음 · 새들이 고개를 듦 → 떼가 한꺼번에 날아올라 V자 → 화면이 물러나 지도처럼 내려다봄: 눈 땅 · 산맥 · 황토 들판 위로 길게 날아감 (지나온 점선) → 푸른 호수에 내려앉음 · 왼쪽 위 텅 빈 언 호수 (흰 집중선) → 기러기 떼 핑크 → 언 호수에서 푸른 호수까지 초록 막대 + \"이동하다\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "map"
+        ],
+        "description_ko": "지도처럼 본 땅",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "map",
+          "frozen",
+          "trail"
+        ],
+        "description_ko": "언 호수 · 푸른 호수 · 지나온 점선",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "map",
+          "frozen",
+          "trail",
+          "warm",
+          "gf0",
+          "gf1",
+          "gf2",
+          "gf3",
+          "gf4",
+          "link"
+        ],
+        "description_ko": "푸른 호수에 내려앉은 기러기 떼",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 15200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "기러기 떼가 따뜻한 곳으로 이동해!!!",
+    "anchor_group_id": "gf0"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "migrate",
+    "spelling_chunks": [
+      "mi",
+      "migra",
+      "migrate"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/migrate/migrate.master.svg",
+    "motionRecipePath": "motion_recipes/migrate.motion.json",
+    "audioSpecPath": "assets/audio_tts/migrate/migrate.full.mp3",
+    "assetStatus": "generated"
+  }
+}

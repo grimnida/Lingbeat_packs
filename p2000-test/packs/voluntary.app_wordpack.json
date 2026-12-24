@@ -1,0 +1,176 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.voluntary.core.v1",
+  "word": "voluntary",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "자발적인",
+    "accepted_meanings_ko": [
+      "자발적인",
+      "스스로 하는",
+      "자원한",
+      "자진한",
+      "임의의"
+    ],
+    "excluded_meanings_ko": [
+      "친절한",
+      "용감한",
+      "무료의",
+      "바쁜",
+      "외로운"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈvɑːlənteri",
+    "full_audio_asset_id": "assets/audio_tts/voluntary/voluntary.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈvɑːl",
+        "cumulative_spelling": "vol",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈvɑːlən",
+        "cumulative_spelling": "volun",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈvɑːlənteri",
+        "cumulative_spelling": "voluntary",
+        "audio_asset_id": "assets/audio_tts/voluntary/voluntary.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/voluntary/voluntary.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "눈 온 아침, 현관 앞 좁은 골목에 눈이 수북하고 이웃집 세 채 창은 모두 커튼이 닫혀 있고 아무도 없음 → 빨간 장갑 낀 내 손이 주황 눈삽을 집어 듦 (부르는 사람도 쪽지도 없음) → 내가 우리 집 앞을 지나 옆집, 그 옆집 앞까지 눈을 밀어 진회색 길 한 줄이 길게 생김 → 길과 삽 든 나, 닫힌 창들이 함께 멈춤 (노랑 집중선) → 삽 든 나 핑크 윤곽 → 치워진 이웃집 앞 길로 초록 막대 + \"자발적인\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "alley"
+        ],
+        "description_ko": "눈 쌓인 골목 · 커튼 닫힌 이웃집",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "alley",
+          "p0",
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5"
+        ],
+        "description_ko": "치워진 진회색 길",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "alley",
+          "p0",
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "me",
+          "link"
+        ],
+        "description_ko": "아무도 시키지 않았는데 삽을 든 나",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "아무도 안 시켰는데 스스로, 자발적인!!!",
+    "anchor_group_id": "me"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "voluntary",
+    "spelling_chunks": [
+      "vol",
+      "volun",
+      "voluntary"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/voluntary/voluntary.master.svg",
+    "motionRecipePath": "motion_recipes/voluntary.motion.json",
+    "audioSpecPath": "assets/audio_tts/voluntary/voluntary.full.mp3",
+    "assetStatus": "generated"
+  }
+}

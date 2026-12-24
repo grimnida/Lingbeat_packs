@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.timely.core.v1",
+  "word": "timely",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "시기적절한",
+    "accepted_meanings_ko": [
+      "시기적절한",
+      "때맞춘",
+      "알맞은 때의",
+      "적시의",
+      "제때의"
+    ],
+    "excluded_meanings_ko": [
+      "운 좋은",
+      "이른",
+      "빠른",
+      "늦은",
+      "안전한"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈtaɪmli",
+    "full_audio_asset_id": "assets/audio_tts/timely/timely.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈtaɪ",
+        "cumulative_spelling": "ti",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈtaɪm",
+        "cumulative_spelling": "time",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈtaɪmli",
+        "cumulative_spelling": "timely",
+        "audio_asset_id": "assets/audio_tts/timely/timely.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/timely/timely.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "옆에서 본 풀밭, 작은 증기 기차가 달리고 레일이 앞에서 끊겨 있음 → 앞바퀴가 끊긴 끝으로 다가감 → 크레인 갈고리가 레일 한 칸을 매달고 내려옴 → 앞바퀴가 닿는 바로 그 순간 레일이 철컥 놓이고 바퀴가 그대로 올라섬 (화면이 새 레일과 앞바퀴로 다가감) → 다음 레일이 벌써 내려옴 → 새 레일에 핑크 윤곽 → 레일에서 앞바퀴 쪽 초록 막대 + \"시기적절한\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "laid",
+          "hook2"
+        ],
+        "description_ko": "깔린 레일과 다음 레일을 든 갈고리",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "laid",
+          "hook2",
+          "train"
+        ],
+        "description_ko": "달리는 작은 기차",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "laid",
+          "hook2",
+          "train",
+          "rail",
+          "link"
+        ],
+        "description_ko": "막 놓인 레일 한 칸",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12400,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "딱 맞춰 놓인 레일, 시기적절한!!!",
+    "anchor_group_id": "rail"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "timely",
+    "spelling_chunks": [
+      "ti",
+      "time",
+      "timely"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/timely/timely.master.svg",
+    "motionRecipePath": "motion_recipes/timely.motion.json",
+    "audioSpecPath": "assets/audio_tts/timely/timely.full.mp3",
+    "assetStatus": "generated"
+  }
+}

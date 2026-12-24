@@ -1,0 +1,177 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.community.core.v1",
+  "word": "community",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "지역 사회",
+    "accepted_meanings_ko": [
+      "지역 사회",
+      "공동체",
+      "동네",
+      "지역 주민",
+      "이웃"
+    ],
+    "excluded_meanings_ko": [
+      "마을",
+      "벽화",
+      "가족",
+      "팀",
+      "폭풍"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "kəˈmjuːnəti",
+    "full_audio_asset_id": "assets/audio_tts/community/community.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "kə",
+        "cumulative_spelling": "com",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "kəˈmjuː",
+        "cumulative_spelling": "commu",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "kəˈmjuːnəti",
+        "cumulative_spelling": "community",
+        "audio_asset_id": "assets/audio_tts/community/community.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/community/community.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 낮 골목: 금 간 회색 긴 담 · 내 손에 붓과 페인트 통 → 담 귀퉁이에 노란 해바라기를 칠함 · 옆집 할머니가 대문에서 나와 붓을 듦 → 빵집 아저씨 · 꼬마 둘 · 휠체어 언니가 차례로 옴 → 함께 칠해 담이 왼쪽부터 그림으로 채워짐 → 물러나 담 앞에 나란히 선 이웃 일곱 · 뒤 지붕 줄 (반짝임) → 이웃 일곱 + 지붕 줄 초록 윤곽 + \"지역 사회\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "roof",
+          "wall"
+        ],
+        "description_ko": "동네 골목 · 지붕 줄 · 금 간 담",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "roof",
+          "wall",
+          "wp0",
+          "wp1",
+          "wp2",
+          "wp3",
+          "wp4"
+        ],
+        "description_ko": "이웃들이 함께 칠한 담",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "roof",
+          "wall",
+          "wp0",
+          "wp1",
+          "wp2",
+          "wp3",
+          "wp4",
+          "line",
+          "link"
+        ],
+        "description_ko": "담 앞에 나란히 선 동네 이웃 일곱 — 지역 사회",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10950,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "함께하는 지역 사회!!!",
+    "anchor_group_id": "line"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "community",
+    "spelling_chunks": [
+      "com",
+      "commu",
+      "community"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/community/community.master.svg",
+    "motionRecipePath": "motion_recipes/community.motion.json",
+    "audioSpecPath": "assets/audio_tts/community/community.full.mp3",
+    "assetStatus": "generated"
+  }
+}

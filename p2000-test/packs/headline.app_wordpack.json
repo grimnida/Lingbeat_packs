@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.headline.core.v1",
+  "word": "headline",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "헤드라인",
+    "accepted_meanings_ko": [
+      "헤드라인",
+      "표제",
+      "제목",
+      "머리기사 제목",
+      "신문 제목"
+    ],
+    "excluded_meanings_ko": [
+      "기사",
+      "광고",
+      "사진",
+      "서명",
+      "쪽 번호"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈhedlaɪn",
+    "full_audio_asset_id": "assets/audio_tts/headline/headline.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈhed",
+        "cumulative_spelling": "head",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈhedl",
+        "cumulative_spelling": "headl",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈhedlaɪn",
+        "cumulative_spelling": "headline",
+        "audio_asset_id": "assets/audio_tts/headline/headline.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/headline/headline.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 길거리 신문 가판대: 접힌 신문 더미가 여러 줄 → 내 두 손이 한 부를 집어 펼침 · 1면 맨 위에 아주 굵고 큰 검은 글씨 한 줄 · 그 아래 사진과 가는 잔글 줄 → 화면이 맨 위 큰 한 줄로 올라가 왼쪽에서 오른쪽으로 훑음 · 잔글은 흐려짐 → 큰 한 줄로 화면이 다가감 → 내 검지가 큰 줄 밑을 따라 짚어 감 → 1면 전체 → 맨 위 큰 한 줄 초록 윤곽 + \"헤드라인\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "stand"
+        ],
+        "description_ko": "신문 가판대",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "stand",
+          "paper"
+        ],
+        "description_ko": "신문 가판대",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "stand",
+          "paper",
+          "head",
+          "link"
+        ],
+        "description_ko": "1면 맨 위 가장 크고 굵은 한 줄",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10250,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "1면 맨 위 큰 줄, 헤드라인!!!",
+    "anchor_group_id": "head"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "headline",
+    "spelling_chunks": [
+      "head",
+      "headl",
+      "headline"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/headline/headline.master.svg",
+    "motionRecipePath": "motion_recipes/headline.motion.json",
+    "audioSpecPath": "assets/audio_tts/headline/headline.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.at-the-most.core.v1",
+  "word": "at (the) most",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adverb",
+    "core_meaning_ko": "많아 봐야",
+    "accepted_meanings_ko": [
+      "많아 봐야",
+      "기껏해야",
+      "최대한",
+      "많아야",
+      "아무리 많아도",
+      "최대"
+    ],
+    "excluded_meanings_ko": [
+      "적어도",
+      "~보다 적게",
+      "잘해야",
+      "정확히",
+      "~보다 많이"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ət ˈmoʊst",
+    "full_audio_asset_id": "assets/audio_tts/at-the-most/at-the-most.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ət",
+        "cumulative_spelling": "at",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ət ˈmoʊ",
+        "cumulative_spelling": "at mo",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ət ˈmoʊst",
+        "cumulative_spelling": "at most",
+        "audio_asset_id": "assets/audio_tts/at-the-most/at-the-most.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/at-the-most/at-the-most.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "모래밭, 두 대나무 기둥 사이에 낮게 걸린 림보 막대 · 왼쪽에 타조 · 거북이 · 닥스훈트 → 타조가 몸을 낮춰 봐도 목과 등이 막대보다 높아 가슴이 톡 걸리고 물러남 → 거북이는 넉넉히 막대 아래를 지나감 → 닥스훈트가 다가가고 화면이 등과 막대로 다가감 → 길고 평평한 등이 막대 밑면을 스치듯 지나감, 등 높이 = 막대 밑면 (멈춤) → 닥스훈트가 거북이 쪽에 섬, 타조는 왼쪽에 → 거북이 · 닥스훈트 핑크 → 막대 높이 가로 초록 막대 + \"많아 봐야\" → 림보 막대 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "limbo",
+          "os"
+        ],
+        "description_ko": "모래밭의 낮은 림보 막대와 못 지난 타조",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "limbo",
+          "os",
+          "turtle"
+        ],
+        "description_ko": "넉넉히 지나간 거북이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "limbo",
+          "os",
+          "turtle",
+          "dog",
+          "link",
+          "omk"
+        ],
+        "description_ko": "등이 막대 밑면에 딱 닿아 지나간 닥스훈트",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 15300,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "많아 봐야 이 높이까지!!!",
+    "anchor_group_id": "dog"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "at (the) most",
+    "spelling_chunks": [
+      "at",
+      "at mo",
+      "at most"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/at-the-most/at-the-most.master.svg",
+    "motionRecipePath": "motion_recipes/at-the-most.motion.json",
+    "audioSpecPath": "assets/audio_tts/at-the-most/at-the-most.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.cultivate.core.v1",
+  "word": "cultivate",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "기르다",
+    "accepted_meanings_ko": [
+      "기르다",
+      "키우다",
+      "함양하다",
+      "쌓다",
+      "연마하다"
+    ],
+    "excluded_meanings_ko": [
+      "연습하다",
+      "그리다",
+      "개선하다",
+      "심다",
+      "칠하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈkʌltɪveɪt",
+    "full_audio_asset_id": "assets/audio_tts/cultivate/cultivate.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈkʌl",
+        "cumulative_spelling": "cul",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈkʌltɪ",
+        "cumulative_spelling": "culti",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈkʌltɪveɪt",
+        "cumulative_spelling": "cultivate",
+        "audio_asset_id": "assets/audio_tts/cultivate/cultivate.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/cultivate/cultivate.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 서예실: 깔개 위 상아색 종이 · 붓 쥔 내 오른손 · 구석 작은 달력 → 원을 한 번 그음 (삐뚤) → 그 원이 떠올라 얇은 먹빛 고리가 되어 왼손 손목 위에 뜸 → 달력이 넘어감 → 원을 또 그음 (덜 삐뚤) → 고리에 감겨 굵어짐 → 달력 → 셋째 원 (매끈 · 힘참) 이 감기자 고리가 두툼한 단단한 고리로 자람 (화면이 다가감) → 붓 쥔 손 핑크 → 초록 화살표 + \"기르다\" → 고리 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "cal"
+        ],
+        "description_ko": "서예실 깔개와 종이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "cal",
+          "handL"
+        ],
+        "description_ko": "왼손과 종이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "cal",
+          "handL",
+          "ring",
+          "hand",
+          "link"
+        ],
+        "description_ko": "그린 원이 감겨 두툼하게 자란 고리와 붓 쥔 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14500,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "실력을 기르다!!!",
+    "anchor_group_id": "ring"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "cultivate",
+    "spelling_chunks": [
+      "cul",
+      "culti",
+      "cultivate"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/cultivate/cultivate.master.svg",
+    "motionRecipePath": "motion_recipes/cultivate.motion.json",
+    "audioSpecPath": "assets/audio_tts/cultivate/cultivate.full.mp3",
+    "assetStatus": "generated"
+  }
+}

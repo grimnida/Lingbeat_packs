@@ -1,0 +1,176 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.refer.core.v1",
+  "word": "refer",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "가리키다",
+    "accepted_meanings_ko": [
+      "가리키다",
+      "나타내다",
+      "지칭하다",
+      "의미하다",
+      "참조하다"
+    ],
+    "excluded_meanings_ko": [
+      "언급하다",
+      "짝짓다",
+      "고르다",
+      "발견하다",
+      "묘사하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "rɪˈfɜːr",
+    "full_audio_asset_id": "assets/audio_tts/refer/refer.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "rɪ",
+        "cumulative_spelling": "re",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "rɪˈf",
+        "cumulative_spelling": "ref",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "rɪˈfɜːr",
+        "cumulative_spelling": "refer",
+        "audio_asset_id": "assets/audio_tts/refer/refer.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/refer/refer.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 책상 위 펼친 그림 낱말책: 내 두 손이 책 아래를 잡음 · 왼쪽 쪽에 흰 낱말 카드 · 오른쪽 쪽에 과일 그림 여섯 (사과 · 포도 · 배 · 귤 · 딸기 · 바나나) → 낱말 카드가 톡 튐 → 카드 오른쪽 끝에서 곧은 선이 천천히 뻗어 바나나 그림에 닿음 → 바나나만 떠오르고 나머지는 회색 (화면이 다가감) → 카드와 바나나가 선으로 이어진 채 → 낱말 카드 핑크 → 초록 화살표 + \"가리키다\" → 바나나 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "book"
+        ],
+        "description_ko": "펼친 그림 낱말책",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "book",
+          "apple",
+          "grape",
+          "pear",
+          "tangerine",
+          "strawberry"
+        ],
+        "description_ko": "과일 그림 여섯 칸",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "book",
+          "apple",
+          "grape",
+          "pear",
+          "tangerine",
+          "strawberry",
+          "card",
+          "banana",
+          "line",
+          "link"
+        ],
+        "description_ko": "낱말 카드와 선으로 이어진 바나나",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11900,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "낱말이 바나나를 가리켰어!!!",
+    "anchor_group_id": "banana"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "refer",
+    "spelling_chunks": [
+      "re",
+      "ref",
+      "refer"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/refer/refer.master.svg",
+    "motionRecipePath": "motion_recipes/refer.motion.json",
+    "audioSpecPath": "assets/audio_tts/refer/refer.full.mp3",
+    "assetStatus": "generated"
+  }
+}

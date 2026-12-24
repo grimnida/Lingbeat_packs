@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.motivate.core.v1",
+  "word": "motivate",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "motivate.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/motivate.motion.json",
+    "fallback_svg_path": "assets/images/motivate/motivate.master.svg",
+    "artboard": "motivate",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/motivate/motivate.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/motivate/motivate.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/motivate/motivate.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/motivate/motivate.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "motivate.app_wordpack.json",
+      "bytes": 4953,
+      "sha256": "197b7823792c2502a341a720841831457a5ea08af9200abfe053aaa934a4696a"
+    }
+  ]
+}

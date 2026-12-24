@@ -1,0 +1,173 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.at-the-risk-of.core.v1",
+  "word": "at the risk of",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adverb",
+    "core_meaning_ko": "위험을 무릅쓰고",
+    "accepted_meanings_ko": [
+      "위험을 무릅쓰고",
+      "~의 위험을 무릅쓰고",
+      "위험을 감수하고",
+      "위태로움을 무릅쓰고",
+      "위험을 각오하고"
+    ],
+    "excluded_meanings_ko": [
+      "~에도 불구하고",
+      "~을 위해",
+      "~할 위험에 처한",
+      "~대신에",
+      "~덕분에"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "æt ðə rɪsk əv",
+    "full_audio_asset_id": "assets/audio_tts/at-the-risk-of/at-the-risk-of.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "æt ðə",
+        "cumulative_spelling": "at the",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "æt ðə rɪsk",
+        "cumulative_spelling": "at the risk",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "æt ðə rɪsk əv",
+        "cumulative_spelling": "at the risk of",
+        "audio_asset_id": "assets/audio_tts/at-the-risk-of/at-the-risk-of.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/at-the-risk-of/at-the-risk-of.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "계곡: 물 가운데 바위 위에서 젖은 강아지가 떪 · 물가에 아이가 서 있음 → 아이 시선 (핑크 점선) 이 징검돌 줄로 — 돌은 물 위로 내민 악어 등, 맨 앞 악어가 한쪽 눈을 슬쩍 뜸 → 모두 멈추고 \"물릴 텐데…\" → 아이가 침을 삼키고 첫 악어 등을 디딤 → 악어가 꿈틀하며 입을 반쯤 벌림 · 아이는 두 팔 벌려 버티며 앞으로 또 한 발 (화면이 발 · 악어 입 · 아이로 다가감) → 아이가 강아지 쪽으로 한 팔을 뻗음 (아직 안 닿음) → 아이 핑크 → 발에서 발밑 악어 머리까지 초록 막대 + \"위험을 무릅쓰고\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "water",
+          "croc3",
+          "croc2"
+        ],
+        "description_ko": "계곡 물과 악어 등",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "water",
+          "croc3",
+          "croc2",
+          "puppy"
+        ],
+        "description_ko": "바위 위 젖은 강아지",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "water",
+          "croc3",
+          "croc2",
+          "puppy",
+          "croc",
+          "kid",
+          "link"
+        ],
+        "description_ko": "악어 등을 디디고 버티는 아이와 입 벌린 악어",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 15800,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "물릴 위험을 무릅쓰고 건너다!!!",
+    "anchor_group_id": "croc"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "at the risk of",
+    "spelling_chunks": [
+      "at the",
+      "at the risk",
+      "at the risk of"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/at-the-risk-of/at-the-risk-of.master.svg",
+    "motionRecipePath": "motion_recipes/at-the-risk-of.motion.json",
+    "audioSpecPath": "assets/audio_tts/at-the-risk-of/at-the-risk-of.full.mp3",
+    "assetStatus": "generated"
+  }
+}

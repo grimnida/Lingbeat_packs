@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.stage.core.v1",
+  "word": "stage",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "stage.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/stage.motion.json",
+    "fallback_svg_path": "assets/images/stage/stage.master.svg",
+    "artboard": "stage",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/stage/stage.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/stage/stage.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/stage/stage.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/stage/stage.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "stage.app_wordpack.json",
+      "bytes": 4680,
+      "sha256": "cb4738d8301dbfb303c17fe5dfc11ba4d99e827339cdd3e02d048ac87783ed5d"
+    }
+  ]
+}

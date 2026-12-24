@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.adapt.core.v1",
+  "word": "adapt",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "adapt.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/adapt.motion.json",
+    "fallback_svg_path": "assets/images/adapt/adapt.master.svg",
+    "artboard": "adapt",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/adapt/adapt.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/adapt/adapt.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/adapt/adapt.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/adapt/adapt.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "adapt.app_wordpack.json",
+      "bytes": 4702,
+      "sha256": "09ee6ecb28ee288d445ff5b6ff1a28005a836ffeea896c7a4f825c7599d9e267"
+    }
+  ]
+}

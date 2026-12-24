@@ -1,0 +1,171 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.obstacle.core.v1",
+  "word": "obstacle",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "장애물",
+    "accepted_meanings_ko": [
+      "장애물",
+      "장애",
+      "방해물",
+      "걸림돌",
+      "난관",
+      "어려움"
+    ],
+    "excluded_meanings_ko": [
+      "벽",
+      "통나무",
+      "울타리",
+      "덫",
+      "다리"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈɑːbstəkəl",
+    "full_audio_asset_id": "assets/audio_tts/obstacle/obstacle.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈɑːb",
+        "cumulative_spelling": "ob",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈɑːbstə",
+        "cumulative_spelling": "obsta",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈɑːbstəkəl",
+        "cumulative_spelling": "obstacle",
+        "audio_asset_id": "assets/audio_tts/obstacle/obstacle.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/obstacle/obstacle.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 숲속 흙길, 등산화 신은 내 두 발이 걸어가고 길 끝 멀리 작은 오두막 → 굽은 곳을 돌자 허리 높이 굵은 통나무가 길을 가로막고 누워 있음 → 내 신발 코가 통나무 바로 앞에서 딱 멈춤 (화면이 다가감) → 통나무 너머 길과 오두막은 보이는데 발은 못 나가고 내 손이 통나무 윗면만 짚음 → 통나무 초록 윤곽 + \"장애물\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "cabin"
+        ],
+        "description_ko": "숲길 끝의 오두막",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "cabin",
+          "bl",
+          "br",
+          "hand"
+        ],
+        "description_ko": "멈춰 선 내 두 발과 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "cabin",
+          "bl",
+          "br",
+          "hand",
+          "log",
+          "link"
+        ],
+        "description_ko": "길을 가로막은 통나무",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10350,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "길을 막은 장애물!!!",
+    "anchor_group_id": "log"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "obstacle",
+    "spelling_chunks": [
+      "ob",
+      "obsta",
+      "obstacle"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/obstacle/obstacle.master.svg",
+    "motionRecipePath": "motion_recipes/obstacle.motion.json",
+    "audioSpecPath": "assets/audio_tts/obstacle/obstacle.full.mp3",
+    "assetStatus": "generated"
+  }
+}

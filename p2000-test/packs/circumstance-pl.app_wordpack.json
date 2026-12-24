@@ -1,0 +1,165 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.circumstance-pl.core.v1",
+  "word": "circumstances",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "상황, 환경",
+    "accepted_meanings_ko": [
+      "상황, 환경",
+      "상황",
+      "환경",
+      "형편",
+      "주변 환경",
+      "사정"
+    ],
+    "excluded_meanings_ko": [
+      "날씨",
+      "공간",
+      "모양",
+      "변화",
+      "장소"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈsɜːrkəmstænsɪz",
+    "full_audio_asset_id": "assets/audio_tts/circumstance-pl/circumstance-pl.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈsɜːr",
+        "cumulative_spelling": "cir",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈsɜːrkəm",
+        "cumulative_spelling": "circum",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈsɜːrkəmstænsɪz",
+        "cumulative_spelling": "circumstances",
+        "audio_asset_id": "assets/audio_tts/circumstance-pl/circumstance-pl.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/circumstance-pl/circumstance-pl.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "빨간 배낭 교복 학생이 둥근 회전 무대 가운데 · 둘레 고리 벽 안쪽은 노랑 꽃 들판 → 벽이 드르륵 돌기 시작 (학생 자리는 그대로) → 모래 언덕 사막 · 학생이 챙 모자 → 눈 덮인 벌판 · 주황 목도리 → 비구름 · 빗줄기 · 파란 우산 (화면이 다가감 · 흰 선) → 벽은 멈추고 비만 내림 → 고리 벽 전체 초록 윤곽 + \"상황, 환경\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "회전 무대 바닥",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "stu"
+        ],
+        "description_ko": "가운데 선 학생",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "stu",
+          "ring",
+          "rain",
+          "link"
+        ],
+        "description_ko": "학생을 둘러싸고 바뀌는 고리 벽 (지금은 비)",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11650,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "나를 둘러싼 상황, 환경!!!",
+    "anchor_group_id": "ring"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "circumstances",
+    "spelling_chunks": [
+      "cir",
+      "circum",
+      "circumstances"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/circumstance-pl/circumstance-pl.master.svg",
+    "motionRecipePath": "motion_recipes/circumstance-pl.motion.json",
+    "audioSpecPath": "assets/audio_tts/circumstance-pl/circumstance-pl.full.mp3",
+    "assetStatus": "generated"
+  }
+}

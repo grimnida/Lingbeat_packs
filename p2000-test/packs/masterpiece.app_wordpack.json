@@ -1,0 +1,178 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.masterpiece.core.v1",
+  "word": "masterpiece",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "걸작",
+    "accepted_meanings_ko": [
+      "걸작",
+      "명작",
+      "대표작",
+      "최고 작품",
+      "역작"
+    ],
+    "excluded_meanings_ko": [
+      "그림",
+      "전시회",
+      "보물",
+      "초상화",
+      "골동품"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈmæstərpiːs",
+    "full_audio_asset_id": "assets/audio_tts/masterpiece/masterpiece.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈmæs",
+        "cumulative_spelling": "mas",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈmæstər",
+        "cumulative_spelling": "master",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈmæstərpiːs",
+        "cumulative_spelling": "masterpiece",
+        "audio_asset_id": "assets/audio_tts/masterpiece/masterpiece.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/masterpiece/masterpiece.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "미술관 흰 벽 · 은색 액자 풍경 그림 7점 사이 가운데만 빈 고리 → 검은 옷 직원 둘이 금빛 액자 해바라기 그림을 들고 와 가운데 고리에 걺 → 둘레 그림 7점이 하나씩 몸을 틀어 가운데 그림을 향해 위쪽을 숙임 (가운데 그림으로 화면이 다가감 · 노랑 집중선) → 가운데 그림에 초록 윤곽 + \"걸작\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "hook"
+        ],
+        "description_ko": "미술관 벽과 빈 고리",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "hook",
+          "b0",
+          "b1",
+          "b2",
+          "b3",
+          "b4",
+          "b5",
+          "b6"
+        ],
+        "description_ko": "가운데를 향해 숙인 액자 7점",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "hook",
+          "b0",
+          "b1",
+          "b2",
+          "b3",
+          "b4",
+          "b5",
+          "b6",
+          "canvas",
+          "link"
+        ],
+        "description_ko": "가운데 금빛 액자 해바라기 그림 — 걸작",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10650,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "모두가 고개 숙인 걸작!!!",
+    "anchor_group_id": "canvas"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "masterpiece",
+    "spelling_chunks": [
+      "mas",
+      "master",
+      "masterpiece"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/masterpiece/masterpiece.master.svg",
+    "motionRecipePath": "motion_recipes/masterpiece.motion.json",
+    "audioSpecPath": "assets/audio_tts/masterpiece/masterpiece.full.mp3",
+    "assetStatus": "generated"
+  }
+}

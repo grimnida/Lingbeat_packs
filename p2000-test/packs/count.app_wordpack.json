@@ -1,0 +1,175 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.count.core.v1",
+  "word": "count",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "세다",
+    "accepted_meanings_ko": [
+      "세다",
+      "수를 세다",
+      "헤아리다",
+      "하나씩 세다",
+      "셈하다"
+    ],
+    "excluded_meanings_ko": [
+      "고르다",
+      "더하다",
+      "가리키다",
+      "재다",
+      "치르다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "kaʊnt",
+    "full_audio_asset_id": "assets/audio_tts/count/count.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "k",
+        "cumulative_spelling": "c",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "kaʊ",
+        "cumulative_spelling": "cou",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "kaʊnt",
+        "cumulative_spelling": "count",
+        "audio_asset_id": "assets/audio_tts/count/count.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/count/count.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 목장, 나무 울타리에 내 팔 (하늘색 소매) 이 걸쳐 있고 풀밭에 하얀 양 다섯 마리 → 내 검지가 첫 양을 톡 짚자 그 양 등 털이 부풀며 \"1\" 이 섬 → 둘째 · 셋째 · 넷째 · 다섯째를 차례로 짚을 때마다 털이 부풀며 2 · 3 · 4 · 5 가 점점 크게 섬 → 다섯째 \"5\" 에서 모두 멈춤 (화면이 양 다섯으로 다가감) → 내 검지 핑크 → 초록 화살표 + \"세다\" → 양 다섯 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "fence"
+        ],
+        "description_ko": "목장 풀밭과 울타리에 걸친 내 팔",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "fence",
+          "hand"
+        ],
+        "description_ko": "앞을 짚는 내 검지",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "fence",
+          "hand",
+          "sq0",
+          "sq1",
+          "sq2",
+          "sq3",
+          "sq4",
+          "n0",
+          "n1",
+          "n2",
+          "n3",
+          "n4",
+          "link"
+        ],
+        "description_ko": "짚을 때마다 1 ~ 5 숫자 털이 선 양 다섯",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 15100,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "하나, 둘, 셋… 세다!!!",
+    "anchor_group_id": "sq4"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "count",
+    "spelling_chunks": [
+      "c",
+      "cou",
+      "count"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/count/count.master.svg",
+    "motionRecipePath": "motion_recipes/count.motion.json",
+    "audioSpecPath": "assets/audio_tts/count/count.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.prevail.core.v1",
+  "word": "prevail",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "prevail.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/prevail.motion.json",
+    "fallback_svg_path": "assets/images/prevail/prevail.master.svg",
+    "artboard": "prevail",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/prevail/prevail.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/prevail/prevail.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/prevail/prevail.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/prevail/prevail.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "prevail.app_wordpack.json",
+      "bytes": 5362,
+      "sha256": "51f59d677ca6316b61c94555b37f73d27763ae1453befa416a449e44dd9dca04"
+    }
+  ]
+}

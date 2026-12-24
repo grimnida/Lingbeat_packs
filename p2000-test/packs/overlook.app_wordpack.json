@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.overlook.core.v1",
+  "word": "overlook",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "못 보고 넘어가다",
+    "accepted_meanings_ko": [
+      "못 보고 넘어가다",
+      "간과하다",
+      "놓치다",
+      "빠뜨리다",
+      "눈감아 주다"
+    ],
+    "excluded_meanings_ko": [
+      "무시하다",
+      "잊다",
+      "찾다",
+      "건너뛰다",
+      "확인하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˌoʊvərˈlʊk",
+    "full_audio_asset_id": "assets/audio_tts/overlook/overlook.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˌoʊ",
+        "cumulative_spelling": "o",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˌoʊvər",
+        "cumulative_spelling": "over",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˌoʊvərˈlʊk",
+        "cumulative_spelling": "overlook",
+        "audio_asset_id": "assets/audio_tts/overlook/overlook.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/overlook/overlook.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 거실: 바닥에 빨간 단추 · 동전 · 클립이 흩어져 있고 방 한가운데 큰 회색 코끼리가 가만히 서 있음 → 내 손의 돋보기가 단추 · 동전을 하나씩 비춤 → 코끼리 발 바로 옆을 지나 코끼리를 통째로 건너뛰고 저편 클립을 비춤 (화면이 물러나 코끼리 전체 · 흰 집중선) → 내 손 핑크 → 곧은 초록 화살표 + \"못 보고 넘어가다\" → 코끼리 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "btn",
+          "coin",
+          "clip"
+        ],
+        "description_ko": "거실 바닥의 단추 · 동전 · 클립",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "btn",
+          "coin",
+          "clip",
+          "hand"
+        ],
+        "description_ko": "돋보기를 쥔 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "btn",
+          "coin",
+          "clip",
+          "hand",
+          "ele",
+          "link"
+        ],
+        "description_ko": "돋보기가 건너뛴 방 한가운데의 큰 코끼리",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13300,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "코끼리를 못 보고 넘어갔어!!!",
+    "anchor_group_id": "ele"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "overlook",
+    "spelling_chunks": [
+      "o",
+      "over",
+      "overlook"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/overlook/overlook.master.svg",
+    "motionRecipePath": "motion_recipes/overlook.motion.json",
+    "audioSpecPath": "assets/audio_tts/overlook/overlook.full.mp3",
+    "assetStatus": "generated"
+  }
+}

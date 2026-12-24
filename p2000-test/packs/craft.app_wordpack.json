@@ -1,0 +1,165 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.craft.core.v1",
+  "word": "craft",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "공예",
+    "accepted_meanings_ko": [
+      "공예",
+      "공예품",
+      "수공예",
+      "손재주로 만든 것",
+      "공작"
+    ],
+    "excluded_meanings_ko": [
+      "바느질하다",
+      "조각",
+      "기술",
+      "도구",
+      "공장"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "kræft",
+    "full_audio_asset_id": "assets/audio_tts/craft/craft.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "kr",
+        "cumulative_spelling": "cr",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "kræ",
+        "cumulative_spelling": "cra",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "kræft",
+        "cumulative_spelling": "craft",
+        "audio_asset_id": "assets/audio_tts/craft/craft.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/craft/craft.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 나무 작업대 · 투박한 나무토막과 내 두 손 → 열 손가락 끝이 착착 조각칼 · 끌 · 줄 · 붓으로 바뀜 → 손가락 도구들이 나무토막을 깎아 날개 · 부리가 드러나고 붓 손가락이 하늘색을 칠함 → 작은 나무 새 · 둘레에 대팻밥 → 손가락이 보통으로 돌아오며 두 손바닥 위에 새 (다가감 · 흰 집중선) → 두 손 + 나무 새 + 대팻밥 초록 윤곽 + \"공예\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "나무 작업대",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "shav"
+        ],
+        "description_ko": "깎고 남은 대팻밥",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "shav",
+          "pl",
+          "pr",
+          "bird",
+          "link"
+        ],
+        "description_ko": "두 손바닥 위에 손으로 깎아 칠한 나무 새 — 공예",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "손으로 깎아 만든 공예!!!",
+    "anchor_group_id": "bird"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "craft",
+    "spelling_chunks": [
+      "cr",
+      "cra",
+      "craft"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/craft/craft.master.svg",
+    "motionRecipePath": "motion_recipes/craft.motion.json",
+    "audioSpecPath": "assets/audio_tts/craft/craft.full.mp3",
+    "assetStatus": "generated"
+  }
+}

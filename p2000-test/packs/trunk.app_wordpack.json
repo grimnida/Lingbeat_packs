@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.trunk.core.v1",
+  "word": "trunk",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "나무의 몸통",
+    "accepted_meanings_ko": [
+      "나무의 몸통",
+      "몸통",
+      "나무 줄기",
+      "줄기",
+      "나무 기둥"
+    ],
+    "excluded_meanings_ko": [
+      "나무",
+      "가지",
+      "뿌리",
+      "나무껍질",
+      "통나무"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "trʌŋk",
+    "full_audio_asset_id": "assets/audio_tts/trunk/trunk.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "tr",
+        "cumulative_spelling": "tr",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "trʌŋ",
+        "cumulative_spelling": "trun",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "trʌŋk",
+        "cumulative_spelling": "trunk",
+        "audio_asset_id": "assets/audio_tts/trunk/trunk.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/trunk/trunk.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 공원: 가을 잎이 무성한 큰 나무 쪽으로 걸어감 → 화면이 잎 · 가지에서 아래로 내려와 땅 위 굵은 갈색 몸통 앞 → 내 두 팔 (남색 소매) 이 몸통을 끌어안지만 손끝이 반도 못 감싸고 멈춤 (흰 집중선) → 화면이 몸통을 따라 올라가 큰 가지가 갈라지는 곳 → 나무 전체 · 몸통에만 초록 윤곽 + \"나무의 몸통\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "crown"
+        ],
+        "description_ko": "공원의 큰 나무 (잎 · 가지)",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "crown",
+          "arm_l",
+          "arm_r"
+        ],
+        "description_ko": "몸통을 끌어안은 내 두 팔",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "crown",
+          "arm_l",
+          "arm_r",
+          "trunk",
+          "link"
+        ],
+        "description_ko": "뿌리 위 ~ 가지 갈라짐 아래 굵은 몸통 — 나무의 몸통",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10250,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "굵은 나무의 몸통!!!",
+    "anchor_group_id": "trunk"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "trunk",
+    "spelling_chunks": [
+      "tr",
+      "trun",
+      "trunk"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/trunk/trunk.master.svg",
+    "motionRecipePath": "motion_recipes/trunk.motion.json",
+    "audioSpecPath": "assets/audio_tts/trunk/trunk.full.mp3",
+    "assetStatus": "generated"
+  }
+}

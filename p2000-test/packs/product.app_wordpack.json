@@ -1,0 +1,171 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.product.core.v1",
+  "word": "product",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "제품",
+    "accepted_meanings_ko": [
+      "제품",
+      "상품",
+      "물건",
+      "생산품",
+      "산물"
+    ],
+    "excluded_meanings_ko": [
+      "공장",
+      "상자",
+      "가격",
+      "손님",
+      "가게"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈprɑːdʌkt",
+    "full_audio_asset_id": "assets/audio_tts/product/product.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈprɑː",
+        "cumulative_spelling": "pro",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈprɑːdʌ",
+        "cumulative_spelling": "produ",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈprɑːdʌkt",
+        "cumulative_spelling": "product",
+        "audio_asset_id": "assets/audio_tts/product/product.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/product/product.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "작은 공장 라인 끝: 똑같은 하늘색 믹서기가 컨베이어로 와서 같은 흰 상자에 쏙 (세 번) → 상자들이 트럭 짐칸으로 (화면이 옆으로) → 가게 선반에 같은 상자 줄 → 1인칭 내 손이 상자 하나를 집어 계산대 바코드에 대자 삑 (빨간 빛) → 상자를 내 쪽으로 돌려 듦 (화면이 손 · 상자 · 뒤 선반 상자 줄로 다가감 · 흰 집중선) → 내 손의 상자 초록 윤곽 + \"제품\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "shelf",
+          "checkout"
+        ],
+        "description_ko": "가게 선반과 계산대",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "shelf",
+          "checkout",
+          "row",
+          "hand"
+        ],
+        "description_ko": "같은 상자 줄과 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "shelf",
+          "checkout",
+          "row",
+          "hand",
+          "box",
+          "link"
+        ],
+        "description_ko": "내 손에 든 상자 하나 — 팔리는 물건",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11050,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "공장에서 온 제품!!!",
+    "anchor_group_id": "box"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "product",
+    "spelling_chunks": [
+      "pro",
+      "produ",
+      "product"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/product/product.master.svg",
+    "motionRecipePath": "motion_recipes/product.motion.json",
+    "audioSpecPath": "assets/audio_tts/product/product.full.mp3",
+    "assetStatus": "generated"
+  }
+}

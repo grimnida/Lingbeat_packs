@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.gossip.core.v1",
+  "word": "gossip",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "험담",
+    "accepted_meanings_ko": [
+      "험담",
+      "소문",
+      "뒷말",
+      "남 이야기",
+      "뒷담화",
+      "가십"
+    ],
+    "excluded_meanings_ko": [
+      "속삭임",
+      "비밀",
+      "루머",
+      "수다",
+      "놀림"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈɡɑsɪp",
+    "full_audio_asset_id": "assets/audio_tts/gossip/gossip.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈɡɑ",
+        "cumulative_spelling": "go",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈɡɑs",
+        "cumulative_spelling": "gos",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈɡɑsɪp",
+        "cumulative_spelling": "gossip",
+        "audio_asset_id": "assets/audio_tts/gossip/gossip.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/gossip/gossip.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "쉬는 시간 교실, 멀리 창가에 혼자 책 읽는 아이 · 앞쪽에 교복 입은 두 친구 → 여학생이 그 아이를 흘끗 보고 입을 가린 채 남학생 쪽으로 기울임 → 가린 입에서 그 아이 얼굴 그림이 나와 남학생 귀로 → 남학생이 입을 가리고 우산 든 그 아이 그림을 여학생 귀로 돌려줌 → 두 머리가 맞닿고 그림 둘이 사이에 떠서 멈춤 (화면이 다가감, 흰 집중선) → 둘이 동시에 그 아이를 흘끗 봄, 아이는 모른 채 책을 봄 → 가린 입과 그림 둘에 초록 윤곽 + \"험담\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "kid"
+        ],
+        "description_ko": "교실과 멀리 책 읽는 아이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "kid",
+          "fa",
+          "fbc"
+        ],
+        "description_ko": "입을 가리고 속삭이는 두 친구",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "kid",
+          "fa",
+          "fbc",
+          "pf",
+          "pu",
+          "link"
+        ],
+        "description_ko": "두 친구 사이에 오가는 그 아이 얼굴 그림",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10950,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "그 아이에 대한 험담!!!",
+    "anchor_group_id": "pf"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "gossip",
+    "spelling_chunks": [
+      "go",
+      "gos",
+      "gossip"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/gossip/gossip.master.svg",
+    "motionRecipePath": "motion_recipes/gossip.motion.json",
+    "audioSpecPath": "assets/audio_tts/gossip/gossip.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.incline.core.v1",
+  "word": "incline",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "~하는 경향이 있는",
+    "accepted_meanings_ko": [
+      "~하는 경향이 있는",
+      "~하고 싶은",
+      "~하는 쪽으로 마음이 기운",
+      "~할 마음이 있는",
+      "~하기 쉬운"
+    ],
+    "excluded_meanings_ko": [
+      "유혹하다",
+      "기대다",
+      "선호하다",
+      "게으른",
+      "졸린"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ɪnˈklaɪn",
+    "full_audio_asset_id": "assets/audio_tts/incline/incline.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ɪn",
+        "cumulative_spelling": "in",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ɪnˈkl",
+        "cumulative_spelling": "incl",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ɪnˈklaɪn",
+        "cumulative_spelling": "incline",
+        "audio_asset_id": "assets/audio_tts/incline/incline.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/incline/incline.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "방, 왼쪽 책상 (펼친 책) · 오른쪽 침대 · 가운데 바퀴 의자에 앉아 책을 보는 학생 → 학생이 침대를 힐끗 (핑크 점선) → 방 마루 바닥 전체가 시소처럼 침대 쪽으로 살짝 기울고 연필이 굴러감 → 학생이 책상을 붙잡고 버팀, 바닥이 평평하게 돌아옴 → 또 침대를 힐끗 → 바닥이 훨씬 크게 침대 쪽으로 기울고 의자 · 학생 · 책상이 침대 쪽으로 미끄러짐 → 기운 방 그대로 멈춤 → 학생 핑크 → 학생에서 침대 쪽으로 초록 막대 + \"~하는 경향이 있는\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "floor"
+        ],
+        "description_ko": "방 바닥",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "floor",
+          "bed",
+          "desk",
+          "pencil"
+        ],
+        "description_ko": "책상 · 침대 · 연필",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "floor",
+          "bed",
+          "desk",
+          "pencil",
+          "stu",
+          "link"
+        ],
+        "description_ko": "침대 쪽으로 기운 바닥 위에서 침대 쪽으로 쏠린 학생",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14000,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "자꾸 그쪽으로 기우는, ~하는 경향이 있는!!!",
+    "anchor_group_id": "stu"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "incline",
+    "spelling_chunks": [
+      "in",
+      "incl",
+      "incline"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/incline/incline.master.svg",
+    "motionRecipePath": "motion_recipes/incline.motion.json",
+    "audioSpecPath": "assets/audio_tts/incline/incline.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.convey.core.v1",
+  "word": "convey",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "전달하다",
+    "accepted_meanings_ko": [
+      "전달하다",
+      "전하다",
+      "나타내다",
+      "알리다",
+      "표현하다"
+    ],
+    "excluded_meanings_ko": [
+      "보여 주다",
+      "설명하다",
+      "보내다",
+      "그리다",
+      "베끼다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "kənˈveɪ",
+    "full_audio_asset_id": "assets/audio_tts/convey/convey.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "kən",
+        "cumulative_spelling": "con",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "kənv",
+        "cumulative_spelling": "conv",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "kənˈveɪ",
+        "cumulative_spelling": "convey",
+        "audio_asset_id": "assets/audio_tts/convey/convey.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/convey/convey.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 조용한 도서관 긴 책상: 건너편 친구가 검지를 입에 대어 말을 못 한다는 몸짓을 하고 스케치북에 빠르게 그림 → 스케치북을 돌려 들어 보임 — 축구공 · 3시 시계 · 축구 골대 → 그림 셋이 차례로 내 눈앞으로 커져 화면 가운데 나란히 가장 크게 (화면이 다가감) → 그림이 스케치북 자리로 돌아감 → 내 왼손이 손목시계를 들어 보이고 엄지를 세움 → 스케치북 그림 면 핑크 → 초록 화살표 + \"전달하다\" → 그림 세 개 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "desk"
+        ],
+        "description_ko": "조용한 도서관 책상",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "desk"
+        ],
+        "description_ko": "조용한 도서관 책상",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "desk",
+          "friend",
+          "ball",
+          "clock",
+          "goal",
+          "hand",
+          "link"
+        ],
+        "description_ko": "그림 셋이 그려진 스케치북을 든 친구와 엄지를 세운 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13800,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "그림이 약속을 전달했어!!!",
+    "anchor_group_id": "clock"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "convey",
+    "spelling_chunks": [
+      "con",
+      "conv",
+      "convey"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/convey/convey.master.svg",
+    "motionRecipePath": "motion_recipes/convey.motion.json",
+    "audioSpecPath": "assets/audio_tts/convey/convey.full.mp3",
+    "assetStatus": "generated"
+  }
+}

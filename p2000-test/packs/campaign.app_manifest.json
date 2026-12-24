@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.campaign.core.v1",
+  "word": "campaign",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "campaign.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/campaign.motion.json",
+    "fallback_svg_path": "assets/images/campaign/campaign.master.svg",
+    "artboard": "campaign",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/campaign/campaign.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/campaign/campaign.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/campaign/campaign.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/campaign/campaign.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "campaign.app_wordpack.json",
+      "bytes": 5041,
+      "sha256": "cd3f8bfe91e47d5e5e2abe0c180a0f3a5fea4cbd7c8634263e6dbad17e00ee83"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.novel.core.v1",
+  "word": "novel",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "novel.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/novel.motion.json",
+    "fallback_svg_path": "assets/images/novel/novel.master.svg",
+    "artboard": "novel",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/novel/novel.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/novel/novel.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/novel/novel.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/novel/novel.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "novel.app_wordpack.json",
+      "bytes": 4575,
+      "sha256": "b2d61b0d44aa9dac402c8976c295d65a9404c253608ea0b25658dfd304d07d4d"
+    }
+  ]
+}

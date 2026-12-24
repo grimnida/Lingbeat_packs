@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.be-concerned-about.core.v1",
+  "word": "be concerned about",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "걱정하다",
+    "accepted_meanings_ko": [
+      "걱정하다",
+      "염려하다",
+      "근심하다",
+      "마음 졸이다",
+      "불안해하다",
+      "신경 쓰다"
+    ],
+    "excluded_meanings_ko": [
+      "지켜보다",
+      "돌보다",
+      "두려워하다",
+      "자랑스러워하다",
+      "찾다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "bi kənˈsɝːnd əˈbaʊt",
+    "full_audio_asset_id": "assets/audio_tts/be-concerned-about/be-concerned-about.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "bi kən",
+        "cumulative_spelling": "be con",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "bi kənˈsɝːnd",
+        "cumulative_spelling": "be concerned",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "bi kənˈsɝːnd əˈbaʊt",
+        "cumulative_spelling": "be concerned about",
+        "audio_asset_id": "assets/audio_tts/be-concerned-about/be-concerned-about.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/be-concerned-about/be-concerned-about.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "놀이터, 오른쪽 높은 파란 정글짐을 아이가 신나게 올라감 · 왼쪽 벤치 앞에 엄마가 평온하게 섬 → 아이가 꼭대기에서 한 손을 떼고 흔들며 기우뚱 → 엄마가 멈칫, 눈썹이 처지고 두 손을 가슴 앞에 모으고 한 발 다가섬 · 눈에서 아이까지 핑크 점선 → 엄마 얼굴과 모은 손 (화면이 다가감) → 아이는 계속 웃으며 손을 흔들고 엄마는 눈을 떼지 못함 → 엄마 핑크 → 초록 화살표 + \"걱정하다\" → 아이 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bench",
+          "gym"
+        ],
+        "description_ko": "놀이터 벤치와 정글짐",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bench",
+          "gym",
+          "kid"
+        ],
+        "description_ko": "정글짐 꼭대기에서 손을 흔드는 아이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "bench",
+          "gym",
+          "kid",
+          "mom",
+          "link"
+        ],
+        "description_ko": "눈썹이 처지고 두 손을 모은 엄마",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13400,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "꼭대기 아이를 걱정하다!!!",
+    "anchor_group_id": "mom"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "be concerned about",
+    "spelling_chunks": [
+      "be con",
+      "be concerned",
+      "be concerned about"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/be-concerned-about/be-concerned-about.master.svg",
+    "motionRecipePath": "motion_recipes/be-concerned-about.motion.json",
+    "audioSpecPath": "assets/audio_tts/be-concerned-about/be-concerned-about.full.mp3",
+    "assetStatus": "generated"
+  }
+}

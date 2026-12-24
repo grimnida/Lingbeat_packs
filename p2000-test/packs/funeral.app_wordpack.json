@@ -1,0 +1,181 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.funeral.core.v1",
+  "word": "funeral",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "장례식",
+    "accepted_meanings_ko": [
+      "장례식",
+      "장례",
+      "영결식",
+      "추도식",
+      "장례 예배"
+    ],
+    "excluded_meanings_ko": [
+      "결혼식",
+      "묘지",
+      "의식",
+      "큰 슬픔",
+      "생일"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈfjuːnərəl",
+    "full_audio_asset_id": "assets/audio_tts/funeral/funeral.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈfjuː",
+        "cumulative_spelling": "fu",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈfjuːnə",
+        "cumulative_spelling": "fune",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈfjuːnərəl",
+        "cumulative_spelling": "funeral",
+        "audio_asset_id": "assets/audio_tts/funeral/funeral.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/funeral/funeral.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 조용한 방: 흰 국화가 층층이 놓인 단 · 검은 띠 액자 속 웃는 할머니 · 향 연기 한 줄 · 양옆에 고개 숙인 검은 옷 어른들 → 검은 소매 내 손이 흰 국화 한 송이를 들고 다가감 → 액자 앞에 내려놓고 고개를 숙였다 듦 (화면이 액자 · 국화 · 향으로 다가감) → 한 사람이 손수건으로 눈가를 누름 → 국화 단과 어른들 초록 윤곽 + \"장례식\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "altar",
+          "portrait",
+          "incense",
+          "smoke"
+        ],
+        "description_ko": "흰 국화 단 · 검은 띠 액자 · 향",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "altar",
+          "portrait",
+          "incense",
+          "smoke",
+          "m_a",
+          "m_b",
+          "m_c",
+          "m_cry"
+        ],
+        "description_ko": "고개 숙인 검은 옷 어른들",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "altar",
+          "portrait",
+          "incense",
+          "smoke",
+          "m_a",
+          "m_b",
+          "m_c",
+          "m_cry",
+          "flower",
+          "link"
+        ],
+        "description_ko": "액자 앞에 놓인 흰 국화 한 송이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "할머니를 보내는 장례식!!!",
+    "anchor_group_id": "portrait"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "funeral",
+    "spelling_chunks": [
+      "fu",
+      "fune",
+      "funeral"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/funeral/funeral.master.svg",
+    "motionRecipePath": "motion_recipes/funeral.motion.json",
+    "audioSpecPath": "assets/audio_tts/funeral/funeral.full.mp3",
+    "assetStatus": "generated"
+  }
+}

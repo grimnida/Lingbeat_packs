@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.damage.core.v1",
+  "word": "damage",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "damage.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/damage.motion.json",
+    "fallback_svg_path": "assets/images/damage/damage.master.svg",
+    "artboard": "damage",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/damage/damage.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/damage/damage.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/damage/damage.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/damage/damage.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "damage.app_wordpack.json",
+      "bytes": 4762,
+      "sha256": "e768f7395679037b80acd3bfe7186441191c6ed88d55b5862e3c983bab7b74b9"
+    }
+  ]
+}

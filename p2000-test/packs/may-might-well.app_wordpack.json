@@ -1,0 +1,164 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.may-might-well.core.v1",
+  "word": "may[might] well",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "phrase",
+    "core_meaning_ko": "아마 ~일 것이다",
+    "accepted_meanings_ko": [
+      "아마 ~일 것이다",
+      "~할 법하다",
+      "~일 가능성이 높다",
+      "당연히 ~할 것이다"
+    ],
+    "excluded_meanings_ko": [
+      "~임에 틀림없다",
+      "예측하다",
+      "~하는 편이 낫다",
+      "~하는 것이 좋다",
+      "~하지 않을 수 없다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "meɪ wɛl",
+    "full_audio_asset_id": "assets/audio_tts/may-might-well/may-might-well.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "meɪ",
+        "cumulative_spelling": "may",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "meɪ w",
+        "cumulative_spelling": "may w",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "meɪ wɛl",
+        "cumulative_spelling": "may well",
+        "audio_asset_id": "assets/audio_tts/may-might-well/may-might-well.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/may-might-well/may-might-well.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "식당, 검은 조끼 웨이터가 한 손 쟁반 위에 플라스틱 컵을 천장까지 10층 쌓아 들고 걸어감 → 바닥에 바나나 껍질 · 웨이터 발이 그쪽으로 내디뎌짐 → 컵 탑이 왼쪽 · 오른쪽으로 크게 출렁하고 기운 채 모두 멈춤 (화면이 다가감 · 가장 긴 순간) → 탑이 기울어 쏟아지고 바닥에 컵이 와르르 흩어짐 (깨지지 않음) → 빈 쟁반을 든 웨이터와 흩어진 컵 → 쟁반 위 탑 자리와 바나나 껍질 핑크 → 초록 길 + \"아마 ~일 것이다\" → 흩어진 컵 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "식당",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "waiter",
+          "banana"
+        ],
+        "description_ko": "빈 쟁반을 든 웨이터와 바나나 껍질",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "waiter",
+          "banana",
+          "spill",
+          "link"
+        ],
+        "description_ko": "그럴 법하게 쏟아져 흩어진 컵",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12300,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "저러면 아마 쏟아질 거야!!!",
+    "anchor_group_id": "spill"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "may[might] well",
+    "spelling_chunks": [
+      "may",
+      "may w",
+      "may well"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/may-might-well/may-might-well.master.svg",
+    "motionRecipePath": "motion_recipes/may-might-well.motion.json",
+    "audioSpecPath": "assets/audio_tts/may-might-well/may-might-well.full.mp3",
+    "assetStatus": "generated"
+  }
+}

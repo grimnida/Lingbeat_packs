@@ -1,0 +1,178 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.hail.core.v1",
+  "word": "hail",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "우박",
+    "accepted_meanings_ko": [
+      "우박",
+      "싸락눈",
+      "얼음 알",
+      "우박 알",
+      "우박 덩이"
+    ],
+    "excluded_meanings_ko": [
+      "비",
+      "얼음",
+      "눈",
+      "폭풍",
+      "서리"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "heɪl",
+    "full_audio_asset_id": "assets/audio_tts/hail/hail.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "h",
+        "cumulative_spelling": "h",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "heɪ",
+        "cumulative_spelling": "hai",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "heɪl",
+        "cumulative_spelling": "hail",
+        "audio_asset_id": "assets/audio_tts/hail/hail.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/hail/hail.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "먹구름 한 덩이를 옆에서 자른 단면, 아래 땅에 작은 창고 양철 지붕 → 구름 속 작은 물방울이 오르내릴 때마다 흰 얼음 껍질이 한 겹씩 덮여 커짐 (세 번 · 양파 같은 겹) → 탁구공만 해진 흰 얼음 알들이 구름 밑으로 한꺼번에 쏟아짐 → 양철 지붕에 맞고 튀어 오른 알들이 공중에 멈춤 (화면이 다가감) → 창고 둘레 땅에 흰 알이 깔리고 알 하나는 반으로 잘려 겹 무늬가 보임 → 흰 알 무리 초록 윤곽 + \"우박\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "cloud",
+          "shed"
+        ],
+        "description_ko": "먹구름 단면과 창고",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "cloud",
+          "shed"
+        ],
+        "description_ko": "구름 속에서 커지는 얼음 알",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "cloud",
+          "shed",
+          "pile_l",
+          "pile_r",
+          "ball0",
+          "ball1",
+          "ball2",
+          "ball3",
+          "ball4",
+          "ball5",
+          "ball6",
+          "ball7",
+          "ball8",
+          "half",
+          "link"
+        ],
+        "description_ko": "쏟아져 땅에 깔린 흰 얼음 알 무리",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11450,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "하늘에서 쏟아진 얼음 알, 우박!!!",
+    "anchor_group_id": "half"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "hail",
+    "spelling_chunks": [
+      "h",
+      "hai",
+      "hail"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/hail/hail.master.svg",
+    "motionRecipePath": "motion_recipes/hail.motion.json",
+    "audioSpecPath": "assets/audio_tts/hail/hail.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.unwillingly.core.v1",
+  "word": "unwillingly",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adverb",
+    "core_meaning_ko": "마지못해",
+    "accepted_meanings_ko": [
+      "마지못해",
+      "억지로",
+      "내키지 않게",
+      "본의 아니게",
+      "싫지만",
+      "마지못하여"
+    ],
+    "excluded_meanings_ko": [
+      "열심히",
+      "우연히",
+      "자랑스럽게",
+      "몰래",
+      "빨리"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ʌnˈwɪlɪŋli",
+    "full_audio_asset_id": "assets/audio_tts/unwillingly/unwillingly.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ʌn",
+        "cumulative_spelling": "un",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ʌnˈwɪl",
+        "cumulative_spelling": "unwill",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ʌnˈwɪlɪŋli",
+        "cumulative_spelling": "unwillingly",
+        "audio_asset_id": "assets/audio_tts/unwillingly/unwillingly.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/unwillingly/unwillingly.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "옆에서 본 욕실: 왼쪽 문, 오른쪽 거품 욕조, 가운데 흙투성이 주황 고양이가 문 쪽을 보고 앉음 → 오른쪽 끝에서 수건 든 주인 손이 욕조를 톡톡 → 고양이가 긴 한숨, 꼬리를 휙 올려 문손잡이를 감음 → 스스로 욕조 쪽으로 한 걸음 · 한 걸음 (몸은 뒤로 휘고 꼬리는 고무줄처럼 길게) → 앞발이 거품에 퐁 (화면이 다가감, 약한 주황 톱니) → 욕조 안에서도 얼굴은 문 쪽 · 꼬리는 손잡이를 놓지 않음 → 고양이 핑크 → 얼굴에서 욕조 쪽으로 초록 막대 + \"마지못해\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "door"
+        ],
+        "description_ko": "욕실 문",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "door",
+          "tub"
+        ],
+        "description_ko": "거품 욕조",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "door",
+          "tub",
+          "tail",
+          "tailtip",
+          "c_in",
+          "link"
+        ],
+        "description_ko": "꼬리로 문손잡이를 감은 채 욕조에 들어간 고양이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 15200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "싫지만 마지못해 들어가!!!",
+    "anchor_group_id": "c_in"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "unwillingly",
+    "spelling_chunks": [
+      "un",
+      "unwill",
+      "unwillingly"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/unwillingly/unwillingly.master.svg",
+    "motionRecipePath": "motion_recipes/unwillingly.motion.json",
+    "audioSpecPath": "assets/audio_tts/unwillingly/unwillingly.full.mp3",
+    "assetStatus": "generated"
+  }
+}

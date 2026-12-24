@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.electricity.core.v1",
+  "word": "electricity",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "electricity.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/electricity.motion.json",
+    "fallback_svg_path": "assets/images/electricity/electricity.master.svg",
+    "artboard": "electricity",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/electricity/electricity.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/electricity/electricity.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/electricity/electricity.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/electricity/electricity.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "electricity.app_wordpack.json",
+      "bytes": 5073,
+      "sha256": "824c1fc8544849b79a96d6357b26e19b1fac3f8c59f3f2a006df7c9b99f98e28"
+    }
+  ]
+}

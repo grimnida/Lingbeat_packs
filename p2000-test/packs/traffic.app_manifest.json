@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.traffic.core.v1",
+  "word": "traffic",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "traffic.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/traffic.motion.json",
+    "fallback_svg_path": "assets/images/traffic/traffic.master.svg",
+    "artboard": "traffic",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/traffic/traffic.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/traffic/traffic.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/traffic/traffic.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/traffic/traffic.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "traffic.app_wordpack.json",
+      "bytes": 4965,
+      "sha256": "2fc6dd538cb4d7f3fbea051c478a458ba33bb75d4686fea6c0613625dae3217b"
+    }
+  ]
+}

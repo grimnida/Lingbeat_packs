@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.coordinate.core.v1",
+  "word": "coordinate",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "coordinate.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/coordinate.motion.json",
+    "fallback_svg_path": "assets/images/coordinate/coordinate.master.svg",
+    "artboard": "coordinate",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/coordinate/coordinate.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/coordinate/coordinate.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/coordinate/coordinate.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/coordinate/coordinate.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "coordinate.app_wordpack.json",
+      "bytes": 4987,
+      "sha256": "ec02f9dc7b3ce5a5e4d3e386d1a2f9f17320a0cba0044842721258fa1a6b17c7"
+    }
+  ]
+}

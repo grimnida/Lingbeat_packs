@@ -1,0 +1,171 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.donation.core.v1",
+  "word": "donation",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "기부",
+    "accepted_meanings_ko": [
+      "기부",
+      "기증",
+      "기부금",
+      "기부품",
+      "후원"
+    ],
+    "excluded_meanings_ko": [
+      "선물",
+      "재활용",
+      "자선",
+      "배달",
+      "빌려줌"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "doʊˈneɪʃən",
+    "full_audio_asset_id": "assets/audio_tts/donation/donation.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "doʊ",
+        "cumulative_spelling": "do",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "doʊˈneɪ",
+        "cumulative_spelling": "dona",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "doʊˈneɪʃən",
+        "cumulative_spelling": "donation",
+        "audio_asset_id": "assets/audio_tts/donation/donation.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/donation/donation.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈높이 아파트 1층 현관: 하트 그림 파란 옷 수거함 · 내 두 손에 접힌 작아진 빨간 패딩 → 투입구 뚜껑을 열고 외투를 밀어 넣음 → 뚜껑이 덜컥 닫힘 → 수거함 옆면이 비쳐 다른 옷 · 책 위 내 빨간 외투 → 화면이 오른쪽 눈 내린 시골 학교 운동장으로 → 얇은 티셔츠로 몸을 감싸고 떠는 아이 → 그 빨간 외투가 아이 어깨에 덮임 (화면이 다가감) → 외투 입은 아이가 팔을 내림 → 수거함과 아이가 한 화면 → 외투 입은 아이 초록 윤곽 + \"기부\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "school",
+          "bin"
+        ],
+        "description_ko": "현관 옷 수거함 · 눈 내린 학교",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "school",
+          "bin",
+          "pile",
+          "coatin"
+        ],
+        "description_ko": "수거함 속 옷 · 책과 내 외투",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "school",
+          "bin",
+          "pile",
+          "coatin",
+          "child",
+          "link"
+        ],
+        "description_ko": "빨간 외투를 입은 아이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12050,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "내 외투 기부!!!",
+    "anchor_group_id": "child"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "donation",
+    "spelling_chunks": [
+      "do",
+      "dona",
+      "donation"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/donation/donation.master.svg",
+    "motionRecipePath": "motion_recipes/donation.motion.json",
+    "audioSpecPath": "assets/audio_tts/donation/donation.full.mp3",
+    "assetStatus": "generated"
+  }
+}

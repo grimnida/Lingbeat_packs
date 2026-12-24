@@ -1,0 +1,175 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.spouse.core.v1",
+  "word": "spouse",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "배우자",
+    "accepted_meanings_ko": [
+      "배우자",
+      "남편",
+      "아내",
+      "남편이나 아내",
+      "짝",
+      "반려자"
+    ],
+    "excluded_meanings_ko": [
+      "친구",
+      "결혼식",
+      "이웃",
+      "부부",
+      "형제자매"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "spaʊs",
+    "full_audio_asset_id": "assets/audio_tts/spouse/spouse.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "s",
+        "cumulative_spelling": "s",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "spaʊ",
+        "cumulative_spelling": "spou",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "spaʊs",
+        "cumulative_spelling": "spouse",
+        "audio_asset_id": "assets/audio_tts/spouse/spouse.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/spouse/spouse.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 집 부엌 개수대 · 내 두 손이 접시를 닦음 (내 왼손 넷째 손가락에 금반지) · 벽에 결혼사진 액자 → 오른쪽에서 다른 손이 들어와 접시를 받음 (그 손에도 똑같은 금반지) → 두 반지가 차례로 반짝 → 화면이 손을 따라 올라가 앞치마 두른 어른이 나를 보며 편하게 웃음 (액자 속 같은 얼굴) → 그 사람과 두 반지 손이 한 화면 (흰 집중선) → 접시를 건조대에 놓고 다시 손을 내밂 → 그 사람 초록 윤곽 + \"배우자\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "frame",
+          "sink",
+          "plate"
+        ],
+        "description_ko": "부엌 · 결혼사진 액자",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "frame",
+          "sink",
+          "plate",
+          "myl",
+          "oh"
+        ],
+        "description_ko": "같은 반지를 낀 두 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "frame",
+          "sink",
+          "plate",
+          "myl",
+          "oh",
+          "adult",
+          "link"
+        ],
+        "description_ko": "옆에서 웃는 그 사람",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "같은 반지를 낀 배우자!!!",
+    "anchor_group_id": "adult"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "spouse",
+    "spelling_chunks": [
+      "s",
+      "spou",
+      "spouse"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/spouse/spouse.master.svg",
+    "motionRecipePath": "motion_recipes/spouse.motion.json",
+    "audioSpecPath": "assets/audio_tts/spouse/spouse.full.mp3",
+    "assetStatus": "generated"
+  }
+}

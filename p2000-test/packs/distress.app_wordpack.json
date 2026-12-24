@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.distress.core.v1",
+  "word": "distress",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "괴로움",
+    "accepted_meanings_ko": [
+      "괴로움",
+      "고뇌",
+      "비탄",
+      "곤경",
+      "근심",
+      "고민"
+    ],
+    "excluded_meanings_ko": [
+      "아픔",
+      "두려움",
+      "분노",
+      "외로움",
+      "위험"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "dɪˈstres",
+    "full_audio_asset_id": "assets/audio_tts/distress/distress.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "dɪ",
+        "cumulative_spelling": "dis",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "dɪˈstr",
+        "cumulative_spelling": "distr",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "dɪˈstres",
+        "cumulative_spelling": "distress",
+        "audio_asset_id": "assets/audio_tts/distress/distress.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/distress/distress.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "비 그친 흐린 저녁 골목 · 젖은 종이 상자 안 줄무늬 새끼 고양이 한 마리 (어미 없음) → 빈 상자 안을 두리번거리며 어미를 찾다 웅크림 → 입을 크게 벌려 울자 몸에서 주황 톱니 고리가 하나 → 둘 → 셋 퍼져 골목 양쪽 집 창문까지 닿고 창문이 덜컹 → 화면이 고양이와 톱니 고리로 다가감 (골목 회색) → 창문 하나에 불이 켜지고 얼굴이 내다봄 · 고양이는 계속 떨며 웅크림 → 고양이와 톱니 고리 초록 윤곽 + 아래 \"괴로움\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "alley"
+        ],
+        "description_ko": "흐린 저녁 골목",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "alley",
+          "face"
+        ],
+        "description_ko": "창가에 내다보는 얼굴",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "alley",
+          "face",
+          "k_cry",
+          "rings",
+          "link"
+        ],
+        "description_ko": "울며 톱니 고리를 퍼뜨리는 고양이 — 괴로움",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10650,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "울음 속 괴로움!!!",
+    "anchor_group_id": "k_cry"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "distress",
+    "spelling_chunks": [
+      "dis",
+      "distr",
+      "distress"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/distress/distress.master.svg",
+    "motionRecipePath": "motion_recipes/distress.motion.json",
+    "audioSpecPath": "assets/audio_tts/distress/distress.full.mp3",
+    "assetStatus": "generated"
+  }
+}

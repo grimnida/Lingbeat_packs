@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.predator.core.v1",
+  "word": "predator",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "predator.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/predator.motion.json",
+    "fallback_svg_path": "assets/images/predator/predator.master.svg",
+    "artboard": "predator",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/predator/predator.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/predator/predator.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/predator/predator.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/predator/predator.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "predator.app_wordpack.json",
+      "bytes": 4954,
+      "sha256": "db273d1ad820a3fecb38896ceea1e149798b27d4af486e2c649f1b2446ddca7c"
+    }
+  ]
+}

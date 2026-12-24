@@ -1,0 +1,190 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.pesticide.core.v1",
+  "word": "pesticide",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "살충제",
+    "accepted_meanings_ko": [
+      "살충제",
+      "농약",
+      "해충약",
+      "벌레 약",
+      "구충제"
+    ],
+    "excluded_meanings_ko": [
+      "비료",
+      "물",
+      "안개",
+      "씨앗",
+      "소독약"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈpestɪsaɪd",
+    "full_audio_asset_id": "assets/audio_tts/pesticide/pesticide.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈpes",
+        "cumulative_spelling": "pes",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈpestɪ",
+        "cumulative_spelling": "pesti",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈpestɪsaɪd",
+        "cumulative_spelling": "pesticide",
+        "audio_asset_id": "assets/audio_tts/pesticide/pesticide.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/pesticide/pesticide.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "배추밭 한 줄, 초록 애벌레들이 구멍 난 잎을 갉음 → 마스크와 장갑을 낀 농부가 들어와 등에 멘 흰 통의 노즐을 잎 쪽으로 듦 → 노즐에서 흰 안개가 뿜어져 나와 잎을 덮음 → 애벌레들이 차례로 몸을 뒤집고 움직이지 않음, 흙 속 지렁이도 몸을 둥글게 맒 (화면이 다가감) → 흰 통 · 노즐과 잎 위에 내려앉은 흰 안개에 초록 윤곽 + \"살충제\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "soil",
+          "cb0",
+          "cb1",
+          "cb2"
+        ],
+        "description_ko": "배추밭과 흙",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "soil",
+          "cb0",
+          "cb1",
+          "cb2",
+          "ct0",
+          "ct1",
+          "ct2",
+          "cf0",
+          "cf1",
+          "cf2",
+          "worm",
+          "curl"
+        ],
+        "description_ko": "잎을 갉던 애벌레와 흙 속 지렁이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "soil",
+          "cb0",
+          "cb1",
+          "cb2",
+          "ct0",
+          "ct1",
+          "ct2",
+          "cf0",
+          "cf1",
+          "cf2",
+          "worm",
+          "curl",
+          "farmer",
+          "mist",
+          "link"
+        ],
+        "description_ko": "벌레를 죽이려고 뿌린 흰 안개와 그 통",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11250,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "벌레를 죽이는 살충제!!!",
+    "anchor_group_id": "mist"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "pesticide",
+    "spelling_chunks": [
+      "pes",
+      "pesti",
+      "pesticide"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/pesticide/pesticide.master.svg",
+    "motionRecipePath": "motion_recipes/pesticide.motion.json",
+    "audioSpecPath": "assets/audio_tts/pesticide/pesticide.full.mp3",
+    "assetStatus": "generated"
+  }
+}

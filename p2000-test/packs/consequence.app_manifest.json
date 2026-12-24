@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.consequence.core.v1",
+  "word": "consequence",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "consequence.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/consequence.motion.json",
+    "fallback_svg_path": "assets/images/consequence/consequence.master.svg",
+    "artboard": "consequence",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/consequence/consequence.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/consequence/consequence.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/consequence/consequence.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/consequence/consequence.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "consequence.app_wordpack.json",
+      "bytes": 4742,
+      "sha256": "0072125c314eef0231b0b6fa4dc1d7215df6668cb390e972af183d61dd888e7d"
+    }
+  ]
+}

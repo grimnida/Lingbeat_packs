@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.sentence.core.v1",
+  "word": "sentence",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "문장",
+    "accepted_meanings_ko": [
+      "문장",
+      "글월",
+      "한 문장",
+      "완전한 문장",
+      "진술"
+    ],
+    "excluded_meanings_ko": [
+      "낱말",
+      "구",
+      "줄",
+      "문단",
+      "문법"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈsentəns",
+    "full_audio_asset_id": "assets/audio_tts/sentence/sentence.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈsen",
+        "cumulative_spelling": "sen",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈsentən",
+        "cumulative_spelling": "senten",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈsentəns",
+        "cumulative_spelling": "sentence",
+        "audio_asset_id": "assets/audio_tts/sentence/sentence.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/sentence/sentence.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "장난감 기찻길 위, 옆면에 낱말이 하나씩 적힌 칸들이 따로따로 서 있고 맨 앞은 대문자 \"Tom\" 이 적힌 빨간 기관차 → 칸들 (has · a · big · dog) 이 차례로 굴러와 기관차 뒤에 철컥 · 철컥 · 철컥 · 철컥 → 검은 공 하나만 실린 노란 꼬리 칸이 굴러와 맨 끝에 철컥 → 기차 전체가 한 덩어리로 부르릉 출발해 화면을 가로지르고 가운데 멈춤 (화면이 다가감) → 기관차부터 꼬리 칸까지 기차 줄 전체 초록 윤곽 + \"문장\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "장난감 기찻길",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "track"
+        ],
+        "description_ko": "낱말 칸들",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "track",
+          "k0",
+          "k1",
+          "k2",
+          "k3",
+          "k4",
+          "k5",
+          "link"
+        ],
+        "description_ko": "마침표 칸까지 이어져 한 줄로 달린 기차",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12650,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "마침표까지 이어진 한 문장!!!",
+    "anchor_group_id": "k0"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "sentence",
+    "spelling_chunks": [
+      "sen",
+      "senten",
+      "sentence"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/sentence/sentence.master.svg",
+    "motionRecipePath": "motion_recipes/sentence.motion.json",
+    "audioSpecPath": "assets/audio_tts/sentence/sentence.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.stereotype.core.v1",
+  "word": "stereotype",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "고정 관념",
+    "accepted_meanings_ko": [
+      "고정 관념",
+      "고정관념",
+      "편견",
+      "선입견",
+      "틀에 박힌 생각",
+      "정형화된 이미지"
+    ],
+    "excluded_meanings_ko": [
+      "낙인",
+      "소문",
+      "오해",
+      "상상"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈsteriətaɪp",
+    "full_audio_asset_id": "assets/audio_tts/stereotype/stereotype.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈste",
+        "cumulative_spelling": "ste",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈsteriə",
+        "cumulative_spelling": "stereo",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈsteriətaɪp",
+        "cumulative_spelling": "stereotype",
+        "audio_asset_id": "assets/audio_tts/stereotype/stereotype.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/stereotype/stereotype.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "거실, 학생이 흰 도화지 앞에 색연필을 들고 앉아 있고 옆에 할머니 얼굴 사진 액자 → 학생이 망설임 없이 쓱쓱 그림 — 굽은 등 할머니 · 지팡이 · 흔들의자 · 뜨개질 실뭉치가 한 가지씩 탁탁 또렷이 나타남 → 다 그린 그림을 두 손으로 들어 보임 (화면이 그림으로 다가감) → 현관문이 벌컥 열리고 사진과 같은 얼굴의 진짜 할머니가 등을 곧게 펴고 노란 헬멧 · 무릎 보호대 · 빨간 스케이트보드로 들어섬 → 학생이 그림을 든 채 할머니와 그림을 번갈아 봄 → 학생이 든 그림 초록 윤곽 + \"고정 관념\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "door",
+          "frame"
+        ],
+        "description_ko": "거실 현관문과 사진 액자",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "door",
+          "frame",
+          "grandma"
+        ],
+        "description_ko": "헬멧 쓰고 스케이트보드를 낀 진짜 할머니",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "door",
+          "frame",
+          "grandma",
+          "student",
+          "paper",
+          "d_gran",
+          "d_cane",
+          "d_chair",
+          "d_yarn",
+          "link"
+        ],
+        "description_ko": "학생이 그린 굽은 등 · 지팡이 · 흔들의자 할머니 그림",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11950,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "틀에 박힌 고정 관념!!!",
+    "anchor_group_id": "paper"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "stereotype",
+    "spelling_chunks": [
+      "ste",
+      "stereo",
+      "stereotype"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/stereotype/stereotype.master.svg",
+    "motionRecipePath": "motion_recipes/stereotype.motion.json",
+    "audioSpecPath": "assets/audio_tts/stereotype/stereotype.full.mp3",
+    "assetStatus": "generated"
+  }
+}

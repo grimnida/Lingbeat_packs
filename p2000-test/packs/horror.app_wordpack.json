@@ -1,0 +1,174 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.horror.core.v1",
+  "word": "horror",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "공포",
+    "accepted_meanings_ko": [
+      "공포",
+      "두려움",
+      "무서움",
+      "전율",
+      "오싹함",
+      "경악"
+    ],
+    "excluded_meanings_ko": [
+      "놀람",
+      "겁먹은",
+      "얼다",
+      "위험",
+      "유령"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈhɔrər",
+    "full_audio_asset_id": "assets/audio_tts/horror/horror.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈhɔ",
+        "cumulative_spelling": "ho",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈhɔr",
+        "cumulative_spelling": "hor",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈhɔrər",
+        "cumulative_spelling": "horror",
+        "audio_asset_id": "assets/audio_tts/horror/horror.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/horror/horror.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "밤 주황 캠핑 텐트 안 · 보라 후드 소녀가 무릎을 세우고 앉아 손전등을 쥐고 이야기를 들음 · 텐트 벽에 빛이 흔들림 → 텐트 벽에 손가락 긴 손 그림자가 소녀 쪽으로 쭉 뻗음 (가장자리에 친구의 평범한 손) → 소녀가 그림자를 봄 → 발끝부터 하얀 서리가 끼며 발 → 무릎 → 몸 → 손 → 목 → 얼굴까지 얼음으로 굳음 (화면이 다가감 · 입김 하나 · 주황 톱니 · 텐트 회색) → 얼음 표면에 작은 금이 가도 그대로 굳음 → 얼음으로 굳은 몸 전체에 초록 윤곽 + \"공포\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "tent"
+        ],
+        "description_ko": "밤 텐트 안",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "tent",
+          "shadow",
+          "friend"
+        ],
+        "description_ko": "텐트 벽의 손 그림자와 친구 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "tent",
+          "shadow",
+          "friend",
+          "ice0",
+          "ice1",
+          "ice2",
+          "ice3",
+          "ice4",
+          "crack",
+          "link"
+        ],
+        "description_ko": "얼음처럼 굳어 버린 소녀 — 공포",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11150,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "온몸이 얼어붙는 공포!!!",
+    "anchor_group_id": "ice4"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "horror",
+    "spelling_chunks": [
+      "ho",
+      "hor",
+      "horror"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/horror/horror.master.svg",
+    "motionRecipePath": "motion_recipes/horror.motion.json",
+    "audioSpecPath": "assets/audio_tts/horror/horror.full.mp3",
+    "assetStatus": "generated"
+  }
+}

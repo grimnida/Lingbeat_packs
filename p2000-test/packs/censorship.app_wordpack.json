@@ -1,0 +1,188 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.censorship.core.v1",
+  "word": "censorship",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "검열",
+    "accepted_meanings_ko": [
+      "검열",
+      "검열 제도",
+      "사전 검열",
+      "표현 통제",
+      "언론 검열"
+    ],
+    "excluded_meanings_ko": [
+      "공연",
+      "사냥",
+      "체포",
+      "연설",
+      "박수"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈsensərʃɪp",
+    "full_audio_asset_id": "assets/audio_tts/censorship/censorship.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈsen",
+        "cumulative_spelling": "cen",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈsensər",
+        "cumulative_spelling": "censor",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈsensərʃɪp",
+        "cumulative_spelling": "censorship",
+        "audio_asset_id": "assets/audio_tts/censorship/censorship.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/censorship/censorship.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "광장, 낮은 단 위에 빨간 목도리의 시인, 단 아래 귀 기울이는 사람들, 옆에 긴 장대 끝 검은 그물을 든 회색 제복 관리 → 시인이 시를 읊자 입에서 작은 새가 한 마리씩 날아 사람들 쪽으로 감 → 관리가 장대를 휘둘러 검은 그물로 가로막음 → 새들이 차례로 그물에 걸려 검게 물들고 날개를 접음, 사람들에게 닿은 새는 하나뿐 (화면이 다가감) → 시인은 입을 다묾 → 그물과 장대 쥔 손에 초록 윤곽 + \"검열\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "dan",
+          "crowd"
+        ],
+        "description_ko": "광장과 귀 기울이는 사람들",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "dan",
+          "crowd",
+          "poet",
+          "shut",
+          "b0",
+          "f0",
+          "f1",
+          "f2",
+          "f3",
+          "f4"
+        ],
+        "description_ko": "시를 읊는 시인과 입에서 나온 새들",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "dan",
+          "crowd",
+          "poet",
+          "shut",
+          "b0",
+          "f0",
+          "f1",
+          "f2",
+          "f3",
+          "f4",
+          "official",
+          "k0",
+          "k1",
+          "k2",
+          "k3",
+          "k4",
+          "link"
+        ],
+        "description_ko": "말이 사람들에게 닿기 전에 막는 그물과 관리",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12050,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "말이 닿기 전에 막는 검열!!!",
+    "anchor_group_id": "official"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "censorship",
+    "spelling_chunks": [
+      "cen",
+      "censor",
+      "censorship"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/censorship/censorship.master.svg",
+    "motionRecipePath": "motion_recipes/censorship.motion.json",
+    "audioSpecPath": "assets/audio_tts/censorship/censorship.full.mp3",
+    "assetStatus": "generated"
+  }
+}

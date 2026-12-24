@@ -1,0 +1,162 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.praise.core.v1",
+  "word": "praise",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "칭찬하다",
+    "accepted_meanings_ko": [
+      "칭찬하다",
+      "칭송하다",
+      "잘했다고 하다",
+      "추어올리다",
+      "찬사를 보내다"
+    ],
+    "excluded_meanings_ko": [
+      "격려하다",
+      "감탄하다",
+      "보상하다",
+      "감사하다",
+      "축하하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "preɪz",
+    "full_audio_asset_id": "assets/audio_tts/praise/praise.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "pr",
+        "cumulative_spelling": "pr",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "preɪ",
+        "cumulative_spelling": "prai",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "preɪz",
+        "cumulative_spelling": "praise",
+        "audio_asset_id": "assets/audio_tts/praise/praise.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/praise/praise.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈높이 거실: 여덟 살쯤 아이가 크레파스 풍경화를 두 손으로 들고 다가와 내밂 (어깨를 움츠리고 조심스레 올려다봄) → 그림을 크게 봄 (산 · 강 · 빨간 지붕 집) → 모두 멈추고 화면 아래 나의 말 \"정말 정성껏 그렸구나!\" → 내 오른손이 엄지를 척 세워 내밀고 다른 손이 어깨를 토닥임 → 아이 어깨가 쫙 펴지고 활짝 웃으며 그림을 가슴에 안음 (화면이 엄지손과 아이로 다가감) → 엄지손 핑크 → 초록 화살표 + \"칭찬하다\" → 아이 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "거실",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "그림을 안고 활짝 웃는 아이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "child",
+          "thumb",
+          "link"
+        ],
+        "description_ko": "엄지를 세운 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 16400,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "그림을 칭찬했어!!!",
+    "anchor_group_id": "thumb"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "praise",
+    "spelling_chunks": [
+      "pr",
+      "prai",
+      "praise"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/praise/praise.master.svg",
+    "motionRecipePath": "motion_recipes/praise.motion.json",
+    "audioSpecPath": "assets/audio_tts/praise/praise.full.mp3",
+    "assetStatus": "generated"
+  }
+}

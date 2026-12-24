@@ -1,0 +1,173 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.bilingual.core.v1",
+  "word": "bilingual",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "이중 언어를 쓰는",
+    "accepted_meanings_ko": [
+      "이중 언어를 쓰는",
+      "두 언어를 쓰는",
+      "이중 언어의",
+      "2개 국어를 하는",
+      "두 나라 말을 하는"
+    ],
+    "excluded_meanings_ko": [
+      "말이 많은",
+      "외국의",
+      "예의 바른",
+      "번역하다",
+      "유창한"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "baɪˈlɪŋɡwəl",
+    "full_audio_asset_id": "assets/audio_tts/bilingual/bilingual.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "baɪ",
+        "cumulative_spelling": "bi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "baɪˈlɪŋ",
+        "cumulative_spelling": "biling",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "baɪˈlɪŋɡwəl",
+        "cumulative_spelling": "bilingual",
+        "audio_asset_id": "assets/audio_tts/bilingual/bilingual.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/bilingual/bilingual.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "저녁 식탁, 가운데 아홉 살 아이 · 왼쪽 한국 할머니 · 오른쪽 금발 수염 할아버지 · 가운데 찌개 냄비 → 아이가 할머니 쪽으로 고개를 돌려 한글로 \"할머니, 이거 드세요\" → 할머니가 웃으며 끄덕 → 아이가 할아버지 쪽으로 돌려 알파벳으로 \"Grandpa, try this!\" → 할아버지 엄지 척 → 화면이 아이 얼굴로 다가가고 두 말풍선이 아이 입 하나에서 함께 뜸 → 양쪽 어른이 함께 웃음 → 아이 핑크 윤곽 → 아래 초록 막대 + \"이중 언어를 쓰는\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "table",
+          "pot"
+        ],
+        "description_ko": "저녁 식탁",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "table",
+          "pot",
+          "gma",
+          "gpa"
+        ],
+        "description_ko": "양쪽에 앉은 할머니와 할아버지",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "table",
+          "pot",
+          "gma",
+          "gpa",
+          "kid",
+          "b_ko",
+          "b_en",
+          "link"
+        ],
+        "description_ko": "한 입으로 한글과 영어를 함께 쓰는 아이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 18900,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "한 입으로 두 언어를, 이중 언어를 쓰는!!!",
+    "anchor_group_id": "kid"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "bilingual",
+    "spelling_chunks": [
+      "bi",
+      "biling",
+      "bilingual"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/bilingual/bilingual.master.svg",
+    "motionRecipePath": "motion_recipes/bilingual.motion.json",
+    "audioSpecPath": "assets/audio_tts/bilingual/bilingual.full.mp3",
+    "assetStatus": "generated"
+  }
+}

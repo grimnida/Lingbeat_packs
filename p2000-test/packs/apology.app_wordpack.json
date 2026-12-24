@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.apology.core.v1",
+  "word": "apology",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "사과",
+    "accepted_meanings_ko": [
+      "사과",
+      "사죄",
+      "양해를 구함",
+      "미안하다는 말",
+      "용서를 빎"
+    ],
+    "excluded_meanings_ko": [
+      "인사",
+      "용서",
+      "감사",
+      "변명",
+      "후회"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "əˈpɑːlədʒi",
+    "full_audio_asset_id": "assets/audio_tts/apology/apology.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ə",
+        "cumulative_spelling": "a",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "əˈpɑːl",
+        "cumulative_spelling": "apol",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "əˈpɑːlədʒi",
+        "cumulative_spelling": "apology",
+        "audio_asset_id": "assets/audio_tts/apology/apology.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/apology/apology.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "교실 통로 · 학생 A 가 지나가다 B 책상의 하늘색 필통을 쳐서 떨어뜨림 · 연필이 흩어짐 → A 가 멈추고 B 가 A 를 쳐다봄 → 모두 멈춤 · A 가 허리를 숙이며 \"미안해\" → A 가 연필을 주워 필통을 두 손으로 B 에게 내밂 → B 가 받으며 끄덕 (화면이 두 사람 사이로 다가감 · 흰 집중선) → 허리 숙인 A 상반신 초록 윤곽 + \"사과\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "B"
+        ],
+        "description_ko": "교실 책상에 앉은 B",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "B",
+          "case"
+        ],
+        "description_ko": "하늘색 필통",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "B",
+          "case",
+          "A_g",
+          "link"
+        ],
+        "description_ko": "허리 숙여 필통을 내미는 A — 사과",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12050,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "고개 숙인 사과!!!",
+    "anchor_group_id": "A_g"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "apology",
+    "spelling_chunks": [
+      "a",
+      "apol",
+      "apology"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/apology/apology.master.svg",
+    "motionRecipePath": "motion_recipes/apology.motion.json",
+    "audioSpecPath": "assets/audio_tts/apology/apology.full.mp3",
+    "assetStatus": "generated"
+  }
+}

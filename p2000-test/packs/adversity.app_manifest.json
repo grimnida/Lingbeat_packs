@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.adversity.core.v1",
+  "word": "adversity",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "adversity.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/adversity.motion.json",
+    "fallback_svg_path": "assets/images/adversity/adversity.master.svg",
+    "artboard": "adversity",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/adversity/adversity.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/adversity/adversity.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/adversity/adversity.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/adversity/adversity.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "adversity.app_wordpack.json",
+      "bytes": 4875,
+      "sha256": "0c716bbdc4d271a5fbe320aee2cf49df7caef0a8d8bef540b506b72dba3a8340"
+    }
+  ]
+}

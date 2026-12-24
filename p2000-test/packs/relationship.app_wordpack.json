@@ -1,0 +1,173 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.relationship.core.v1",
+  "word": "relationship",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "관계",
+    "accepted_meanings_ko": [
+      "관계",
+      "사이",
+      "관련",
+      "연관",
+      "유대"
+    ],
+    "excluded_meanings_ko": [
+      "대화",
+      "인사",
+      "이웃",
+      "연결",
+      "우정"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "rɪˈleɪʃnʃɪp",
+    "full_audio_asset_id": "assets/audio_tts/relationship/relationship.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "rɪ",
+        "cumulative_spelling": "re",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "rɪˈleɪ",
+        "cumulative_spelling": "rela",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "rɪˈleɪʃnʃɪp",
+        "cumulative_spelling": "relationship",
+        "audio_asset_id": "assets/audio_tts/relationship/relationship.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/relationship/relationship.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "낮 · 낮은 건물 두 채 옥상에 학생 한 명씩 (노랑 티 · 남색 티) · 두 옥상 사이는 빈 공중 → 노랑이 손을 흔들자 노랑 쪽 옥상 끝에서 널빤지 한 장이 쑥 → 남색이 공을 내밀자 남색 쪽에서 한 장 → 둘이 그림을 들어 보이자 양쪽에서 한 장씩 더 → 한 번 더 주고받자 가운데 마지막 널빤지가 딱 끼워져 다리가 이어짐 → 둘이 다리 가운데로 걸어와 손바닥을 마주침 (화면이 다가가 멈춤 · 흰 집중선) → 이어진 다리 위에 나란히 선 두 사람 → 두 사람과 다리 한 덩이 초록 윤곽 + \"관계\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bldg_a",
+          "bldg_b"
+        ],
+        "description_ko": "낮은 건물 두 채",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bldg_a",
+          "bldg_b"
+        ],
+        "description_ko": "주고받을 때마다 뻗어 이어진 널빤지 다리",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "bldg_a",
+          "bldg_b",
+          "pl0",
+          "pl1",
+          "pl2",
+          "pl3",
+          "pl4",
+          "yf",
+          "nf",
+          "link"
+        ],
+        "description_ko": "다리 가운데서 손바닥을 마주친 두 사람 = 관계",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "주고받으며 이어진 관계!!!",
+    "anchor_group_id": "pl4"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "relationship",
+    "spelling_chunks": [
+      "re",
+      "rela",
+      "relationship"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/relationship/relationship.master.svg",
+    "motionRecipePath": "motion_recipes/relationship.motion.json",
+    "audioSpecPath": "assets/audio_tts/relationship/relationship.full.mp3",
+    "assetStatus": "generated"
+  }
+}

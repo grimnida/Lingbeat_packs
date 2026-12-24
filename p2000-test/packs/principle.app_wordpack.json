@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.principle.core.v1",
+  "word": "principle",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "원리",
+    "accepted_meanings_ko": [
+      "원리",
+      "원칙",
+      "이치",
+      "기본 원리",
+      "작동 원리"
+    ],
+    "excluded_meanings_ko": [
+      "지렛대",
+      "균형",
+      "도구",
+      "들어 올리다",
+      "습관"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈprɪnsəpəl",
+    "full_audio_asset_id": "assets/audio_tts/principle/principle.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈprɪn",
+        "cumulative_spelling": "prin",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈprɪnsə",
+        "cumulative_spelling": "princi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈprɪnsəpəl",
+        "cumulative_spelling": "principle",
+        "audio_asset_id": "assets/audio_tts/principle/principle.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/principle/principle.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "놀이터 시소 · 한쪽에 큰 사람이 앉아 땅에 닿음 · 반대쪽 끝에 작은 아이 → 아이가 맨 끝으로 밀어 앉자 큰 사람 쪽이 스르르 들림 → 시소가 바래고 속에 받침점 세모 + 막대 선이 하얗게 빛남 → 그 선 모양이 부엌 내 손의 병따개로 미끄러져 겹침 · 뚜껑이 들림 → 가위로 미끄러져 겹침 · 두꺼운 종이를 자름 → 셋 속의 같은 모양이 함께 빛남 (흰 집중선) → 같은 박자로 까딱 → 세 짜임 선 초록 윤곽 + 아래 \"원리\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "놀이터 시소와 사람들",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "adult",
+          "kid"
+        ],
+        "description_ko": "부엌의 병따개 · 가위",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "adult",
+          "kid",
+          "saw1",
+          "op1",
+          "sc1",
+          "lv1",
+          "lv2",
+          "lv3",
+          "link"
+        ],
+        "description_ko": "세 물건 속 같은 받침점 + 막대 짜임",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11450,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "세 물건이 같은 원리!!!",
+    "anchor_group_id": "lv1"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "principle",
+    "spelling_chunks": [
+      "prin",
+      "princi",
+      "principle"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/principle/principle.master.svg",
+    "motionRecipePath": "motion_recipes/principle.motion.json",
+    "audioSpecPath": "assets/audio_tts/principle/principle.full.mp3",
+    "assetStatus": "generated"
+  }
+}

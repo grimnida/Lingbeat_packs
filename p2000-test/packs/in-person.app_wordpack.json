@@ -1,0 +1,164 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.in-person.core.v1",
+  "word": "in person",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adverb",
+    "core_meaning_ko": "직접",
+    "accepted_meanings_ko": [
+      "직접",
+      "몸소",
+      "실제로 만나",
+      "얼굴을 맞대고",
+      "직접 만나서"
+    ],
+    "excluded_meanings_ko": [
+      "미리",
+      "우연히",
+      "공개적으로",
+      "제시간에",
+      "차례로"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ɪn ˈpɜːrsən",
+    "full_audio_asset_id": "assets/audio_tts/in-person/in-person.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ɪn",
+        "cumulative_spelling": "in",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ɪn ˈpɜːr",
+        "cumulative_spelling": "in per",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ɪn ˈpɜːrsən",
+        "cumulative_spelling": "in person",
+        "audio_asset_id": "assets/audio_tts/in-person/in-person.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/in-person/in-person.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 내 방 책상, 세워 둔 태블릿 영상통화 화면 속 친구 (안경 · 줄무늬) 가 손을 흔듦 → 내 손끝이 화면에 닿자 유리에 톡 막힘 → 내 손이 태블릿 테두리를 잡아 문처럼 젖혀 엶, 화면이 문틀만큼 커짐 → 열린 문을 넘어가자 실물 크기 친구가 바로 앞에 있고 내 손과 친구 손이 짝 맞잡음 (화면이 맞잡은 손과 친구 얼굴로 다가감) · 뒤에 태블릿 문짝이 작게 남음 → 친구가 웃으며 몸을 흔듦 → 화면 아래 내 손 핑크 → 내 손에서 친구 쪽으로 초록 막대 + \"직접\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "내 방 책상",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "door"
+        ],
+        "description_ko": "열린 채 뒤에 남은 태블릿 문짝",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "door",
+          "friend",
+          "hand",
+          "link"
+        ],
+        "description_ko": "실물 친구와 맞잡은 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12900,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "화면 말고 직접 만났어!!!",
+    "anchor_group_id": "friend"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "in person",
+    "spelling_chunks": [
+      "in",
+      "in per",
+      "in person"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/in-person/in-person.master.svg",
+    "motionRecipePath": "motion_recipes/in-person.motion.json",
+    "audioSpecPath": "assets/audio_tts/in-person/in-person.full.mp3",
+    "assetStatus": "generated"
+  }
+}

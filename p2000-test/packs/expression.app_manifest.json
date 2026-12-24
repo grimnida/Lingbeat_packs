@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.expression.core.v1",
+  "word": "expression",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "expression.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/expression.motion.json",
+    "fallback_svg_path": "assets/images/expression/expression.master.svg",
+    "artboard": "expression",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/expression/expression.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/expression/expression.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/expression/expression.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/expression/expression.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "expression.app_wordpack.json",
+      "bytes": 4783,
+      "sha256": "e0dbd41a0fcb4c7227eb1f2f02e61dae0b73b906952005fb97ac7491b24a7a4c"
+    }
+  ]
+}

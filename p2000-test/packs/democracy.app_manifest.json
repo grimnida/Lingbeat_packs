@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.democracy.core.v1",
+  "word": "democracy",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "democracy.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/democracy.motion.json",
+    "fallback_svg_path": "assets/images/democracy/democracy.master.svg",
+    "artboard": "democracy",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/democracy/democracy.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/democracy/democracy.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/democracy/democracy.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/democracy/democracy.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "democracy.app_wordpack.json",
+      "bytes": 5310,
+      "sha256": "c57786c6a4a8c801babd9fe908cd28d56f2a3bfa7ecf0f8ca411447defa27d50"
+    }
+  ]
+}

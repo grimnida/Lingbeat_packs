@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.paralyze.core.v1",
+  "word": "paralyze",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "paralyze.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/paralyze.motion.json",
+    "fallback_svg_path": "assets/images/paralyze/paralyze.master.svg",
+    "artboard": "paralyze",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/paralyze/paralyze.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/paralyze/paralyze.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/paralyze/paralyze.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/paralyze/paralyze.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "paralyze.app_wordpack.json",
+      "bytes": 5008,
+      "sha256": "ecb82fb428559aa3f69d876f0cd734d882564cbdfff849796d1aac1ea04fa609"
+    }
+  ]
+}

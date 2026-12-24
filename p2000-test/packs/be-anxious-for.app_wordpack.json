@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.be-anxious-for.core.v1",
+  "word": "be anxious for",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "갈망하다",
+    "accepted_meanings_ko": [
+      "갈망하다",
+      "몹시 바라다",
+      "간절히 바라다",
+      "애타게 기다리다",
+      "열망하다"
+    ],
+    "excluded_meanings_ko": [
+      "기다리다",
+      "걱정하다",
+      "찾다",
+      "싫증 나다",
+      "자랑스러워하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "bi ˈæŋkʃəs fɔːr",
+    "full_audio_asset_id": "assets/audio_tts/be-anxious-for/be-anxious-for.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "bi",
+        "cumulative_spelling": "be",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "bi ˈæŋkʃəs",
+        "cumulative_spelling": "be anxious",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "bi ˈæŋkʃəs fɔːr",
+        "cumulative_spelling": "be anxious for",
+        "audio_asset_id": "assets/audio_tts/be-anxious-for/be-anxious-for.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/be-anxious-for/be-anxious-for.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "옆에서 본 집 대문 앞, 소년 (주황 윗옷) 이 문턱에 서 있고 길은 담 모퉁이에서 꺾여 그 너머가 안 보임 → 멈춤 · 말풍선 \"언제 오지…?\" → 두 발은 그대로인데 목이 쭉 늘어남: 위로 한 뼘 → 담 위로 모퉁이까지 → 모퉁이를 돌아 그 너머로 (가장 길게) · 얼굴은 눈을 크게 뜨고 앞만 봄 → 목 끝 얼굴과 저 멀리 작게 오는 배달 자전거의 상자 (화면이 다가감 · 흰 집중선) → 상자는 도착하지 않음 → 목 끝 얼굴 핑크 → 초록 화살표 + \"갈망하다\" → 멀리 있는 상자 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "wall"
+        ],
+        "description_ko": "대문 앞 소년과 담",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "wall",
+          "head"
+        ],
+        "description_ko": "쭉 늘어난 목",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "wall",
+          "head",
+          "body",
+          "nv",
+          "nh",
+          "nd",
+          "nj",
+          "nj2",
+          "bike",
+          "link"
+        ],
+        "description_ko": "목 끝 얼굴과 멀리 있는 상자",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 15700,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "택배를 갈망했어!!!",
+    "anchor_group_id": "bike"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "be anxious for",
+    "spelling_chunks": [
+      "be",
+      "be anxious",
+      "be anxious for"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/be-anxious-for/be-anxious-for.master.svg",
+    "motionRecipePath": "motion_recipes/be-anxious-for.motion.json",
+    "audioSpecPath": "assets/audio_tts/be-anxious-for/be-anxious-for.full.mp3",
+    "assetStatus": "generated"
+  }
+}

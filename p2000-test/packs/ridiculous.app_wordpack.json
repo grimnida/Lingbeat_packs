@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.ridiculous.core.v1",
+  "word": "ridiculous",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "우스꽝스러운",
+    "accepted_meanings_ko": [
+      "우스꽝스러운",
+      "터무니없는",
+      "어처구니없는",
+      "웃기는",
+      "말도 안 되는"
+    ],
+    "excluded_meanings_ko": [
+      "예의 바른",
+      "진지한",
+      "고마워하는",
+      "재미있는",
+      "용감한"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "rɪˈdɪkjələs",
+    "full_audio_asset_id": "assets/audio_tts/ridiculous/ridiculous.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "rɪ",
+        "cumulative_spelling": "ri",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "rɪˈdɪk",
+        "cumulative_spelling": "ridic",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "rɪˈdɪkjələs",
+        "cumulative_spelling": "ridiculous",
+        "audio_asset_id": "assets/audio_tts/ridiculous/ridiculous.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/ridiculous/ridiculous.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "생일 식탁, 작은 컵케이크 위 촛불 하나, 가족 셋이 박수 치고 꼬깔모자 소년이 앞에 앉아 있음 → 소년이 진지하게 일어나 벽의 빨간 소화기를 떼어 옴 → 컵케이크에 소화기를 쏨 → 하얀 거품이 컵케이크를 덮고 소년 자신도 머리부터 발끝까지 거품 눈사람이 됨 (꼬깔모자만 삐죽) → 거품 눈사람 소년과 거품 덮인 촛불 자리 (화면이 다가감) → 가족은 굳어 있음 → 소년 핑크 윤곽 → 소년 아래 초록 막대 + \"우스꽝스러운\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "family",
+          "table"
+        ],
+        "description_ko": "생일 식탁의 작은 촛불 하나와 가족",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "family",
+          "table",
+          "foam"
+        ],
+        "description_ko": "컵케이크로 쏟아지는 소화기 거품",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "family",
+          "table",
+          "foam",
+          "boy",
+          "link"
+        ],
+        "description_ko": "거품 눈사람이 된 소년",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "촛불 하나에 소화기, 우스꽝스러운!!!",
+    "anchor_group_id": "boy"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "ridiculous",
+    "spelling_chunks": [
+      "ri",
+      "ridic",
+      "ridiculous"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/ridiculous/ridiculous.master.svg",
+    "motionRecipePath": "motion_recipes/ridiculous.motion.json",
+    "audioSpecPath": "assets/audio_tts/ridiculous/ridiculous.full.mp3",
+    "assetStatus": "generated"
+  }
+}

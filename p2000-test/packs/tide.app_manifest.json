@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.tide.core.v1",
+  "word": "tide",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "tide.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/tide.motion.json",
+    "fallback_svg_path": "assets/images/tide/tide.master.svg",
+    "artboard": "tide",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/tide/tide.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/tide/tide.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/tide/tide.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/tide/tide.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "tide.app_wordpack.json",
+      "bytes": 4985,
+      "sha256": "be7a20c32dd759e534be1a10898faef1c84be5532cc696e38960af270fa3936d"
+    }
+  ]
+}

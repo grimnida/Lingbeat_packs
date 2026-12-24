@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.dialect.core.v1",
+  "word": "dialect",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "dialect.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/dialect.motion.json",
+    "fallback_svg_path": "assets/images/dialect/dialect.master.svg",
+    "artboard": "dialect",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/dialect/dialect.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/dialect/dialect.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/dialect/dialect.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/dialect/dialect.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "dialect.app_wordpack.json",
+      "bytes": 5115,
+      "sha256": "893b53e0eaf8ce9ed25ddd92fd76da3fef7416d9494573e604183c4f93973655"
+    }
+  ]
+}

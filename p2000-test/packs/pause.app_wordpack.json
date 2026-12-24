@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.pause.core.v1",
+  "word": "pause",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "잠시 멈추다",
+    "accepted_meanings_ko": [
+      "잠시 멈추다",
+      "잠깐 멈추다",
+      "잠깐 서다",
+      "일시 정지하다",
+      "멈칫하다"
+    ],
+    "excluded_meanings_ko": [
+      "멈추다",
+      "망설이다",
+      "얼어붙다",
+      "쉬다",
+      "기다리다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "pɔːz",
+    "full_audio_asset_id": "assets/audio_tts/pause/pause.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "p",
+        "cumulative_spelling": "p",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "pɔː",
+        "cumulative_spelling": "pau",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "pɔːz",
+        "cumulative_spelling": "pause",
+        "audio_asset_id": "assets/audio_tts/pause/pause.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/pause/pause.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "옆에서 본 공원 흙길: 주황 티셔츠에 노란 가방을 멘 소년이 통통 뛰어감 → 길가 덤불에서 바스락 → 소년이 한 발을 든 그 자세로 딱 섬 · 고개만 덤불 쪽으로 돌려 둘러봄 · 비둘기는 계속 남 (화면이 소년으로 다가감) → 소년이 다시 통통 뛰어감 · 선 자리에 발자국 한 쌍 · 참새가 덤불에서 날아감 → 소년 핑크 → 발자국에서 다시 내디딘 자리까지 초록 막대 + \"잠시 멈추다\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bush"
+        ],
+        "description_ko": "공원 흙길과 덤불",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bush",
+          "fpl",
+          "fpr"
+        ],
+        "description_ko": "멈췄던 자리의 발자국",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "bush",
+          "fpl",
+          "fpr",
+          "boy",
+          "link"
+        ],
+        "description_ko": "다시 뛰어가는 소년",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12600,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "뛰다가 잠시 멈추다!!!",
+    "anchor_group_id": "boy"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "pause",
+    "spelling_chunks": [
+      "p",
+      "pau",
+      "pause"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/pause/pause.master.svg",
+    "motionRecipePath": "motion_recipes/pause.motion.json",
+    "audioSpecPath": "assets/audio_tts/pause/pause.full.mp3",
+    "assetStatus": "generated"
+  }
+}

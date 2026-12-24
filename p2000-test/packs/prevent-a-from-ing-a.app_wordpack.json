@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.prevent-a-from-ing-a.core.v1",
+  "word": "prevent A from -ing",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "하지 못하게 막다",
+    "accepted_meanings_ko": [
+      "하지 못하게 막다",
+      "막다",
+      "못하게 하다",
+      "방지하다",
+      "가로막다",
+      "예방하다"
+    ],
+    "excluded_meanings_ko": [
+      "차단하다",
+      "보호하다",
+      "잠그다",
+      "멈추다",
+      "숨기다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "prɪˈvent eɪ frʌm ɪŋ",
+    "full_audio_asset_id": "assets/audio_tts/prevent-a-from-ing-a/prevent-a-from-ing-a.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "prɪˈvent",
+        "cumulative_spelling": "prevent",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "prɪˈvent eɪ frʌm",
+        "cumulative_spelling": "prevent A from",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "prɪˈvent eɪ frʌm ɪŋ",
+        "cumulative_spelling": "prevent A from -ing",
+        "audio_asset_id": "assets/audio_tts/prevent-a-from-ing-a/prevent-a-from-ing-a.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/prevent-a-from-ing-a/prevent-a-from-ing-a.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "옆에서 본 현관, 나무 현관문이 활짝 열려 있고 문 밖은 길 · 문 안쪽에 낮은 흰 안전문이 열린 채 · 거실 쪽에 빨간 공을 문 갈색 강아지 → 화면 아래 내 손이 흰 문을 찰칵 닫음 → 강아지가 공을 떨어뜨리고 현관 쪽으로 힘껏 달려와 뛰어오름 → 앞발이 흰 문 위에 탁 걸려 멈추고 몸은 문 안쪽에 그대로 (화면이 다가감) → 강아지가 앞발을 내리고 문 안쪽에 앉음 → 흰 문 핑크 → 흰 문에서 강아지로 초록 화살표 + \"하지 못하게 막다\" → 강아지 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "ent"
+        ],
+        "description_ko": "현관과 열린 문",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "ent",
+          "ball"
+        ],
+        "description_ko": "거실 바닥의 공",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "ent",
+          "ball",
+          "gate",
+          "dog",
+          "link"
+        ],
+        "description_ko": "닫힌 흰 안전문과 그 안쪽에 남은 강아지",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13500,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "강아지가 나가지 못하게 막다!!!",
+    "anchor_group_id": "gate"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "prevent A from -ing",
+    "spelling_chunks": [
+      "prevent",
+      "prevent A from",
+      "prevent A from -ing"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/prevent-a-from-ing-a/prevent-a-from-ing-a.master.svg",
+    "motionRecipePath": "motion_recipes/prevent-a-from-ing-a.motion.json",
+    "audioSpecPath": "assets/audio_tts/prevent-a-from-ing-a/prevent-a-from-ing-a.full.mp3",
+    "assetStatus": "generated"
+  }
+}

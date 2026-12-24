@@ -1,0 +1,171 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.grateful.core.v1",
+  "word": "grateful",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "감사하는",
+    "accepted_meanings_ko": [
+      "감사하는",
+      "고마워하는",
+      "고마운",
+      "감사한",
+      "감사해하는"
+    ],
+    "excluded_meanings_ko": [
+      "안도한",
+      "미안한",
+      "감동한",
+      "공손한",
+      "도움이 되는"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈɡreɪtfəl",
+    "full_audio_asset_id": "assets/audio_tts/grateful/grateful.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ɡreɪ",
+        "cumulative_spelling": "gra",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈɡreɪt",
+        "cumulative_spelling": "grate",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈɡreɪtfəl",
+        "cumulative_spelling": "grateful",
+        "audio_asset_id": "assets/audio_tts/grateful/grateful.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/grateful/grateful.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "비가 세차게 오는 지붕 없는 정류장, 교복 소녀가 가방을 머리에 이고 웅크림 → 뒤에서 할아버지가 큰 남색 우산을 씌워 빗줄기가 끊김 → 소녀가 위를 보고 갸웃하다 돌아보며 놀람 → 두 손을 가슴에 모으고 한 번 · 두 번 · 세 번째는 허리가 반으로 접힐 만큼 숙임, 가방이 바닥에 툭 (화면이 접힌 소녀로 다가감) → 소녀 핑크 윤곽 → 두 손에서 우산 손잡이까지 초록 막대 + \"감사하는\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "sign",
+          "rain_a"
+        ],
+        "description_ko": "비 오는 버스 정류장",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "sign",
+          "rain_a",
+          "grandpa",
+          "bag"
+        ],
+        "description_ko": "우산을 씌워 준 할아버지",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "sign",
+          "rain_a",
+          "grandpa",
+          "bag",
+          "g_fold",
+          "link"
+        ],
+        "description_ko": "두 손을 가슴에 모으고 깊이 숙인 소녀",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14000,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "우산을 씌워 줘서 정말 감사하는!!!",
+    "anchor_group_id": "g_fold"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "grateful",
+    "spelling_chunks": [
+      "gra",
+      "grate",
+      "grateful"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/grateful/grateful.master.svg",
+    "motionRecipePath": "motion_recipes/grateful.motion.json",
+    "audioSpecPath": "assets/audio_tts/grateful/grateful.full.mp3",
+    "assetStatus": "generated"
+  }
+}

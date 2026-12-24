@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.theory.core.v1",
+  "word": "theory",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "theory.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/theory.motion.json",
+    "fallback_svg_path": "assets/images/theory/theory.master.svg",
+    "artboard": "theory",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/theory/theory.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/theory/theory.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/theory/theory.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/theory/theory.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "theory.app_wordpack.json",
+      "bytes": 4899,
+      "sha256": "25ce832fd30b79ed015e447084743f8db3afaed531ee33adfb4c99af243f44bd"
+    }
+  ]
+}

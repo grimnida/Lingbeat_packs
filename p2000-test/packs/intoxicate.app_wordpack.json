@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.intoxicate.core.v1",
+  "word": "intoxicate",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "취하게 하다",
+    "accepted_meanings_ko": [
+      "취하게 하다",
+      "도취시키다",
+      "흠뻑 취하게 하다",
+      "정신을 흐리게 하다",
+      "홀리다"
+    ],
+    "excluded_meanings_ko": [
+      "끌어당기다",
+      "독을 먹이다",
+      "헷갈리게 하다",
+      "먹이다",
+      "냄새 맡다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ɪnˈtɑːksɪkeɪt",
+    "full_audio_asset_id": "assets/audio_tts/intoxicate/intoxicate.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ɪn",
+        "cumulative_spelling": "in",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ɪnˈtɑːksɪ",
+        "cumulative_spelling": "intoxi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ɪnˈtɑːksɪkeɪt",
+        "cumulative_spelling": "intoxicate",
+        "audio_asset_id": "assets/audio_tts/intoxicate/intoxicate.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/intoxicate/intoxicate.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "가까이 본 꽃밭, 큰 보라 꽃 (노란 꽃술) · 또렷한 꿀벌이 곧게 날아와 꽃에 앉음 → 꽃술에서 옅은 보라 향 안개가 피어 벌을 감싸고 벌이 머리를 묻음 → 떠오른 벌이 지그재그로 비틀거리며 남, 더듬이 늘어지고 눈이 반쯤 감김 → 가장 크게 기운 순간 (화면이 다가감 · 흰 집중선) → 이웃 잎에 털썩 앉아 흔들흔들, 뒤로 지그재그 자국 → 보라 꽃 핑크 → 꽃술에서 곧은 초록 화살표 + \"취하게 하다\" → 벌 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "leaf"
+        ],
+        "description_ko": "꽃밭의 잎",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "leaf",
+          "zz"
+        ],
+        "description_ko": "보라 꽃과 지그재그 비행 자국",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "leaf",
+          "zz",
+          "flower",
+          "bee",
+          "link"
+        ],
+        "description_ko": "꽃향기에 취해 잎에 털썩 앉은 벌",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13700,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "꽃향기가 벌을 취하게 하다!!!",
+    "anchor_group_id": "bee"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "intoxicate",
+    "spelling_chunks": [
+      "in",
+      "intoxi",
+      "intoxicate"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/intoxicate/intoxicate.master.svg",
+    "motionRecipePath": "motion_recipes/intoxicate.motion.json",
+    "audioSpecPath": "assets/audio_tts/intoxicate/intoxicate.full.mp3",
+    "assetStatus": "generated"
+  }
+}

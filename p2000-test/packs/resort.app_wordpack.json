@@ -1,0 +1,164 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.resort.core.v1",
+  "word": "resort",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "휴양지",
+    "accepted_meanings_ko": [
+      "휴양지",
+      "리조트",
+      "휴양 시설",
+      "관광지",
+      "피서지",
+      "유원지"
+    ],
+    "excluded_meanings_ko": [
+      "호텔",
+      "해변",
+      "섬",
+      "휴가",
+      "수영장"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "rɪˈzɔːrt",
+    "full_audio_asset_id": "assets/audio_tts/resort/resort.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "rɪ",
+        "cumulative_spelling": "re",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "rɪˈzɔːr",
+        "cumulative_spelling": "resor",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "rɪˈzɔːrt",
+        "cumulative_spelling": "resort",
+        "audio_asset_id": "assets/audio_tts/resort/resort.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/resort/resort.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 야자수 길, 화면 아래 내 손이 남색 여행 가방을 끌며 걸음 → 앞의 흰 아치 정문을 지남 → 화면이 위로 열리며 바닷가 단지가 한눈에: 가운데 파란 수영장 · 흰 선베드와 주황 파라솔 · 3층 흰 숙소 · 뒤로 모래사장과 바다 (화면이 다가감) → 선베드에 손님 둘이 편하게 누워 있고 물결만 살랑 → 단지 전체 초록 윤곽 + \"휴양지\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "야자수 길",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "야자수 길",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "complex",
+          "guests",
+          "wave",
+          "link"
+        ],
+        "description_ko": "수영장 · 숙소 · 선베드 · 바다가 함께 있는 바닷가 단지",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10250,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "쉬러 가는 곳, 휴양지!!!",
+    "anchor_group_id": "complex"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "resort",
+    "spelling_chunks": [
+      "re",
+      "resor",
+      "resort"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/resort/resort.master.svg",
+    "motionRecipePath": "motion_recipes/resort.motion.json",
+    "audioSpecPath": "assets/audio_tts/resort/resort.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.settle.core.v1",
+  "word": "settle",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "정착하다",
+    "accepted_meanings_ko": [
+      "정착하다",
+      "자리 잡다",
+      "눌러살다",
+      "정주하다",
+      "터를 잡다"
+    ],
+    "excluded_meanings_ko": [
+      "짓다",
+      "도착하다",
+      "설립하다",
+      "이사하다",
+      "머무르다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈsetl",
+    "full_audio_asset_id": "assets/audio_tts/settle/settle.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "se",
+        "cumulative_spelling": "se",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "set",
+        "cumulative_spelling": "set",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈsetl",
+        "cumulative_spelling": "settle",
+        "audio_asset_id": "assets/audio_tts/settle/settle.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/settle/settle.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "옆에서 본 넓은 옛 들판, 짐 보따리를 진 가족 셋 (아빠 · 엄마 · 아이) 이 왼쪽에서 걸어옴 → 천막을 치고 · 걷어 묶고 · 다시 걷기를 빠르게 두 번 → 강가 언덕에 닿음 → 짐을 털썩 내려놓음 → 나무 기둥 → 흙벽 → 초가집 · 앞에 밭 고랑과 새싹 · 빨랫줄 · 굴뚝 연기 (화면이 가족 · 집 · 밭으로 다가감) → 가족 핑크 → 가족에서 집 · 밭까지 초록 막대 + \"정착하다\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "넓은 옛 들판과 강",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "넓은 옛 들판과 강",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "fam",
+          "house",
+          "field",
+          "smoke",
+          "link"
+        ],
+        "description_ko": "집 앞에 선 가족과 초가집 · 밭",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 15200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "가족이 강가에 정착하다!!!",
+    "anchor_group_id": "fam"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "settle",
+    "spelling_chunks": [
+      "se",
+      "set",
+      "settle"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/settle/settle.master.svg",
+    "motionRecipePath": "motion_recipes/settle.motion.json",
+    "audioSpecPath": "assets/audio_tts/settle/settle.full.mp3",
+    "assetStatus": "generated"
+  }
+}

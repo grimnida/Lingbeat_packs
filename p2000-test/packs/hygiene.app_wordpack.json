@@ -1,0 +1,164 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.hygiene.core.v1",
+  "word": "hygiene",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "위생",
+    "accepted_meanings_ko": [
+      "위생",
+      "청결",
+      "위생 관리",
+      "개인위생",
+      "깨끗함"
+    ],
+    "excluded_meanings_ko": [
+      "요리",
+      "의약품",
+      "빨래",
+      "제복",
+      "운동"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈhaɪdʒiːn",
+    "full_audio_asset_id": "assets/audio_tts/hygiene/hygiene.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈhaɪ",
+        "cumulative_spelling": "hy",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈhaɪdʒiː",
+        "cumulative_spelling": "hygi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈhaɪdʒiːn",
+        "cumulative_spelling": "hygiene",
+        "audio_asset_id": "assets/audio_tts/hygiene/hygiene.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/hygiene/hygiene.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "정면 급식실 주방: 앞쪽에 반찬 통과 빈 식판 · 흰 조리복 조리사가 맨머리 · 맨손으로 들어옴 → 하늘색 머리망 모자를 써 머리카락을 다 넣음 → 마스크로 코와 입을 가림 → 세면대에서 비누 거품으로 손을 씻음 → 얇은 투명 장갑을 끼고 두 손을 들어 보임 (화면이 다가감) → 그 손으로 집게를 잡아 반찬을 담음 → 모자 · 마스크 · 장갑을 갖춘 조리사 상반신 초록 윤곽 + \"위생\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "food"
+        ],
+        "description_ko": "급식실 주방 · 반찬과 식판",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "food"
+        ],
+        "description_ko": "급식실 주방",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "food",
+          "cook",
+          "link"
+        ],
+        "description_ko": "모자 · 마스크 · 장갑을 갖춘 조리사",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11450,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "모자 · 마스크 · 장갑, 위생!!!",
+    "anchor_group_id": "cook"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "hygiene",
+    "spelling_chunks": [
+      "hy",
+      "hygi",
+      "hygiene"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/hygiene/hygiene.master.svg",
+    "motionRecipePath": "motion_recipes/hygiene.motion.json",
+    "audioSpecPath": "assets/audio_tts/hygiene/hygiene.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.suggest.core.v1",
+  "word": "suggest",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "제안하다",
+    "accepted_meanings_ko": [
+      "제안하다",
+      "제의하다",
+      "권하다",
+      "암시하다",
+      "시사하다"
+    ],
+    "excluded_meanings_ko": [
+      "추천하다",
+      "설득하다",
+      "제공하다",
+      "돕다",
+      "조언하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "səˈdʒest",
+    "full_audio_asset_id": "assets/audio_tts/suggest/suggest.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "sə",
+        "cumulative_spelling": "su",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "səˈdʒe",
+        "cumulative_spelling": "sugge",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "səˈdʒest",
+        "cumulative_spelling": "suggest",
+        "audio_asset_id": "assets/audio_tts/suggest/suggest.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/suggest/suggest.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "바람 부는 강가 돗자리에서 남학생이 도시락 통을 꺼내 놓음 · 여학생이 앉아 있음 → 바람에 앞 귀퉁이가 뒤집혀 도시락 통을 덮음 → 눌러 펴고 손을 떼자 또 뒤집힘 · 남학생이 어깨를 늘어뜨림 → 여학생이 \"바구니 올려 보면?\" → 빈 손바닥을 바구니 쪽으로 내밂 (화면이 다가감) → 남학생이 번갈아 보고 끄덕 → 스스로 바구니를 들어 귀퉁이에 올림 → 더 센 바람에도 귀퉁이가 판판함 → 여학생 핑크 → 초록 화살표 + \"제안하다\" → 바구니 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "grass",
+          "mat",
+          "flap"
+        ],
+        "description_ko": "바람 부는 강가 잔디와 하늘색 돗자리",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "grass",
+          "mat",
+          "flap",
+          "lun_o",
+          "lun_y"
+        ],
+        "description_ko": "돗자리 위 도시락 통 둘",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "grass",
+          "mat",
+          "flap",
+          "lun_o",
+          "lun_y",
+          "hb_re",
+          "b_re",
+          "basket",
+          "hg_pa",
+          "g_pa",
+          "link"
+        ],
+        "description_ko": "빈 손바닥을 내민 여학생과 귀퉁이에 올라앉은 피크닉 바구니",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 16200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "바구니를 올려 보자고 제안했어!!!",
+    "anchor_group_id": "basket"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "suggest",
+    "spelling_chunks": [
+      "su",
+      "sugge",
+      "suggest"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/suggest/suggest.master.svg",
+    "motionRecipePath": "motion_recipes/suggest.motion.json",
+    "audioSpecPath": "assets/audio_tts/suggest/suggest.full.mp3",
+    "assetStatus": "generated"
+  }
+}

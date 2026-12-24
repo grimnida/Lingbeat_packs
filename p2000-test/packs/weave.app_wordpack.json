@@ -1,0 +1,165 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.weave.core.v1",
+  "word": "weave",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "짜서 만들다",
+    "accepted_meanings_ko": [
+      "짜서 만들다",
+      "짜다",
+      "엮다",
+      "엮어 만들다",
+      "천을 짜다"
+    ],
+    "excluded_meanings_ko": [
+      "뜨개질하다",
+      "바느질하다",
+      "실을 잣다",
+      "묶다",
+      "감싸다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "wiːv",
+    "full_audio_asset_id": "assets/audio_tts/weave/weave.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "w",
+        "cumulative_spelling": "w",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "wiː",
+        "cumulative_spelling": "wea",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "wiːv",
+        "cumulative_spelling": "weave",
+        "audio_asset_id": "assets/audio_tts/weave/weave.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/weave/weave.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 책상 위 작은 네모 나무 틀에 미색 세로 실만 → 내 오른손이 주황 털실 막대를 세로 실 사이로 통과시키고 왼손이 나무 빗으로 톡 눌러 내림 → 한 줄 → 여러 줄 → 촘촘한 천 한 장 (화면이 다가감) → 두 손이 천을 한 장으로 들어 올림 → 내 손 핑크 → 초록 화살표 + \"짜서 만들다\" → 천 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "loom"
+        ],
+        "description_ko": "나무 틀의 세로 실",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "loom",
+          "cloth"
+        ],
+        "description_ko": "짜이는 천",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "loom",
+          "lift",
+          "link"
+        ],
+        "description_ko": "두 손으로 든 천 한 장",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13700,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "실로 천을 짜서 만들다!!!",
+    "anchor_group_id": "lift"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "weave",
+    "spelling_chunks": [
+      "w",
+      "wea",
+      "weave"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/weave/weave.master.svg",
+    "motionRecipePath": "motion_recipes/weave.motion.json",
+    "audioSpecPath": "assets/audio_tts/weave/weave.full.mp3",
+    "assetStatus": "generated"
+  }
+}

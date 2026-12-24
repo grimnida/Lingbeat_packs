@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.count-on.core.v1",
+  "word": "count on",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "count-on.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/count-on.motion.json",
+    "fallback_svg_path": "assets/images/count-on/count-on.master.svg",
+    "artboard": "count-on",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/count-on/count-on.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/count-on/count-on.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/count-on/count-on.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/count-on/count-on.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "count-on.app_wordpack.json",
+      "bytes": 5030,
+      "sha256": "f4a73b30da0d487e3f0604ba83d4103d044ab89d5da7fbb8c4cde5844eceb0bb"
+    }
+  ]
+}

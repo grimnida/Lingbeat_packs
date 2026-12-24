@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.friction.core.v1",
+  "word": "friction",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "마찰",
+    "accepted_meanings_ko": [
+      "마찰",
+      "마찰력",
+      "비벼짐",
+      "저항",
+      "마찰 저항"
+    ],
+    "excluded_meanings_ko": [
+      "브레이크",
+      "중력",
+      "압력",
+      "미끄러짐",
+      "밀기"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈfrɪkʃən",
+    "full_audio_asset_id": "assets/audio_tts/friction/friction.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈfrɪk",
+        "cumulative_spelling": "fric",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈfrɪkʃ",
+        "cumulative_spelling": "frict",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈfrɪkʃən",
+        "cumulative_spelling": "friction",
+        "audio_asset_id": "assets/audio_tts/friction/friction.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/friction/friction.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "바닥 높이에서 본 거실, 왼쪽은 반들반들한 마루 · 오른쪽은 털이 거친 카펫 → 내 손이 두꺼운 사전을 마루에 놓고 오른쪽으로 툭 밂 → 책이 마루 위를 쭉 미끄러짐 (속도 줄 셋) → 카펫에 올라서자 밑면과 털이 비벼지며 털이 왼쪽으로 눕고 주황 열 줄이 피어오름 · 책이 느려지다 카펫 가운데서 멈춤 (화면이 맞닿은 띠로 다가감) → 누운 털 자국이 머묾 → 맞닿은 띠 초록 윤곽 + \"마찰\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "hand"
+        ],
+        "description_ko": "거실 마루와 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "hand",
+          "book"
+        ],
+        "description_ko": "미끄러진 두꺼운 사전",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "hand",
+          "book",
+          "carpetL",
+          "heat",
+          "link"
+        ],
+        "description_ko": "책 밑면과 비벼져 누운 카펫 털 · 열 줄",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11650,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "털과 비벼지는 마찰!!!",
+    "anchor_group_id": "carpetL"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "friction",
+    "spelling_chunks": [
+      "fric",
+      "frict",
+      "friction"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/friction/friction.master.svg",
+    "motionRecipePath": "motion_recipes/friction.motion.json",
+    "audioSpecPath": "assets/audio_tts/friction/friction.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.assessment.core.v1",
+  "word": "assessment",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "평가",
+    "accepted_meanings_ko": [
+      "평가",
+      "판단",
+      "사정",
+      "감정",
+      "평가하기"
+    ],
+    "excluded_meanings_ko": [
+      "시험",
+      "측정",
+      "비교",
+      "결정",
+      "검사"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "əˈsɛsmənt",
+    "full_audio_asset_id": "assets/audio_tts/assessment/assessment.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ə",
+        "cumulative_spelling": "as",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "əˈsɛs",
+        "cumulative_spelling": "asses",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "əˈsɛsmənt",
+        "cumulative_spelling": "assessment",
+        "audio_asset_id": "assets/audio_tts/assessment/assessment.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/assessment/assessment.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "교실 과학 전시 책상: 아이스크림 막대 아치 다리 모형 · 옆에 칸 셋 흰 판 (칸 앞 전구 · 다리 · 별 그림, 칸은 빔) · 남색 카디건 선생님 → 선생님이 몸을 숙여 다리를 살피고 검지로 다리 위를 살짝 눌러 봄 (핑크 점선 시선) → 판의 칸이 하나씩 파란 막대로 채워짐 (반보다 조금 더 · 그보다 조금 더 · 딱 반, 셋째가 가장 크게 딱) (다 채운 판과 다리가 한 화면 · 흰 집중선) → 선생님이 차분히 섬 → 다 채운 판 초록 윤곽 + \"평가\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "desk",
+          "bridge",
+          "t_hold"
+        ],
+        "description_ko": "과학 전시 책상 · 다리 모형 · 선생님",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "desk",
+          "bridge",
+          "t_hold",
+          "rubric"
+        ],
+        "description_ko": "빈 칸 셋 판",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "desk",
+          "bridge",
+          "t_hold",
+          "rubric",
+          "bar0",
+          "bar1",
+          "bar2",
+          "link"
+        ],
+        "description_ko": "살펴본 만큼 채운 막대 셋 (평가)",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11550,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "살펴보고 매긴 평가!!!",
+    "anchor_group_id": "rubric"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "assessment",
+    "spelling_chunks": [
+      "as",
+      "asses",
+      "assessment"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/assessment/assessment.master.svg",
+    "motionRecipePath": "motion_recipes/assessment.motion.json",
+    "audioSpecPath": "assets/audio_tts/assessment/assessment.full.mp3",
+    "assetStatus": "generated"
+  }
+}

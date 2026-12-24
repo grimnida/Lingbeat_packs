@@ -1,0 +1,176 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.anxiety.core.v1",
+  "word": "anxiety",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "불안감",
+    "accepted_meanings_ko": [
+      "불안감",
+      "불안",
+      "염려",
+      "걱정",
+      "초조함",
+      "긴장"
+    ],
+    "excluded_meanings_ko": [
+      "두려움",
+      "스트레스",
+      "수치심",
+      "분노",
+      "시험"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "æŋˈzaɪəti",
+    "full_audio_asset_id": "assets/audio_tts/anxiety/anxiety.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "æŋ",
+        "cumulative_spelling": "anx",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "æŋˈzaɪə",
+        "cumulative_spelling": "anxie",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "æŋˈzaɪəti",
+        "cumulative_spelling": "anxiety",
+        "audio_asset_id": "assets/audio_tts/anxiety/anxiety.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/anxiety/anxiety.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "시험 날 교실: 감독 선생님이 시험지를 나눠 주며 다가옴 · 가운데 소년 → 소년 손의 연필이 달달 떨림 → 가슴 앞 쿵쿵 선 · 이마에 땀방울 하나 둘 → 시험지가 바로 앞까지 옴 · 의자가 덜덜 → 시험지가 소년 책상에 탁 놓이는 순간 떨림 · 땀 · 쿵쿵이 가장 커짐 (화면이 소년으로 다가감) → 움츠린 어깨 · 떨리는 손 · 진땀 → 소년 몸 초록 윤곽 + \"불안감\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "stu1",
+          "teacher",
+          "paper"
+        ],
+        "description_ko": "시험 날 교실 · 감독 선생님 · 시험지",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "stu1",
+          "teacher",
+          "paper",
+          "boy"
+        ],
+        "description_ko": "가운데 자리의 소년",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "stu1",
+          "teacher",
+          "paper",
+          "boy",
+          "sw0",
+          "sw1",
+          "sw2",
+          "beat",
+          "link"
+        ],
+        "description_ko": "떨리고 땀 흘리며 가슴이 쿵쿵 뛰는 소년",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10250,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "시험 앞 불안감!!!",
+    "anchor_group_id": "boy"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "anxiety",
+    "spelling_chunks": [
+      "anx",
+      "anxie",
+      "anxiety"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/anxiety/anxiety.master.svg",
+    "motionRecipePath": "motion_recipes/anxiety.motion.json",
+    "audioSpecPath": "assets/audio_tts/anxiety/anxiety.full.mp3",
+    "assetStatus": "generated"
+  }
+}

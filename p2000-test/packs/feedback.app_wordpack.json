@@ -1,0 +1,173 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.feedback.core.v1",
+  "word": "feedback",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "피드백",
+    "accepted_meanings_ko": [
+      "피드백",
+      "의견",
+      "반응",
+      "평가",
+      "지적"
+    ],
+    "excluded_meanings_ko": [
+      "충고",
+      "점수",
+      "논평",
+      "답장",
+      "수정"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈfiːdbæk",
+    "full_audio_asset_id": "assets/audio_tts/feedback/feedback.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "fiː",
+        "cumulative_spelling": "fee",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈfiːd",
+        "cumulative_spelling": "feed",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈfiːdbæk",
+        "cumulative_spelling": "feedback",
+        "audio_asset_id": "assets/audio_tts/feedback/feedback.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/feedback/feedback.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 미술실 책상: 내 손이 크레파스로 집 그림을 막 끝냄 (창문 없음) → 내 두 손이 그림을 맞은편 선생님께 내밂 → 선생님이 그림을 들여다보며 노란 쪽지 3장 (동그라미 · 네모 점선 · 엄지 그림) 을 톡 톡 톡 붙임 → 선생님이 쪽지 붙은 그림을 내 쪽으로 다시 밀어 줌 · 내 손에 돌아옴 (화면이 쪽지 3장으로 다가감 · 흰 집중선) → 내 손이 쪽지가 가리킨 빈 벽에 창문을 그림 → 그림 위 쪽지 3장에 초록 윤곽 + \"피드백\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "t_push",
+          "draw_f"
+        ],
+        "description_ko": "미술실 책상 · 선생님 · 돌아온 그림",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "t_push",
+          "draw_f",
+          "hand_l",
+          "hand_r"
+        ],
+        "description_ko": "그림을 든 내 두 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "t_push",
+          "draw_f",
+          "hand_l",
+          "hand_r",
+          "note_thumb",
+          "note_circle",
+          "note_box",
+          "link"
+        ],
+        "description_ko": "그림 위에 붙어 돌아온 쪽지 3장 — 피드백",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11450,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "쪽지로 받은 피드백!!!",
+    "anchor_group_id": "note_thumb"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "feedback",
+    "spelling_chunks": [
+      "fee",
+      "feed",
+      "feedback"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/feedback/feedback.master.svg",
+    "motionRecipePath": "motion_recipes/feedback.motion.json",
+    "audioSpecPath": "assets/audio_tts/feedback/feedback.full.mp3",
+    "assetStatus": "generated"
+  }
+}

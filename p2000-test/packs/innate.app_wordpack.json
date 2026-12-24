@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.innate.core.v1",
+  "word": "innate",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "타고난",
+    "accepted_meanings_ko": [
+      "타고난",
+      "선천적인",
+      "태어날 때부터의",
+      "천부적인",
+      "본래의"
+    ],
+    "excluded_meanings_ko": [
+      "배운",
+      "서투른",
+      "어린",
+      "젖은",
+      "용감한"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ɪˈneɪt",
+    "full_audio_asset_id": "assets/audio_tts/innate/innate.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ɪ",
+        "cumulative_spelling": "in",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ɪˈneɪ",
+        "cumulative_spelling": "inna",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ɪˈneɪt",
+        "cumulative_spelling": "innate",
+        "audio_asset_id": "assets/audio_tts/innate/innate.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/innate/innate.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "연못 위로 뻗은 나뭇가지 끝 둥지에서 알 하나가 흔들림 → 알이 깨지며 새끼 오리가 껍데기 윗반쪽을 모자처럼 쓴 채 둥지에서 미끄러져 물로 들어감 → 물에 닿자마자 물갈퀴를 저어 반듯이 떠서 나아감 → 모두 멈춤 (화면이 새끼 오리로 다가감) → 새끼 오리에 핑크 윤곽 → 새끼에서 둥지 속 껍데기 쪽으로 초록 막대 + \"타고난\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "deep",
+          "pond",
+          "branch"
+        ],
+        "description_ko": "연못과 나뭇가지 위 둥지",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "deep",
+          "pond",
+          "branch",
+          "shell"
+        ],
+        "description_ko": "둥지에 남은 알껍데기",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "deep",
+          "pond",
+          "branch",
+          "shell",
+          "swim",
+          "link"
+        ],
+        "description_ko": "껍데기를 쓴 채 헤엄치는 새끼 오리",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11600,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "배우지 않고 날 때부터, 타고난!!!",
+    "anchor_group_id": "swim"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "innate",
+    "spelling_chunks": [
+      "in",
+      "inna",
+      "innate"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/innate/innate.master.svg",
+    "motionRecipePath": "motion_recipes/innate.motion.json",
+    "audioSpecPath": "assets/audio_tts/innate/innate.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.reap.core.v1",
+  "word": "reap",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "거두다",
+    "accepted_meanings_ko": [
+      "거두다",
+      "수확하다",
+      "거둬들이다",
+      "얻다",
+      "거두어들이다"
+    ],
+    "excluded_meanings_ko": [
+      "자르다",
+      "모으다",
+      "기르다",
+      "심다",
+      "나르다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "riːp",
+    "full_audio_asset_id": "assets/audio_tts/reap/reap.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "r",
+        "cumulative_spelling": "r",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "riː",
+        "cumulative_spelling": "rea",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "riːp",
+        "cumulative_spelling": "reap",
+        "audio_asset_id": "assets/audio_tts/reap/reap.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/reap/reap.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 한 뼘짜리 흙 자리, 내 손가락이 밀 씨앗 한 알을 꾹 심음 · 오른손 옆에 낫 → 흙 자리에서 밀 한 그루가 쑥쑥 솟아 내 키보다 높게 자라 이삭이 누렇게 익음 → 오른손이 낫을 쥐고 왼팔을 벌림 → 낫이 밑동을 싹 한 번 벰 → 밀알과 밀대가 내 품으로 쏟아져 안기고 넘쳐 발밑까지 산처럼 쌓임, 팔이 무게로 처짐 (화면이 다가감 · 노랑 집중선) → 밀 더미와 씨앗을 심었던 흙 자리의 작은 구멍이 한 화면 → 낫 쥔 손 핑크 → 곧은 초록 화살표 + \"거두다\" → 밀 더미 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "soil"
+        ],
+        "description_ko": "씨앗을 심었던 흙 자리",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "soil",
+          "arm"
+        ],
+        "description_ko": "벌린 왼팔",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "soil",
+          "arm",
+          "hand",
+          "pile",
+          "link"
+        ],
+        "description_ko": "낫 쥔 오른손과 품을 넘쳐 쌓인 밀 더미",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12900,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "씨앗 한 알에서 밀 산을 거두다!!!",
+    "anchor_group_id": "pile"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "reap",
+    "spelling_chunks": [
+      "r",
+      "rea",
+      "reap"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/reap/reap.master.svg",
+    "motionRecipePath": "motion_recipes/reap.motion.json",
+    "audioSpecPath": "assets/audio_tts/reap/reap.full.mp3",
+    "assetStatus": "generated"
+  }
+}

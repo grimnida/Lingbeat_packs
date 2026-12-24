@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.guilty.core.v1",
+  "word": "guilty",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "가책을 느끼는",
+    "accepted_meanings_ko": [
+      "가책을 느끼는",
+      "죄책감이 드는",
+      "양심에 찔리는",
+      "미안한",
+      "죄를 지은 듯한"
+    ],
+    "excluded_meanings_ko": [
+      "부끄러운",
+      "슬픈",
+      "긴장한",
+      "질투하는",
+      "자신 있는"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈɡɪlti",
+    "full_audio_asset_id": "assets/audio_tts/guilty/guilty.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈɡɪ",
+        "cumulative_spelling": "gu",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈɡɪl",
+        "cumulative_spelling": "guil",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈɡɪlti",
+        "cumulative_spelling": "guilty",
+        "audio_asset_id": "assets/audio_tts/guilty/guilty.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/guilty/guilty.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "부엌: 주황 티의 내가 동생 몫 딸기 케이크를 몰래 다 먹음 → 동생이 들어와 빈 접시를 보고 울먹 → 내 등 위에 케이크 조각이 퐁 생겨 바위만 한 케이크 덩어리로 커짐, 무릎이 굽고 고개가 눌림 (화면이 등 위 케이크 바위와 굽은 몸으로 다가감 · 보라 세로줄) → 동생은 그냥 울고 있음 → 나 핑크 윤곽 → 내 몸에서 케이크 바위까지 초록 막대 + \"가책을 느끼는\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "table",
+          "plate"
+        ],
+        "description_ko": "부엌 식탁과 빈 접시",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "table",
+          "plate",
+          "sib"
+        ],
+        "description_ko": "빈 접시를 보고 울먹이는 동생",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "table",
+          "plate",
+          "sib",
+          "me",
+          "rock",
+          "link"
+        ],
+        "description_ko": "등 위 케이크 바위에 눌려 몸이 굽은 나",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11600,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "동생 케이크를 먹어서 가책을 느끼는!!!",
+    "anchor_group_id": "rock"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "guilty",
+    "spelling_chunks": [
+      "gu",
+      "guil",
+      "guilty"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/guilty/guilty.master.svg",
+    "motionRecipePath": "motion_recipes/guilty.motion.json",
+    "audioSpecPath": "assets/audio_tts/guilty/guilty.full.mp3",
+    "assetStatus": "generated"
+  }
+}

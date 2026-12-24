@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.lively.core.v1",
+  "word": "lively",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "활기 넘치는",
+    "accepted_meanings_ko": [
+      "활기 넘치는",
+      "활기찬",
+      "생기 있는",
+      "북적이는",
+      "떠들썩한"
+    ],
+    "excluded_meanings_ko": [
+      "조용한",
+      "붐비는",
+      "축제 같은",
+      "화려한",
+      "시끄러운"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈlaɪvli",
+    "full_audio_asset_id": "assets/audio_tts/lively/lively.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈlaɪ",
+        "cumulative_spelling": "li",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈlaɪv",
+        "cumulative_spelling": "live",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈlaɪvli",
+        "cumulative_spelling": "lively",
+        "audio_asset_id": "assets/audio_tts/lively/lively.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/lively/lively.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "이른 토요일 갈림길, 왼쪽 · 오른쪽 골목 모두 셔터가 내려진 빈 길, 바구니 든 소녀가 서 있음 → 오른쪽 골목에 작은 트럭이 들어와 첫 천막을 폄 → 노랑 · 파랑 · 주황 천막 줄, 과일 · 빵 · 꽃 상자, 오가는 사람 · 뛰는 아이 · 기타 치는 사람으로 단계마다 더 가득해짐 → 왼쪽 빈 골목과 오른쪽 가득한 장터가 나란히 (화면이 다가감) → 소녀가 오른쪽 장터로 들어감 → 장터 핑크 윤곽 → 장터 아래 초록 막대 + \"활기 넘치는\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "left",
+          "right"
+        ],
+        "description_ko": "셔터 내린 빈 골목 두 갈래",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "left",
+          "right",
+          "girl"
+        ],
+        "description_ko": "천막과 상자가 펼쳐진 오른쪽 골목",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "left",
+          "right",
+          "girl",
+          "tent",
+          "goods",
+          "crowd",
+          "guitar",
+          "link"
+        ],
+        "description_ko": "사람 · 아이 · 기타 소리로 북적이는 장터",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13800,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "텅 빈 골목이 북적북적, 활기 넘치는!!!",
+    "anchor_group_id": "crowd"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "lively",
+    "spelling_chunks": [
+      "li",
+      "live",
+      "lively"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/lively/lively.master.svg",
+    "motionRecipePath": "motion_recipes/lively.motion.json",
+    "audioSpecPath": "assets/audio_tts/lively/lively.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.revise.core.v1",
+  "word": "revise",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "수정하다",
+    "accepted_meanings_ko": [
+      "수정하다",
+      "고치다",
+      "개정하다",
+      "바로잡다",
+      "손보다"
+    ],
+    "excluded_meanings_ko": [
+      "그리다",
+      "지우다",
+      "수리하다",
+      "설계하다",
+      "재다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "rɪˈvaɪz",
+    "full_audio_asset_id": "assets/audio_tts/revise/revise.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "rɪ",
+        "cumulative_spelling": "re",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "rɪˈvaɪ",
+        "cumulative_spelling": "revi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "rɪˈvaɪz",
+        "cumulative_spelling": "revise",
+        "audio_asset_id": "assets/audio_tts/revise/revise.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/revise/revise.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 책상 위 모눈종이, 연필로 그린 나무 의자 그림 — 뒤 다리 하나만 짧아 한쪽으로 기울어 바닥선과 틈 → 내 검지가 그 짧은 다리를 톡 짚음 → 연필 꼭지 지우개로 그 다리만 쓱쓱 지움 → 연필이 바닥까지 곧은 새 다리를 그리고 의자가 스르르 반듯하게 섬 → 반듯한 의자 그림 (흰 집중선) · 나머지 세 다리와 등받이는 그대로 → 연필 쥔 내 손 핑크 → 초록 화살표 + \"수정하다\" → 의자 그림 전체 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "paper",
+          "floor"
+        ],
+        "description_ko": "책상 위 모눈종이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "paper",
+          "floor"
+        ],
+        "description_ko": "바닥선",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "paper",
+          "floor",
+          "chair",
+          "nleg",
+          "hand",
+          "link"
+        ],
+        "description_ko": "새 다리를 그려 반듯해진 의자 그림과 연필 쥔 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14000,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "의자 그림을 수정하다!!!",
+    "anchor_group_id": "chair"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "revise",
+    "spelling_chunks": [
+      "re",
+      "revi",
+      "revise"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/revise/revise.master.svg",
+    "motionRecipePath": "motion_recipes/revise.motion.json",
+    "audioSpecPath": "assets/audio_tts/revise/revise.full.mp3",
+    "assetStatus": "generated"
+  }
+}

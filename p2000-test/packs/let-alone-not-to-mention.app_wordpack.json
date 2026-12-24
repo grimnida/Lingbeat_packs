@@ -1,0 +1,165 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.let-alone-not-to-mention.core.v1",
+  "word": "let alone",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adverb",
+    "core_meaning_ko": "~은커녕",
+    "accepted_meanings_ko": [
+      "~은커녕",
+      "~는커녕",
+      "~은 말할 것도 없고",
+      "~은 고사하고",
+      "하물며",
+      "~은 물론"
+    ],
+    "excluded_meanings_ko": [
+      "실패하다",
+      "포기하다",
+      "비교하다",
+      "오르다",
+      "심지어"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "let əˈloʊn",
+    "full_audio_asset_id": "assets/audio_tts/let-alone-not-to-mention/let-alone-not-to-mention.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "let",
+        "cumulative_spelling": "let",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "let ə",
+        "cumulative_spelling": "let a",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "let əˈloʊn",
+        "cumulative_spelling": "let alone",
+        "audio_asset_id": "assets/audio_tts/let-alone-not-to-mention/let-alone-not-to-mention.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/let-alone-not-to-mention/let-alone-not-to-mention.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "빙판 위, 펭귄 앞에 발바닥만 한 작은 물웅덩이 → 펭귄이 날개를 퍼덕이며 폴짝 건너뛰려 함 → 건너지 못하고 웅덩이에 첨벙 배를 깔고 주저앉음 → 화면이 뒤로 천천히 물러나며 펭귄 뒤로 빙산과 빙산 사이 아주 넓은 바다 틈이 드러남 → 웅덩이 속 펭귄과 거대한 바다 틈이 한 화면 (주황 톱니) → 펭귄이 틈 쪽을 돌아보고 어깨가 처짐 → 작은 웅덩이 핑크 → 웅덩이와 바다 틈 사이 초록 막대 + \"~은커녕\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "빙판",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "plook"
+        ],
+        "description_ko": "틈 쪽을 돌아보는 펭귄",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "plook",
+          "puddle",
+          "gap",
+          "link"
+        ],
+        "description_ko": "작은 웅덩이와 멀리 빙산 사이 넓은 바다 틈",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13400,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "웅덩이도 못 건너는데 바다는커녕!!!",
+    "anchor_group_id": "puddle"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "let alone",
+    "spelling_chunks": [
+      "let",
+      "let a",
+      "let alone"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/let-alone-not-to-mention/let-alone-not-to-mention.master.svg",
+    "motionRecipePath": "motion_recipes/let-alone-not-to-mention.motion.json",
+    "audioSpecPath": "assets/audio_tts/let-alone-not-to-mention/let-alone-not-to-mention.full.mp3",
+    "assetStatus": "generated"
+  }
+}

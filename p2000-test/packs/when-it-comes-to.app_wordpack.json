@@ -1,0 +1,171 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.when-it-comes-to.core.v1",
+  "word": "when it comes to",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "phrase",
+    "core_meaning_ko": "~에 관해서라면",
+    "accepted_meanings_ko": [
+      "~에 관해서라면",
+      "~에 관해서는",
+      "~라면",
+      "~에 대해 말하자면",
+      "~의 경우라면"
+    ],
+    "excluded_meanings_ko": [
+      "~덕분에",
+      "~로 말하자면",
+      "~대신에",
+      "~에도 불구하고",
+      "~때문에"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "wen ɪt kʌmz tuː",
+    "full_audio_asset_id": "assets/audio_tts/when-it-comes-to/when-it-comes-to.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "wen",
+        "cumulative_spelling": "when",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "wen ɪt kʌmz",
+        "cumulative_spelling": "when it comes",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "wen ɪt kʌmz tuː",
+        "cumulative_spelling": "when it comes to",
+        "audio_asset_id": "assets/audio_tts/when-it-comes-to/when-it-comes-to.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/when-it-comes-to/when-it-comes-to.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "빈 강당: 세 구역 둥근 판 (농구공 · 붓 · 음표) 가장자리에 친구 → 판이 움직여 농구공 구역이 발밑에 → 어깨가 처지고 작아짐 → 붓 구역 → 그대로 작고 처짐 → 음표 구역이 천천히 와서 철컥 → 친구가 기타 든 거인으로 쑥쑥 자라 줄을 크게 침 · 창문이 부르르 (화면이 다가감) → 다른 두 구역 회색 → 친구 핑크 → 친구에서 음표 구역까지 초록 막대 + \"~에 관해서라면\" → 음표 구역 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "win0",
+          "win1"
+        ],
+        "description_ko": "강당과 세 구역 둥근 판",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "win0",
+          "win1",
+          "disc"
+        ],
+        "description_ko": "음표 구역",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "win0",
+          "win1",
+          "disc",
+          "music",
+          "giant",
+          "omk",
+          "link"
+        ],
+        "description_ko": "음표 구역에서 거인이 된 기타 든 친구",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14700,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "음악에 관해서라면 최고!!!",
+    "anchor_group_id": "giant"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "when it comes to",
+    "spelling_chunks": [
+      "when",
+      "when it comes",
+      "when it comes to"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/when-it-comes-to/when-it-comes-to.master.svg",
+    "motionRecipePath": "motion_recipes/when-it-comes-to.motion.json",
+    "audioSpecPath": "assets/audio_tts/when-it-comes-to/when-it-comes-to.full.mp3",
+    "assetStatus": "generated"
+  }
+}

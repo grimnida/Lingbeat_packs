@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.depress.core.v1",
+  "word": "depress",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "우울하게 하다",
+    "accepted_meanings_ko": [
+      "우울하게 하다",
+      "낙담시키다",
+      "기운 빠지게 하다",
+      "우울하다",
+      "침울하게 하다"
+    ],
+    "excluded_meanings_ko": [
+      "지루하게 하다",
+      "겁주다",
+      "실망시키다",
+      "짜증나게 하다",
+      "놀라게 하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "dɪˈpres",
+    "full_audio_asset_id": "assets/audio_tts/depress/depress.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "dɪ",
+        "cumulative_spelling": "de",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "dɪˈpr",
+        "cumulative_spelling": "depr",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "dɪˈpres",
+        "cumulative_spelling": "depress",
+        "audio_asset_id": "assets/audio_tts/depress/depress.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/depress/depress.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "거실, 노랑 티 소년이 소파에 꼿꼿이 앉아 콧노래 → 리모컨으로 TV 를 켬 — 연기 나는 굴뚝 · 쓰레기 더미 · 아래로 꺾인 빨간 꺾은선의 잿빛 뉴스 → 화면에서 잿빛 먹구름이 빠져나와 소년 머리 위에 내려앉으며 소년이 소파 속으로 눌려 파묻힘 (화면이 다가감) → 구름에서 잿빛 비 → TV 화면 핑크 → 초록 화살표 + \"우울하게 하다\" → 소년 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "sofa"
+        ],
+        "description_ko": "거실 소파",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "sofa",
+          "tv"
+        ],
+        "description_ko": "잿빛 뉴스가 나오는 TV",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "sofa",
+          "tv",
+          "boy",
+          "cloud",
+          "link"
+        ],
+        "description_ko": "먹구름에 눌려 소파에 파묻힌 소년",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12800,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "잿빛 뉴스가 소년을 우울하게 했어!!!",
+    "anchor_group_id": "boy"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "depress",
+    "spelling_chunks": [
+      "de",
+      "depr",
+      "depress"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/depress/depress.master.svg",
+    "motionRecipePath": "motion_recipes/depress.motion.json",
+    "audioSpecPath": "assets/audio_tts/depress/depress.full.mp3",
+    "assetStatus": "generated"
+  }
+}

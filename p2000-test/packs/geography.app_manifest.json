@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.geography.core.v1",
+  "word": "geography",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "geography.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/geography.motion.json",
+    "fallback_svg_path": "assets/images/geography/geography.master.svg",
+    "artboard": "geography",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/geography/geography.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/geography/geography.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/geography/geography.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/geography/geography.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "geography.app_wordpack.json",
+      "bytes": 4630,
+      "sha256": "158289f31b7cdb047fc577d45c621f48be1b8bcd1bd419d415aeff9adcd4956e"
+    }
+  ]
+}

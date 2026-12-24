@@ -1,0 +1,162 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.principal.core.v1",
+  "word": "principal",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "교장",
+    "accepted_meanings_ko": [
+      "교장",
+      "교장 선생님",
+      "학교장",
+      "교장님"
+    ],
+    "excluded_meanings_ko": [
+      "선생님",
+      "아나운서",
+      "학생",
+      "코치",
+      "시장"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈprɪnsəpl",
+    "full_audio_asset_id": "assets/audio_tts/principal/principal.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈprɪn",
+        "cumulative_spelling": "prin",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈprɪnsə",
+        "cumulative_spelling": "princi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈprɪnsəpl",
+        "cumulative_spelling": "principal",
+        "audio_asset_id": "assets/audio_tts/principal/principal.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/principal/principal.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "운동장에서 본 2층 학교 건물 (창 여섯, 닫힘) → 지붕 뒤에서 흰머리 · 넥타이 · 정장의 나이 든 어른이 건물만 한 크기로 천천히 일어섬 (차분한 얼굴) → 두 팔로 건물을 감싸고 손의 작은 금빛 종을 흔듦 → 여섯 창이 동시에 열리고 교복 입은 얼굴들 (화면이 다가감) → 그 어른 초록 윤곽 + \"교장\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "운동장",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "b1"
+        ],
+        "description_ko": "창이 열린 2층 학교 건물과 학생 얼굴들",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "b1",
+          "pr",
+          "link"
+        ],
+        "description_ko": "학교 건물을 품고 종을 든 그 어른",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10650,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "학교를 품은 교장!!!",
+    "anchor_group_id": "pr"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "principal",
+    "spelling_chunks": [
+      "prin",
+      "princi",
+      "principal"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/principal/principal.master.svg",
+    "motionRecipePath": "motion_recipes/principal.motion.json",
+    "audioSpecPath": "assets/audio_tts/principal/principal.full.mp3",
+    "assetStatus": "generated"
+  }
+}

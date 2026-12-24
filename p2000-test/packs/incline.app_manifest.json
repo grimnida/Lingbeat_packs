@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.incline.core.v1",
+  "word": "incline",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "incline.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/incline.motion.json",
+    "fallback_svg_path": "assets/images/incline/incline.master.svg",
+    "artboard": "incline",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/incline/incline.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/incline/incline.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/incline/incline.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/incline/incline.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "incline.app_wordpack.json",
+      "bytes": 5037,
+      "sha256": "0d18fa656741e10f06bd8ce9f1a97c00a972df45419772079832f2d5a08c4cb8"
+    }
+  ]
+}

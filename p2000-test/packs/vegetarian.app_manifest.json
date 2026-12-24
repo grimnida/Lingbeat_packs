@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.vegetarian.core.v1",
+  "word": "vegetarian",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "vegetarian.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/vegetarian.motion.json",
+    "fallback_svg_path": "assets/images/vegetarian/vegetarian.master.svg",
+    "artboard": "vegetarian",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/vegetarian/vegetarian.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/vegetarian/vegetarian.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/vegetarian/vegetarian.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/vegetarian/vegetarian.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "vegetarian.app_wordpack.json",
+      "bytes": 4965,
+      "sha256": "2d8ea49f973d695ec87c0439f3c43d22252b2951edcb19fa3e4a6a249f104beb"
+    }
+  ]
+}

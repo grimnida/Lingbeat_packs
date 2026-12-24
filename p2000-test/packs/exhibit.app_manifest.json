@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.exhibit.core.v1",
+  "word": "exhibit",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "exhibit.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/exhibit.motion.json",
+    "fallback_svg_path": "assets/images/exhibit/exhibit.master.svg",
+    "artboard": "exhibit",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/exhibit/exhibit.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/exhibit/exhibit.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/exhibit/exhibit.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/exhibit/exhibit.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "exhibit.app_wordpack.json",
+      "bytes": 4745,
+      "sha256": "a85f7eb7385338d11e17d0a98a30739bab0985b975b06d8f2fcb0a18083e36f7"
+    }
+  ]
+}

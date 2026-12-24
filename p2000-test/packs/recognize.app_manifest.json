@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.recognize.core.v1",
+  "word": "recognize",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "recognize.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/recognize.motion.json",
+    "fallback_svg_path": "assets/images/recognize/recognize.master.svg",
+    "artboard": "recognize",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/recognize/recognize.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/recognize/recognize.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/recognize/recognize.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/recognize/recognize.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "recognize.app_wordpack.json",
+      "bytes": 4911,
+      "sha256": "cbbe0678fe13dd4393748b7473d3123362763278e4a7c93cb71aec62d35ef0c7"
+    }
+  ]
+}

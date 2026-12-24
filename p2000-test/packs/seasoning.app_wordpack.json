@@ -1,0 +1,173 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.seasoning.core.v1",
+  "word": "seasoning",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "양념",
+    "accepted_meanings_ko": [
+      "양념",
+      "조미료",
+      "향신료",
+      "양념 가루",
+      "간"
+    ],
+    "excluded_meanings_ko": [
+      "소스",
+      "밀가루",
+      "재료",
+      "설탕",
+      "요리법"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈsiːzənɪŋ",
+    "full_audio_asset_id": "assets/audio_tts/seasoning/seasoning.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "siː",
+        "cumulative_spelling": "sea",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈsiːzən",
+        "cumulative_spelling": "season",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈsiːzənɪŋ",
+        "cumulative_spelling": "seasoning",
+        "audio_asset_id": "assets/audio_tts/seasoning/seasoning.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/seasoning/seasoning.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "식탁: 흰 그릇의 수프가 완전히 회색 · 김도 없음 · 아이가 숟가락을 든 채 시무룩 · 식탁 앞쪽에 빨간 가루가 담긴 파란 단지 → 흰 모자 요리사가 와서 가루 한 꼬집을 수프 위에서 톡 떨어뜨림 → 가루가 닿자 수프가 주황으로 진해지고 김이 확 피어오름 (화면이 그릇으로 다가감) → 김 한 줄기가 아이 코에 닿음 · 아이가 눈을 동그랗게 뜨고 한 숟갈 → 양념 단지 초록 윤곽 + \"양념\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "child_w",
+          "table",
+          "bowl_g"
+        ],
+        "description_ko": "식탁 위 수프 그릇과 숟가락을 든 아이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "child_w",
+          "table",
+          "bowl_g",
+          "chef"
+        ],
+        "description_ko": "가루 한 꼬집을 집은 요리사",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "child_w",
+          "table",
+          "chef",
+          "bowl_o",
+          "steam",
+          "pot",
+          "link"
+        ],
+        "description_ko": "식탁 위 빨간 가루가 담긴 양념 단지",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11150,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "한 꼬집의 양념!!!",
+    "anchor_group_id": "pot"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "seasoning",
+    "spelling_chunks": [
+      "sea",
+      "season",
+      "seasoning"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/seasoning/seasoning.master.svg",
+    "motionRecipePath": "motion_recipes/seasoning.motion.json",
+    "audioSpecPath": "assets/audio_tts/seasoning/seasoning.full.mp3",
+    "assetStatus": "generated"
+  }
+}

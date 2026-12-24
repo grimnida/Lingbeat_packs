@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.medieval.core.v1",
+  "word": "medieval",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "medieval.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/medieval.motion.json",
+    "fallback_svg_path": "assets/images/medieval/medieval.master.svg",
+    "artboard": "medieval",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/medieval/medieval.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/medieval/medieval.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/medieval/medieval.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/medieval/medieval.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "medieval.app_wordpack.json",
+      "bytes": 4920,
+      "sha256": "2300486b81664bb153e141543fc6be5d68e37739e89e79fccae18553599b7d6e"
+    }
+  ]
+}

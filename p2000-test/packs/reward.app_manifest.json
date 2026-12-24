@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.reward.core.v1",
+  "word": "reward",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "reward.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/reward.motion.json",
+    "fallback_svg_path": "assets/images/reward/reward.master.svg",
+    "artboard": "reward",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/reward/reward.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/reward/reward.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/reward/reward.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/reward/reward.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "reward.app_wordpack.json",
+      "bytes": 4550,
+      "sha256": "c3ee3717486a0a7bc4bf4b7f57910d6921206c9b2ba6a783e1abc2d1e74fb51e"
+    }
+  ]
+}

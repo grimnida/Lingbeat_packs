@@ -1,0 +1,165 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.look-forward-to-ing.core.v1",
+  "word": "look forward to -ing",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "기대하다",
+    "accepted_meanings_ko": [
+      "기대하다",
+      "고대하다",
+      "손꼽아 기다리다",
+      "학수고대하다",
+      "기다려지다"
+    ],
+    "excluded_meanings_ko": [
+      "기다리다",
+      "예상하다",
+      "지켜보다",
+      "환영하다",
+      "바라다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "lʊk ˈfɔːrwərd tə",
+    "full_audio_asset_id": "assets/audio_tts/look-forward-to-ing/look-forward-to-ing.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "lʊk",
+        "cumulative_spelling": "look",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "lʊk ˈfɔːrwərd tə",
+        "cumulative_spelling": "look forward to",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "lʊk ˈfɔːrwərd tə ɪŋ",
+        "cumulative_spelling": "look forward to -ing",
+        "audio_asset_id": "assets/audio_tts/look-forward-to-ing/look-forward-to-ing.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/look-forward-to-ing/look-forward-to-ing.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "공항 큰 유리창 앞, 빨간 옷 소년이 할머니와 함께 찍은 사진을 쥐고 섬 · 창밖 하늘 멀리 비행기 점 → 소년 눈에서 핑크 점선이 비행기에 닿아 머묾 → 비행기가 조금씩 커질 때마다 몸이 들뜸: 까치발 · 어깨 들썩 → 두 손을 유리에 대고 몸 앞으로 → 발 동동 · 얼굴 활짝 → 가장 들뜬 자세와 아직 하늘에 있는 비행기 (화면이 다가감 · 노랑 집중선 · 반짝임) → 소년 얼굴 핑크 → 눈에서 유리창 너머 비행기까지 초록 화살표 + \"기대하다\" → 비행기 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "window"
+        ],
+        "description_ko": "공항 유리창",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "window"
+        ],
+        "description_ko": "공항 유리창",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "window",
+          "boy",
+          "plane",
+          "link"
+        ],
+        "description_ko": "들뜬 소년과 아직 하늘에서 다가오는 비행기",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13700,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "할머니 오시는 걸 기대해!!!",
+    "anchor_group_id": "plane"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "look forward to -ing",
+    "spelling_chunks": [
+      "look",
+      "look forward to",
+      "look forward to -ing"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/look-forward-to-ing/look-forward-to-ing.master.svg",
+    "motionRecipePath": "motion_recipes/look-forward-to-ing.motion.json",
+    "audioSpecPath": "assets/audio_tts/look-forward-to-ing/look-forward-to-ing.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.dialect.core.v1",
+  "word": "dialect",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "사투리",
+    "accepted_meanings_ko": [
+      "사투리",
+      "방언",
+      "지역 말",
+      "마을 말투",
+      "지방 말"
+    ],
+    "excluded_meanings_ko": [
+      "억양",
+      "언어",
+      "발음",
+      "속어",
+      "번역"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈdaɪəlekt",
+    "full_audio_asset_id": "assets/audio_tts/dialect/dialect.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈdaɪ",
+        "cumulative_spelling": "di",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈdaɪə",
+        "cumulative_spelling": "dia",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈdaɪəlekt",
+        "cumulative_spelling": "dialect",
+        "audio_asset_id": "assets/audio_tts/dialect/dialect.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/dialect/dialect.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "강 하나를 사이에 두고 왼쪽 뾰족한 산마을 · 오른쪽 바닷가 마을 · 가운데 다리 위에서 내 손이 옥수수 하나를 들고 양쪽 끝에 그 마을 사람이 하나씩 → 내가 옥수수를 높이 들어 보임 → 산마을 사람 입에서 말이 뾰족뾰족 산등성이 모양 리본으로 흘러나와 옥수수 위에 걸림 → 바닷가 사람 입에서 같은 옥수수를 두고 말이 출렁이는 파도 모양 리본으로 흘러나와 나란히 걸림 (두 리본과 옥수수로 다가감 · 흰 집중선) → 두 리본 초록 윤곽 + 사이에 \"사투리\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "mvil",
+          "svil",
+          "bridge"
+        ],
+        "description_ko": "산마을과 바닷가 마을 · 다리",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "mvil",
+          "svil",
+          "bridge",
+          "man",
+          "wom",
+          "hand"
+        ],
+        "description_ko": "두 마을 사람과 옥수수를 든 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "mvil",
+          "svil",
+          "bridge",
+          "man",
+          "wom",
+          "hand",
+          "rpeak",
+          "rwave",
+          "link"
+        ],
+        "description_ko": "같은 옥수수를 두고 땅 모양대로 다른 두 리본 말 — 사투리",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "마을마다 다른 사투리!!!",
+    "anchor_group_id": "rpeak"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "dialect",
+    "spelling_chunks": [
+      "di",
+      "dia",
+      "dialect"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/dialect/dialect.master.svg",
+    "motionRecipePath": "motion_recipes/dialect.motion.json",
+    "audioSpecPath": "assets/audio_tts/dialect/dialect.full.mp3",
+    "assetStatus": "generated"
+  }
+}

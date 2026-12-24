@@ -1,0 +1,164 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.manuscript.core.v1",
+  "word": "manuscript",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "원고",
+    "accepted_meanings_ko": [
+      "원고",
+      "원고 뭉치",
+      "필사본",
+      "초고",
+      "손으로 쓴 원고"
+    ],
+    "excluded_meanings_ko": [
+      "책",
+      "문서",
+      "일기",
+      "편지",
+      "신문"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈmænjəskrɪpt",
+    "full_audio_asset_id": "assets/audio_tts/manuscript/manuscript.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈmæn",
+        "cumulative_spelling": "man",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈmænjə",
+        "cumulative_spelling": "manu",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈmænjəskrɪpt",
+        "cumulative_spelling": "manuscript",
+        "audio_asset_id": "assets/audio_tts/manuscript/manuscript.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/manuscript/manuscript.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 책상: 손글씨 줄이 빼곡한 종이 여러 장이 흩어짐 (빨간 고친 자국) · 내 오른손에 만년필 · 한쪽에 표지 있는 두꺼운 책 → 마지막 장 끝에 마침표를 콕 찍고 펜을 내려놓음 → 두 손이 흩어진 종이를 한 장씩 모아 톡톡 쳐 가지런히 · 큰 검은 집게로 딸깍 묶어 두툼한 한 뭉치 → 뭉치로 화면이 다가감 (흰 집중선) → 손이 뭉치를 책 옆에 나란히 놓음 → 뭉치 초록 윤곽 + \"원고\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "book"
+        ],
+        "description_ko": "책상과 표지 있는 책",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "book"
+        ],
+        "description_ko": "흩어진 손글씨 종이와 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "book",
+          "bundle",
+          "link"
+        ],
+        "description_ko": "집게로 묶은 손글씨 종이 뭉치",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10650,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "책이 되기 전의 원고!!!",
+    "anchor_group_id": "bundle"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "manuscript",
+    "spelling_chunks": [
+      "man",
+      "manu",
+      "manuscript"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/manuscript/manuscript.master.svg",
+    "motionRecipePath": "motion_recipes/manuscript.motion.json",
+    "audioSpecPath": "assets/audio_tts/manuscript/manuscript.full.mp3",
+    "assetStatus": "generated"
+  }
+}

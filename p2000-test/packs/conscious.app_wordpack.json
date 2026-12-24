@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.conscious.core.v1",
+  "word": "conscious",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "의식적인",
+    "accepted_meanings_ko": [
+      "의식적인",
+      "의식하는",
+      "알고 있는",
+      "자각하는",
+      "깨어 있는",
+      "일부러 하는"
+    ],
+    "excluded_meanings_ko": [
+      "조심스러운",
+      "집중한",
+      "느린",
+      "자동의",
+      "긴장한"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈkɑːnʃəs",
+    "full_audio_asset_id": "assets/audio_tts/conscious/conscious.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈkɑːn",
+        "cumulative_spelling": "con",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈkɑːnʃ",
+        "cumulative_spelling": "consci",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈkɑːnʃəs",
+        "cumulative_spelling": "conscious",
+        "audio_asset_id": "assets/audio_tts/conscious/conscious.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/conscious/conscious.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "노란 셔츠 소년이 길을 걸음, 유리공 머리 안 작은 운전석에서 작은 소년이 자동 레버를 켠 채 졸고 큰 몸은 저절로 터벅터벅 → 앞에 물웅덩이 → 작은 소년이 번쩍 깨어 레버를 딸깍 내리고 운전대를 두 손으로 꺾음 → 큰 발이 웅덩이 바로 앞에서 옆으로 비켜 디딤 (화면이 머릿속 운전대와 큰 발로 다가감) → 운전대 잡은 작은 소년 핑크 윤곽 → 작은 소년과 큰 발 사이 초록 막대 + \"의식적인\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "pud"
+        ],
+        "description_ko": "길과 물웅덩이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "pud",
+          "boys",
+          "glass",
+          "lever"
+        ],
+        "description_ko": "유리공 머리 소년과 머릿속 운전석 레버",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "pud",
+          "boys",
+          "glass",
+          "lever",
+          "drv",
+          "wheel",
+          "link"
+        ],
+        "description_ko": "깨어 운전대를 잡은 작은 소년 — 몸이 웅덩이를 비켜 디딤",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13000,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "깨어서 직접 알아차리는, 의식적인!!!",
+    "anchor_group_id": "drv"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "conscious",
+    "spelling_chunks": [
+      "con",
+      "consci",
+      "conscious"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/conscious/conscious.master.svg",
+    "motionRecipePath": "motion_recipes/conscious.motion.json",
+    "audioSpecPath": "assets/audio_tts/conscious/conscious.full.mp3",
+    "assetStatus": "generated"
+  }
+}

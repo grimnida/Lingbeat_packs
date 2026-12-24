@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.in-search-of.core.v1",
+  "word": "in search of",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adverb",
+    "core_meaning_ko": "~을 찾아서",
+    "accepted_meanings_ko": [
+      "~을 찾아서",
+      "~을 찾아",
+      "~을 찾으러",
+      "~을 구하러",
+      "~을 찾는 중"
+    ],
+    "excluded_meanings_ko": [
+      "찾아내다",
+      "헤매다",
+      "따라가다",
+      "가는 길에",
+      "이끌다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ɪn ˈsɝːtʃ əv",
+    "full_audio_asset_id": "assets/audio_tts/in-search-of/in-search-of.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ɪn",
+        "cumulative_spelling": "in",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ɪn ˈsɝːtʃ",
+        "cumulative_spelling": "in search",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ɪn ˈsɝːtʃ əv",
+        "cumulative_spelling": "in search of",
+        "audio_asset_id": "assets/audio_tts/in-search-of/in-search-of.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/in-search-of/in-search-of.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "연못가 풀밭, 갈색 어미 오리와 노란 새끼 넷 · 오른쪽 위 멀리 물가 갈대 수풀 → 어미 부리 끝에 작은 빨간 불이 켜지고 부리를 땅에 대고 좌우로 쓸어 봄 (금속 탐지기처럼) → 무리가 한 줄로 부리를 땅에 대고 쓸며 나아가고 부리 불이 삑삑 점점 빨리 깜빡임 · 두 번 방향을 틀어 물가 쪽으로 → 가장 빨리 깜빡이는 순간 모두 멈춤 (화면이 부리와 수풀로 다가감) · 수풀은 아직 한 걸음 앞 → 오리 무리 핑크 → 어미 부리에서 수풀까지 초록 막대 + \"~을 찾아서\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "연못가 풀밭과 멀리 물가 갈대 수풀",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "pond",
+          "reeds"
+        ],
+        "description_ko": "한 줄로 따라가는 새끼 오리 넷",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "pond",
+          "reeds",
+          "kids",
+          "mom",
+          "light",
+          "link"
+        ],
+        "description_ko": "부리 끝 불을 깜빡이며 땅을 쓸어 가는 어미 오리",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13000,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "먹이를 찾아서 나아가!!!",
+    "anchor_group_id": "mom"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "in search of",
+    "spelling_chunks": [
+      "in",
+      "in search",
+      "in search of"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/in-search-of/in-search-of.master.svg",
+    "motionRecipePath": "motion_recipes/in-search-of.motion.json",
+    "audioSpecPath": "assets/audio_tts/in-search-of/in-search-of.full.mp3",
+    "assetStatus": "generated"
+  }
+}

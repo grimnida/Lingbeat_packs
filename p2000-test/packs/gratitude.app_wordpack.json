@@ -1,0 +1,204 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.gratitude.core.v1",
+  "word": "gratitude",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "감사",
+    "accepted_meanings_ko": [
+      "감사",
+      "고마움",
+      "감사하는 마음",
+      "사의"
+    ],
+    "excluded_meanings_ko": [
+      "존경",
+      "친절",
+      "안도",
+      "사과",
+      "충성"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈɡrætɪtuːd",
+    "full_audio_asset_id": "assets/audio_tts/gratitude/gratitude.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈɡræt",
+        "cumulative_spelling": "grat",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈɡrætɪ",
+        "cumulative_spelling": "grati",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈɡrætɪtuːd",
+        "cumulative_spelling": "gratitude",
+        "audio_asset_id": "assets/audio_tts/gratitude/gratitude.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/gratitude/gratitude.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "낮은 시점 마당 흙길: 개미 20마리가 갈라진 틈 앞에서 막혀 우왕좌왕 → 화면 위에서 내 손이 아이스크림 막대를 틈 위에 다리로 놓고 비킴 → 개미들이 막대를 건넘 → 건넌 개미들이 내 쪽으로 돌아서 앞쪽부터 파도처럼 차례로 고개 숙여 절함 (화면이 다가감) → 절한 개미 줄 초록 윤곽 + \"감사\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "crack"
+        ],
+        "description_ko": "마당 흙길의 갈라진 틈",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "crack",
+          "stick",
+          "antw_e",
+          "antw_j",
+          "antw_o",
+          "antw_t",
+          "antw_d",
+          "antw_i",
+          "antw_n",
+          "antw_s",
+          "antw_c",
+          "antw_h",
+          "antw_m",
+          "antw_r",
+          "antw_b",
+          "antw_g",
+          "antw_l",
+          "antw_q",
+          "antw_a",
+          "antw_f",
+          "antw_k",
+          "antw_p"
+        ],
+        "description_ko": "틈 위에 놓인 막대 다리와 건넌 개미들",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "crack",
+          "stick",
+          "antb_e",
+          "antb_j",
+          "antb_o",
+          "antb_t",
+          "antb_d",
+          "antb_i",
+          "antb_n",
+          "antb_s",
+          "antb_c",
+          "antb_h",
+          "antb_m",
+          "antb_r",
+          "antb_b",
+          "antb_g",
+          "antb_l",
+          "antb_q",
+          "antb_a",
+          "antb_f",
+          "antb_k",
+          "antb_p",
+          "link"
+        ],
+        "description_ko": "건넌 개미들이 모두 내 쪽으로 고개 숙여 절함 — 고마움",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11250,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "도와준 손에 감사!!!",
+    "anchor_group_id": "antb_e"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "gratitude",
+    "spelling_chunks": [
+      "grat",
+      "grati",
+      "gratitude"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/gratitude/gratitude.master.svg",
+    "motionRecipePath": "motion_recipes/gratitude.motion.json",
+    "audioSpecPath": "assets/audio_tts/gratitude/gratitude.full.mp3",
+    "assetStatus": "generated"
+  }
+}

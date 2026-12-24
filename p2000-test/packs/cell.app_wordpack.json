@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.cell.core.v1",
+  "word": "cell",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "세포",
+    "accepted_meanings_ko": [
+      "세포",
+      "식물 세포",
+      "생명의 단위"
+    ],
+    "excluded_meanings_ko": [
+      "현미경",
+      "벌집",
+      "씨앗",
+      "거품",
+      "조직"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "sel",
+    "full_audio_asset_id": "assets/audio_tts/cell/cell.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "se",
+        "cumulative_spelling": "ce",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "sel",
+        "cumulative_spelling": "cel",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "sel",
+        "cumulative_spelling": "cell",
+        "audio_asset_id": "assets/audio_tts/cell/cell.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/cell/cell.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 과학실: 내 손이 브로콜리 줄기를 얇게 저밈 → 유리판을 현미경에 끼움 → 둥근 시야가 흐림 → 초점 손잡이를 돌리자 벽돌처럼 빽빽한 작은 방들 (방마다 점) 이 또렷해짐 → 가운데 방 하나로 다가감 (흰 집중선) → 그 방이 잘록해지며 둘로 나뉨 → 왼쪽 방 초록 윤곽 + \"세포\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "mic",
+          "vin",
+          "mask"
+        ],
+        "description_ko": "현미경 둥근 시야",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "mic",
+          "vin",
+          "mask",
+          "cr"
+        ],
+        "description_ko": "나뉜 방 오른쪽",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "mic",
+          "vin",
+          "mask",
+          "cr",
+          "cl",
+          "link"
+        ],
+        "description_ko": "나뉜 방 왼쪽 하나 — 살아 있는 몸의 작은 방",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 9850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "살아 있는 작은 방, 세포!!!",
+    "anchor_group_id": "cl"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "cell",
+    "spelling_chunks": [
+      "ce",
+      "cel",
+      "cell"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/cell/cell.master.svg",
+    "motionRecipePath": "motion_recipes/cell.motion.json",
+    "audioSpecPath": "assets/audio_tts/cell/cell.full.mp3",
+    "assetStatus": "generated"
+  }
+}

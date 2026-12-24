@@ -1,0 +1,175 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.appropriate.core.v1",
+  "word": "appropriate",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "적절한",
+    "accepted_meanings_ko": [
+      "적절한",
+      "알맞은",
+      "적합한",
+      "어울리는",
+      "딱 맞는"
+    ],
+    "excluded_meanings_ko": [
+      "따뜻한",
+      "긴",
+      "마른",
+      "쓸모 있는",
+      "엄격한"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "əˈproʊpriət",
+    "full_audio_asset_id": "assets/audio_tts/appropriate/appropriate.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ə",
+        "cumulative_spelling": "a",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "əˈproʊ",
+        "cumulative_spelling": "appro",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "əˈproʊpriət",
+        "cumulative_spelling": "appropriate",
+        "audio_asset_id": "assets/audio_tts/appropriate/appropriate.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/appropriate/appropriate.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 현관, 열린 문 밖에 굵은 비가 쏟아지고 문 옆 옷걸이에 수영복 · 털외투 · 노란 우비 → 내 손이 곧장 노란 우비를 걸쳐 입음 → 한 걸음 밖으로, 빗방울이 우비 소매 위에서 톡톡 튕김 → 빗방울이 튕기는 소매에서 멈춤 → 노란 우비 소매 핑크 윤곽 → 소매에서 빗줄기까지 초록 막대 + \"적절한\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "out"
+        ],
+        "description_ko": "쏟아지는 비",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "out",
+          "r0",
+          "r1",
+          "r2",
+          "r3",
+          "r4"
+        ],
+        "description_ko": "빗줄기",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "out",
+          "r0",
+          "r1",
+          "r2",
+          "r3",
+          "r4",
+          "arm",
+          "splash",
+          "link"
+        ],
+        "description_ko": "빗방울이 튕기는 노란 우비 소매",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "비 오는 날엔 우비, 적절한!!!",
+    "anchor_group_id": "arm"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "appropriate",
+    "spelling_chunks": [
+      "a",
+      "appro",
+      "appropriate"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/appropriate/appropriate.master.svg",
+    "motionRecipePath": "motion_recipes/appropriate.motion.json",
+    "audioSpecPath": "assets/audio_tts/appropriate/appropriate.full.mp3",
+    "assetStatus": "generated"
+  }
+}

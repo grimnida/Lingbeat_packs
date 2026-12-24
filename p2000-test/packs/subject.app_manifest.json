@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.subject.core.v1",
+  "word": "subject",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "subject.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/subject.motion.json",
+    "fallback_svg_path": "assets/images/subject/subject.master.svg",
+    "artboard": "subject",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/subject/subject.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/subject/subject.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/subject/subject.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/subject/subject.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "subject.app_wordpack.json",
+      "bytes": 5136,
+      "sha256": "4dcf8796ba3780f61a3e05ca99d5cf4a9cb8b2942c5f9d74db8dcedf81b923a0"
+    }
+  ]
+}

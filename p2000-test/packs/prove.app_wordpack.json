@@ -1,0 +1,165 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.prove.core.v1",
+  "word": "prove",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "증명하다",
+    "accepted_meanings_ko": [
+      "증명하다",
+      "입증하다",
+      "밝히다",
+      "보여 주다",
+      "판명되다"
+    ],
+    "excluded_meanings_ko": [
+      "예측하다",
+      "시험하다",
+      "주장하다",
+      "발견하다",
+      "서다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "pruːv",
+    "full_audio_asset_id": "assets/audio_tts/prove/prove.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "p",
+        "cumulative_spelling": "p",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "pruː",
+        "cumulative_spelling": "pro",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "pruːv",
+        "cumulative_spelling": "prove",
+        "audio_asset_id": "assets/audio_tts/prove/prove.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/prove/prove.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "이젤 종이의 연필 그림 — 날달걀판 위에 두 발로 선 사람 — 을 연구자의 검지가 톡톡 → 화면이 물러나 연구실 바닥의 날달걀판 두 판 → 연구자가 맨발로 한 발, 다른 발을 올려 천천히 몸무게를 다 실음 → 한 발로만 섰다가 다시 내려섬, 뒤꿈치 밑 달걀은 금 하나 없음 (화면이 뒤꿈치로 다가감) → 물러나 연구자와 뒤 그림이 나란히 · 뒤 그림을 가리키고 발밑을 가리킴 → 연구자 핑크 → 초록 화살표 + \"증명하다\" → 달걀판과 그림 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "연구실 바닥과 벽",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "easel"
+        ],
+        "description_ko": "이젤의 연필 그림 — 달걀판 위에 선 사람",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "easel",
+          "tray1",
+          "tray2",
+          "r_on",
+          "link"
+        ],
+        "description_ko": "그림과 똑같이 달걀판 위에 선 연구자 — 달걀은 멀쩡",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14500,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "생각이 참임을 증명했어!!!",
+    "anchor_group_id": "tray2"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "prove",
+    "spelling_chunks": [
+      "p",
+      "pro",
+      "prove"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/prove/prove.master.svg",
+    "motionRecipePath": "motion_recipes/prove.motion.json",
+    "audioSpecPath": "assets/audio_tts/prove/prove.full.mp3",
+    "assetStatus": "generated"
+  }
+}

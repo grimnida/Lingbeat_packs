@@ -1,0 +1,225 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.radiation.core.v1",
+  "word": "radiation",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "복사 에너지",
+    "accepted_meanings_ko": [
+      "복사 에너지",
+      "복사",
+      "방사",
+      "방사선",
+      "복사열"
+    ],
+    "excluded_meanings_ko": [
+      "태양",
+      "유리판",
+      "전기",
+      "그림자",
+      "바람"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˌreɪdiˈeɪʃn",
+    "full_audio_asset_id": "assets/audio_tts/radiation/radiation.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˌreɪ",
+        "cumulative_spelling": "ra",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˌreɪdi",
+        "cumulative_spelling": "radi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˌreɪdiˈeɪʃn",
+        "cumulative_spelling": "radiation",
+        "audio_asset_id": "assets/audio_tts/radiation/radiation.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/radiation/radiation.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "까만 우주, 아래쪽에 사각 유리판이 밭처럼 줄지어 떠 있고 왼쪽 위에 둥근 해 → 해가 한 번 부풀었다 돌아옴 → 해에서 주황 물결 모양 선 다발이 쏟아져 유리판 밭에 닿음, 닿은 판이 줄마다 차례로 환해짐 → 모두 멈춤 (화면이 물결 선 다발로 다가감) → 해에서 판으로 쏟아지는 물결 선 다발에 초록 윤곽 + \"복사 에너지\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "d00",
+          "d01",
+          "d02",
+          "d03",
+          "d10",
+          "d11",
+          "d12",
+          "d13",
+          "d20",
+          "d21",
+          "d22",
+          "d23"
+        ],
+        "description_ko": "까만 우주에 줄지어 뜬 유리판",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "d00",
+          "d01",
+          "d02",
+          "d03",
+          "d10",
+          "d11",
+          "d12",
+          "d13",
+          "d20",
+          "d21",
+          "d22",
+          "d23",
+          "sun",
+          "l00",
+          "l01",
+          "l02",
+          "l03",
+          "l10",
+          "l11",
+          "l12",
+          "l13",
+          "l20",
+          "l21",
+          "l22",
+          "l23"
+        ],
+        "description_ko": "해와 환해진 유리판",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "d00",
+          "d01",
+          "d02",
+          "d03",
+          "d10",
+          "d11",
+          "d12",
+          "d13",
+          "d20",
+          "d21",
+          "d22",
+          "d23",
+          "sun",
+          "l00",
+          "l01",
+          "l02",
+          "l03",
+          "l10",
+          "l11",
+          "l12",
+          "l13",
+          "l20",
+          "l21",
+          "l22",
+          "l23",
+          "ray0",
+          "ray1",
+          "ray2",
+          "link"
+        ],
+        "description_ko": "해에서 쏟아져 나오는 물결 선 다발",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10350,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "해에서 퍼져 나오는 복사 에너지!!!",
+    "anchor_group_id": "ray1"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "radiation",
+    "spelling_chunks": [
+      "ra",
+      "radi",
+      "radiation"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/radiation/radiation.master.svg",
+    "motionRecipePath": "motion_recipes/radiation.motion.json",
+    "audioSpecPath": "assets/audio_tts/radiation/radiation.full.mp3",
+    "assetStatus": "generated"
+  }
+}

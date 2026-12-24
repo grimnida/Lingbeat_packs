@@ -1,0 +1,163 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.explanation.core.v1",
+  "word": "explanation",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "설명",
+    "accepted_meanings_ko": [
+      "설명",
+      "해명",
+      "이유",
+      "까닭"
+    ],
+    "excluded_meanings_ko": [
+      "대답",
+      "질문",
+      "수업",
+      "그림",
+      "발견"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˌekspləˈneɪʃn",
+    "full_audio_asset_id": "assets/audio_tts/explanation/explanation.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˌeks",
+        "cumulative_spelling": "ex",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˌekspləˈ",
+        "cumulative_spelling": "expla",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˌekspləˈneɪʃn",
+        "cumulative_spelling": "explanation",
+        "audio_asset_id": "assets/audio_tts/explanation/explanation.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/explanation/explanation.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 식탁: 물컵 속 빨대가 물 표면에서 꺾여 보임 → 내 손이 꺼내니 곧음 → 다시 넣으니 또 꺾임 → 맞은편 형이 종이를 끌어와 그림을 그림 (컵과 빨대 → 꺾이는 빛 선 → 눈) → 형 펜이 꺾임 자리를 톡 짚음 (화면이 그림 종이와 컵으로 다가감) → 맞은편에서 본 내 얼굴 갸웃 → 눈 커짐 → 끄덕 → 그림 종이 초록 윤곽 + \"설명\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "식탁 · 맞은편 형",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "brother"
+        ],
+        "description_ko": "빨대가 꺾여 보이는 물컵",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "brother",
+          "glass_bent",
+          "paper",
+          "link"
+        ],
+        "description_ko": "형이 그린 까닭 그림 종이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14050,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "그림으로 한 설명!!!",
+    "anchor_group_id": "paper"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "explanation",
+    "spelling_chunks": [
+      "ex",
+      "expla",
+      "explanation"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/explanation/explanation.master.svg",
+    "motionRecipePath": "motion_recipes/explanation.motion.json",
+    "audioSpecPath": "assets/audio_tts/explanation/explanation.full.mp3",
+    "assetStatus": "generated"
+  }
+}

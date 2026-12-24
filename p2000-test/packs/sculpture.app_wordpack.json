@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.sculpture.core.v1",
+  "word": "sculpture",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "조각 (작품)",
+    "accepted_meanings_ko": [
+      "조각 (작품)",
+      "조각",
+      "조각 작품",
+      "조각상",
+      "조소"
+    ],
+    "excluded_meanings_ko": [
+      "그림",
+      "기념비",
+      "새기다",
+      "도자기",
+      "박물관"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈskʌlptʃər",
+    "full_audio_asset_id": "assets/audio_tts/sculpture/sculpture.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈskʌlp",
+        "cumulative_spelling": "sculp",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈskʌlptʃ",
+        "cumulative_spelling": "sculptu",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈskʌlptʃər",
+        "cumulative_spelling": "sculpture",
+        "audio_asset_id": "assets/audio_tts/sculpture/sculpture.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/sculpture/sculpture.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 · 미술관 흰 전시실: 벽에 납작한 그림 액자 둘 · 가운데 흰 받침대 위 회색 돌 부엉이 (끌 자국 결) → 내 손가락이 부엉이를 가리키며 다가감 → 받침대를 반 바퀴 돌아감: 부엉이 앞모습 → 옆모습 (불룩한 날개 · 두께) → 뒷모습 · 벽 그림은 옆에서 납작한 선 하나 → 비스듬한 각도에서 돌 부엉이로 화면이 다가감 (흰 집중선 · 벽 회색) → 손가락이 머리 가까이에서 멈춤 (만지지 않음) → 돌 부엉이 초록 윤곽 + \"조각 (작품)\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "frame0",
+          "frame1"
+        ],
+        "description_ko": "흰 전시실 벽의 납작한 그림 액자들",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "frame0",
+          "frame1",
+          "pedestal"
+        ],
+        "description_ko": "빈 흰 받침대",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "frame0",
+          "frame1",
+          "pedestal",
+          "owl_s",
+          "link"
+        ],
+        "description_ko": "받침대 위 깎아 만든 돌 부엉이 — 조각 작품",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10250,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "돌로 깎은 조각 작품!!!",
+    "anchor_group_id": "owl_s"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "sculpture",
+    "spelling_chunks": [
+      "sculp",
+      "sculptu",
+      "sculpture"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/sculpture/sculpture.master.svg",
+    "motionRecipePath": "motion_recipes/sculpture.motion.json",
+    "audioSpecPath": "assets/audio_tts/sculpture/sculpture.full.mp3",
+    "assetStatus": "generated"
+  }
+}

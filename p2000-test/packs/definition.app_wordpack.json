@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.definition.core.v1",
+  "word": "definition",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "정의",
+    "accepted_meanings_ko": [
+      "정의",
+      "뜻풀이",
+      "의미 규정",
+      "규정"
+    ],
+    "excluded_meanings_ko": [
+      "의미",
+      "사전",
+      "범주",
+      "단어",
+      "울타리"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˌdefɪˈnɪʃn",
+    "full_audio_asset_id": "assets/audio_tts/definition/definition.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˌde",
+        "cumulative_spelling": "de",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˌdefɪˈnɪ",
+        "cumulative_spelling": "defini",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˌdefɪˈnɪʃn",
+        "cumulative_spelling": "definition",
+        "audio_asset_id": "assets/audio_tts/definition/definition.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/definition/definition.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 내 책상: 펼친 두꺼운 사전 · 동물 카드 셋 (참새 · 펭귄 · 박쥐) → 내 검지가 작은 새 그림이 있는 사전 줄을 짚음 → 그 줄의 풀이 상자가 떠올라 커짐 (깃털 · 부리 · 알) → 참새 카드 · 펭귄 카드가 차례로 테 안으로 → 박쥐 카드는 다가오다 테 밖으로 밀려남 (화면이 다가감) → 풀이 상자 초록 윤곽 + \"정의\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "dict"
+        ],
+        "description_ko": "책상 위 펼친 사전",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "dict",
+          "sp",
+          "pg",
+          "bat"
+        ],
+        "description_ko": "동물 카드 셋",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "dict",
+          "sp",
+          "pg",
+          "bat",
+          "dbox",
+          "link"
+        ],
+        "description_ko": "사전 풀이 상자와 그 테 안에 든 카드 둘",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "낱말의 뜻 테두리, 정의!!!",
+    "anchor_group_id": "dbox"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "definition",
+    "spelling_chunks": [
+      "de",
+      "defini",
+      "definition"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/definition/definition.master.svg",
+    "motionRecipePath": "motion_recipes/definition.motion.json",
+    "audioSpecPath": "assets/audio_tts/definition/definition.full.mp3",
+    "assetStatus": "generated"
+  }
+}

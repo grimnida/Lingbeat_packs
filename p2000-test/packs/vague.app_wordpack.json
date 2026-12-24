@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.vague.core.v1",
+  "word": "vague",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "모호한",
+    "accepted_meanings_ko": [
+      "모호한",
+      "애매한",
+      "막연한",
+      "흐릿한",
+      "분명하지 않은"
+    ],
+    "excluded_meanings_ko": [
+      "분명한",
+      "친절한",
+      "복잡한",
+      "먼",
+      "틀린"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "veɪɡ",
+    "full_audio_asset_id": "assets/audio_tts/vague/vague.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "v",
+        "cumulative_spelling": "v",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "veɪ",
+        "cumulative_spelling": "va",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "veɪɡ",
+        "cumulative_spelling": "vague",
+        "audio_asset_id": "assets/audio_tts/vague/vague.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/vague/vague.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "낯선 동네의 세 갈래 길, 초록 조끼 아저씨가 서 있고 내 손이 식빵 그림 쪽지를 내밀어 보임 → 아저씨가 턱에 손을 대고 눈을 굴리며 \"음… 저쪽 어딘가…\" → 아저씨가 웃으며 팔을 뻗어 검지로 가리킴 → 그 손가락이 여덟 갈래로 갈라져 위 · 아래 · 양옆 · 대각선을 한꺼번에 가리킴 → 모두 멈춤 (화면이 아저씨로 다가감) → 사방을 가리키는 아저씨에 핑크 윤곽 → 갈라진 손 옆 초록 막대 + \"모호한\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "roads"
+        ],
+        "description_ko": "세 갈래로 갈라진 낯선 동네 길",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "roads",
+          "note"
+        ],
+        "description_ko": "빵 그림 쪽지를 내민 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "roads",
+          "note",
+          "split",
+          "link"
+        ],
+        "description_ko": "손가락이 여덟 갈래로 갈라져 사방을 가리키는 아저씨",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12700,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "어디인지 딱 짚지 않는, 모호한!!!",
+    "anchor_group_id": "split"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "vague",
+    "spelling_chunks": [
+      "v",
+      "va",
+      "vague"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/vague/vague.master.svg",
+    "motionRecipePath": "motion_recipes/vague.motion.json",
+    "audioSpecPath": "assets/audio_tts/vague/vague.full.mp3",
+    "assetStatus": "generated"
+  }
+}

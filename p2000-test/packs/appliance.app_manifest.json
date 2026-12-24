@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.appliance.core.v1",
+  "word": "appliance",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "appliance.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/appliance.motion.json",
+    "fallback_svg_path": "assets/images/appliance/appliance.master.svg",
+    "artboard": "appliance",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/appliance/appliance.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/appliance/appliance.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/appliance/appliance.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/appliance/appliance.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "appliance.app_wordpack.json",
+      "bytes": 5239,
+      "sha256": "e76fa817a0cc0f55cc73f405c55a60af0bf2c2f0dcf182b3723451a9deb2b6e0"
+    }
+  ]
+}

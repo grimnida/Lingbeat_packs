@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.edge.core.v1",
+  "word": "edge",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "edge.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/edge.motion.json",
+    "fallback_svg_path": "assets/images/edge/edge.master.svg",
+    "artboard": "edge",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/edge/edge.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/edge/edge.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/edge/edge.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/edge/edge.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "edge.app_wordpack.json",
+      "bytes": 4747,
+      "sha256": "eff76dfb43c9a6ca07e4c6817167a3591bec60866d656bf72de4f35a8f7df859"
+    }
+  ]
+}

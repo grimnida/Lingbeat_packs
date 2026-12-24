@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.bond.core.v1",
+  "word": "bond",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "유대",
+    "accepted_meanings_ko": [
+      "유대",
+      "유대감",
+      "결속",
+      "인연",
+      "끈끈한 관계",
+      "우정"
+    ],
+    "excluded_meanings_ko": [
+      "연결",
+      "약속",
+      "신뢰",
+      "매듭",
+      "팀"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "bɑːnd",
+    "full_audio_asset_id": "assets/audio_tts/bond/bond.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "b",
+        "cumulative_spelling": "b",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "bɑːn",
+        "cumulative_spelling": "bon",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "bɑːnd",
+        "cumulative_spelling": "bond",
+        "audio_asset_id": "assets/audio_tts/bond/bond.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/bond/bond.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "공원 벤치에 나란히 앉은 두 친구, 손목 사이 금빛 실 한 가닥이 거의 안 보임 → 휴대폰을 보며 함께 크게 웃자 실이 노끈 굵기로 → 한 친구가 넘어지고 다른 친구가 일으키자 밧줄 굵기로 → 어깨동무하자 끈이 팔뚝만큼 굵어지며 꼬임 (화면이 다가감) → 둘이 일어나 떨어져 서도 굵은 끈이 팽팽히 이음 → 끈 초록 윤곽 + \"유대\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "pa"
+        ],
+        "description_ko": "떨어져 선 한 친구",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "pa",
+          "pb"
+        ],
+        "description_ko": "떨어져 선 두 친구",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "pa",
+          "pb",
+          "cord",
+          "link"
+        ],
+        "description_ko": "두 친구를 잇는 굵은 금빛 끈",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11250,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "둘 사이의 유대!!!",
+    "anchor_group_id": "cord"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "bond",
+    "spelling_chunks": [
+      "b",
+      "bon",
+      "bond"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/bond/bond.master.svg",
+    "motionRecipePath": "motion_recipes/bond.motion.json",
+    "audioSpecPath": "assets/audio_tts/bond/bond.full.mp3",
+    "assetStatus": "generated"
+  }
+}

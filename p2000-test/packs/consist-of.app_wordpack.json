@@ -1,0 +1,163 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.consist-of.core.v1",
+  "word": "consist of",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "~으로 이루어지다",
+    "accepted_meanings_ko": [
+      "~으로 이루어지다",
+      "구성되다",
+      "이루어지다",
+      "~으로 되어 있다",
+      "구성하다"
+    ],
+    "excluded_meanings_ko": [
+      "속하다",
+      "세다",
+      "모이다",
+      "줄을 서다",
+      "~로 바뀌다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "kənˈsɪst ʌv",
+    "full_audio_asset_id": "assets/audio_tts/consist-of/consist-of.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "kən",
+        "cumulative_spelling": "con",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "kənˈsɪst",
+        "cumulative_spelling": "consist",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "kənˈsɪst ʌv",
+        "cumulative_spelling": "consist of",
+        "audio_asset_id": "assets/audio_tts/consist-of/consist-of.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/consist-of/consist-of.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "깊은 바다, 멀리 큰 고래 한 마리의 짙은 모양이 천천히 헤엄침 (한 덩이) → 화면이 고래 쪽으로 다가감 → 다가갈수록 가장자리가 흔들리며 고래 전체가 은빛 작은 물고기 수백 마리로 된 것이 보임 · 꼬리 끝에 여섯 마리가 살짝 떨어져 헤엄 → 고래 눈 자리와 몸의 물고기들로 화면이 다가감 → 물러나 보니 고래 모양 그대로 온통 작은 물고기 → 고래 핑크 → 고래 테두리에서 꼬리 끝 여섯 마리까지 초록 막대 + \"~으로 이루어지다\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "깊은 바다",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "fish6"
+        ],
+        "description_ko": "꼬리 끝에서 헤엄치는 물고기 여섯 마리",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "fish6",
+          "whale",
+          "link"
+        ],
+        "description_ko": "작은 물고기 수백 마리로 된 고래 모양",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12600,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "고래는 작은 물고기로 이루어지다!!!",
+    "anchor_group_id": "whale"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "consist of",
+    "spelling_chunks": [
+      "con",
+      "consist",
+      "consist of"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/consist-of/consist-of.master.svg",
+    "motionRecipePath": "motion_recipes/consist-of.motion.json",
+    "audioSpecPath": "assets/audio_tts/consist-of/consist-of.full.mp3",
+    "assetStatus": "generated"
+  }
+}

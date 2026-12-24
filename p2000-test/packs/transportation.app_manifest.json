@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.transportation.core.v1",
+  "word": "transportation",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "transportation.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/transportation.motion.json",
+    "fallback_svg_path": "assets/images/transportation/transportation.master.svg",
+    "artboard": "transportation",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/transportation/transportation.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/transportation/transportation.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/transportation/transportation.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/transportation/transportation.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "transportation.app_wordpack.json",
+      "bytes": 4867,
+      "sha256": "eb82a72d9d9909c61ef1202e7c6d1ff966dc17c4eb0e8f485518a4bc87648cef"
+    }
+  ]
+}

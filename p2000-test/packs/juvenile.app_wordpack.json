@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.juvenile.core.v1",
+  "word": "juvenile",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "청소년의",
+    "accepted_meanings_ko": [
+      "청소년의",
+      "어린",
+      "다 자라지 않은",
+      "십대의",
+      "청소년기의",
+      "미성년의"
+    ],
+    "excluded_meanings_ko": [
+      "어른의",
+      "값싼",
+      "나이 든",
+      "유치한",
+      "야생의"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈdʒuːvənaɪl",
+    "full_audio_asset_id": "assets/audio_tts/juvenile/juvenile.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈdʒuː",
+        "cumulative_spelling": "ju",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈdʒuːvə",
+        "cumulative_spelling": "juve",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈdʒuːvənaɪl",
+        "cumulative_spelling": "juvenile",
+        "audio_asset_id": "assets/audio_tts/juvenile/juvenile.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/juvenile/juvenile.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "초원 바위 위에 사자 셋: 갈기 없는 새끼 · 갈기가 반만 나고 교복 넥타이에 책가방을 멘 가운데 사자 · 갈기 풍성한 어른 → 새끼가 입을 벌리자 아주 작은 소리 물결 하나 → 어른이 포효, 굵은 소리 물결이 크게 퍼짐 → 가운데 사자가 가슴을 부풀려 입을 크게 벌림 → 굵게 나오던 소리 물결이 중간에서 삑 꺾여 가늘게 갈라짐 (화면이 가운데 사자 얼굴과 물결로 다가감, 흰 집중선) → 가운데 사자가 머쓱하게 앞발로 입을 가림 → 갈라진 물결에 핑크 윤곽 → 가운데 사자 입 옆에서 물결 끝까지 초록 막대 + \"청소년의\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "rock"
+        ],
+        "description_ko": "바위 위 새끼 사자와 어른 사자",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "rock",
+          "cub",
+          "adult"
+        ],
+        "description_ko": "넥타이 맨 가운데 젊은 사자",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "rock",
+          "cub",
+          "adult",
+          "young",
+          "wave",
+          "link"
+        ],
+        "description_ko": "굵다가 가늘게 갈라진 가운데 사자의 소리 물결",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13800,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "어른도 아이도 아닌, 청소년의 목소리!!!",
+    "anchor_group_id": "wave"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "juvenile",
+    "spelling_chunks": [
+      "ju",
+      "juve",
+      "juvenile"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/juvenile/juvenile.master.svg",
+    "motionRecipePath": "motion_recipes/juvenile.motion.json",
+    "audioSpecPath": "assets/audio_tts/juvenile/juvenile.full.mp3",
+    "assetStatus": "generated"
+  }
+}

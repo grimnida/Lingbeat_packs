@@ -1,0 +1,180 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.compassion.core.v1",
+  "word": "compassion",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "연민",
+    "accepted_meanings_ko": [
+      "연민",
+      "동정심",
+      "동정",
+      "측은히 여김",
+      "불쌍히 여김"
+    ],
+    "excluded_meanings_ko": [
+      "친절",
+      "용기",
+      "감사",
+      "인내",
+      "존경"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "kəmˈpæʃən",
+    "full_audio_asset_id": "assets/audio_tts/compassion/compassion.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "kəm",
+        "cumulative_spelling": "com",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "kəmˈpæ",
+        "cumulative_spelling": "compa",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "kəmˈpæʃən",
+        "cumulative_spelling": "compassion",
+        "audio_asset_id": "assets/audio_tts/compassion/compassion.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/compassion/compassion.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 비 오는 저녁 버스 정류장: 내 손에 노란 우산 · 지붕 밖에서 우산 없는 아이가 흠뻑 젖어 떨며 훌쩍임 · 옆에 찢긴 종이봉투 → 내 눈길 (점선) 이 아이에게 머묾 → 화면 아래 내 가슴에 작은 주황 빛이 켜지고 콕콕 아픈 선 → 주황 빛이 가슴 가득 번짐 (화면이 다가감) → 우산을 아이 쪽으로 크게 기울이고 한 손으로 아이 어깨를 감쌈 · 아이가 고개를 듦 → 기울인 우산과 감싼 팔 초록 윤곽 + \"연민\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "shelter",
+          "bench",
+          "rain",
+          "bag",
+          "child_l"
+        ],
+        "description_ko": "비 오는 정류장 지붕 밖의 젖은 아이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "shelter",
+          "bench",
+          "rain",
+          "bag",
+          "child_l",
+          "gaze"
+        ],
+        "description_ko": "아이에게 머문 내 눈길",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "shelter",
+          "bench",
+          "rain",
+          "bag",
+          "child_l",
+          "gaze",
+          "um_t",
+          "arm",
+          "glow",
+          "link"
+        ],
+        "description_ko": "아이 쪽으로 기울인 우산 · 어깨를 감싼 팔 · 가슴의 주황 빛",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10950,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "함께 아파하는 연민!!!",
+    "anchor_group_id": "um_t"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "compassion",
+    "spelling_chunks": [
+      "com",
+      "compa",
+      "compassion"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/compassion/compassion.master.svg",
+    "motionRecipePath": "motion_recipes/compassion.motion.json",
+    "audioSpecPath": "assets/audio_tts/compassion/compassion.full.mp3",
+    "assetStatus": "generated"
+  }
+}

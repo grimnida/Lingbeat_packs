@@ -1,0 +1,175 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.immigrant.core.v1",
+  "word": "immigrant",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "이민자",
+    "accepted_meanings_ko": [
+      "이민자",
+      "이주민",
+      "이민 온 사람",
+      "이주자",
+      "입국자",
+      "정착민"
+    ],
+    "excluded_meanings_ko": [
+      "관광객",
+      "난민",
+      "이웃",
+      "승객",
+      "이민 가는 사람"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈɪmɪɡrənt",
+    "full_audio_asset_id": "assets/audio_tts/immigrant/immigrant.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈɪm",
+        "cumulative_spelling": "im",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈɪmɪ",
+        "cumulative_spelling": "immi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈɪmɪɡrənt",
+        "cumulative_spelling": "immigrant",
+        "audio_asset_id": "assets/audio_tts/immigrant/immigrant.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/immigrant/immigrant.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "큰 흰 배가 낯선 항구에 닿고 다리판 위에 짐을 든 가족 셋 (아빠 · 엄마 · 여자아이) → 가족이 다리판을 내려와 부두에 첫발 → 화면이 옆으로 흐르며 가족이 트렁크를 끌고 낯선 골목 (이웃 둘) 을 지나 작은 벽돌집 문 앞에 섬 → 아빠가 열쇠를 들고 아이가 고향 화분을 창턱에 톡 올림 (화면이 가족 쪽으로 다가감 · 이웃 회색) → 화면이 물러나며 배는 멀리 작게 · 새 집 앞 가족 → 가족 셋 + 짐 초록 윤곽 + \"이민자\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "ship",
+          "nb_m",
+          "nb_w"
+        ],
+        "description_ko": "항구에 닿는 배 · 골목의 이웃",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "ship",
+          "nb_m",
+          "nb_w",
+          "house"
+        ],
+        "description_ko": "새 동네의 작은 벽돌집",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "ship",
+          "nb_m",
+          "nb_w",
+          "house",
+          "famd",
+          "girl",
+          "gpot",
+          "link"
+        ],
+        "description_ko": "바다 건너 와 새 집 앞에 선 가족 — 이민자",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10650,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "바다 건너 온 이민자!!!",
+    "anchor_group_id": "famd"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "immigrant",
+    "spelling_chunks": [
+      "im",
+      "immi",
+      "immigrant"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/immigrant/immigrant.master.svg",
+    "motionRecipePath": "motion_recipes/immigrant.motion.json",
+    "audioSpecPath": "assets/audio_tts/immigrant/immigrant.full.mp3",
+    "assetStatus": "generated"
+  }
+}

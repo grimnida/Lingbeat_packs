@@ -1,0 +1,180 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.knowledge.core.v1",
+  "word": "knowledge",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "지식",
+    "accepted_meanings_ko": [
+      "지식",
+      "앎",
+      "배운 것",
+      "학식"
+    ],
+    "excluded_meanings_ko": [
+      "배우다",
+      "기억",
+      "지혜",
+      "정보",
+      "공부"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈnɑːlɪdʒ",
+    "full_audio_asset_id": "assets/audio_tts/knowledge/knowledge.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈnɑː",
+        "cumulative_spelling": "know",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈnɑːl",
+        "cumulative_spelling": "knowl",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈnɑːlɪdʒ",
+        "cumulative_spelling": "knowledge",
+        "audio_asset_id": "assets/audio_tts/knowledge/knowledge.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/knowledge/knowledge.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "교실 · 머리 윗부분이 유리병처럼 투명한 소년 (안에 빈 작은 책장) → 소년이 책을 펼쳐 읽음 → 책 속 그림 (공룡 · 고리 행성 · 세포) 이 작은 카드가 되어 날아와 머릿속 책장에 꽂힘 (한 칸 → 반 → 가득) → 선생님이 칠판에 토성과 물음표 · 아이들 갸웃 → 머릿속 책장에서 행성 카드가 쏙 빠져 손으로 (화면이 다가감) → 소년이 그 카드를 칠판 쪽으로 내밀어 붙임 → 소년 (머릿속 책장째) 초록 윤곽 + \"지식\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "board",
+          "qm",
+          "mates"
+        ],
+        "description_ko": "교실 칠판 · 선생님 · 아이들",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "board",
+          "qm",
+          "mates"
+        ],
+        "description_ko": "칠판에 붙은 행성 카드",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "board",
+          "qm",
+          "mates",
+          "boy1",
+          "shelf",
+          "pcard",
+          "cd0",
+          "cd1",
+          "cd2",
+          "cd3",
+          "cd4",
+          "cd5",
+          "cd6",
+          "cd7",
+          "cd8",
+          "link"
+        ],
+        "description_ko": "머릿속 책장에 카드가 가득한 소년",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12450,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "읽어서 쌓인 지식!!!",
+    "anchor_group_id": "shelf"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "knowledge",
+    "spelling_chunks": [
+      "know",
+      "knowl",
+      "knowledge"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/knowledge/knowledge.master.svg",
+    "motionRecipePath": "motion_recipes/knowledge.motion.json",
+    "audioSpecPath": "assets/audio_tts/knowledge/knowledge.full.mp3",
+    "assetStatus": "generated"
+  }
+}

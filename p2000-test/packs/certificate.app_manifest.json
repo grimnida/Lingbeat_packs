@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.certificate.core.v1",
+  "word": "certificate",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "certificate.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/certificate.motion.json",
+    "fallback_svg_path": "assets/images/certificate/certificate.master.svg",
+    "artboard": "certificate",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/certificate/certificate.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/certificate/certificate.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/certificate/certificate.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/certificate/certificate.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "certificate.app_wordpack.json",
+      "bytes": 4841,
+      "sha256": "929f8d6a8792dea810406fe345701ebcb118b2bf94e149f0fff1f7efe87f127b"
+    }
+  ]
+}

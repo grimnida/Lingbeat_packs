@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.convince.core.v1",
+  "word": "convince",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "확신시키다",
+    "accepted_meanings_ko": [
+      "확신시키다",
+      "설득하다",
+      "납득시키다",
+      "믿게 하다",
+      "확신을 주다"
+    ],
+    "excluded_meanings_ko": [
+      "증명하다",
+      "놀라게 하다",
+      "강요하다",
+      "경고하다",
+      "초대하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "kənˈvɪns",
+    "full_audio_asset_id": "assets/audio_tts/convince/convince.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "kən",
+        "cumulative_spelling": "con",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "kənˈvɪn",
+        "cumulative_spelling": "convin",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "kənˈvɪns",
+        "cumulative_spelling": "convince",
+        "audio_asset_id": "assets/audio_tts/convince/convince.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/convince/convince.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "교실 뒤: 다리에 흰 테이프가 감긴 낡은 나무 의자 · 오른쪽에 팔짱 끼고 갸웃하는 하늘색 옷 친구 (머리 위 \"?\") · 왼쪽에 의자를 가리키는 주황 옷 아이 → 모두 멈춤 · \"봐, 안 부서져!\" → 아이가 의자 위에서 쿵, 쿵 두 번 뜀 · 의자는 끄떡없음 → 내려와 다시 가리킴 → 친구 눈이 커지고 팔짱이 풀리며 \"?\" 가 \"!\" 로 · 크게 끄덕임 → 친구가 제 발로 가서 의자에 털썩 앉음 (화면이 다가감) → 아이 핑크 → 초록 화살표 + \"확신시키다\" → 앉은 친구 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "chair"
+        ],
+        "description_ko": "교실 뒤 낡은 의자",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "chair"
+        ],
+        "description_ko": "의자를 가리키는 주황 옷 아이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "chair",
+          "kid",
+          "friend",
+          "ex",
+          "link"
+        ],
+        "description_ko": "\"!\" 를 띄우고 의자에 앉은 친구",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14600,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "친구를 확신시켰어!!!",
+    "anchor_group_id": "friend"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "convince",
+    "spelling_chunks": [
+      "con",
+      "convin",
+      "convince"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/convince/convince.master.svg",
+    "motionRecipePath": "motion_recipes/convince.motion.json",
+    "audioSpecPath": "assets/audio_tts/convince/convince.full.mp3",
+    "assetStatus": "generated"
+  }
+}

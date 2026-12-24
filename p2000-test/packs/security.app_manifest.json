@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.security.core.v1",
+  "word": "security",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "security.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/security.motion.json",
+    "fallback_svg_path": "assets/images/security/security.master.svg",
+    "artboard": "security",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/security/security.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/security/security.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/security/security.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/security/security.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "security.app_wordpack.json",
+      "bytes": 5050,
+      "sha256": "11d0414bdbc063dd45a98ed256ef27627d33f9a0d2a13e6410ae74c2119b5fce"
+    }
+  ]
+}

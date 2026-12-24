@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.out-of-stock.core.v1",
+  "word": "out of stock",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "out-of-stock.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/out-of-stock.motion.json",
+    "fallback_svg_path": "assets/images/out-of-stock/out-of-stock.master.svg",
+    "artboard": "out-of-stock",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/out-of-stock/out-of-stock.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/out-of-stock/out-of-stock.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/out-of-stock/out-of-stock.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/out-of-stock/out-of-stock.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "out-of-stock.app_wordpack.json",
+      "bytes": 5075,
+      "sha256": "d0f618b7400e50d80e89fecf1d790822934a0d646003b8550faf86b50ef82cc3"
+    }
+  ]
+}

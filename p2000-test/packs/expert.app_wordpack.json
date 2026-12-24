@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.expert.core.v1",
+  "word": "expert",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "전문가",
+    "accepted_meanings_ko": [
+      "전문가",
+      "숙련가",
+      "달인",
+      "전문 기술자",
+      "프로"
+    ],
+    "excluded_meanings_ko": [
+      "초보자",
+      "수리",
+      "챔피언",
+      "천재",
+      "체스"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈekspɜːrt",
+    "full_audio_asset_id": "assets/audio_tts/expert/expert.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "eks",
+        "cumulative_spelling": "ex",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈekspɜːr",
+        "cumulative_spelling": "exper",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈekspɜːrt",
+        "cumulative_spelling": "expert",
+        "audio_asset_id": "assets/audio_tts/expert/expert.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/expert/expert.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "베란다: 세탁기가 덜컹 멈춤 (창에 물) → 아빠가 버튼을 연달아 눌러도 · 내가 흔들어도 그대로 · 아빠가 전화를 보다 머리를 긁음 → 공구 띠 찬 수리 기사가 들어와 무릎 꿇고 옆면에 귀를 대고 두드려 봄 → 고무망치로 한 곳을 톡 → 세탁기가 바로 돌아감 (반짝임) → 기사가 담담히 일어섬 · 아빠는 회색 → 기사 초록 윤곽 + \"전문가\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "wrun"
+        ],
+        "description_ko": "돌아가는 세탁기",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "wrun",
+          "dscr"
+        ],
+        "description_ko": "머리 긁는 아빠",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "wrun",
+          "dscr",
+          "tstand",
+          "link"
+        ],
+        "description_ko": "한 번에 고친 수리 기사 — 전문가",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "한 번에 고치는 전문가!!!",
+    "anchor_group_id": "tstand"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "expert",
+    "spelling_chunks": [
+      "ex",
+      "exper",
+      "expert"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/expert/expert.master.svg",
+    "motionRecipePath": "motion_recipes/expert.motion.json",
+    "audioSpecPath": "assets/audio_tts/expert/expert.full.mp3",
+    "assetStatus": "generated"
+  }
+}

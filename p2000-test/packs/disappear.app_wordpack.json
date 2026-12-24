@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.disappear.core.v1",
+  "word": "disappear",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "사라지다",
+    "accepted_meanings_ko": [
+      "사라지다",
+      "없어지다",
+      "자취를 감추다",
+      "소멸하다",
+      "보이지 않게 되다"
+    ],
+    "excluded_meanings_ko": [
+      "숨다",
+      "탈출하다",
+      "떠나다",
+      "덜어 주다",
+      "줄이다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˌdɪsəˈpɪr",
+    "full_audio_asset_id": "assets/audio_tts/disappear/disappear.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˌdɪs",
+        "cumulative_spelling": "dis",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˌdɪsə",
+        "cumulative_spelling": "disap",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˌdɪsəˈpɪr",
+        "cumulative_spelling": "disappear",
+        "audio_asset_id": "assets/audio_tts/disappear/disappear.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/disappear/disappear.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 낮의 숲길: 길 한가운데 갈색 토끼가 앉아 풀을 오물거리고 오른쪽에 아래가 깜깜한 덤불 · 화면 아래 내 운동화 → 내가 한 걸음 내딛자 발밑 나뭇가지가 딱 부러짐 → 토끼 귀가 쫑긋 → 토끼가 덤불로 한 번 뛰어 그늘 속으로 반쯤 · 엉덩이 · 꼬리 끝 · 아무것도 안 보임 → 눌린 풀 빈자리 (화면이 다가감 · 덤불 잎만 흔들리다 멈춤) → 빈자리 그대로 → 빈자리에 토끼 모양 핑크 윤곽 → 덤불 그늘 입구까지 초록 막대 + \"사라지다\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "shoe",
+          "twig"
+        ],
+        "description_ko": "숲길과 내 운동화",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "shoe",
+          "twig",
+          "bush"
+        ],
+        "description_ko": "어두운 덤불",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "shoe",
+          "twig",
+          "bush",
+          "grass",
+          "link"
+        ],
+        "description_ko": "토끼가 사라진 눌린 풀 빈자리",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12100,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "눈앞에서 사라졌어!!!",
+    "anchor_group_id": "grass"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "disappear",
+    "spelling_chunks": [
+      "dis",
+      "disap",
+      "disappear"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/disappear/disappear.master.svg",
+    "motionRecipePath": "motion_recipes/disappear.motion.json",
+    "audioSpecPath": "assets/audio_tts/disappear/disappear.full.mp3",
+    "assetStatus": "generated"
+  }
+}

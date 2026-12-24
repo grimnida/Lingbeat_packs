@@ -1,0 +1,175 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.belong.core.v1",
+  "word": "belong",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "속하다",
+    "accepted_meanings_ko": [
+      "속하다",
+      "소속되다",
+      "~의 일원이다",
+      "들어 있다",
+      "어울리다"
+    ],
+    "excluded_meanings_ko": [
+      "가입하다",
+      "응원하다",
+      "따르다",
+      "모이다",
+      "맞추다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "bɪˈlɔːŋ",
+    "full_audio_asset_id": "assets/audio_tts/belong/belong.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "bɪ",
+        "cumulative_spelling": "be",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "bɪˈlɔː",
+        "cumulative_spelling": "belo",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "bɪˈlɔːŋ",
+        "cumulative_spelling": "belong",
+        "audio_asset_id": "assets/audio_tts/belong/belong.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/belong/belong.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "운동회 스탠드를 멀리서: 왼쪽 파란 티 무리 · 오른쪽 빨간 티 무리 → 화면이 파란 무리 가운데 앉은 소년 (같은 파란 티 · 같은 수건) 을 찾아 다가감 → 파란 무리가 왼쪽부터 차례로 일어나 수건을 흔드는 파도 응원 · 소년도 제 차례에 같은 박자로 일어나 흔듦 (화면이 다가감) · 빨간 무리는 따로 앉아 있음 → 물러나 파란 무리 한 덩어리 → 소년 핑크 → 소년에서 무리 가운데 (깃발 아래) 로 초록 막대 + \"속하다\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "ra",
+          "rb",
+          "rc"
+        ],
+        "description_ko": "운동회 스탠드 · 빨간 무리",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "ra",
+          "rb",
+          "rc",
+          "boy2"
+        ],
+        "description_ko": "파란 티 소년",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "ra",
+          "rb",
+          "rc",
+          "boy2",
+          "flag",
+          "ua",
+          "uc",
+          "ub",
+          "link"
+        ],
+        "description_ko": "소년이 속한 파란 무리와 파란 깃발",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12700,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "파란 무리에 속하다!!!",
+    "anchor_group_id": "boy2"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "belong",
+    "spelling_chunks": [
+      "be",
+      "belo",
+      "belong"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/belong/belong.master.svg",
+    "motionRecipePath": "motion_recipes/belong.motion.json",
+    "audioSpecPath": "assets/audio_tts/belong/belong.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.reptile.core.v1",
+  "word": "reptile",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "reptile.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/reptile.motion.json",
+    "fallback_svg_path": "assets/images/reptile/reptile.master.svg",
+    "artboard": "reptile",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/reptile/reptile.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/reptile/reptile.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/reptile/reptile.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/reptile/reptile.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "reptile.app_wordpack.json",
+      "bytes": 4987,
+      "sha256": "078a4b8bade4d8f1e7128d3baec1711599dc7ad723bd34a22b9fecb7ecf146e7"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.literature.core.v1",
+  "word": "literature",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "literature.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/literature.motion.json",
+    "fallback_svg_path": "assets/images/literature/literature.master.svg",
+    "artboard": "literature",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/literature/literature.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/literature/literature.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/literature/literature.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/literature/literature.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "literature.app_wordpack.json",
+      "bytes": 4758,
+      "sha256": "a7513c0093dc292a079a443f136ec5430e76b5fa5fce4942a53d0e88e4089ef7"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.jail.core.v1",
+  "word": "jail",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "jail.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/jail.motion.json",
+    "fallback_svg_path": "assets/images/jail/jail.master.svg",
+    "artboard": "jail",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/jail/jail.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/jail/jail.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/jail/jail.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/jail/jail.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "jail.app_wordpack.json",
+      "bytes": 4759,
+      "sha256": "a69d460d24dcb4bbe7ac89add280f6d92e71f049731cce07d2d7b29ce312d5b9"
+    }
+  ]
+}

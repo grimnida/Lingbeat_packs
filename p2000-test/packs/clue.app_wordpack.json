@@ -1,0 +1,179 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.clue.core.v1",
+  "word": "clue",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "단서",
+    "accepted_meanings_ko": [
+      "단서",
+      "실마리",
+      "힌트",
+      "증거",
+      "흔적"
+    ],
+    "excluded_meanings_ko": [
+      "발자국",
+      "비밀",
+      "지도",
+      "수색",
+      "정답"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "kluː",
+    "full_audio_asset_id": "assets/audio_tts/clue/clue.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "k",
+        "cumulative_spelling": "c",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "kl",
+        "cumulative_spelling": "cl",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "kluː",
+        "cumulative_spelling": "clue",
+        "audio_asset_id": "assets/audio_tts/clue/clue.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/clue/clue.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 부엌 식탁 · 한 조각 빈 초콜릿 케이크 → 내 시선 (핑크 점선) 이 바닥으로 · 식탁 옆 초콜릿 발자국 하나 → 또 하나 · 또 하나 (갈수록 옅어짐) 시선이 따라 거실로 → 발자국 줄이 소파 옆에서 끝나고 소파 옆으로 발가락 끝이 삐죽 (흰 집중선) → 소파 뒤에서 입가에 초콜릿 묻은 동생 얼굴 → 발자국 줄 초록 윤곽 + \"단서\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "table",
+          "cake",
+          "sofa"
+        ],
+        "description_ko": "부엌 식탁 · 빈 케이크 · 거실 소파",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "table",
+          "cake",
+          "sofa",
+          "toes",
+          "face"
+        ],
+        "description_ko": "소파 옆 발가락 · 동생 얼굴",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "table",
+          "cake",
+          "sofa",
+          "toes",
+          "face",
+          "pr0",
+          "pr1",
+          "pr2",
+          "pr3",
+          "pr4",
+          "pr5",
+          "link"
+        ],
+        "description_ko": "케이크에서 소파로 이어진 초콜릿 발자국 줄",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13250,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "발자국이 단서!!!",
+    "anchor_group_id": "pr2"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "clue",
+    "spelling_chunks": [
+      "c",
+      "cl",
+      "clue"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/clue/clue.master.svg",
+    "motionRecipePath": "motion_recipes/clue.motion.json",
+    "audioSpecPath": "assets/audio_tts/clue/clue.full.mp3",
+    "assetStatus": "generated"
+  }
+}

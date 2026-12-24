@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.doom.core.v1",
+  "word": "doom",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "파멸",
+    "accepted_meanings_ko": [
+      "파멸",
+      "멸망",
+      "종말",
+      "비운",
+      "죽음"
+    ],
+    "excluded_meanings_ko": [
+      "소풍",
+      "일출",
+      "구조",
+      "번영",
+      "탄생"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "duːm",
+    "full_audio_asset_id": "assets/audio_tts/doom/doom.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "d",
+        "cumulative_spelling": "d",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "duː",
+        "cumulative_spelling": "doo",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "duːm",
+        "cumulative_spelling": "doom",
+        "audio_asset_id": "assets/audio_tts/doom/doom.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/doom/doom.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "아주 옛날 들판, 갈색 고사리 사이에서 목 긴 공룡이 풀을 뜯고 옆에 작은 공룡 둘 → 하늘 한쪽에 작은 불빛이 생기고 공룡이 고개를 듦 → 불빛이 세 번에 걸쳐 점점 커짐, 공룡은 큰 잎 하나를 물어 머리 위로 우산처럼 들 뿐, 잎은 불빛에 비해 아주 작음 → 불빛이 하늘을 반쯤 채움 → 모두 멈춤 (화면이 잎을 든 공룡과 하늘 가득한 불빛으로 다가감) → 다가오는 불덩이와 잎을 든 공룡에 초록 윤곽 + \"파멸\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "field"
+        ],
+        "description_ko": "옛 들판과 갈색 고사리",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "field",
+          "sa",
+          "sb"
+        ],
+        "description_ko": "올려다보는 작은 공룡 둘",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "field",
+          "sa",
+          "sb",
+          "fire",
+          "dino",
+          "link"
+        ],
+        "description_ko": "피할 수 없이 다가오는 불덩이와 잎 하나를 든 공룡",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "피할 수 없는 끝, 파멸!!!",
+    "anchor_group_id": "fire"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "doom",
+    "spelling_chunks": [
+      "d",
+      "doo",
+      "doom"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/doom/doom.master.svg",
+    "motionRecipePath": "motion_recipes/doom.motion.json",
+    "audioSpecPath": "assets/audio_tts/doom/doom.full.mp3",
+    "assetStatus": "generated"
+  }
+}

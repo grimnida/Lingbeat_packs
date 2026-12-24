@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.fascinate.core.v1",
+  "word": "fascinate",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "매혹하다",
+    "accepted_meanings_ko": [
+      "매혹하다",
+      "마음을 사로잡다",
+      "매료시키다",
+      "홀리다",
+      "반하게 하다"
+    ],
+    "excluded_meanings_ko": [
+      "끌어당기다",
+      "놀라게 하다",
+      "혼란시키다",
+      "겁주다",
+      "지루하게 하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈfæsɪneɪt",
+    "full_audio_asset_id": "assets/audio_tts/fascinate/fascinate.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈfæs",
+        "cumulative_spelling": "fas",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈfæsɪ",
+        "cumulative_spelling": "fasci",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈfæsɪneɪt",
+        "cumulative_spelling": "fascinate",
+        "audio_asset_id": "assets/audio_tts/fascinate/fascinate.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/fascinate/fascinate.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "박물관 홀, 엄마 손을 잡고 걷던 아이 · 왼쪽에 아주 큰 공룡 뼈 → 아이 고개가 공룡 머리뼈 쪽으로 돌아가고 화면이 머리뼈로 다가감 → 아이 걸음이 멈추고 입이 살짝 벌어짐, 엄마가 손을 당겨도 아이 몸은 공룡 쪽으로 기운 채 그대로, 장난감 차가 떨어져도 모름 → 공룡 머리뼈와 올려다보는 아이 얼굴을 크게 (흰 집중선) → 공룡 뼈 핑크 → 초록 화살표 + \"매혹하다\" → 아이 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "박물관 홀",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "arm",
+          "car"
+        ],
+        "description_ko": "엄마 팔과 떨어진 장난감 차",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "arm",
+          "car",
+          "dino",
+          "child",
+          "link"
+        ],
+        "description_ko": "공룡 뼈 앞에 굳어 올려다보는 아이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "공룡 뼈가 아이를 매혹하다!!!",
+    "anchor_group_id": "dino"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "fascinate",
+    "spelling_chunks": [
+      "fas",
+      "fasci",
+      "fascinate"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/fascinate/fascinate.master.svg",
+    "motionRecipePath": "motion_recipes/fascinate.motion.json",
+    "audioSpecPath": "assets/audio_tts/fascinate/fascinate.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.solar.core.v1",
+  "word": "solar",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "태양열을 이용한",
+    "accepted_meanings_ko": [
+      "태양열을 이용한",
+      "태양의",
+      "햇빛으로 움직이는",
+      "태양광의",
+      "해의 힘을 쓰는"
+    ],
+    "excluded_meanings_ko": [
+      "전기의",
+      "휴대용의",
+      "뜨거운",
+      "접이식의",
+      "방전된"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈsoʊlər",
+    "full_audio_asset_id": "assets/audio_tts/solar/solar.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "soʊ",
+        "cumulative_spelling": "so",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈsoʊlə",
+        "cumulative_spelling": "sola",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈsoʊlər",
+        "cumulative_spelling": "solar",
+        "audio_asset_id": "assets/audio_tts/solar/solar.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/solar/solar.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "낮의 캠핑장 풀밭, 내 폰 배터리가 빨간 한 칸뿐 → 내 두 손이 접힌 남색 칸칸 판을 꺼내 펼치고 선을 폰에 꽂음 → 판을 해 쪽으로 세우자 햇빛이 판에 닿음 → 배터리가 한 칸씩 차서 네 칸이 됨 → 모두 멈춤 → 햇빛 받는 판과 꽉 찬 폰이 머묾 → 펼친 판에 핑크 윤곽 → 판에서 해 쪽으로 초록 막대 + \"태양열을 이용한\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "grass",
+          "tent",
+          "sun"
+        ],
+        "description_ko": "캠핑장 풀밭과 텐트, 하늘의 해",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "grass",
+          "tent",
+          "sun",
+          "cable",
+          "phone",
+          "batt",
+          "hl",
+          "hr",
+          "cell0",
+          "cell1",
+          "cell2",
+          "cell3"
+        ],
+        "description_ko": "선으로 이어진 폰과 차오른 배터리",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "grass",
+          "tent",
+          "sun",
+          "cable",
+          "phone",
+          "batt",
+          "hl",
+          "hr",
+          "cell0",
+          "cell1",
+          "cell2",
+          "cell3",
+          "beam",
+          "panel",
+          "link"
+        ],
+        "description_ko": "햇빛을 받는 남색 칸칸 판",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12500,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "해의 힘으로 움직이는, 태양열을 이용한!!!",
+    "anchor_group_id": "panel"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "solar",
+    "spelling_chunks": [
+      "so",
+      "sola",
+      "solar"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/solar/solar.master.svg",
+    "motionRecipePath": "motion_recipes/solar.motion.json",
+    "audioSpecPath": "assets/audio_tts/solar/solar.full.mp3",
+    "assetStatus": "generated"
+  }
+}

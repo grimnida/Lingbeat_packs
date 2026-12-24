@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.profession.core.v1",
+  "word": "profession",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "직업",
+    "accepted_meanings_ko": [
+      "직업",
+      "전문직",
+      "직종",
+      "생업",
+      "업"
+    ],
+    "excluded_meanings_ko": [
+      "일자리",
+      "제복",
+      "전문가",
+      "경력",
+      "의사"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "prəˈfɛʃən",
+    "full_audio_asset_id": "assets/audio_tts/profession/profession.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "prə",
+        "cumulative_spelling": "pro",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "prəˈfɛ",
+        "cumulative_spelling": "profes",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "prəˈfɛʃən",
+        "cumulative_spelling": "profession",
+        "audio_asset_id": "assets/audio_tts/profession/profession.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/profession/profession.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "도서관: 긴 책상 앞에 평상복 세 사람이 아주 두꺼운 책 (심장 · 집 · 신문 그림) 을 하나씩 읽음 · 빈손 → 동시에 다 읽은 책을 탁 덮음 → 덮인 책에서 빛 가루가 흘러나와 각자의 손으로 → 세 사람이 일어서며 흰 가운 + 청진기 · 노란 안전모 + 자와 도면 · 베이지 조끼 + 마이크로 바뀜 (화면이 세 사람으로 다가감 · 흰 집중선) → 각자 도구로 일하는 자세 한 번 → 도구를 쥔 세 사람 초록 윤곽 + \"직업\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "desk"
+        ],
+        "description_ko": "도서관 책상",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "desk",
+          "book0",
+          "book1",
+          "book2"
+        ],
+        "description_ko": "다 읽고 덮은 두꺼운 책 셋",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "desk",
+          "book0",
+          "book1",
+          "book2",
+          "w0",
+          "w1",
+          "w2",
+          "link"
+        ],
+        "description_ko": "배운 것으로 도구를 쥔 세 사람 (직업)",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "오래 배워 얻은 직업!!!",
+    "anchor_group_id": "w1"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "profession",
+    "spelling_chunks": [
+      "pro",
+      "profes",
+      "profession"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/profession/profession.master.svg",
+    "motionRecipePath": "motion_recipes/profession.motion.json",
+    "audioSpecPath": "assets/audio_tts/profession/profession.full.mp3",
+    "assetStatus": "generated"
+  }
+}

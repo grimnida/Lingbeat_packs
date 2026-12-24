@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.magnetic.core.v1",
+  "word": "magnetic",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "자석의",
+    "accepted_meanings_ko": [
+      "자석의",
+      "자성의",
+      "자석 같은",
+      "끌어당기는",
+      "자기의"
+    ],
+    "excluded_meanings_ko": [
+      "나무의",
+      "끈적한",
+      "무거운",
+      "전기의",
+      "뜨거운"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "mæɡˈnetɪk",
+    "full_audio_asset_id": "assets/audio_tts/magnetic/magnetic.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "mæɡ",
+        "cumulative_spelling": "mag",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "mæɡˈne",
+        "cumulative_spelling": "magne",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "mæɡˈnetɪk",
+        "cumulative_spelling": "magnetic",
+        "audio_asset_id": "assets/audio_tts/magnetic/magnetic.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/magnetic/magnetic.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "철물점 앞, 선반에 쇠 숟가락 · 열쇠 · 프라이팬이 놓여 있고 옆에 나무 의자와 천 가방, 앞치마의 주인이 손바닥만 한 빨강 · 흰 말굽 물건을 들고 있음 → 주인이 그 물건을 선반 쪽으로 내밈 → 쇠붙이들이 휘익 날아와 그 물건에 차례로 붙어 큰 쇠붙이 공이 됨, 나무 의자와 천 가방은 그대로 → 모두 멈춤 (화면이 말굽 물건과 쇠붙이 공으로 다가감) → 말굽 물건에 핑크 윤곽 → 쇠붙이 공 쪽으로 초록 막대 + \"자석의\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "shelf",
+          "chair"
+        ],
+        "description_ko": "선반과 나무 의자 · 천 가방",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "shelf",
+          "chair",
+          "owner"
+        ],
+        "description_ko": "앞치마를 두른 주인",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "shelf",
+          "chair",
+          "owner",
+          "magnet",
+          "ball",
+          "link"
+        ],
+        "description_ko": "쇠붙이를 끌어당겨 붙인 말굽 물건과 쇠붙이 공",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "쇠를 끌어당기는, 자석의!!!",
+    "anchor_group_id": "magnet"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "magnetic",
+    "spelling_chunks": [
+      "mag",
+      "magne",
+      "magnetic"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/magnetic/magnetic.master.svg",
+    "motionRecipePath": "motion_recipes/magnetic.motion.json",
+    "audioSpecPath": "assets/audio_tts/magnetic/magnetic.full.mp3",
+    "assetStatus": "generated"
+  }
+}

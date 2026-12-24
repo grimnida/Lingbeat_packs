@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.harm.core.v1",
+  "word": "harm",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "피해",
+    "accepted_meanings_ko": [
+      "피해",
+      "해",
+      "손해",
+      "손상",
+      "해로움",
+      "위해"
+    ],
+    "excluded_meanings_ko": [
+      "먹다",
+      "파괴하다",
+      "오염시키다",
+      "벌레",
+      "낭비"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "hɑːrm",
+    "full_audio_asset_id": "assets/audio_tts/harm/harm.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "h",
+        "cumulative_spelling": "h",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "hɑːr",
+        "cumulative_spelling": "har",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "hɑːrm",
+        "cumulative_spelling": "harm",
+        "audio_asset_id": "assets/audio_tts/harm/harm.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/harm/harm.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 아침 텃밭 · 앞에 탐스러운 배추 세 포기 · 내 손에 빈 대나무 바구니 → 화면이 첫 배추 잎으로 다가감 · 노랑 줄무늬 애벌레가 기어감 → 잎 가장자리를 사각 한 입 물자 반달 구멍 → 둘째 · 셋째 자리에도 구멍 → 화면이 물러나고 배추 세 포기가 모두 구멍 숭숭 · 누렇게 처짐 → 내 손의 바구니가 툭 떨어져 쓰러짐 (화면이 배추 셋으로 다가감 · 주황 톱니) → 상한 배추와 처진 손 → 흙 · 바구니 · 애벌레 회색 → 상한 배추 셋 초록 윤곽 + \"피해\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "basket",
+          "hand_d"
+        ],
+        "description_ko": "텃밭 흙 · 떨어진 바구니 · 처진 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "basket",
+          "hand_d",
+          "cat"
+        ],
+        "description_ko": "배추 잎을 갉는 애벌레",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "basket",
+          "hand_d",
+          "cat",
+          "cs0",
+          "cs1",
+          "cs2",
+          "link"
+        ],
+        "description_ko": "구멍 숭숭 누렇게 처진 배추 세 포기 = 피해",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "배추가 입은 피해!!!",
+    "anchor_group_id": "cs1"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "harm",
+    "spelling_chunks": [
+      "h",
+      "har",
+      "harm"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/harm/harm.master.svg",
+    "motionRecipePath": "motion_recipes/harm.motion.json",
+    "audioSpecPath": "assets/audio_tts/harm/harm.full.mp3",
+    "assetStatus": "generated"
+  }
+}

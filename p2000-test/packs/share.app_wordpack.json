@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.share.core.v1",
+  "word": "share",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "나누다",
+    "accepted_meanings_ko": [
+      "나누다",
+      "공유하다",
+      "함께 쓰다",
+      "같이 듣다",
+      "나눠 쓰다"
+    ],
+    "excluded_meanings_ko": [
+      "주다",
+      "빌려주다",
+      "듣다",
+      "가지다",
+      "훔치다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ʃer",
+    "full_audio_asset_id": "assets/audio_tts/share/share.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ʃ",
+        "cumulative_spelling": "sh",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ʃe",
+        "cumulative_spelling": "sha",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ʃer",
+        "cumulative_spelling": "share",
+        "audio_asset_id": "assets/audio_tts/share/share.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/share/share.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈높이 버스 정류장 벤치: 내 손에 휴대폰 · 이어폰 한쪽은 내 귀 (음표) · 남은 한쪽은 내 손 · 옆자리 친구는 지루한 얼굴 → 내 손이 남은 한쪽을 친구에게 내밀고 친구가 받아 귀에 꽂음 · 줄이 Y 자로 팽팽 → 친구 귀에도 음표 · 둘이 같은 박자로 까딱 (화면이 다가감) → 내 손 핑크 → 초록 화살표 + \"나누다\" → 휴대폰 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "stop"
+        ],
+        "description_ko": "버스 정류장 벤치의 친구",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "stop",
+          "cable",
+          "branch",
+          "n_fr"
+        ],
+        "description_ko": "Y 자 이어폰 줄과 음표",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "stop",
+          "cable",
+          "branch",
+          "n_fr",
+          "friend",
+          "hand",
+          "phone",
+          "link"
+        ],
+        "description_ko": "휴대폰을 쥔 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13300,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "음악을 나눴어!!!",
+    "anchor_group_id": "phone"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "share",
+    "spelling_chunks": [
+      "sh",
+      "sha",
+      "share"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/share/share.master.svg",
+    "motionRecipePath": "motion_recipes/share.motion.json",
+    "audioSpecPath": "assets/audio_tts/share/share.full.mp3",
+    "assetStatus": "generated"
+  }
+}

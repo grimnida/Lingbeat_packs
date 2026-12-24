@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.military.core.v1",
+  "word": "military",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "military.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/military.motion.json",
+    "fallback_svg_path": "assets/images/military/military.master.svg",
+    "artboard": "military",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/military/military.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/military/military.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/military/military.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/military/military.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "military.app_wordpack.json",
+      "bytes": 4785,
+      "sha256": "9f67ec2772bdbe854cc4083c72aead5d76071f6029717ad4f19e812d9252a982"
+    }
+  ]
+}

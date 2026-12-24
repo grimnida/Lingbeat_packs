@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.horizon.core.v1",
+  "word": "horizon",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "horizon.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/horizon.motion.json",
+    "fallback_svg_path": "assets/images/horizon/horizon.master.svg",
+    "artboard": "horizon",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/horizon/horizon.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/horizon/horizon.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/horizon/horizon.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/horizon/horizon.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "horizon.app_wordpack.json",
+      "bytes": 4828,
+      "sha256": "7f588749aa2f1829c59869a5062977fd5fac6c27904fc611e4031d90c1c855d3"
+    }
+  ]
+}

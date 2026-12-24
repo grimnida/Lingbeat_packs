@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.prescription.core.v1",
+  "word": "prescription",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "prescription.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/prescription.motion.json",
+    "fallback_svg_path": "assets/images/prescription/prescription.master.svg",
+    "artboard": "prescription",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/prescription/prescription.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/prescription/prescription.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/prescription/prescription.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/prescription/prescription.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "prescription.app_wordpack.json",
+      "bytes": 4952,
+      "sha256": "83ebe9a2793d0356f8719c7679e845dd085138874054ac5dc3dac28f578fbe85"
+    }
+  ]
+}

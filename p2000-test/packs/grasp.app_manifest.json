@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.grasp.core.v1",
+  "word": "grasp",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "grasp.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/grasp.motion.json",
+    "fallback_svg_path": "assets/images/grasp/grasp.master.svg",
+    "artboard": "grasp",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/grasp/grasp.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/grasp/grasp.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/grasp/grasp.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/grasp/grasp.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "grasp.app_wordpack.json",
+      "bytes": 4717,
+      "sha256": "a549f072d6fa61fae59bde0a737e62d57a7ae7cb9fa721897852aac69ffe67d7"
+    }
+  ]
+}

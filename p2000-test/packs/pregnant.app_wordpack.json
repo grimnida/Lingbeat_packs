@@ -1,0 +1,163 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.pregnant.core.v1",
+  "word": "pregnant",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "임신한",
+    "accepted_meanings_ko": [
+      "임신한",
+      "아기를 밴",
+      "아이를 가진",
+      "임산부의",
+      "홀몸이 아닌"
+    ],
+    "excluded_meanings_ko": [
+      "뚱뚱한",
+      "피곤한",
+      "결혼한",
+      "무거운",
+      "엄마다운"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈpreɡnənt",
+    "full_audio_asset_id": "assets/audio_tts/pregnant/pregnant.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈpreɡ",
+        "cumulative_spelling": "preg",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈpreɡnən",
+        "cumulative_spelling": "pregnan",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈpreɡnənt",
+        "cumulative_spelling": "pregnant",
+        "audio_asset_id": "assets/audio_tts/pregnant/pregnant.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/pregnant/pregnant.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "흔들의자에 비스듬히 기대 앉은 엄마, 배가 둥글게 크게 불러 작은 탁자처럼 솟음 → 엄마가 찻잔을 둥근 배 꼭대기에 올려놓음 → 배 안에서 작은 발이 톡 차자 찻잔이 통 튀어 오름 (화면이 배와 찻잔으로 다가감) → 찻잔이 배 위에 다시 내려앉고 엄마 손이 배를 감쌈 → 엄마 핑크 윤곽 → 오른쪽 초록 막대 + \"임신한\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "방 안 배경",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "cup"
+        ],
+        "description_ko": "배 위에 올린 찻잔",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "cup",
+          "mom",
+          "link"
+        ],
+        "description_ko": "배 속 아기가 찬 둥근 배를 감싼 엄마",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11400,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "배 속에 아기가 있어, 임신한!!!",
+    "anchor_group_id": "mom"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "pregnant",
+    "spelling_chunks": [
+      "preg",
+      "pregnan",
+      "pregnant"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/pregnant/pregnant.master.svg",
+    "motionRecipePath": "motion_recipes/pregnant.motion.json",
+    "audioSpecPath": "assets/audio_tts/pregnant/pregnant.full.mp3",
+    "assetStatus": "generated"
+  }
+}

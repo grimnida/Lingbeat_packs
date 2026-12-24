@@ -1,0 +1,177 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.revival.core.v1",
+  "word": "revival",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "부흥",
+    "accepted_meanings_ko": [
+      "부흥",
+      "회복",
+      "부활",
+      "재기",
+      "되살아남",
+      "활성화"
+    ],
+    "excluded_meanings_ko": [
+      "개업",
+      "쇠퇴",
+      "축제",
+      "수리",
+      "성장"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "rɪˈvaɪvl",
+    "full_audio_asset_id": "assets/audio_tts/revival/revival.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "rɪ",
+        "cumulative_spelling": "re",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "rɪˈvaɪv",
+        "cumulative_spelling": "reviv",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "rɪˈvaɪvl",
+        "cumulative_spelling": "revival",
+        "audio_asset_id": "assets/audio_tts/revival/revival.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/revival/revival.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "잿빛 시골 상점가: 빵집 · 책방 · 자전거포 셔터가 모두 내려짐 · 바랜 간판 · 잡초 · 거미줄 · 사람 없음 → 교복 학생 셋이 빗자루를 들고 걸어옴 → 첫 가게 셔터를 드르륵 올림 · 색과 불이 돌아오고 손님이 옴 → 둘째 가게 간판을 바로 세움 · 손님이 늘어남 → 셋째 가게도 · 아이가 뛰어다님 (화면이 북적이는 거리로 다가감) → 상점가 전체 초록 윤곽 + \"부흥\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "dead"
+        ],
+        "description_ko": "잿빛으로 문 닫은 시골 상점가",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "dead",
+          "stu_b",
+          "stu_l",
+          "stu_r"
+        ],
+        "description_ko": "빗자루를 든 학생 셋",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "dead",
+          "stu_b",
+          "stu_l",
+          "stu_r",
+          "bak",
+          "book",
+          "bike",
+          "cust1",
+          "cust2",
+          "cust3",
+          "kid",
+          "link"
+        ],
+        "description_ko": "다시 불이 켜지고 사람으로 북적이는 가게 세 채",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13450,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "거리가 다시 살아난 부흥!!!",
+    "anchor_group_id": "bak"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "revival",
+    "spelling_chunks": [
+      "re",
+      "reviv",
+      "revival"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/revival/revival.master.svg",
+    "motionRecipePath": "motion_recipes/revival.motion.json",
+    "audioSpecPath": "assets/audio_tts/revival/revival.full.mp3",
+    "assetStatus": "generated"
+  }
+}

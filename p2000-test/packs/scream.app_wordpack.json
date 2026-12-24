@@ -1,0 +1,176 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.scream.core.v1",
+  "word": "scream",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "비명을 지르다",
+    "accepted_meanings_ko": [
+      "비명을 지르다",
+      "소리를 지르다",
+      "비명",
+      "꺅 소리치다",
+      "절규하다"
+    ],
+    "excluded_meanings_ko": [
+      "외치다",
+      "겁주다",
+      "울다",
+      "속삭이다",
+      "웃다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "skriːm",
+    "full_audio_asset_id": "assets/audio_tts/scream/scream.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "s",
+        "cumulative_spelling": "s",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "skr",
+        "cumulative_spelling": "scr",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "skriːm",
+        "cumulative_spelling": "scream",
+        "audio_asset_id": "assets/audio_tts/scream/scream.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/scream/scream.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "옆에서 본 밤의 부엌, 잠옷 소녀가 콧노래하며 나무 찬장 문을 엶 (선반에 유리컵 셋) → 손바닥만 한 검은 털 거미가 실을 타고 소녀 얼굴 앞으로 툭 → 소녀 눈이 커짐 → 두 손이 볼로 확 · 입이 크게 벌어지며 \"꺄아아악!!\" · 소리 물결 세 겹이 퍼져 벽과 컵에 부딪히고 컵이 달달 떪 (화면이 입 · 말풍선 · 소리 물결로 다가감) → 소녀는 한 발 물러선 채 굳고 거미는 위로 사라짐 → 소녀 얼굴 핑크 → 입에서 소리 물결 쪽 초록 막대 + \"비명을 지르다\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "cb",
+          "cup0",
+          "cup1",
+          "cup2"
+        ],
+        "description_ko": "밤의 부엌 찬장과 컵",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "cb",
+          "cup0",
+          "cup1",
+          "cup2"
+        ],
+        "description_ko": "밤의 부엌 찬장과 컵",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "cb",
+          "cup0",
+          "cup1",
+          "cup2",
+          "girl",
+          "wv0",
+          "wv1",
+          "wv2",
+          "link"
+        ],
+        "description_ko": "두 손을 볼에 대고 입을 크게 벌린 소녀와 소리 물결",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12900,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "거미를 보고 비명을 지르다!!!",
+    "anchor_group_id": "girl"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "scream",
+    "spelling_chunks": [
+      "s",
+      "scr",
+      "scream"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/scream/scream.master.svg",
+    "motionRecipePath": "motion_recipes/scream.motion.json",
+    "audioSpecPath": "assets/audio_tts/scream/scream.full.mp3",
+    "assetStatus": "generated"
+  }
+}

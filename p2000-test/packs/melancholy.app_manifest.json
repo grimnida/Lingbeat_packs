@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.melancholy.core.v1",
+  "word": "melancholy",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "melancholy.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/melancholy.motion.json",
+    "fallback_svg_path": "assets/images/melancholy/melancholy.master.svg",
+    "artboard": "melancholy",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/melancholy/melancholy.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/melancholy/melancholy.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/melancholy/melancholy.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/melancholy/melancholy.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "melancholy.app_wordpack.json",
+      "bytes": 4919,
+      "sha256": "b0be5f32276ca9425c2ad98569e144ca98ad922f6d0bf2867d9f459ade12234e"
+    }
+  ]
+}

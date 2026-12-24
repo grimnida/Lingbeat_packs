@@ -1,0 +1,175 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.wildlife.core.v1",
+  "word": "wildlife",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "야생 동물",
+    "accepted_meanings_ko": [
+      "야생 동물",
+      "야생 생물",
+      "들짐승",
+      "숲 동물"
+    ],
+    "excluded_meanings_ko": [
+      "동물",
+      "자연",
+      "동물원",
+      "숲",
+      "종"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈwaɪldlaɪf",
+    "full_audio_asset_id": "assets/audio_tts/wildlife/wildlife.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈwaɪld",
+        "cumulative_spelling": "wild",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈwaɪldlaɪ",
+        "cumulative_spelling": "wildli",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈwaɪldlaɪf",
+        "cumulative_spelling": "wildlife",
+        "audio_asset_id": "assets/audio_tts/wildlife/wildlife.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/wildlife/wildlife.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 · 숲 탐방로 나무 울타리 앞 · 조용한 가을 숲 (아무것도 안 보임) · 두 손에 쌍안경 → 쌍안경을 눈에 대자 동그란 렌즈 화면 → 렌즈를 옮길 때마다 풀 뜯는 사슴 · 덤불 속 여우 · 굴 앞 토끼 · 나뭇가지 부엉이 · 땅 파는 오소리가 하나씩 → 쌍안경을 내리자 맨눈으로 다섯이 숲 곳곳 제자리에 한꺼번에 (흰 집중선 · 울타리 · 손 회색) → 각자 하던 일 → 다섯 동물을 묶은 초록 윤곽 + 아래 \"야생 동물\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "trees",
+          "fence",
+          "fence2"
+        ],
+        "description_ko": "숲 탐방로 울타리와 숲",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "trees",
+          "fence",
+          "fence2",
+          "hands"
+        ],
+        "description_ko": "쌍안경을 든 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "trees",
+          "fence",
+          "fence2",
+          "hands",
+          "deer",
+          "fox",
+          "rabbit",
+          "owl",
+          "badger",
+          "link"
+        ],
+        "description_ko": "숲 곳곳에 사는 여러 동물 — 야생 동물",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12650,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "숲에 사는 야생 동물!!!",
+    "anchor_group_id": "fox"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "wildlife",
+    "spelling_chunks": [
+      "wild",
+      "wildli",
+      "wildlife"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/wildlife/wildlife.master.svg",
+    "motionRecipePath": "motion_recipes/wildlife.motion.json",
+    "audioSpecPath": "assets/audio_tts/wildlife/wildlife.full.mp3",
+    "assetStatus": "generated"
+  }
+}

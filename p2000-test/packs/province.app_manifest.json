@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.province.core.v1",
+  "word": "province",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "province.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/province.motion.json",
+    "fallback_svg_path": "assets/images/province/province.master.svg",
+    "artboard": "province",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/province/province.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/province/province.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/province/province.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/province/province.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "province.app_wordpack.json",
+      "bytes": 4784,
+      "sha256": "dbfe0c39a5c07b57b399177814f949ebcee3b3f891288e1eadc629a712465d5e"
+    }
+  ]
+}

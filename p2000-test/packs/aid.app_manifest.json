@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.aid.core.v1",
+  "word": "aid",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "aid.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/aid.motion.json",
+    "fallback_svg_path": "assets/images/aid/aid.master.svg",
+    "artboard": "aid",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/aid/aid.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/aid/aid.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/aid/aid.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/aid/aid.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "aid.app_wordpack.json",
+      "bytes": 4623,
+      "sha256": "7efde3670a6c4c1897257c212d23f39386233f9f6da927960e51782f0dc4eb21"
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.claim.core.v1",
+  "word": "claim",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "주장하다",
+    "accepted_meanings_ko": [
+      "주장하다",
+      "우기다",
+      "내세우다",
+      "단언하다",
+      "말하다"
+    ],
+    "excluded_meanings_ko": [
+      "거짓말하다",
+      "자랑하다",
+      "소리치다",
+      "설명하다",
+      "외치다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "kleɪm",
+    "full_audio_asset_id": "assets/audio_tts/claim/claim.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "k",
+        "cumulative_spelling": "c",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "kleɪ",
+        "cumulative_spelling": "cla",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "kleɪm",
+        "cumulative_spelling": "claim",
+        "audio_asset_id": "assets/audio_tts/claim/claim.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/claim/claim.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 놀이터 모래밭 (귀퉁이에 노란 미끄럼틀) · 빨간 모자 친구가 모래에서 검고 울퉁불퉁한 돌을 주움 · 옆에 아이 둘 → 친구가 돌을 머리 위로 높이 치켜들고 가슴을 쭉 폄 (진지한 얼굴) → 뾰족 테 큰 말풍선: 하늘에서 불꼬리 달고 떨어지는 그 검은 돌 그림 + 빨간 느낌표 (화면이 친구 얼굴 · 돌 · 말풍선으로 다가감) → 옆 아이 둘이 고개를 갸웃 → 친구 핑크 → 초록 화살표 (위로) + \"주장하다\" → 말풍선 속 그림 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "sand",
+          "kid0",
+          "kid1"
+        ],
+        "description_ko": "놀이터 모래밭과 아이 둘",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "sand",
+          "kid0",
+          "kid1"
+        ],
+        "description_ko": "돌을 치켜든 친구",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "sand",
+          "kid0",
+          "kid1",
+          "friend",
+          "bub",
+          "pic",
+          "link"
+        ],
+        "description_ko": "친구 말풍선 속 하늘에서 떨어지는 돌 그림",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13100,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "운석이라고 주장했어!!!",
+    "anchor_group_id": "pic"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "claim",
+    "spelling_chunks": [
+      "c",
+      "cla",
+      "claim"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/claim/claim.master.svg",
+    "motionRecipePath": "motion_recipes/claim.motion.json",
+    "audioSpecPath": "assets/audio_tts/claim/claim.full.mp3",
+    "assetStatus": "generated"
+  }
+}

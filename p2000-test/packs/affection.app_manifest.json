@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.affection.core.v1",
+  "word": "affection",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "affection.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/affection.motion.json",
+    "fallback_svg_path": "assets/images/affection/affection.master.svg",
+    "artboard": "affection",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/affection/affection.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/affection/affection.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/affection/affection.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/affection/affection.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "affection.app_wordpack.json",
+      "bytes": 4705,
+      "sha256": "415c0c9d8c238dc809812b94b4e5ce88f73fd3d7b9103ac77f3693fe92f1311d"
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.infinite.core.v1",
+  "word": "infinite",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "무한한",
+    "accepted_meanings_ko": [
+      "무한한",
+      "끝없는",
+      "한없는",
+      "무제한의",
+      "영원한"
+    ],
+    "excluded_meanings_ko": [
+      "많은",
+      "긴",
+      "반사하다",
+      "다채로운",
+      "깊은"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈɪnfɪnət",
+    "full_audio_asset_id": "assets/audio_tts/infinite/infinite.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈɪn",
+        "cumulative_spelling": "in",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈɪnfɪ",
+        "cumulative_spelling": "infi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈɪnfɪnət",
+        "cumulative_spelling": "infinite",
+        "audio_asset_id": "assets/audio_tts/infinite/infinite.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/infinite/infinite.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "둥근 흰 탁자 위 금테 탁상 거울 (1인칭): 내 왼손 손바닥이 거울에 비침 → 오른손이 똑같은 거울을 맞은편에 마주 세움 → 거울 속 손바닥이 둘 · 넷 · 여덟… 점점 작아지며 터널처럼 안쪽으로 이어지고 화면이 밀려 들어가도 끝이 없음 → 터널 가장 안쪽에서 멈춤 (더 작은 손들이 계속 보임) → 이어진 손 모습 줄 핑크 윤곽 → 앞에서 가장 안쪽 점으로 초록 막대 + \"무한한\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "table",
+          "mirror",
+          "hpalm",
+          "pal0"
+        ],
+        "description_ko": "탁자 위 거울과 비친 내 손바닥",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "table",
+          "mirror",
+          "hpalm",
+          "pal0",
+          "mirror2"
+        ],
+        "description_ko": "맞은편에 세운 두 번째 거울",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "table",
+          "mirror",
+          "hpalm",
+          "pal0",
+          "mirror2",
+          "fr1",
+          "fr2",
+          "fr3",
+          "fr4",
+          "fr5",
+          "fr6",
+          "fr7",
+          "pal1",
+          "pal2",
+          "pal3",
+          "pal4",
+          "pal5",
+          "pal6",
+          "pal7",
+          "link"
+        ],
+        "description_ko": "끝없이 작아지며 이어지는 거울 속 손들",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "끝없이 이어지는, 무한한 거울!!!",
+    "anchor_group_id": "fr1"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "infinite",
+    "spelling_chunks": [
+      "in",
+      "infi",
+      "infinite"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/infinite/infinite.master.svg",
+    "motionRecipePath": "motion_recipes/infinite.motion.json",
+    "audioSpecPath": "assets/audio_tts/infinite/infinite.full.mp3",
+    "assetStatus": "generated"
+  }
+}

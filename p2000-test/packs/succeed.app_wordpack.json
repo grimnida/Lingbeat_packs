@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.succeed.core.v1",
+  "word": "succeed",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "성공하다",
+    "accepted_meanings_ko": [
+      "성공하다",
+      "해내다",
+      "잘 해내다",
+      "이루어 내다",
+      "목표를 이루다"
+    ],
+    "excluded_meanings_ko": [
+      "시도하다",
+      "이기다",
+      "던지다",
+      "실패하다",
+      "노력하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "səkˈsiːd",
+    "full_audio_asset_id": "assets/audio_tts/succeed/succeed.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "sək",
+        "cumulative_spelling": "suc",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "səkˈsiː",
+        "cumulative_spelling": "succee",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "səkˈsiːd",
+        "cumulative_spelling": "succeed",
+        "audio_asset_id": "assets/audio_tts/succeed/succeed.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/succeed/succeed.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 축제 놀이 부스, 나무 판 위 목이 긴 유리병 하나 · 내 손 (하늘색 소매) 에 빨간 고리 → 첫 고리를 휙 던지자 병 옆으로 빗나가 굴러감 · 손이 처짐 → 둘째 고리는 병 목에 탁 튕겨 떨어짐 → 숨을 고르고 마지막 고리를 던짐 → 고리가 병목 위에서 빙글 돌며 천천히 내려가 쏙 걸림 (화면이 다가감) → 내 손이 주먹을 쥐고 올라옴 → 내 주먹 핑크 → 주먹에서 걸린 고리까지 초록 막대 + \"성공하다\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bottle"
+        ],
+        "description_ko": "축제 부스의 병",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bottle",
+          "fist"
+        ],
+        "description_ko": "주먹 쥔 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "bottle",
+          "fist",
+          "ring3b",
+          "ring3f",
+          "link"
+        ],
+        "description_ko": "병목에 쏙 걸린 고리",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "세 번째에 마침내 성공했어!!!",
+    "anchor_group_id": "ring3f"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "succeed",
+    "spelling_chunks": [
+      "suc",
+      "succee",
+      "succeed"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/succeed/succeed.master.svg",
+    "motionRecipePath": "motion_recipes/succeed.motion.json",
+    "audioSpecPath": "assets/audio_tts/succeed/succeed.full.mp3",
+    "assetStatus": "generated"
+  }
+}

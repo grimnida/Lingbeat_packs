@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.descend.core.v1",
+  "word": "descend",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "내려오다",
+    "accepted_meanings_ko": [
+      "내려오다",
+      "내려가다",
+      "하강하다",
+      "내려앉다",
+      "아래로 오다"
+    ],
+    "excluded_meanings_ko": [
+      "떨어지다",
+      "착륙하다",
+      "가라앉다",
+      "떨어뜨리다",
+      "낮추다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "dɪˈsend",
+    "full_audio_asset_id": "assets/audio_tts/descend/descend.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "dɪ",
+        "cumulative_spelling": "de",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "dɪˈs",
+        "cumulative_spelling": "des",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "dɪˈsend",
+        "cumulative_spelling": "descend",
+        "audio_asset_id": "assets/audio_tts/descend/descend.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/descend/descend.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "높은 산 사이 세로로 긴 계곡, 위쪽에 주황 · 크림 줄무늬 열기구 · 아래 마른 풀밭 · 절벽의 가로 바위 띠가 높이 눈금처럼 → 바구니 위 큰 불꽃이 작게 줄어듦 → 열기구가 흔들림 없이 곧게 천천히 내려와 바위 띠를 차례로 지남 → 바구니가 풀밭에 살며시 닿음 (흰 집중선) → 처음 자리에 옅은 점선 윤곽 → 열기구 핑크 → 처음 높이에서 닿은 풀밭까지 세로 초록 막대 + \"내려오다\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "cliffl",
+          "cliffr"
+        ],
+        "description_ko": "계곡 절벽",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "cliffl",
+          "cliffr",
+          "ghost"
+        ],
+        "description_ko": "열기구가 처음 떠 있던 자리 (점선)",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "cliffl",
+          "cliffr",
+          "ghost",
+          "balloon",
+          "link"
+        ],
+        "description_ko": "풀밭까지 내려온 열기구",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "열기구가 내려왔어!!!",
+    "anchor_group_id": "balloon"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "descend",
+    "spelling_chunks": [
+      "de",
+      "des",
+      "descend"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/descend/descend.master.svg",
+    "motionRecipePath": "motion_recipes/descend.motion.json",
+    "audioSpecPath": "assets/audio_tts/descend/descend.full.mp3",
+    "assetStatus": "generated"
+  }
+}

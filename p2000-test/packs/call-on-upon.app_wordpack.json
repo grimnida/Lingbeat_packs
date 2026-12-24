@@ -1,0 +1,175 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.call-on-upon.core.v1",
+  "word": "call on[upon]",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "부탁하다",
+    "accepted_meanings_ko": [
+      "부탁하다",
+      "청하다",
+      "요청하다",
+      "부탁하러 가다",
+      "도움을 청하다"
+    ],
+    "excluded_meanings_ko": [
+      "돕다",
+      "명령하다",
+      "방문하다",
+      "취소하다",
+      "감사하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "kɔːl ɑːn",
+    "full_audio_asset_id": "assets/audio_tts/call-on-upon/call-on-upon.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "kɔːl",
+        "cumulative_spelling": "call",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "kɔːl ɑ",
+        "cumulative_spelling": "call o",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "kɔːl ɑːn",
+        "cumulative_spelling": "call on",
+        "audio_asset_id": "assets/audio_tts/call-on-upon/call-on-upon.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/call-on-upon/call-on-upon.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 현관 앞, 큰 갈색 상자 셋과 옆에 선 친구 → 내 두 손이 상자 하나를 들려다 무거워 멈춤 → 상자를 내려놓고 손바닥을 위로 펴 친구 쪽으로 내밀며 \"이것 좀 들어 줄래?\" → 친구가 끄덕이고 다가와 상자를 받아 듦 (화면이 다가감) → 내 손 핑크 → 초록 화살표 + \"부탁하다\" → 상자를 받아 든 친구 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "door",
+          "box2",
+          "box3"
+        ],
+        "description_ko": "현관 앞 상자들",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "door",
+          "box2",
+          "box3",
+          "hl",
+          "hr",
+          "fr0"
+        ],
+        "description_ko": "무거운 상자를 들다 멈춘 내 두 손과 선 친구",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "door",
+          "box2",
+          "box3",
+          "friend",
+          "box",
+          "ha",
+          "link"
+        ],
+        "description_ko": "손바닥을 내민 내 손과 상자를 받아 든 친구",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 15200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "친구에게 들어 달라고 부탁하다!!!",
+    "anchor_group_id": "friend"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "call on[upon]",
+    "spelling_chunks": [
+      "call",
+      "call o",
+      "call on"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/call-on-upon/call-on-upon.master.svg",
+    "motionRecipePath": "motion_recipes/call-on-upon.motion.json",
+    "audioSpecPath": "assets/audio_tts/call-on-upon/call-on-upon.full.mp3",
+    "assetStatus": "generated"
+  }
+}

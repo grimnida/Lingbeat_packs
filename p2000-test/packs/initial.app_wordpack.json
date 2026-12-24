@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.initial.core.v1",
+  "word": "initial",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "처음의",
+    "accepted_meanings_ko": [
+      "처음의",
+      "초기의",
+      "최초의",
+      "첫",
+      "시작의"
+    ],
+    "excluded_meanings_ko": [
+      "마지막의",
+      "최근의",
+      "실패한",
+      "이전의",
+      "기본적인"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ɪˈnɪʃəl",
+    "full_audio_asset_id": "assets/audio_tts/initial/initial.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ɪ",
+        "cumulative_spelling": "i",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ɪˈnɪ",
+        "cumulative_spelling": "ini",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ɪˈnɪʃəl",
+        "cumulative_spelling": "initial",
+        "audio_asset_id": "assets/audio_tts/initial/initial.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/initial/initial.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "책상 끝: 주황 출발 선 테이프 앞에 손톱만 한 흰 도미노 하나, 그 뒤로 점점 커지는 도미노 줄 → 내 검지가 첫 도미노를 톡 민다 → 도미노가 차례로 넘어지며 점점 커지고 마지막 큰 도미노가 쿵 → 화면이 첫 도미노로 쑥 되돌아옴 (뒤 줄은 회색) → 첫 도미노 핑크 윤곽 → 첫 도미노에서 출발 선까지 초록 막대 + \"처음의\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "책상",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "d1",
+          "d2",
+          "d3",
+          "d4",
+          "d5"
+        ],
+        "description_ko": "점점 커지는 도미노 줄",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "d1",
+          "d2",
+          "d3",
+          "d4",
+          "d5",
+          "tape",
+          "d0",
+          "link"
+        ],
+        "description_ko": "출발 선과 맨 처음의 작은 도미노",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12000,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "모든 게 여기서 시작, 처음의!!!",
+    "anchor_group_id": "d0"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "initial",
+    "spelling_chunks": [
+      "i",
+      "ini",
+      "initial"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/initial/initial.master.svg",
+    "motionRecipePath": "motion_recipes/initial.motion.json",
+    "audioSpecPath": "assets/audio_tts/initial/initial.full.mp3",
+    "assetStatus": "generated"
+  }
+}

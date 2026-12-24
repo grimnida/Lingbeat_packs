@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.rob-a-of-b-a.core.v1",
+  "word": "rob A of B",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "A에게서 B를 빼앗다",
+    "accepted_meanings_ko": [
+      "A에게서 B를 빼앗다",
+      "빼앗다",
+      "앗아 가다",
+      "A의 B를 빼앗다",
+      "A에게서 B를 앗아 가다",
+      "박탈하다"
+    ],
+    "excluded_meanings_ko": [
+      "A에게 B를 생각나게 하다",
+      "A에게 B를 알리다",
+      "A에게 B를 주다",
+      "A를 B로부터 지키다",
+      "B 때문에 A를 탓하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "rɑːb eɪ əv biː",
+    "full_audio_asset_id": "assets/audio_tts/rob-a-of-b-a/rob-a-of-b-a.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "rɑːb",
+        "cumulative_spelling": "rob",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "rɑːb eɪ",
+        "cumulative_spelling": "rob A",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "rɑːb eɪ əv biː",
+        "cumulative_spelling": "rob A of B",
+        "audio_asset_id": "assets/audio_tts/rob-a-of-b-a/rob-a-of-b-a.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/rob-a-of-b-a/rob-a-of-b-a.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "침대에서 폭신한 큰 베개를 베고 두툼한 이불을 덮고 옆으로 누워 자는 학생 · 침대 발치 바닥에 휴대폰 → 휴대폰 화면이 번쩍 켜지고 화면에서 빛으로 된 큰 손이 쑥 나옴 → 빛 손이 이불 끝을 움켜쥐고 확 잡아당겨 이불이 화면 속으로 빨려 들어감 → 베개도 머리 밑에서 쏙 빠져 나가고 머리가 매트리스에 툭 → 맨 매트리스에 눈을 번쩍 뜨고 웅크린 학생 (화면이 다가감 · 주황 톱니) → 휴대폰 화면이 어두워짐 → 휴대폰 핑크 → 초록 화살표 + \"A에게서 B를 빼앗다\" → 웅크린 학생 초록 (베개 · 이불 자리 연회색 점선) → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bed"
+        ],
+        "description_ko": "침대",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bed",
+          "greys"
+        ],
+        "description_ko": "베개 · 이불이 있던 빈 자리",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "bed",
+          "greys",
+          "curl",
+          "phone",
+          "link"
+        ],
+        "description_ko": "잠을 빼앗겨 맨 매트리스에 웅크린 학생과 휴대폰",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13300,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "휴대폰이 학생에게서 잠을 빼앗았어!!!",
+    "anchor_group_id": "curl"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "rob A of B",
+    "spelling_chunks": [
+      "rob",
+      "rob A",
+      "rob A of B"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/rob-a-of-b-a/rob-a-of-b-a.master.svg",
+    "motionRecipePath": "motion_recipes/rob-a-of-b-a.motion.json",
+    "audioSpecPath": "assets/audio_tts/rob-a-of-b-a/rob-a-of-b-a.full.mp3",
+    "assetStatus": "generated"
+  }
+}

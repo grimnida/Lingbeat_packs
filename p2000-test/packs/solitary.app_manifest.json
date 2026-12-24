@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.solitary.core.v1",
+  "word": "solitary",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "solitary.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/solitary.motion.json",
+    "fallback_svg_path": "assets/images/solitary/solitary.master.svg",
+    "artboard": "solitary",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/solitary/solitary.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/solitary/solitary.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/solitary/solitary.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/solitary/solitary.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "solitary.app_wordpack.json",
+      "bytes": 5049,
+      "sha256": "6ebe164b49e541de6c61999eb52f5943a0ef08e109eda9b3da8bd7a031c3d9bb"
+    }
+  ]
+}

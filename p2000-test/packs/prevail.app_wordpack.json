@@ -1,0 +1,187 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.prevail.core.v1",
+  "word": "prevail",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "우세하다",
+    "accepted_meanings_ko": [
+      "우세하다",
+      "지배적이다",
+      "만연하다",
+      "우세를 차지하다",
+      "득세하다"
+    ],
+    "excluded_meanings_ko": [
+      "퍼지다",
+      "늘어나다",
+      "따르다",
+      "승리하다",
+      "불다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "prɪˈveɪl",
+    "full_audio_asset_id": "assets/audio_tts/prevail/prevail.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "prɪ",
+        "cumulative_spelling": "pre",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "prɪˈveɪ",
+        "cumulative_spelling": "preva",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "prɪˈveɪl",
+        "cumulative_spelling": "prevail",
+        "audio_asset_id": "assets/audio_tts/prevail/prevail.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/prevail/prevail.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "위에서 비스듬히 내려다본 학교 복도: 학생 20명의 모자 색이 제각각 (빨강 · 파랑 · 흰색 · 보라), 노란 모자는 한 명뿐 · 왼쪽 위 구석에 작은 탁상 달력 → 노란 모자 학생이 복도를 걸어 지나감 → 달력이 한 칸 넘어가자 노란 모자 5개 → 노란 무리가 걸음 → 달력 한 칸, 노란 모자 11개 → 달력 한 칸, 노란 모자 18개 — 복도가 노랑으로 가득하고 구석에 빨강 · 파랑 모자 단 둘 (화면이 복도 전체로 다가감) → 노란 모자 18명 핑크 → 노란 무리 한가운데에서 구석 두 모자까지 초록 막대 + \"우세하다\" → 다른 색 모자 둘 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "hall",
+          "cal"
+        ],
+        "description_ko": "학교 복도와 달력",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "hall",
+          "cal"
+        ],
+        "description_ko": "학교 복도와 달력",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "hall",
+          "cal",
+          "y00",
+          "y01",
+          "y02",
+          "y03",
+          "y10",
+          "y11",
+          "y12",
+          "y13",
+          "y20",
+          "y21",
+          "y22",
+          "y23",
+          "y24",
+          "y30",
+          "y32",
+          "y33",
+          "y34",
+          "y31",
+          "s04",
+          "s14",
+          "rring",
+          "link"
+        ],
+        "description_ko": "복도를 가득 채운 노란 모자 18개와 구석의 다른 색 모자 둘",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 16200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "노란 모자가 우세해!!!",
+    "anchor_group_id": "y00"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "prevail",
+    "spelling_chunks": [
+      "pre",
+      "preva",
+      "prevail"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/prevail/prevail.master.svg",
+    "motionRecipePath": "motion_recipes/prevail.motion.json",
+    "audioSpecPath": "assets/audio_tts/prevail/prevail.full.mp3",
+    "assetStatus": "generated"
+  }
+}

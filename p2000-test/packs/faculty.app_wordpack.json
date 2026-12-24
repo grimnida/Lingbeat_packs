@@ -1,0 +1,211 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.faculty.core.v1",
+  "word": "faculty",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "교수진",
+    "accepted_meanings_ko": [
+      "교수진",
+      "교수단",
+      "교수들",
+      "교원"
+    ],
+    "excluded_meanings_ko": [
+      "교수",
+      "직원",
+      "졸업식",
+      "위원회",
+      "학과"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈfækəlti",
+    "full_audio_asset_id": "assets/audio_tts/faculty/faculty.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈfæk",
+        "cumulative_spelling": "fac",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈfækəl",
+        "cumulative_spelling": "facul",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈfækəlti",
+        "cumulative_spelling": "faculty",
+        "audio_asset_id": "assets/audio_tts/faculty/faculty.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/faculty/faculty.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "대학 강당 뒤쪽에서: 객석에 평상복 학생들 뒷모습 · 무대 위 빈 나무 의자 일곱 개 · 뒤 벽에 방패 모양 대학 문장 → 무대 옆문이 열리고 학위복 · 사각모 교수 한 명이 들어와 앉음 → 같은 옷차림의 교수들이 차례로 들어와 의자 일곱 개를 모두 채움 → 일곱 명이 한 줄로 앉아 객석을 바라봄 (화면이 무대 줄로 다가감 · 흰 집중선 · 객석 회색) → 그대로 → 교수 일곱 명 초록 윤곽 + \"교수진\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "crest",
+          "door",
+          "chair0",
+          "chair1",
+          "chair2",
+          "chair3",
+          "chair4",
+          "chair5",
+          "chair6",
+          "stu0",
+          "stu1",
+          "stu2",
+          "stu3",
+          "stu4",
+          "stu5"
+        ],
+        "description_ko": "강당 무대의 빈 의자 일곱 개와 객석 학생들",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "crest",
+          "door",
+          "chair0",
+          "chair1",
+          "chair2",
+          "chair3",
+          "chair4",
+          "chair5",
+          "chair6",
+          "stu0",
+          "stu1",
+          "stu2",
+          "stu3",
+          "stu4",
+          "stu5"
+        ],
+        "description_ko": "강당 무대의 빈 의자 일곱 개와 객석 학생들",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "crest",
+          "door",
+          "chair0",
+          "chair1",
+          "chair2",
+          "chair3",
+          "chair4",
+          "chair5",
+          "chair6",
+          "stu0",
+          "stu1",
+          "stu2",
+          "stu3",
+          "stu4",
+          "stu5",
+          "prof0",
+          "prof1",
+          "prof2",
+          "prof3",
+          "prof4",
+          "prof5",
+          "prof6",
+          "link"
+        ],
+        "description_ko": "무대 의자를 모두 채운 학위복 교수 일곱 명 — 대학의 교수진",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10050,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "대학의 교수진!!!",
+    "anchor_group_id": "prof3"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "faculty",
+    "spelling_chunks": [
+      "fac",
+      "facul",
+      "faculty"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/faculty/faculty.master.svg",
+    "motionRecipePath": "motion_recipes/faculty.motion.json",
+    "audioSpecPath": "assets/audio_tts/faculty/faculty.full.mp3",
+    "assetStatus": "generated"
+  }
+}

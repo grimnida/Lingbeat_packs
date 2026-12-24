@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.in-response-to.core.v1",
+  "word": "in response to",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adverb",
+    "core_meaning_ko": "에 반응하여",
+    "accepted_meanings_ko": [
+      "에 반응하여",
+      "에 응하여",
+      "에 답하여",
+      "에 따라",
+      "반응해서"
+    ],
+    "excluded_meanings_ko": [
+      "에도 불구하고",
+      "따라가다",
+      "대신에",
+      "앞에",
+      "만지다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ɪn rɪˈspɑːns tə",
+    "full_audio_asset_id": "assets/audio_tts/in-response-to/in-response-to.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ɪn",
+        "cumulative_spelling": "in",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ɪn rɪˈspɑːns",
+        "cumulative_spelling": "in response",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ɪn rɪˈspɑːns tə",
+        "cumulative_spelling": "in response to",
+        "audio_asset_id": "assets/audio_tts/in-response-to/in-response-to.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/in-response-to/in-response-to.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 베란다 선반, 화분의 미모사 잎 두 줄이 활짝 펴져 가만히 있음 → 화면 아래에서 내 검지가 올라와 오른쪽 잎 줄 끝을 톡 건드림 → 닿은 줄의 작은 잎들이 차르르 접히고 잎자루가 아래로 툭 숙음 → 손가락 끝과 접힌 잎으로 화면이 다가가 멈춤 (흰 집중선) · 건드리지 않은 왼쪽 줄은 펴진 그대로 → 접힌 잎 핑크 → 초록 선 + \"에 반응하여\" → 내 손가락 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "shelf"
+        ],
+        "description_ko": "베란다 선반",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "shelf",
+          "plant"
+        ],
+        "description_ko": "잎이 펴진 미모사 화분",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "shelf",
+          "plant",
+          "leaf_c",
+          "finger",
+          "link"
+        ],
+        "description_ko": "손가락이 닿자 접혀 숙은 잎 줄과 내 검지",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12500,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "손가락에 반응하여 잎이 접혔어!!!",
+    "anchor_group_id": "leaf_c"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "in response to",
+    "spelling_chunks": [
+      "in",
+      "in response",
+      "in response to"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/in-response-to/in-response-to.master.svg",
+    "motionRecipePath": "motion_recipes/in-response-to.motion.json",
+    "audioSpecPath": "assets/audio_tts/in-response-to/in-response-to.full.mp3",
+    "assetStatus": "generated"
+  }
+}

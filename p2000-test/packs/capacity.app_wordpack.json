@@ -1,0 +1,162 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.capacity.core.v1",
+  "word": "capacity",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "능력",
+    "accepted_meanings_ko": [
+      "능력",
+      "수용력",
+      "역량",
+      "용량",
+      "받아들이는 힘"
+    ],
+    "excluded_meanings_ko": [
+      "기억",
+      "재능",
+      "지능",
+      "기술",
+      "지식"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "kəˈpæsəti",
+    "full_audio_asset_id": "assets/audio_tts/capacity/capacity.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "kə",
+        "cumulative_spelling": "ca",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "kəˈpæs",
+        "cumulative_spelling": "capa",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "kəˈpæsəti",
+        "cumulative_spelling": "capacity",
+        "audio_asset_id": "assets/audio_tts/capacity/capacity.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/capacity/capacity.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "도서관: 의자에 앉은 소년 둘레에 책 수백 권이 산처럼 쌓임 · 소년 이마 옆 공중에 손바닥만 한 작은 나무 서랍이 열려 있음 → 소년이 책을 훑자 그 책이 작게 줄어 서랍 속으로 쏙 → 책들이 줄지어 날아와 한 권씩 작아져 서랍으로 빨려 들어감 · 산 전체가 사라짐 · 서랍은 넘치지 않음 (화면이 서랍으로 다가감) → 소년과 서랍 초록 윤곽 + \"능력\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "텅 빈 도서관",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "텅 빈 도서관",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "boy",
+          "drawer",
+          "link"
+        ],
+        "description_ko": "이마 옆의 여유 있는 작은 서랍",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11050,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "책 산을 다 담는 능력!!!",
+    "anchor_group_id": "drawer"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "capacity",
+    "spelling_chunks": [
+      "ca",
+      "capa",
+      "capacity"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/capacity/capacity.master.svg",
+    "motionRecipePath": "motion_recipes/capacity.motion.json",
+    "audioSpecPath": "assets/audio_tts/capacity/capacity.full.mp3",
+    "assetStatus": "generated"
+  }
+}

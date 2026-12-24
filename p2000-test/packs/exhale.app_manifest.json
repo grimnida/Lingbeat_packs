@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.exhale.core.v1",
+  "word": "exhale",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "exhale.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/exhale.motion.json",
+    "fallback_svg_path": "assets/images/exhale/exhale.master.svg",
+    "artboard": "exhale",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/exhale/exhale.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/exhale/exhale.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/exhale/exhale.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/exhale/exhale.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "exhale.app_wordpack.json",
+      "bytes": 4672,
+      "sha256": "dc1f57d9007e2f9a202ac4400d6d5228d9da7f56dcedcb637bc9a5a8cbfc8f21"
+    }
+  ]
+}

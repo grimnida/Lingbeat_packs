@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.outcome.core.v1",
+  "word": "outcome",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "결과",
+    "accepted_meanings_ko": [
+      "결과",
+      "성과",
+      "결말",
+      "결과물",
+      "귀결"
+    ],
+    "excluded_meanings_ko": [
+      "점수",
+      "기회",
+      "승리",
+      "선택",
+      "경기"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈaʊtkʌm",
+    "full_audio_asset_id": "assets/audio_tts/outcome/outcome.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈaʊt",
+        "cumulative_spelling": "out",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈaʊtk",
+        "cumulative_spelling": "outc",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈaʊtkʌm",
+        "cumulative_spelling": "outcome",
+        "audio_asset_id": "assets/audio_tts/outcome/outcome.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/outcome/outcome.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "3층 건물만 한 거대한 못 판: 아래 칸 다섯 (트로피 · 빈 칸 · 케이크 · 빈 칸 · 비구름) · 맨 위 투명한 공 속 웅크린 소년 → 공이 툭 떨어져 못에 튕기며 내려옴 · 가까운 칸이 살짝 밝아졌다 꺼짐 → 케이크 칸에 쏙 · 그 칸만 밝고 나머지 넷은 어두워짐 (화면이 그 칸으로 다가감) → 공이 든 칸 초록 윤곽 + \"결과\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "board"
+        ],
+        "description_ko": "거대한 못 판",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "board",
+          "trophy",
+          "cloud",
+          "dim"
+        ],
+        "description_ko": "트로피 · 비구름 칸 (어두워짐)",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "board",
+          "trophy",
+          "cloud",
+          "dim",
+          "cake",
+          "glow",
+          "ball",
+          "link"
+        ],
+        "description_ko": "공이 들어간 케이크 칸",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11450,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "공이 떨어진 칸이 결과!!!",
+    "anchor_group_id": "ball"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "outcome",
+    "spelling_chunks": [
+      "out",
+      "outc",
+      "outcome"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/outcome/outcome.master.svg",
+    "motionRecipePath": "motion_recipes/outcome.motion.json",
+    "audioSpecPath": "assets/audio_tts/outcome/outcome.full.mp3",
+    "assetStatus": "generated"
+  }
+}

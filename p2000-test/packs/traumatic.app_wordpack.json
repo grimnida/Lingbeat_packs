@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.traumatic.core.v1",
+  "word": "traumatic",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "대단히 충격적인",
+    "accepted_meanings_ko": [
+      "대단히 충격적인",
+      "충격적인",
+      "정신적 외상을 남기는",
+      "상처가 되는",
+      "끔찍한",
+      "트라우마가 되는"
+    ],
+    "excluded_meanings_ko": [
+      "무서운",
+      "놀라운",
+      "위험한",
+      "시끄러운",
+      "신나는"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "trɔːˈmætɪk",
+    "full_audio_asset_id": "assets/audio_tts/traumatic/traumatic.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "trɔː",
+        "cumulative_spelling": "trau",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "trɔːˈmæ",
+        "cumulative_spelling": "trauma",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "trɔːˈmætɪk",
+        "cumulative_spelling": "traumatic",
+        "audio_asset_id": "assets/audio_tts/traumatic/traumatic.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/traumatic/traumatic.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "밤 캠핑장, 텐트 앞 랜턴 옆에 가슴이 맑은 유리판인 아이가 앉아 코코아를 마심 → 바로 옆 나무에 벼락이 쾅 떨어짐 → 아이의 유리 가슴에 벼락과 똑같은 지그재그 금이 생기고 컵이 손에서 떨어짐 (화면이 벼락과 가슴의 금으로 다가감, 주황 톱니) → 벼락은 사라지고 조용, 금은 그대로 → 냄비 뚜껑이 땡 떨어지자 금이 벼락 색으로 번쩍, 아이가 움찔하며 귀를 막음 → 나무 위 벼락이 다시 보이고 핑크 윤곽 → 벼락에서 가슴의 금까지 초록 막대 + \"대단히 충격적인\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "tent"
+        ],
+        "description_ko": "밤 캠핑장의 텐트와 나무",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "tent",
+          "tree",
+          "lid",
+          "cup"
+        ],
+        "description_ko": "컵과 냄비 뚜껑",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "tent",
+          "tree",
+          "lid",
+          "cup",
+          "kid",
+          "bolt",
+          "link"
+        ],
+        "description_ko": "벼락과 그 모양 그대로 금이 남은 아이의 가슴",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12000,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "마음에 금이 남을 만큼 대단히 충격적인!!!",
+    "anchor_group_id": "bolt"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "traumatic",
+    "spelling_chunks": [
+      "trau",
+      "trauma",
+      "traumatic"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/traumatic/traumatic.master.svg",
+    "motionRecipePath": "motion_recipes/traumatic.motion.json",
+    "audioSpecPath": "assets/audio_tts/traumatic/traumatic.full.mp3",
+    "assetStatus": "generated"
+  }
+}

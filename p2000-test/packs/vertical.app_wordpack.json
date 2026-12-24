@@ -1,0 +1,174 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.vertical.core.v1",
+  "word": "vertical",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "수직의",
+    "accepted_meanings_ko": [
+      "수직의",
+      "세로의",
+      "똑바로 선",
+      "직각의",
+      "곧추선"
+    ],
+    "excluded_meanings_ko": [
+      "키가 큰",
+      "오르다",
+      "곧은",
+      "기어오르다",
+      "날다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈvɜːrtɪkəl",
+    "full_audio_asset_id": "assets/audio_tts/vertical/vertical.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈvɜːr",
+        "cumulative_spelling": "ver",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈvɜːrtɪ",
+        "cumulative_spelling": "verti",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈvɜːrtɪkəl",
+        "cumulative_spelling": "vertical",
+        "audio_asset_id": "assets/audio_tts/vertical/vertical.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/vertical/vertical.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "황토 흙 공터: 빨강 장난감 비행기가 옆으로 길게 달리다 비스듬히 떠오름 (기울어진 점선) → 바닥 흰 X 위 흰 드론, 내 두 손의 엄지가 조종기 막대를 위로 밂 → 드론이 옆으로 비껴가지 않고 X 위에서 곧장 위로 (곧은 세로 점선 · 나무 줄기와 나란히) → 화면이 점선과 바닥이 만나는 자리에서 점선 따라 드론까지 → 드론 핑크 윤곽 → 바닥에서 드론까지 곧게 선 초록 막대 + \"수직의\" + 바닥 ㄴ자 표시 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "tree",
+          "xpad",
+          "pdash"
+        ],
+        "description_ko": "황토 공터와 나무 · 비행기의 비스듬한 점선",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "tree",
+          "xpad",
+          "pdash",
+          "hands"
+        ],
+        "description_ko": "조종기를 쥔 내 두 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "tree",
+          "xpad",
+          "pdash",
+          "hands",
+          "drone",
+          "vdash",
+          "corner",
+          "link"
+        ],
+        "description_ko": "X 위에서 곧장 위로 오른 드론과 세로 점선",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12500,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "곧장 위로, 수직의 길!!!",
+    "anchor_group_id": "drone"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "vertical",
+    "spelling_chunks": [
+      "ver",
+      "verti",
+      "vertical"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/vertical/vertical.master.svg",
+    "motionRecipePath": "motion_recipes/vertical.motion.json",
+    "audioSpecPath": "assets/audio_tts/vertical/vertical.full.mp3",
+    "assetStatus": "generated"
+  }
+}

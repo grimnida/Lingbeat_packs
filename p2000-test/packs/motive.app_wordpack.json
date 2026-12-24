@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.motive.core.v1",
+  "word": "motive",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "동기",
+    "accepted_meanings_ko": [
+      "동기",
+      "이유",
+      "까닭",
+      "속셈",
+      "동인"
+    ],
+    "excluded_meanings_ko": [
+      "보상",
+      "이성",
+      "욕구",
+      "목표",
+      "핑계"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈmoʊtɪv",
+    "full_audio_asset_id": "assets/audio_tts/motive/motive.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈmoʊ",
+        "cumulative_spelling": "mo",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈmoʊtɪ",
+        "cumulative_spelling": "moti",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈmoʊtɪv",
+        "cumulative_spelling": "motive",
+        "audio_asset_id": "assets/audio_tts/motive/motive.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/motive/motive.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "부엌, 노란 고무장갑 낀 아이가 기계처럼 규칙적으로 접시를 닦고 엄마가 갸웃 → 아이 등 뒤로 돌면 등에 큰 태엽 열쇠가 끼릭끼릭 → 태엽에서 흰 줄이 화면을 가로질러 냉동실 아이스크림 통에 묶여 있음, 줄이 톡 당겨질 때마다 태엽이 돎 → 줄이 팽팽한 채 아이스크림 통이 크게 (흰 집중선) → 앞에서 보면 줄이 안 보임 → 다시 등 뒤 → 줄과 아이스크림 통 초록 윤곽 + \"동기\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "kb"
+        ],
+        "description_ko": "접시를 닦는 아이의 뒷모습",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "kb",
+          "key"
+        ],
+        "description_ko": "등에 꽂힌 태엽 열쇠",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "kb",
+          "key",
+          "fr",
+          "str_t",
+          "link"
+        ],
+        "description_ko": "태엽 줄 끝에 묶인 냉동실 아이스크림",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10950,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "설거지의 숨은 동기!!!",
+    "anchor_group_id": "fr"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "motive",
+    "spelling_chunks": [
+      "mo",
+      "moti",
+      "motive"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/motive/motive.master.svg",
+    "motionRecipePath": "motion_recipes/motive.motion.json",
+    "audioSpecPath": "assets/audio_tts/motive/motive.full.mp3",
+    "assetStatus": "generated"
+  }
+}

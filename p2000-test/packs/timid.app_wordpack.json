@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.timid.core.v1",
+  "word": "timid",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "소심한",
+    "accepted_meanings_ko": [
+      "소심한",
+      "겁 많은",
+      "겁이 많은",
+      "수줍은",
+      "용기 없는"
+    ],
+    "excluded_meanings_ko": [
+      "용감한",
+      "부끄러워하는",
+      "약한",
+      "게으른",
+      "조심스러운"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈtɪmɪd",
+    "full_audio_asset_id": "assets/audio_tts/timid/timid.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈtɪ",
+        "cumulative_spelling": "ti",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈtɪm",
+        "cumulative_spelling": "tim",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈtɪmɪd",
+        "cumulative_spelling": "timid",
+        "audio_asset_id": "assets/audio_tts/timid/timid.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/timid/timid.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "들판, 큰 갈기 사자가 가슴을 펴고 걸어오고 옆 풀밭에서 토끼가 태연히 풀을 씹음 → 작은 노란 나비가 사자 코앞에 옴 → 사자 눈이 커짐 → 잔뜩 웅크려 덜덜 떨며 뒷걸음 → 가는 나무 뒤로 쏙 들어가 (몸이 양옆으로 삐져나옴) 앞발로 눈을 가림, 나비는 토끼 귀 위에 앉음 → 나무 뒤 삐져나온 큰 사자 (화면이 다가감) → 한쪽 눈만 빼꼼, 나비 날갯짓에 도로 가림 → 사자 핑크 윤곽 → 아래 초록 막대 + \"소심한\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "rabbit",
+          "tree"
+        ],
+        "description_ko": "들판의 가는 나무와 풀 씹는 토끼",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "rabbit",
+          "tree",
+          "bfly"
+        ],
+        "description_ko": "사자 코앞으로 날아온 작은 나비",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "rabbit",
+          "tree",
+          "bfly",
+          "lion",
+          "link"
+        ],
+        "description_ko": "나무 뒤에 숨어 눈을 가린 큰 사자",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "나비 한 마리에 숨어, 소심한!!!",
+    "anchor_group_id": "lion"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "timid",
+    "spelling_chunks": [
+      "ti",
+      "tim",
+      "timid"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/timid/timid.master.svg",
+    "motionRecipePath": "motion_recipes/timid.motion.json",
+    "audioSpecPath": "assets/audio_tts/timid/timid.full.mp3",
+    "assetStatus": "generated"
+  }
+}

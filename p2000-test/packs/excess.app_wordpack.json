@@ -1,0 +1,174 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.excess.core.v1",
+  "word": "excess",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "과잉",
+    "accepted_meanings_ko": [
+      "과잉",
+      "초과",
+      "과다",
+      "여분",
+      "지나침",
+      "넘침"
+    ],
+    "excluded_meanings_ko": [
+      "더미",
+      "넘쳐흐름",
+      "부족",
+      "쌓음",
+      "양"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ɪkˈses",
+    "full_audio_asset_id": "assets/audio_tts/excess/excess.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ɪk",
+        "cumulative_spelling": "ex",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ɪkˈse",
+        "cumulative_spelling": "exce",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ɪkˈses",
+        "cumulative_spelling": "excess",
+        "audio_asset_id": "assets/audio_tts/excess/excess.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/excess/excess.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "탁자 위 칸 나뉜 하늘색 도시락, 큰 밥 칸은 비어 있음 · 내 손이 큰 주걱에 밥을 얹어 듦 → 주걱 한 번에 밥 칸이 꼭 맞게 참 → 더 넣을 때마다 밥이 칸 위로 한 층씩 솟아 네 층 탑 (화면이 다가감, 주황 톱니) → 뚜껑이 탑 꼭대기에 올라가려다 기울어 미끄러짐, 닫히지 않음 → 칸 안 밥은 연회색, 솟은 밥 탑 초록 윤곽 + \"과잉\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "box",
+          "lid"
+        ],
+        "description_ko": "칸 나뉜 도시락 · 뚜껑",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "box",
+          "lid",
+          "fill"
+        ],
+        "description_ko": "밥 칸에 꼭 맞게 찬 밥",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "box",
+          "lid",
+          "fill",
+          "fgrey",
+          "tw0",
+          "tw1",
+          "tw2",
+          "tw3",
+          "link"
+        ],
+        "description_ko": "칸 위로 네 층 솟은 밥 탑",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "칸을 넘는 과잉!!!",
+    "anchor_group_id": "tw3"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "excess",
+    "spelling_chunks": [
+      "ex",
+      "exce",
+      "excess"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/excess/excess.master.svg",
+    "motionRecipePath": "motion_recipes/excess.motion.json",
+    "audioSpecPath": "assets/audio_tts/excess/excess.full.mp3",
+    "assetStatus": "generated"
+  }
+}

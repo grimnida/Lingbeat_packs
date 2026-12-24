@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.apprehend.core.v1",
+  "word": "apprehend",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "apprehend.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/apprehend.motion.json",
+    "fallback_svg_path": "assets/images/apprehend/apprehend.master.svg",
+    "artboard": "apprehend",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/apprehend/apprehend.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/apprehend/apprehend.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/apprehend/apprehend.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/apprehend/apprehend.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "apprehend.app_wordpack.json",
+      "bytes": 4760,
+      "sha256": "a24f82a577ccf2d9d0ab839eaddb3fd5b414589d9c9f9fab738c6ccf3bead86c"
+    }
+  ]
+}

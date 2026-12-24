@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.raw.core.v1",
+  "word": "raw",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "raw.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/raw.motion.json",
+    "fallback_svg_path": "assets/images/raw/raw.master.svg",
+    "artboard": "raw",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/raw/raw.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/raw/raw.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/raw/raw.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/raw/raw.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "raw.app_wordpack.json",
+      "bytes": 4668,
+      "sha256": "2b0f977b4f2ad1b2272f3021816ab42a2c0bb608ef2afc8ab09b9cafe9b4d63b"
+    }
+  ]
+}

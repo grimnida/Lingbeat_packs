@@ -1,0 +1,174 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.end-up-ing.core.v1",
+  "word": "end up -ing",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "결국 ~하게 되다",
+    "accepted_meanings_ko": [
+      "결국 ~하게 되다",
+      "결국 ~하다",
+      "끝내 ~하게 되다",
+      "마침내 ~하게 되다",
+      "결국 ~하고 말다"
+    ],
+    "excluded_meanings_ko": [
+      "포기하다",
+      "서두르다",
+      "계속 ~하다",
+      "막 ~하려 하다",
+      "늦잠 자다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ɛnd ʌp ˈɪŋ",
+    "full_audio_asset_id": "assets/audio_tts/end-up-ing/end-up-ing.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ɛnd",
+        "cumulative_spelling": "end",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ɛnd ʌp",
+        "cumulative_spelling": "end up",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ɛnd ʌp ˈɪŋ",
+        "cumulative_spelling": "end up -ing",
+        "audio_asset_id": "assets/audio_tts/end-up-ing/end-up-ing.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/end-up-ing/end-up-ing.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "옆에서 본 긴 컨베이어 벨트 왼쪽 끝에 침대, 학생이 이불을 덮고 자고 머리맡 알람 시계 (7:00) 가 울림 → 손이 시계를 탁 끌 때마다 벨트가 덜컹 침대를 오른쪽으로 한 칸 (7:00 · 7:10 · 7:20) → 침대가 벨트 끝에 걸쳐 기우뚱 → 침대가 기울고 학생이 이불째 미끄럼판을 타고 내려와 길에서 달림 (화면이 다가감) → 달리는 학생 핑크 → 벨트 왼쪽 끝에서 학생 발밑까지 초록 막대 + \"결국 ~하게 되다\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "belt",
+          "clock",
+          "digit2"
+        ],
+        "description_ko": "컨베이어 벨트와 알람 시계",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "belt",
+          "clock",
+          "digit2",
+          "slide",
+          "bede"
+        ],
+        "description_ko": "벨트 끝까지 온 빈 침대와 미끄럼판",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "belt",
+          "clock",
+          "digit2",
+          "slide",
+          "bede",
+          "run",
+          "link"
+        ],
+        "description_ko": "결국 잠옷 차림으로 달리는 학생",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14400,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "결국 달리게 되었다!!!",
+    "anchor_group_id": "run"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "end up -ing",
+    "spelling_chunks": [
+      "end",
+      "end up",
+      "end up -ing"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/end-up-ing/end-up-ing.master.svg",
+    "motionRecipePath": "motion_recipes/end-up-ing.motion.json",
+    "audioSpecPath": "assets/audio_tts/end-up-ing/end-up-ing.full.mp3",
+    "assetStatus": "generated"
+  }
+}

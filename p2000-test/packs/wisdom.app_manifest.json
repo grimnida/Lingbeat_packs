@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.wisdom.core.v1",
+  "word": "wisdom",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "wisdom.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/wisdom.motion.json",
+    "fallback_svg_path": "assets/images/wisdom/wisdom.master.svg",
+    "artboard": "wisdom",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/wisdom/wisdom.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/wisdom/wisdom.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/wisdom/wisdom.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/wisdom/wisdom.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "wisdom.app_wordpack.json",
+      "bytes": 4785,
+      "sha256": "d0d02f3111c365a0386d65c442d4293f9b917a99b06027e89024d56885276bc2"
+    }
+  ]
+}

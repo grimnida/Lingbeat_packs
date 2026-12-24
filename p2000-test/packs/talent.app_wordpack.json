@@ -1,0 +1,192 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.talent.core.v1",
+  "word": "talent",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "재능",
+    "accepted_meanings_ko": [
+      "재능",
+      "소질",
+      "타고난 능력",
+      "재주",
+      "천부적 재능"
+    ],
+    "excluded_meanings_ko": [
+      "기술",
+      "천재",
+      "예술",
+      "노력",
+      "음악"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈtælənt",
+    "full_audio_asset_id": "assets/audio_tts/talent/talent.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈtæ",
+        "cumulative_spelling": "ta",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈtæl",
+        "cumulative_spelling": "tal",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈtælənt",
+        "cumulative_spelling": "talent",
+        "audio_asset_id": "assets/audio_tts/talent/talent.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/talent/talent.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "아기 방: 기저귀 찬 아기 셋이 저마다 무지개색 실로폰 앞에 앉음 → 양옆 아기가 채로 쾅쾅 쳐 엉킨 회색 음표가 흩어져 떨어짐 → 가운데 아기가 톡 톡 톡 치자 음표가 하나씩 떠올라 반듯한 계단을 쌓음 → 음표 계단이 무지개처럼 휘며 높이 솟음 (화면이 다가감) → 아기는 채를 입에 물고 해맑게 앉음 → 가운데 아기와 음표 계단 초록 윤곽 + \"재능\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "sideL",
+          "sideR",
+          "tg0",
+          "tg1",
+          "tg2",
+          "tg3"
+        ],
+        "description_ko": "실로폰을 쾅쾅 치는 옆 아기들과 엉킨 음표",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "sideL",
+          "sideR",
+          "tg0",
+          "tg1",
+          "tg2",
+          "tg3",
+          "tap"
+        ],
+        "description_ko": "가운데 아기",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "sideL",
+          "sideR",
+          "tg0",
+          "tg1",
+          "tg2",
+          "tg3",
+          "mouth",
+          "n0",
+          "n1",
+          "n2",
+          "n3",
+          "n4",
+          "n5",
+          "n6",
+          "n7",
+          "n8",
+          "n9",
+          "n10",
+          "n11",
+          "link"
+        ],
+        "description_ko": "가운데 아기 위로 솟은 반듯한 음표 계단",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11050,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "타고난 음악 재능!!!",
+    "anchor_group_id": "mouth"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "talent",
+    "spelling_chunks": [
+      "ta",
+      "tal",
+      "talent"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/talent/talent.master.svg",
+    "motionRecipePath": "motion_recipes/talent.motion.json",
+    "audioSpecPath": "assets/audio_tts/talent/talent.full.mp3",
+    "assetStatus": "generated"
+  }
+}

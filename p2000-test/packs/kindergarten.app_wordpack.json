@@ -1,0 +1,171 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.kindergarten.core.v1",
+  "word": "kindergarten",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "유치원",
+    "accepted_meanings_ko": [
+      "유치원",
+      "유아원",
+      "유치원 건물",
+      "유아 학교"
+    ],
+    "excluded_meanings_ko": [
+      "학교",
+      "놀이터",
+      "어린이집",
+      "도서관",
+      "병원"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈkɪndərˌɡɑːrtən",
+    "full_audio_asset_id": "assets/audio_tts/kindergarten/kindergarten.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈkɪn",
+        "cumulative_spelling": "kin",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈkɪndər",
+        "cumulative_spelling": "kinder",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈkɪndərˌɡɑːrtən",
+        "cumulative_spelling": "kindergarten",
+        "audio_asset_id": "assets/audio_tts/kindergarten/kindergarten.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/kindergarten/kindergarten.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 아침 동네 길: 위에서 내려온 내 손이 노란 모자 쓴 다섯 살 아이의 손을 잡고 걸음 → 모퉁이를 돌자 낮은 담 · 빨강 · 노랑 · 파랑 지붕의 작은 단층 건물 · 미끄럼틀 · 문 앞 노란 모자 아이들 → 앞치마 선생님이 쪼그려 두 팔을 벌림 · 아이가 내 손을 놓고 달려가 줄에 섬 (내 빈손 · 문 · 아이 줄이 한 화면 · 흰 집중선) → 아이들이 줄지어 문 안으로 · 창 너머 작은 의자 · 블록 → 건물 전체 초록 윤곽 + \"유치원\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "hand_e"
+        ],
+        "description_ko": "동네 길 · 아이 손을 놓은 내 빈손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "hand_e",
+          "teacher"
+        ],
+        "description_ko": "문 앞에서 두 팔 벌린 앞치마 선생님",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "hand_e",
+          "teacher",
+          "bld",
+          "chairs",
+          "blocks",
+          "kid0",
+          "kid1",
+          "kid2",
+          "mykid",
+          "link"
+        ],
+        "description_ko": "노란 모자 아이들이 들어가는 작은 건물 — 유치원",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10050,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "아이들이 가는 유치원!!!",
+    "anchor_group_id": "bld"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "kindergarten",
+    "spelling_chunks": [
+      "kin",
+      "kinder",
+      "kindergarten"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/kindergarten/kindergarten.master.svg",
+    "motionRecipePath": "motion_recipes/kindergarten.motion.json",
+    "audioSpecPath": "assets/audio_tts/kindergarten/kindergarten.full.mp3",
+    "assetStatus": "generated"
+  }
+}

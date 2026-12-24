@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.repair.core.v1",
+  "word": "repair",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "repair.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/repair.motion.json",
+    "fallback_svg_path": "assets/images/repair/repair.master.svg",
+    "artboard": "repair",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/repair/repair.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/repair/repair.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/repair/repair.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/repair/repair.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "repair.app_wordpack.json",
+      "bytes": 4739,
+      "sha256": "5a71592b18193b4a2ee7bd6e5f34eb2326169f48f60a7230f0ea40b01d011cfc"
+    }
+  ]
+}

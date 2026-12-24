@@ -1,0 +1,174 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.put-aside.core.v1",
+  "word": "put aside",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "제쳐 두다",
+    "accepted_meanings_ko": [
+      "제쳐 두다",
+      "제쳐놓다",
+      "미뤄 두다",
+      "한쪽에 두다",
+      "접어 두다",
+      "치워 두다"
+    ],
+    "excluded_meanings_ko": [
+      "버리다",
+      "포기하다",
+      "줍다",
+      "집중하다",
+      "입다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "pʊt əˈsaɪd",
+    "full_audio_asset_id": "assets/audio_tts/put-aside/put-aside.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "pʊt",
+        "cumulative_spelling": "put",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "pʊt ə",
+        "cumulative_spelling": "put a",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "pʊt əˈsaɪd",
+        "cumulative_spelling": "put aside",
+        "audio_asset_id": "assets/audio_tts/put-aside/put-aside.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/put-aside/put-aside.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "교실 모둠 책상: 반쯤 만든 나무 다리 모형을 사이에 두고 두 아이가 팔짱 끼고 노려봄 · 두 머리 위에 먹구름이 지직거림 → 왼쪽 아이가 모형을 내려다봄 → 모두 멈추고 \"일단 이건…\" → 왼쪽 아이가 손을 올려 자기 머리 위 먹구름을 잡음 → 떼어서 옆 선반 위에 천천히 올려놓음 · 구름은 선반에서 작게 지직거리고 머리 위는 텅 빔 (화면이 선반 · 손 · 빈 머리 위로 다가감) → 오른쪽 아이가 들썩 → 왼쪽 아이 손 핑크 → 초록 화살표 + \"제쳐 두다\" → 선반 위 먹구름 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "desk",
+          "bridge"
+        ],
+        "description_ko": "모둠 책상과 반쯤 만든 다리 모형",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "desk",
+          "bridge",
+          "kid_r",
+          "cloud_r"
+        ],
+        "description_ko": "먹구름을 인 오른쪽 아이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "desk",
+          "bridge",
+          "kid_r",
+          "cloud_r",
+          "shelf",
+          "kid",
+          "cloud",
+          "link"
+        ],
+        "description_ko": "먹구름을 옆 선반에 올려놓은 왼쪽 아이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 16100,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "화난 마음은 잠시 제쳐 두다!!!",
+    "anchor_group_id": "cloud"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "put aside",
+    "spelling_chunks": [
+      "put",
+      "put a",
+      "put aside"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/put-aside/put-aside.master.svg",
+    "motionRecipePath": "motion_recipes/put-aside.motion.json",
+    "audioSpecPath": "assets/audio_tts/put-aside/put-aside.full.mp3",
+    "assetStatus": "generated"
+  }
+}

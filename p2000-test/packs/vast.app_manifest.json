@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.vast.core.v1",
+  "word": "vast",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "vast.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/vast.motion.json",
+    "fallback_svg_path": "assets/images/vast/vast.master.svg",
+    "artboard": "vast",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/vast/vast.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/vast/vast.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/vast/vast.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/vast/vast.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "vast.app_wordpack.json",
+      "bytes": 4585,
+      "sha256": "c8bb300bdde179e03cb7e0425a84bc49826e4e974cfb23b6f611ce757d20544e"
+    }
+  ]
+}

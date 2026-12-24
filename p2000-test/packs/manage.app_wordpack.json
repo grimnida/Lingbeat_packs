@@ -1,0 +1,175 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.manage.core.v1",
+  "word": "manage",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "관리하다",
+    "accepted_meanings_ko": [
+      "관리하다",
+      "잘 다루다",
+      "운영하다",
+      "나눠 쓰다",
+      "처리하다"
+    ],
+    "excluded_meanings_ko": [
+      "정리하다",
+      "붙이다",
+      "나누다",
+      "청소하다",
+      "계획하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈmænɪdʒ",
+    "full_audio_asset_id": "assets/audio_tts/manage/manage.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈmæ",
+        "cumulative_spelling": "ma",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈmænɪ",
+        "cumulative_spelling": "mana",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈmænɪdʒ",
+        "cumulative_spelling": "manage",
+        "audio_asset_id": "assets/audio_tts/manage/manage.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/manage/manage.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 큰 모래시계에서 금빛 모래가 콸콸 쏟아져 바닥에 흩어지려 함 → 내 손이 책 그릇을 모래 줄기 아래로 밀어 넣어 알맞게 채움 → 축구공 · 바이올린 · 침대 (가장 많이) · 친구 그릇을 차례로 넣어 채움, 바닥으로 새는 모래 없음 → 마지막 알갱이가 친구 그릇에 차며 모래시계 위가 빔 (화면이 그릇 다섯으로 다가감) → 내 손 핑크 → 초록 화살표 + \"관리하다\" → 그릇 다섯 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "hg"
+        ],
+        "description_ko": "모래가 쏟아지는 큰 모래시계",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "hg",
+          "hand"
+        ],
+        "description_ko": "그릇을 미는 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "hg",
+          "hand",
+          "b0",
+          "b1",
+          "b2",
+          "b3",
+          "b4",
+          "f0",
+          "f1",
+          "f2",
+          "f3",
+          "f4",
+          "link"
+        ],
+        "description_ko": "알맞게 찬 그릇 다섯",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14900,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "시간을 잘 관리했어!!!",
+    "anchor_group_id": "b3"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "manage",
+    "spelling_chunks": [
+      "ma",
+      "mana",
+      "manage"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/manage/manage.master.svg",
+    "motionRecipePath": "motion_recipes/manage.motion.json",
+    "audioSpecPath": "assets/audio_tts/manage/manage.full.mp3",
+    "assetStatus": "generated"
+  }
+}

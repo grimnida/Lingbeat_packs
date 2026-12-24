@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.modify.core.v1",
+  "word": "modify",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "수정하다",
+    "accepted_meanings_ko": [
+      "수정하다",
+      "바꾸다",
+      "고치다",
+      "변경하다",
+      "조정하다",
+      "수식하다"
+    ],
+    "excluded_meanings_ko": [
+      "수리하다",
+      "짓다",
+      "교체하다",
+      "부수다",
+      "꾸미다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈmɑːdɪfaɪ",
+    "full_audio_asset_id": "assets/audio_tts/modify/modify.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈmɑː",
+        "cumulative_spelling": "mo",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈmɑːdɪ",
+        "cumulative_spelling": "modi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈmɑːdɪfaɪ",
+        "cumulative_spelling": "modify",
+        "audio_asset_id": "assets/audio_tts/modify/modify.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/modify/modify.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 책상 위: 블록으로 다 지은 작은 집 (빨강 벽 · 파랑 지붕 · 낮은 문) → 장난감 강아지가 문으로 걸어오다 머리가 문 윗부분에 걸려 멈춤 → 내 손이 문 위 빨강 블록만 쏙 빼냄 → 긴 노랑 블록을 문 위에 딸깍 끼워 문이 높아짐 · 벽과 지붕은 그대로 (화면이 문으로 다가감 · 흰 집중선) → 내 손 핑크 → 초록 화살표 + \"수정하다\" → 블록 집 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "책상 위",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "dog",
+          "hand"
+        ],
+        "description_ko": "문 앞에 걸린 강아지와 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "dog",
+          "hand",
+          "h2",
+          "link"
+        ],
+        "description_ko": "문만 높여 고친 블록 집",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13700,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "문만 높이게 수정했어!!!",
+    "anchor_group_id": "h2"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "modify",
+    "spelling_chunks": [
+      "mo",
+      "modi",
+      "modify"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/modify/modify.master.svg",
+    "motionRecipePath": "motion_recipes/modify.motion.json",
+    "audioSpecPath": "assets/audio_tts/modify/modify.full.mp3",
+    "assetStatus": "generated"
+  }
+}

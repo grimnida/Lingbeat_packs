@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.orbit.core.v1",
+  "word": "orbit",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "orbit.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/orbit.motion.json",
+    "fallback_svg_path": "assets/images/orbit/orbit.master.svg",
+    "artboard": "orbit",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/orbit/orbit.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/orbit/orbit.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/orbit/orbit.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/orbit/orbit.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "orbit.app_wordpack.json",
+      "bytes": 4575,
+      "sha256": "3502405ef61376bef32437298f87ab0e0552bdb317c7fb879be1d10f55bf9899"
+    }
+  ]
+}

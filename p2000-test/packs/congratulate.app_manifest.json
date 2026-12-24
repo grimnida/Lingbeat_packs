@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.congratulate.core.v1",
+  "word": "congratulate",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "congratulate.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/congratulate.motion.json",
+    "fallback_svg_path": "assets/images/congratulate/congratulate.master.svg",
+    "artboard": "congratulate",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/congratulate/congratulate.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/congratulate/congratulate.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/congratulate/congratulate.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/congratulate/congratulate.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "congratulate.app_wordpack.json",
+      "bytes": 4834,
+      "sha256": "9960e068ca52650e0eef32c6dc55c7b2f13ec1d1bebebf19530840981d9f8c78"
+    }
+  ]
+}

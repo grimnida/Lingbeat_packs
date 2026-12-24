@@ -1,0 +1,171 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.stem-from.core.v1",
+  "word": "stem from",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "~에서 생겨나다",
+    "accepted_meanings_ko": [
+      "~에서 생겨나다",
+      "~에서 비롯되다",
+      "~에 기인하다",
+      "~에서 생기다",
+      "~때문에 생기다",
+      "~에서 나오다"
+    ],
+    "excluded_meanings_ko": [
+      "~으로 이어지다",
+      "~으로 고통받다",
+      "~을 막다",
+      "~와 다르다",
+      "~으로 변하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "stɛm frʌm",
+    "full_audio_asset_id": "assets/audio_tts/stem-from/stem-from.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "stɛm",
+        "cumulative_spelling": "stem",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "stɛm fr",
+        "cumulative_spelling": "stem fr",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "stɛm frʌm",
+        "cumulative_spelling": "stem from",
+        "audio_asset_id": "assets/audio_tts/stem-from/stem-from.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/stem-from/stem-from.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "벽을 잘라 안이 보이는 2층 집: 위층 싱크대 부엌 · 아래층 침대 방 · 아래층 천장은 깨끗한 흰색 · 사람 없음 → 화면이 싱크대 밑 관 이음매로 다가가고 작은 물방울이 똑, 똑 → 물러나고 방울이 바닥에 스며듦 → 젖은 자국이 바닥을 지나 아래로 번짐 → 아래층 천장에 작은 얼룩 → 접시만 한 얼룩 → 천장 절반을 덮는 누런 큰 얼룩 (끝에 물방울, 화면이 얼룩으로 다가감) → 화면이 젖은 자국을 거슬러 이음매까지 올라갔다 물러남 → 큰 얼룩 핑크 → 얼룩에서 위층 이음매까지 초록 막대 + \"~에서 생겨나다\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "house"
+        ],
+        "description_ko": "2층 집 단면",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "house",
+          "joint",
+          "wet",
+          "trail"
+        ],
+        "description_ko": "새는 관 이음매와 젖은 자국",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "house",
+          "joint",
+          "wet",
+          "trail",
+          "stain",
+          "link"
+        ],
+        "description_ko": "아래층 천장의 큰 물 얼룩",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14000,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "천장 얼룩은 작은 물방울에서 생겨나다!!!",
+    "anchor_group_id": "stain"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "stem from",
+    "spelling_chunks": [
+      "stem",
+      "stem fr",
+      "stem from"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/stem-from/stem-from.master.svg",
+    "motionRecipePath": "motion_recipes/stem-from.motion.json",
+    "audioSpecPath": "assets/audio_tts/stem-from/stem-from.full.mp3",
+    "assetStatus": "generated"
+  }
+}

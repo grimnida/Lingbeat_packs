@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.be-accustomed-to-ing.core.v1",
+  "word": "be accustomed to -ing",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "익숙하다",
+    "accepted_meanings_ko": [
+      "익숙하다",
+      "익숙해지다",
+      "길들다",
+      "적응하다",
+      "익숙해져 있다"
+    ],
+    "excluded_meanings_ko": [
+      "무시하다",
+      "집중하다",
+      "참다",
+      "놀라다",
+      "견디다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "bi əˈkʌstəmd tə",
+    "full_audio_asset_id": "assets/audio_tts/be-accustomed-to-ing/be-accustomed-to-ing.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "bi əˈkʌs",
+        "cumulative_spelling": "be accus",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "bi əˈkʌstəmd tə",
+        "cumulative_spelling": "be accustomed to",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "bi əˈkʌstəmd tə ɪŋ",
+        "cumulative_spelling": "be accustomed to -ing",
+        "audio_asset_id": "assets/audio_tts/be-accustomed-to-ing/be-accustomed-to-ing.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/be-accustomed-to-ing/be-accustomed-to-ing.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "방 소파에서 주황 옷 사람이 책을 읽음 · 오른쪽 벽 너머 반투명 회색 트럼펫 → 첫날 빠밤, 소리 물결이 벽을 지나 닿자 머리카락이 고슴도치처럼 곤두섬 → 다음 날 (소파 옆 다 읽은 책 하나) → 둘째 날 같은 소리, 머리카락 반쯤 → 다음 날 → 셋째 날 같은 소리 물결이 닿아도 머리카락은 차분히 누운 채 책장을 넘김 (화면이 다가감 · 왼쪽 위 작은 칸에 첫날 곤두선 머리 연회색) → 머리 핑크 → 머리에서 트럼펫까지 초록 막대 + \"익숙하다\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "sofa"
+        ],
+        "description_ko": "방과 소파",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "sofa",
+          "book1",
+          "book2"
+        ],
+        "description_ko": "날마다 늘어난 다 읽은 책",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "sofa",
+          "book1",
+          "book2",
+          "reader",
+          "trumpet",
+          "link"
+        ],
+        "description_ko": "같은 소리에도 차분한 머리와 벽 너머 트럼펫",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14000,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "트럼펫 소리에 익숙해!!!",
+    "anchor_group_id": "reader"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "be accustomed to -ing",
+    "spelling_chunks": [
+      "be accus",
+      "be accustomed to",
+      "be accustomed to -ing"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/be-accustomed-to-ing/be-accustomed-to-ing.master.svg",
+    "motionRecipePath": "motion_recipes/be-accustomed-to-ing.motion.json",
+    "audioSpecPath": "assets/audio_tts/be-accustomed-to-ing/be-accustomed-to-ing.full.mp3",
+    "assetStatus": "generated"
+  }
+}

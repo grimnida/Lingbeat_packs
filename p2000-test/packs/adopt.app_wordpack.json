@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.adopt.core.v1",
+  "word": "adopt",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "채택하다",
+    "accepted_meanings_ko": [
+      "채택하다",
+      "받아들이다",
+      "도입하다",
+      "택하다",
+      "채용하다",
+      "입양하다"
+    ],
+    "excluded_meanings_ko": [
+      "바꾸다",
+      "고르다",
+      "설치하다",
+      "빌리다",
+      "따르다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "əˈdɑːpt",
+    "full_audio_asset_id": "assets/audio_tts/adopt/adopt.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ə",
+        "cumulative_spelling": "a",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "əˈdɑːp",
+        "cumulative_spelling": "adop",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "əˈdɑːpt",
+        "cumulative_spelling": "adopt",
+        "audio_asset_id": "assets/audio_tts/adopt/adopt.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/adopt/adopt.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈높이 교실 뒤 게시판: 나무 틀 안에 줄이 엉킨 누런 종이 표 · 벽에 반 단체 사진과 칸만 있는 시간표 · 내 오른손에 색 칸 여섯 개 둥근 판 → 내 왼손이 누런 종이를 떼어 내림 → 내 오른손이 둥근 판을 틀 가운데에 대고 핀을 꾹 눌러 꽂음 (화면이 다가감) → 꽂힌 판이 나무 틀과 함께 쑥 커져 교실 뒷벽을 꽉 채우고 한 바퀴 돌아 멈춤 · 벽의 단체 사진과 시간표가 판의 칸 안에 앉음 → 그대로 → 내 오른손 핑크 → 초록 화살표 + \"채택하다\" → 판 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "교실 뒷벽",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "frame"
+        ],
+        "description_ko": "우리 반 나무 틀",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "frame",
+          "spinner",
+          "photo",
+          "ttable",
+          "hand",
+          "link"
+        ],
+        "description_ko": "틀에 꽂혀 벽 전체가 된 새 당번 돌림판과 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12900,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "새 방식을 채택했어!!!",
+    "anchor_group_id": "spinner"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "adopt",
+    "spelling_chunks": [
+      "a",
+      "adop",
+      "adopt"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/adopt/adopt.master.svg",
+    "motionRecipePath": "motion_recipes/adopt.motion.json",
+    "audioSpecPath": "assets/audio_tts/adopt/adopt.full.mp3",
+    "assetStatus": "generated"
+  }
+}

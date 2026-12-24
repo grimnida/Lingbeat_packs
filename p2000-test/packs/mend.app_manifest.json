@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.mend.core.v1",
+  "word": "mend",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "mend.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/mend.motion.json",
+    "fallback_svg_path": "assets/images/mend/mend.master.svg",
+    "artboard": "mend",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/mend/mend.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/mend/mend.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/mend/mend.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/mend/mend.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "mend.app_wordpack.json",
+      "bytes": 4808,
+      "sha256": "cab4589e2c1e1f3a2d5b43400ca390d6253f552106df0cdd02cf390d896d2a15"
+    }
+  ]
+}

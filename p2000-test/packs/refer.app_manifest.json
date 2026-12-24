@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.refer.core.v1",
+  "word": "refer",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "refer.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/refer.motion.json",
+    "fallback_svg_path": "assets/images/refer/refer.master.svg",
+    "artboard": "refer",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/refer/refer.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/refer/refer.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/refer/refer.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/refer/refer.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "refer.app_wordpack.json",
+      "bytes": 4994,
+      "sha256": "22ff310b3aa4ddee10e1b55326430f2fc9b58f11eb5975c9215a3ba10493c1bf"
+    }
+  ]
+}

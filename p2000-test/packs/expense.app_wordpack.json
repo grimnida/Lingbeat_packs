@@ -1,0 +1,187 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.expense.core.v1",
+  "word": "expense",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "비용",
+    "accepted_meanings_ko": [
+      "비용",
+      "경비",
+      "지출",
+      "쓰는 돈",
+      "생활비",
+      "돈이 드는 것"
+    ],
+    "excluded_meanings_ko": [
+      "쓰다",
+      "고지서",
+      "예산",
+      "수입",
+      "가격"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ɪkˈspɛns",
+    "full_audio_asset_id": "assets/audio_tts/expense/expense.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ɪk",
+        "cumulative_spelling": "ex",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ɪkˈspɛn",
+        "cumulative_spelling": "expen",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ɪkˈspɛns",
+        "cumulative_spelling": "expense",
+        "audio_asset_id": "assets/audio_tts/expense/expense.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/expense/expense.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "아파트 현관 · 신발장 위 불룩한 빨간 똑딱이 지갑 · 벽에 투입구 있는 회색 계량기 · 하늘색 장바구니 · 파란 오토바이 → 지갑 똑딱이가 딸깍 열림 → 동전들이 흰 날개를 달고 줄줄이 날아감: 계량기 투입구 → 장바구니 → 오토바이 기름 뚜껑 (갈수록 줄이 굵음) · 지갑이 홀쭉해짐 → 홀쭉한 지갑과 세 줄 (흰 집중선) → 마지막 동전 하나가 퍼덕이며 계량기 쪽으로 → 동전 줄 전체에 초록 윤곽 + \"비용\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "cabinet"
+        ],
+        "description_ko": "현관 · 신발장 · 계량기 · 장바구니 · 오토바이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "cabinet",
+          "meter",
+          "bag",
+          "bike"
+        ],
+        "description_ko": "홀쭉해진 지갑",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "cabinet",
+          "meter",
+          "bag",
+          "bike",
+          "wallet",
+          "coin00",
+          "coin01",
+          "coin02",
+          "coin10",
+          "coin11",
+          "coin12",
+          "coin13",
+          "coin14",
+          "coin20",
+          "coin21",
+          "coin22",
+          "coin23",
+          "coin24",
+          "coin25",
+          "coin26",
+          "last_u",
+          "link"
+        ],
+        "description_ko": "세 곳으로 날아간 동전 줄 — 비용",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11050,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "여기저기 나가는 비용!!!",
+    "anchor_group_id": "coin20"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "expense",
+    "spelling_chunks": [
+      "ex",
+      "expen",
+      "expense"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/expense/expense.master.svg",
+    "motionRecipePath": "motion_recipes/expense.motion.json",
+    "audioSpecPath": "assets/audio_tts/expense/expense.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.rescue.core.v1",
+  "word": "rescue",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "구조하다",
+    "accepted_meanings_ko": [
+      "구조하다",
+      "구하다",
+      "구출하다",
+      "건져 내다",
+      "살리다"
+    ],
+    "excluded_meanings_ko": [
+      "잡다",
+      "보호하다",
+      "들어 올리다",
+      "씻다",
+      "풀어 주다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈreskjuː",
+    "full_audio_asset_id": "assets/audio_tts/rescue/rescue.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈres",
+        "cumulative_spelling": "res",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈreskj",
+        "cumulative_spelling": "rescu",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈreskjuː",
+        "cumulative_spelling": "rescue",
+        "audio_asset_id": "assets/audio_tts/rescue/rescue.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/rescue/rescue.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈높이로 위에서 본 물 찬 욕조: 마개가 빠져 가운데에 거대한 소용돌이 · 노란 고무 오리 등에 매달린 햄스터가 겁먹은 눈으로 빙빙 돌며 가운데로 빨려 듦 → 내 오른손이 욕조 위로 쑥 들어옴 → 소용돌이 한가운데 바로 앞에서 햄스터를 움켜쥠 → 햄스터를 들어 욕조 밖 마른 하늘색 수건 위로 옮김 · 빈 오리는 소용돌이 속으로 사라짐 → 햄스터가 수건에 닿음 (화면이 다가감) → 햄스터가 젖은 털을 앞발로 비빔 → 내 손 핑크 → 초록 화살표 + \"구조하다\" → 햄스터 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "tub"
+        ],
+        "description_ko": "소용돌이가 도는 욕조",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "tub",
+          "towel"
+        ],
+        "description_ko": "욕조 밖 마른 수건",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "tub",
+          "towel",
+          "ham",
+          "hand",
+          "link"
+        ],
+        "description_ko": "수건 위로 옮겨진 햄스터와 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 15100,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "햄스터를 구조했어!!!",
+    "anchor_group_id": "ham"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "rescue",
+    "spelling_chunks": [
+      "res",
+      "rescu",
+      "rescue"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/rescue/rescue.master.svg",
+    "motionRecipePath": "motion_recipes/rescue.motion.json",
+    "audioSpecPath": "assets/audio_tts/rescue/rescue.full.mp3",
+    "assetStatus": "generated"
+  }
+}

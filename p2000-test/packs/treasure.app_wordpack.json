@@ -1,0 +1,165 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.treasure.core.v1",
+  "word": "treasure",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "보물",
+    "accepted_meanings_ko": [
+      "보물",
+      "보물 상자",
+      "재물",
+      "보화",
+      "소중한 것"
+    ],
+    "excluded_meanings_ko": [
+      "금",
+      "찾다",
+      "상자",
+      "돈",
+      "보석"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈtreʒər",
+    "full_audio_asset_id": "assets/audio_tts/treasure/treasure.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈtre",
+        "cumulative_spelling": "trea",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈtreʒ",
+        "cumulative_spelling": "treas",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈtreʒər",
+        "cumulative_spelling": "treasure",
+        "audio_asset_id": "assets/audio_tts/treasure/treasure.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/treasure/treasure.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 운동장 구석: 왼손 단서 쪽지 (나무 · X) 와 앞 풍경을 겹쳐 봄 → 큰 나무 아래 흰 X 돌 → 돌을 치우고 모종삽으로 흙을 세 번 팜 → 나무 상자 뚜껑이 드러남 → 두 손으로 뚜껑을 들어 올림 → 상자 안 금화와 빨강 · 파랑 보석 가득 (화면이 다가감) → 손이 금화 한 줌을 들었다 내려놓음 → 열린 상자 초록 윤곽 + \"보물\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "tree",
+          "rock"
+        ],
+        "description_ko": "큰 나무 아래 X 표시 돌",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "tree"
+        ],
+        "description_ko": "X 돌을 치운 나무 아래",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "tree",
+          "cho",
+          "link"
+        ],
+        "description_ko": "금화와 보석이 가득한 열린 상자",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11050,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "땅속에서 찾아낸 보물!!!",
+    "anchor_group_id": "cho"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "treasure",
+    "spelling_chunks": [
+      "trea",
+      "treas",
+      "treasure"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/treasure/treasure.master.svg",
+    "motionRecipePath": "motion_recipes/treasure.motion.json",
+    "audioSpecPath": "assets/audio_tts/treasure/treasure.full.mp3",
+    "assetStatus": "generated"
+  }
+}

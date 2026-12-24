@@ -1,0 +1,184 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.shortage.core.v1",
+  "word": "shortage",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "부족",
+    "accepted_meanings_ko": [
+      "부족",
+      "결핍",
+      "모자람",
+      "품귀",
+      "부족함"
+    ],
+    "excluded_meanings_ko": [
+      "비어 있는",
+      "배고픔",
+      "낭비",
+      "군중",
+      "나눔"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈʃɔːrtɪdʒ",
+    "full_audio_asset_id": "assets/audio_tts/shortage/shortage.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈʃɔːr",
+        "cumulative_spelling": "shor",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈʃɔːrt",
+        "cumulative_spelling": "short",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈʃɔːrtɪdʒ",
+        "cumulative_spelling": "shortage",
+        "audio_asset_id": "assets/audio_tts/shortage/shortage.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/shortage/shortage.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "옆에서 본 학교 급식실: 배식대 위 큰 밥 솥 · 식판 든 학생 열 명이 한 줄 → 아주머니가 첫째부터 다섯째까지 빠르게 담아 줌 · 솥이 줄어듦 → 여섯째 차례에 주걱이 솥 바닥을 긁음 → 바닥이 훤한 빈 솥 · 일곱째부터 열째 빈 식판이 한 칸씩 앞으로 (화면이 다가감) → 넷의 어깨가 처짐 → 빈 식판 넷 초록 윤곽 + \"부족\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "counter",
+          "server"
+        ],
+        "description_ko": "급식실 배식대와 아주머니",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "counter",
+          "server",
+          "stF0",
+          "stF1",
+          "stF2",
+          "stF3",
+          "stF4",
+          "stF5",
+          "pot"
+        ],
+        "description_ko": "밥을 받은 학생들 · 빈 솥",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "counter",
+          "server",
+          "stF0",
+          "stF1",
+          "stF2",
+          "stF3",
+          "stF4",
+          "stF5",
+          "pot",
+          "stE6",
+          "stE7",
+          "stE8",
+          "stE9",
+          "link"
+        ],
+        "description_ko": "빈 식판을 든 남은 넷",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "밥이 모자라 부족!!!",
+    "anchor_group_id": "stE9"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "shortage",
+    "spelling_chunks": [
+      "shor",
+      "short",
+      "shortage"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/shortage/shortage.master.svg",
+    "motionRecipePath": "motion_recipes/shortage.motion.json",
+    "audioSpecPath": "assets/audio_tts/shortage/shortage.full.mp3",
+    "assetStatus": "generated"
+  }
+}

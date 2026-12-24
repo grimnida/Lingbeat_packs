@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.conflict.core.v1",
+  "word": "conflict",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "갈등",
+    "accepted_meanings_ko": [
+      "갈등",
+      "충돌",
+      "대립",
+      "분쟁",
+      "다툼",
+      "마찰"
+    ],
+    "excluded_meanings_ko": [
+      "싸움",
+      "나눔",
+      "경쟁",
+      "분리",
+      "말다툼"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈkɑːnflɪkt",
+    "full_audio_asset_id": "assets/audio_tts/conflict/conflict.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈkɑːn",
+        "cumulative_spelling": "con",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈkɑːnf",
+        "cumulative_spelling": "conf",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈkɑːnflɪkt",
+        "cumulative_spelling": "conflict",
+        "audio_asset_id": "assets/audio_tts/conflict/conflict.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/conflict/conflict.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "조금 위에서 본 이웃 두 농장: 사이에 낮은 나무 울타리 · 그 위에 사과나무 한 그루 → 왼쪽 농부가 말뚝을 박자 울타리가 높아지며 가시가 돋음 → 오른쪽 농부가 되박자 또 높아지고 가시가 굵어짐 → 세 번째에 두 사람 키를 넘는 가시벽 · 사과나무가 반으로 갈라짐 (화면이 가시벽과 팔짱 낀 두 농부로 다가감) → 둘 다 꼿꼿이 맞서 어깨가 솟음 · 사과 하나가 가시에 매달림 → 두 농부와 가시벽 초록 윤곽 + \"갈등\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "이웃 두 농장과 사과나무",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "tree"
+        ],
+        "description_ko": "팔짱 낀 두 농부",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "tree",
+          "fl",
+          "fr",
+          "wall",
+          "link"
+        ],
+        "description_ko": "두 농부 사이에 솟은 가시벽",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 9850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "서로 맞선 갈등!!!",
+    "anchor_group_id": "wall"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "conflict",
+    "spelling_chunks": [
+      "con",
+      "conf",
+      "conflict"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/conflict/conflict.master.svg",
+    "motionRecipePath": "motion_recipes/conflict.motion.json",
+    "audioSpecPath": "assets/audio_tts/conflict/conflict.full.mp3",
+    "assetStatus": "generated"
+  }
+}

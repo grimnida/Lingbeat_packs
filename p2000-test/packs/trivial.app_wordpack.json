@@ -1,0 +1,163 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.trivial.core.v1",
+  "word": "trivial",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "사소한",
+    "accepted_meanings_ko": [
+      "사소한",
+      "하찮은",
+      "대수롭지 않은",
+      "별것 아닌",
+      "중요하지 않은"
+    ],
+    "excluded_meanings_ko": [
+      "아주 작은",
+      "무시하다",
+      "간단한",
+      "심각한",
+      "드문"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈtrɪviəl",
+    "full_audio_asset_id": "assets/audio_tts/trivial/trivial.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈtrɪ",
+        "cumulative_spelling": "tri",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈtrɪvi",
+        "cumulative_spelling": "trivi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈtrɪviəl",
+        "cumulative_spelling": "trivial",
+        "audio_asset_id": "assets/audio_tts/trivial/trivial.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/trivial/trivial.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭, 공원 잔디 위 체크무늬 돗자리에서 친구 셋이 웃으며 도시락과 과일을 먹음 → 검은 개미 한 마리가 돗자리 귀퉁이로 기어 오고 친구 하나가 가리킴 → 내 손이 마른 잎을 개미 앞에 대어 태우고 풀밭으로 옮겨 놓음 → 소풍은 아무것도 바뀌지 않고 계속, 개미는 풀밭에서 제 길을 감 → 화면이 넓게 물러나 소풍 전체와 구석의 작은 개미 (흰 선) → 개미 핑크 윤곽 → 아래 초록 막대 + \"사소한\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "잔디밭",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "picnic"
+        ],
+        "description_ko": "웃으며 먹는 친구들의 소풍",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "picnic",
+          "ant",
+          "link"
+        ],
+        "description_ko": "아무 일도 바꾸지 못한 개미 한 마리",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "아무 일도 아니야, 사소한!!!",
+    "anchor_group_id": "ant"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "trivial",
+    "spelling_chunks": [
+      "tri",
+      "trivi",
+      "trivial"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/trivial/trivial.master.svg",
+    "motionRecipePath": "motion_recipes/trivial.motion.json",
+    "audioSpecPath": "assets/audio_tts/trivial/trivial.full.mp3",
+    "assetStatus": "generated"
+  }
+}

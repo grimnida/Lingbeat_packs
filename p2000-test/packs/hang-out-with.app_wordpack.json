@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.hang-out-with.core.v1",
+  "word": "hang out (with)",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "어울려 놀다",
+    "accepted_meanings_ko": [
+      "어울려 놀다",
+      "함께 시간을 보내다",
+      "어울리다",
+      "같이 놀다",
+      "놀러 다니다"
+    ],
+    "excluded_meanings_ko": [
+      "수다 떨다",
+      "만나다",
+      "사이좋게 지내다",
+      "전화를 끊다",
+      "헤어지다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "hæŋ aʊt wɪð",
+    "full_audio_asset_id": "assets/audio_tts/hang-out-with/hang-out-with.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "hæŋ",
+        "cumulative_spelling": "hang",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "hæŋ aʊt",
+        "cumulative_spelling": "hang out",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "hæŋ aʊt wɪð",
+        "cumulative_spelling": "hang out with",
+        "audio_asset_id": "assets/audio_tts/hang-out-with/hang-out-with.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/hang-out-with/hang-out-with.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "동네 공원의 넓은 돌계단, 책가방을 멘 빨간 후드티 소년과 친구 둘이 걸어옴 → 셋이 계단에 털썩 나란히 앉고 가방은 옆에 던져 둠 → 막대 아이스크림을 먹으며 이야기하고 웃음 → 아이스크림은 다 없어지고 나무 막대만 남았는데도 셋은 그대로 앉아 어깨를 부딪치며 웃음 (화면이 다가감) → 빈 막대로 장난치며 기댐 · 아무도 일어나지 않음 → 가운데 소년 핑크 → 초록 화살표 + \"어울려 놀다\" → 양옆 친구 둘 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "steps"
+        ],
+        "description_ko": "공원 돌계단",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "steps",
+          "bags"
+        ],
+        "description_ko": "옆에 던져 둔 가방",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "steps",
+          "bags",
+          "trio",
+          "link"
+        ],
+        "description_ko": "빈 막대를 들고 어깨를 붙여 웃는 셋",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13900,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "친구들과 어울려 놀았어!!!",
+    "anchor_group_id": "trio"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "hang out (with)",
+    "spelling_chunks": [
+      "hang",
+      "hang out",
+      "hang out with"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/hang-out-with/hang-out-with.master.svg",
+    "motionRecipePath": "motion_recipes/hang-out-with.motion.json",
+    "audioSpecPath": "assets/audio_tts/hang-out-with/hang-out-with.full.mp3",
+    "assetStatus": "generated"
+  }
+}

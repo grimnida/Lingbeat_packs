@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.soothe.core.v1",
+  "word": "soothe",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "soothe.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/soothe.motion.json",
+    "fallback_svg_path": "assets/images/soothe/soothe.master.svg",
+    "artboard": "soothe",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/soothe/soothe.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/soothe/soothe.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/soothe/soothe.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/soothe/soothe.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "soothe.app_wordpack.json",
+      "bytes": 4796,
+      "sha256": "8b7dc9f10d926687bfe330cce9907ba8e7fd82d6aafe3f96d93187fd231e7921"
+    }
+  ]
+}

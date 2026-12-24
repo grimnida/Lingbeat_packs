@@ -1,0 +1,174 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.departure.core.v1",
+  "word": "departure",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "출발",
+    "accepted_meanings_ko": [
+      "출발",
+      "떠남",
+      "출항",
+      "떠나기",
+      "발차"
+    ],
+    "excluded_meanings_ko": [
+      "도착",
+      "일정",
+      "여행",
+      "지연",
+      "항해"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "dɪˈpɑːrtʃər",
+    "full_audio_asset_id": "assets/audio_tts/departure/departure.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "dɪ",
+        "cumulative_spelling": "de",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "dɪˈpɑːr",
+        "cumulative_spelling": "depar",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "dɪˈpɑːrtʃər",
+        "cumulative_spelling": "departure",
+        "audio_asset_id": "assets/audio_tts/departure/departure.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/departure/departure.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 선착장, 파란 띠 흰 유람선이 밧줄로 말뚝에 묶여 있고 기둥 시계는 9시 바로 전 → 선원이 허리를 숙여 밧줄을 풂 → 시계가 9시에 딱 닿고 배 뒤로 물보라 → 배가 부두에서 떨어지며 물 틈이 뛰어도 닿지 못할 만큼 벌어짐 (화면이 다가감) → 배가 물살을 가르며 멀어지고 부두엔 빈 말뚝 · 늘어진 밧줄 → 배와 물 틈 초록 윤곽 + \"출발\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "clock",
+          "hour",
+          "minute"
+        ],
+        "description_ko": "선착장 기둥 시계",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "clock",
+          "hour",
+          "minute",
+          "pier",
+          "sailor"
+        ],
+        "description_ko": "부두와 밧줄을 푼 선원",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "clock",
+          "hour",
+          "minute",
+          "pier",
+          "sailor",
+          "boat",
+          "link"
+        ],
+        "description_ko": "부두를 떠나 멀어지는 배",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10750,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "9시 정각 출발!!!",
+    "anchor_group_id": "boat"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "departure",
+    "spelling_chunks": [
+      "de",
+      "depar",
+      "departure"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/departure/departure.master.svg",
+    "motionRecipePath": "motion_recipes/departure.motion.json",
+    "audioSpecPath": "assets/audio_tts/departure/departure.full.mp3",
+    "assetStatus": "generated"
+  }
+}

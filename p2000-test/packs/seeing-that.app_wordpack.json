@@ -1,0 +1,171 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.seeing-that.core.v1",
+  "word": "seeing that",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adverb",
+    "core_meaning_ko": "~인 것을 보니",
+    "accepted_meanings_ko": [
+      "~인 것을 보니",
+      "~인 것을 보고",
+      "~인 점에서 보면",
+      "~이므로",
+      "~이니까",
+      "~을 고려하면"
+    ],
+    "excluded_meanings_ko": [
+      "비록 ~일지라도",
+      "~할 경우에 대비해",
+      "마치 ~처럼",
+      "~하도록",
+      "~하지 않으면"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈsiːɪŋ ðæt",
+    "full_audio_asset_id": "assets/audio_tts/seeing-that/seeing-that.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "siː",
+        "cumulative_spelling": "see",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈsiːɪŋ",
+        "cumulative_spelling": "seeing",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈsiːɪŋ ðæt",
+        "cumulative_spelling": "seeing that",
+        "audio_asset_id": "assets/audio_tts/seeing-that/seeing-that.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/seeing-that/seeing-that.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 학교 신발장 앞 (창 없음), 남색 소매의 내 손이 실내화를 칸에 넣음 · 칸 안에 접힌 노란 우산과 운동화 → 왼쪽 문으로 친구가 들어옴, 든 파란 우산에서 물이 뚝뚝 떨어지고 바닥에 물 자국 → 내 눈에서 핑크 점선이 젖은 우산에 머물고 물방울을 따라 물 자국까지 내려갔다 다시 우산에 → 모두 멈춤 (화면이 다가감) → 내 손이 방향을 바꿔 칸 안의 노란 우산을 꺼내 꽉 쥠 → 젖은 우산 핑크 → 젖은 우산에서 우산을 쥔 내 손까지 초록 막대 + \"~인 것을 보니\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "door",
+          "locker"
+        ],
+        "description_ko": "학교 신발장과 문",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "door",
+          "locker",
+          "puddle"
+        ],
+        "description_ko": "물이 뚝뚝 떨어지는 파란 우산을 든 친구와 바닥 물 자국",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "door",
+          "locker",
+          "puddle",
+          "friend",
+          "hand_u",
+          "link"
+        ],
+        "description_ko": "노란 우산을 꺼내 쥔 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13300,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "젖은 우산을 보니 내 우산 챙겨!!!",
+    "anchor_group_id": "hand_u"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "seeing that",
+    "spelling_chunks": [
+      "see",
+      "seeing",
+      "seeing that"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/seeing-that/seeing-that.master.svg",
+    "motionRecipePath": "motion_recipes/seeing-that.motion.json",
+    "audioSpecPath": "assets/audio_tts/seeing-that/seeing-that.full.mp3",
+    "assetStatus": "generated"
+  }
+}

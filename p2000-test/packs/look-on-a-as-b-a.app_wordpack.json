@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.look-on-a-as-b-a.core.v1",
+  "word": "look on A as B",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "A를 B로 보다",
+    "accepted_meanings_ko": [
+      "A를 B로 보다",
+      "A를 B로 여기다",
+      "A를 B로 간주하다",
+      "~을 …로 생각하다",
+      "~을 …로 알다"
+    ],
+    "excluded_meanings_ko": [
+      "A를 B로 바꾸다",
+      "찾다",
+      "돌보다",
+      "교환하다",
+      "존경하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "lʊk ɑːn eɪ æz biː",
+    "full_audio_asset_id": "assets/audio_tts/look-on-a-as-b-a/look-on-a-as-b-a.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "lʊk",
+        "cumulative_spelling": "look",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "lʊk ɑːn eɪ",
+        "cumulative_spelling": "look on A",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "lʊk ɑːn eɪ æz biː",
+        "cumulative_spelling": "look on A as B",
+        "audio_asset_id": "assets/audio_tts/look-on-a-as-b-a/look-on-a-as-b-a.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/look-on-a-as-b-a/look-on-a-as-b-a.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "연못가 흙길, 깨진 알껍데기 옆 갓 깬 아기 오리 · 바로 앞에 노란 고무장화 (무릎까지) → 아기 오리 눈에서 핑크 점선이 장화로 뻗음 → 화면이 오리 눈높이로 다가가 장화가 크게 보임 → 장화 위에 반투명 엄마 오리가 장화 윤곽에 맞춰 겹쳐 떠오름 (장화는 그대로) → 다시 전체, 엄마 오리 모습은 옅게 남음 → 장화가 두 걸음 걷자 아기 오리가 졸졸 따라가 멈춰 장화에 몸을 기댐 (화면이 다가감) → 아기 오리 머리 핑크 → 초록 화살표 + \"A를 B로 보다\" → 장화 (겹친 엄마 오리 포함) 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "egg"
+        ],
+        "description_ko": "연못가 흙길과 알껍데기",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "egg",
+          "boots"
+        ],
+        "description_ko": "장화에 겹친 반투명 엄마 오리",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "egg",
+          "boots",
+          "mother",
+          "duck",
+          "link"
+        ],
+        "description_ko": "장화를 엄마로 알고 기댄 아기 오리",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14700,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "장화를 엄마로 봤어!!!",
+    "anchor_group_id": "boots"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "look on A as B",
+    "spelling_chunks": [
+      "look",
+      "look on A",
+      "look on A as B"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/look-on-a-as-b-a/look-on-a-as-b-a.master.svg",
+    "motionRecipePath": "motion_recipes/look-on-a-as-b-a.motion.json",
+    "audioSpecPath": "assets/audio_tts/look-on-a-as-b-a/look-on-a-as-b-a.full.mp3",
+    "assetStatus": "generated"
+  }
+}

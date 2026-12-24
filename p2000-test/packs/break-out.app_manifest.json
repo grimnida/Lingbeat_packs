@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.break-out.core.v1",
+  "word": "break out",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "break-out.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/break-out.motion.json",
+    "fallback_svg_path": "assets/images/break-out/break-out.master.svg",
+    "artboard": "break-out",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/break-out/break-out.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/break-out/break-out.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/break-out/break-out.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/break-out/break-out.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "break-out.app_wordpack.json",
+      "bytes": 4808,
+      "sha256": "507070e93b6aa8e3b1f73cbadeec12b33efa99ac5bb3c3a39d54434629088c4f"
+    }
+  ]
+}

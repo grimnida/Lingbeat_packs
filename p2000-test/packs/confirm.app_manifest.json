@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.confirm.core.v1",
+  "word": "confirm",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "confirm.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/confirm.motion.json",
+    "fallback_svg_path": "assets/images/confirm/confirm.master.svg",
+    "artboard": "confirm",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/confirm/confirm.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/confirm/confirm.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/confirm/confirm.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/confirm/confirm.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "confirm.app_wordpack.json",
+      "bytes": 4877,
+      "sha256": "054677958f81ff49cfd597fab6b5f5bbcec142a3851777613a1401ed2262e307"
+    }
+  ]
+}

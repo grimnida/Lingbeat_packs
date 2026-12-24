@@ -1,0 +1,179 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.navigation.core.v1",
+  "word": "navigation",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "길 찾기",
+    "accepted_meanings_ko": [
+      "길 찾기",
+      "항법",
+      "길 안내",
+      "내비게이션",
+      "운항"
+    ],
+    "excluded_meanings_ko": [
+      "지도",
+      "항해",
+      "방향",
+      "여정",
+      "교통"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˌnævɪˈɡeɪʃən",
+    "full_audio_asset_id": "assets/audio_tts/navigation/navigation.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˌnævɪ",
+        "cumulative_spelling": "navi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˌnævɪˈɡeɪ",
+        "cumulative_spelling": "naviga",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˌnævɪˈɡeɪʃən",
+        "cumulative_spelling": "navigation",
+        "audio_asset_id": "assets/audio_tts/navigation/navigation.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/navigation/navigation.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "밤바다: 작은 돛단배에서 남색 옷 선원이 키를 잡음 · 사방이 같은 검푸른 물 · 멀리 작은 등대 항구 → 선원이 고개를 들어 밝은 별 셋을 올려다봄 (핑크 점선 시선) → 별 셋이 선으로 이어지고 그 끝이 바다로 내려와 배 앞에서 항구까지 바다 위에 금빛 길을 쭉 그음 · 선원이 키를 돌려 배머리를 길에 맞춤 (배 · 길 · 항구 한 줄 · 흰 집중선) → 배가 금빛 길을 따라 항구 쪽으로 미끄러짐 → 금빛 길 초록 윤곽 + \"길 찾기\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "harbor",
+          "boat_f"
+        ],
+        "description_ko": "밤바다 · 배 · 먼 항구",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "harbor",
+          "boat_f",
+          "slines",
+          "star1",
+          "star2",
+          "star3"
+        ],
+        "description_ko": "선원이 올려다본 별 셋",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "harbor",
+          "boat_f",
+          "slines",
+          "star1",
+          "star2",
+          "star3",
+          "path0",
+          "path1",
+          "path2",
+          "path3",
+          "path4",
+          "link"
+        ],
+        "description_ko": "별이 바다에 그어 준 항구까지의 길 (길 찾기)",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10650,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "별을 보고 길 찾기!!!",
+    "anchor_group_id": "path2"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "navigation",
+    "spelling_chunks": [
+      "navi",
+      "naviga",
+      "navigation"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/navigation/navigation.master.svg",
+    "motionRecipePath": "motion_recipes/navigation.motion.json",
+    "audioSpecPath": "assets/audio_tts/navigation/navigation.full.mp3",
+    "assetStatus": "generated"
+  }
+}

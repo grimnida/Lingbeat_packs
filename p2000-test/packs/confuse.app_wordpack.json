@@ -1,0 +1,176 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.confuse.core.v1",
+  "word": "confuse",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "혼란시키다",
+    "accepted_meanings_ko": [
+      "혼란시키다",
+      "헷갈리게 하다",
+      "당황하게 하다",
+      "어리둥절하게 하다",
+      "혼란스럽게 하다"
+    ],
+    "excluded_meanings_ko": [
+      "길을 잃다",
+      "잘못 이끌다",
+      "찾다",
+      "놀라게 하다",
+      "실망시키다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "kənˈfjuːz",
+    "full_audio_asset_id": "assets/audio_tts/confuse/confuse.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "kən",
+        "cumulative_spelling": "con",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "kənˈfjuː",
+        "cumulative_spelling": "confu",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "kənˈfjuːz",
+        "cumulative_spelling": "confuse",
+        "audio_asset_id": "assets/audio_tts/confuse/confuse.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/confuse/confuse.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "지하철역 갈림 통로, 캐리어를 끄는 여행객이 지도를 보며 걸어옴 → 천장에 같은 모양 \"3\" 출구 표지판 셋이 왼쪽 · 아래 · 오른쪽 화살표로 켜짐 → 여행객이 왼쪽을 보고 한 걸음 → 오른쪽으로 몸을 틂 → 다시 왼쪽 → 몸이 꼬인 채 입을 벌리고 멈춤 (화면이 표지판과 여행객으로 다가감) → 제자리에서 고개만 좌우로 · 캐리어는 엉뚱한 쪽 → 표지판 셋 핑크 → 초록 화살표 + \"혼란시키다\" → 여행객 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "case"
+        ],
+        "description_ko": "지하철역 통로",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "case",
+          "sign0",
+          "sign1",
+          "sign2",
+          "gl0",
+          "gl1",
+          "gl2"
+        ],
+        "description_ko": "서로 다른 쪽을 가리키는 같은 출구 표지판 셋",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "case",
+          "sign0",
+          "sign1",
+          "sign2",
+          "gl0",
+          "gl1",
+          "gl2",
+          "trav",
+          "link"
+        ],
+        "description_ko": "세 방향으로 몸이 꼬인 여행객",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "표지판이 혼란시켰어!!!",
+    "anchor_group_id": "trav"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "confuse",
+    "spelling_chunks": [
+      "con",
+      "confu",
+      "confuse"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/confuse/confuse.master.svg",
+    "motionRecipePath": "motion_recipes/confuse.motion.json",
+    "audioSpecPath": "assets/audio_tts/confuse/confuse.full.mp3",
+    "assetStatus": "generated"
+  }
+}

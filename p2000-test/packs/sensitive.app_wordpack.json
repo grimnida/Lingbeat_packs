@@ -1,0 +1,173 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.sensitive.core.v1",
+  "word": "sensitive",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "민감한",
+    "accepted_meanings_ko": [
+      "민감한",
+      "예민한",
+      "잘 반응하는",
+      "과민한",
+      "시린"
+    ],
+    "excluded_meanings_ko": [
+      "차가운",
+      "약한",
+      "아픈",
+      "긴장한",
+      "부드러운"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈsensətɪv",
+    "full_audio_asset_id": "assets/audio_tts/sensitive/sensitive.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈsen",
+        "cumulative_spelling": "sen",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈsensə",
+        "cumulative_spelling": "sensi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈsensətɪv",
+        "cumulative_spelling": "sensitive",
+        "audio_asset_id": "assets/audio_tts/sensitive/sensitive.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/sensitive/sensitive.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 욕실 거울, 거울 속 내 얼굴과 하늘색 티셔츠 · 손에 분홍 아이스크림 컵 → 숟가락 끝에 콩알만큼 떠서 앞니에 살짝 댐 → 닿자마자 앞니에서 노란 번개가 찌릿, 어깨가 움찔 솟고 컵 든 손이 흔들림 → 콩알 아이스크림과 번개 퍼진 이가 함께 멈춤 (화면이 다가감) → 앞니 핑크 윤곽 → 앞니에서 숟가락 끝 아이스크림까지 초록 막대 + \"민감한\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "glass",
+          "frame",
+          "cup"
+        ],
+        "description_ko": "욕실 거울 · 컵 든 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "glass",
+          "frame",
+          "cup",
+          "spoon"
+        ],
+        "description_ko": "숟가락 끝 콩알만 한 아이스크림",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "glass",
+          "frame",
+          "cup",
+          "spoon",
+          "face",
+          "zap",
+          "link"
+        ],
+        "description_ko": "닿자마자 번개가 퍼진 앞니 · 움찔한 몸",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12000,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "콩알만 한 자극에도 찌릿, 민감한!!!",
+    "anchor_group_id": "face"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "sensitive",
+    "spelling_chunks": [
+      "sen",
+      "sensi",
+      "sensitive"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/sensitive/sensitive.master.svg",
+    "motionRecipePath": "motion_recipes/sensitive.motion.json",
+    "audioSpecPath": "assets/audio_tts/sensitive/sensitive.full.mp3",
+    "assetStatus": "generated"
+  }
+}

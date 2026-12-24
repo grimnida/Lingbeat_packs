@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.install.core.v1",
+  "word": "install",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "install.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/install.motion.json",
+    "fallback_svg_path": "assets/images/install/install.master.svg",
+    "artboard": "install",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/install/install.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/install/install.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/install/install.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/install/install.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "install.app_wordpack.json",
+      "bytes": 4785,
+      "sha256": "ea5b2fa13597cad792b6d9e01ce3585f75b1596452dabc9a1f696d63b1e19d1b"
+    }
+  ]
+}

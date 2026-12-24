@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.republic.core.v1",
+  "word": "republic",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "공화국",
+    "accepted_meanings_ko": [
+      "공화국",
+      "민주 국가",
+      "대한민국",
+      "나라",
+      "국가"
+    ],
+    "excluded_meanings_ko": [
+      "왕국",
+      "민족",
+      "민주주의",
+      "제국",
+      "시민"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "rɪˈpʌblɪk",
+    "full_audio_asset_id": "assets/audio_tts/republic/republic.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "rɪ",
+        "cumulative_spelling": "re",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "rɪˈpʌb",
+        "cumulative_spelling": "repub",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "rɪˈpʌblɪk",
+        "cumulative_spelling": "republic",
+        "audio_asset_id": "assets/audio_tts/republic/republic.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/republic/republic.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭: 책상 위 거의 다 맞춘 아시아 지도 퍼즐 · 한반도 남쪽 자리만 빈칸 → 내 손이 그 조각을 빈칸에 딱 끼움 → 조각 위에 작은 깃대가 솟아 태극기가 펼쳐지고 조각 안에 아주 작은 사람들이 줄지어 서서 모두 한 손을 듦 · 왕관 쓴 사람 없음 (화면이 조각으로 다가감 · 흰 집중선 · 이웃 나라 회색) → 국기가 천천히 펄럭임 → 나라 조각 전체 초록 윤곽 + \"공화국\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "board"
+        ],
+        "description_ko": "아시아 지도 퍼즐 · 빈칸",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "board",
+          "piece"
+        ],
+        "description_ko": "끼운 나라 조각",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "board",
+          "piece",
+          "flag_o",
+          "cit_u",
+          "link"
+        ],
+        "description_ko": "국기와 손을 든 국민이 있는 나라 (공화국)",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10050,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "국민이 주인인 공화국!!!",
+    "anchor_group_id": "piece"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "republic",
+    "spelling_chunks": [
+      "re",
+      "repub",
+      "republic"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/republic/republic.master.svg",
+    "motionRecipePath": "motion_recipes/republic.motion.json",
+    "audioSpecPath": "assets/audio_tts/republic/republic.full.mp3",
+    "assetStatus": "generated"
+  }
+}

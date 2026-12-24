@@ -1,0 +1,165 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.diagnose.core.v1",
+  "word": "diagnose",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "진단하다",
+    "accepted_meanings_ko": [
+      "진단하다",
+      "병을 알아내다",
+      "찾아내다",
+      "밝혀내다"
+    ],
+    "excluded_meanings_ko": [
+      "치료하다",
+      "검사하다",
+      "낫게 하다",
+      "발견하다",
+      "처방하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˌdaɪəɡˈnoʊs",
+    "full_audio_asset_id": "assets/audio_tts/diagnose/diagnose.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˌdaɪ",
+        "cumulative_spelling": "di",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˌdaɪəɡ",
+        "cumulative_spelling": "diag",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˌdaɪəɡˈnoʊs",
+        "cumulative_spelling": "diagnose",
+        "audio_asset_id": "assets/audio_tts/diagnose/diagnose.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/diagnose/diagnose.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "진료실: 아이가 서서 두 손으로 목을 감싸 쥠 → 흰 가운 의사가 손잡이 달린 큰 돋보기를 아이 목 앞에 듦 → 렌즈 안만 아이 몸이 유리처럼 비쳐 뼈와 폐가 흐리게 보이고 목 한 곳에 회색 덩어리 → 의사가 흰 핀으로 그 자리를 짚음 (흰 집중선 · 나머지 회색) → 의사 손 핑크 → 초록 화살표 + \"진단하다\" → 아이 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "진료실",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "doc"
+        ],
+        "description_ko": "돋보기를 든 의사",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "doc",
+          "child",
+          "glass",
+          "lump",
+          "pin",
+          "link"
+        ],
+        "description_ko": "렌즈 속에 비친 목의 회색 덩어리와 핀을 짚은 아이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13500,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "목의 병을 진단했어!!!",
+    "anchor_group_id": "child"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "diagnose",
+    "spelling_chunks": [
+      "di",
+      "diag",
+      "diagnose"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/diagnose/diagnose.master.svg",
+    "motionRecipePath": "motion_recipes/diagnose.motion.json",
+    "audioSpecPath": "assets/audio_tts/diagnose/diagnose.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.peculiar.core.v1",
+  "word": "peculiar",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "peculiar.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/peculiar.motion.json",
+    "fallback_svg_path": "assets/images/peculiar/peculiar.master.svg",
+    "artboard": "peculiar",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/peculiar/peculiar.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/peculiar/peculiar.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/peculiar/peculiar.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/peculiar/peculiar.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "peculiar.app_wordpack.json",
+      "bytes": 4997,
+      "sha256": "e8200da93cb8041702e0cffe3818654c3cb39098b8756b0c612b0947610a3047"
+    }
+  ]
+}

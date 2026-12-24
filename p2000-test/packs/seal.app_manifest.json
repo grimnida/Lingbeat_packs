@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.seal.core.v1",
+  "word": "seal",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "seal.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/seal.motion.json",
+    "fallback_svg_path": "assets/images/seal/seal.master.svg",
+    "artboard": "seal",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/seal/seal.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/seal/seal.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/seal/seal.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/seal/seal.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "seal.app_wordpack.json",
+      "bytes": 4492,
+      "sha256": "cb0dd4c1691c1ed628ace8cea0e97fe4bf005febdec9dd86930acb6c06b34c18"
+    }
+  ]
+}

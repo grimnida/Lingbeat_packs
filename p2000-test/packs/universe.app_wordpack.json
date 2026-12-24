@@ -1,0 +1,161 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.universe.core.v1",
+  "word": "universe",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "우주",
+    "accepted_meanings_ko": [
+      "우주",
+      "세계",
+      "온 우주",
+      "만물"
+    ],
+    "excluded_meanings_ko": [
+      "공간",
+      "은하",
+      "별",
+      "행성",
+      "하늘"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈjuːnɪvɜːrs",
+    "full_audio_asset_id": "assets/audio_tts/universe/universe.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈjuː",
+        "cumulative_spelling": "u",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈjuːnɪ",
+        "cumulative_spelling": "uni",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈjuːnɪvɜːrs",
+        "cumulative_spelling": "universe",
+        "audio_asset_id": "assets/audio_tts/universe/universe.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/universe/universe.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "밤 들판 · 위에서 본 돗자리에 누운 나가 손가락으로 하늘을 가리킴 → 화면이 위로 물러나 작은 동네 불빛 → 둥근 파란 지구 전체와 옆의 작은 회색 달 → 가운데 해 둘레를 도는 여러 행성 (지구는 작은 점) → 별이 소용돌이로 모인 은하 하나 → 그 은하마저 점이 되고 화면 끝까지 은하 수천 개 (흰 집중선이 가운데로 · 멈춤) → 가운데 작은 흰 동그라미가 우리가 있는 곳을 짚음 → 화면 테두리 안쪽 초록 네모 테 + \"우주\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "밤하늘",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "-",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "field_g",
+          "here",
+          "link"
+        ],
+        "description_ko": "화면 끝까지 깔린 은하 수천 = 우주 전체",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11950,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "끝없이 넓은 우주!!!",
+    "anchor_group_id": "field_g"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "universe",
+    "spelling_chunks": [
+      "u",
+      "uni",
+      "universe"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/universe/universe.master.svg",
+    "motionRecipePath": "motion_recipes/universe.motion.json",
+    "audioSpecPath": "assets/audio_tts/universe/universe.full.mp3",
+    "assetStatus": "generated"
+  }
+}

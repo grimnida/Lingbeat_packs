@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.awesome.core.v1",
+  "word": "awesome",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "awesome.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/awesome.motion.json",
+    "fallback_svg_path": "assets/images/awesome/awesome.master.svg",
+    "artboard": "awesome",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/awesome/awesome.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/awesome/awesome.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/awesome/awesome.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/awesome/awesome.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "awesome.app_wordpack.json",
+      "bytes": 4780,
+      "sha256": "a3341bf76b1b16ec20ac6b09282433813399271428b7b2627c5cd7c18294db86"
+    }
+  ]
+}

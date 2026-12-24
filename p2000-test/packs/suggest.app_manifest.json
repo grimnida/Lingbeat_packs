@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.suggest.core.v1",
+  "word": "suggest",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "suggest.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/suggest.motion.json",
+    "fallback_svg_path": "assets/images/suggest/suggest.master.svg",
+    "artboard": "suggest",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/suggest/suggest.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/suggest/suggest.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/suggest/suggest.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/suggest/suggest.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "suggest.app_wordpack.json",
+      "bytes": 5176,
+      "sha256": "3302c5f06bc9135bbfde6d86dadc819be76b309d2d303e6266e3d142752324cd"
+    }
+  ]
+}

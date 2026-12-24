@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.addict.core.v1",
+  "word": "addict",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "중독자",
+    "accepted_meanings_ko": [
+      "중독자",
+      "중독된 사람",
+      "게임 중독자",
+      "푹 빠진 사람",
+      "광"
+    ],
+    "excluded_meanings_ko": [
+      "게이머",
+      "죄수",
+      "팬",
+      "초보자",
+      "노예"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈædɪkt",
+    "full_audio_asset_id": "assets/audio_tts/addict/addict.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈæd",
+        "cumulative_spelling": "ad",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈædɪ",
+        "cumulative_spelling": "addi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈædɪkt",
+        "cumulative_spelling": "addict",
+        "audio_asset_id": "assets/audio_tts/addict/addict.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/addict/addict.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "어두운 방 · 회청색 후드티 청년이 침대 끝에 앉아 TV 앞에서 게임 패드를 쥠 (다크서클 · 바닥에 빈 컵 · 과자 봉지) → 하품하며 패드를 침대에 내려놓고 일어섬 → 몸이 TV 쪽으로 끌려 주저앉고 다시 앉아 손이 저절로 패드를 집음 · 놓으려 해도 손이 안 떨어짐 (패드를 쥔 손과 퀭한 눈으로 화면이 다가감 · 주황 톱니) → 어깨가 처지고 TV 쪽으로 기운 채 엄지만 바쁨 → 청년에 초록 윤곽 + \"중독자\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bed",
+          "mess"
+        ],
+        "description_ko": "어두운 방 · 침대 · 바닥의 빈 컵과 과자 봉지",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bed",
+          "mess",
+          "tv"
+        ],
+        "description_ko": "TV",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "bed",
+          "mess",
+          "tv",
+          "guy",
+          "link"
+        ],
+        "description_ko": "패드를 놓지 못하는 청년 — 중독자",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10450,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "패드를 못 놓는 중독자!!!",
+    "anchor_group_id": "guy"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "addict",
+    "spelling_chunks": [
+      "ad",
+      "addi",
+      "addict"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/addict/addict.master.svg",
+    "motionRecipePath": "motion_recipes/addict.motion.json",
+    "audioSpecPath": "assets/audio_tts/addict/addict.full.mp3",
+    "assetStatus": "generated"
+  }
+}

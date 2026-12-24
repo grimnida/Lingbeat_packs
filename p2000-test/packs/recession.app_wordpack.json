@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.recession.core.v1",
+  "word": "recession",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "불황",
+    "accepted_meanings_ko": [
+      "불황",
+      "경기 침체",
+      "불경기",
+      "경기 후퇴",
+      "침체"
+    ],
+    "excluded_meanings_ko": [
+      "파업",
+      "파산",
+      "가난",
+      "폐업",
+      "부족"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "rɪˈseʃən",
+    "full_audio_asset_id": "assets/audio_tts/recession/recession.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "rɪ",
+        "cumulative_spelling": "re",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "rɪˈse",
+        "cumulative_spelling": "rece",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "rɪˈseʃən",
+        "cumulative_spelling": "recession",
+        "audio_asset_id": "assets/audio_tts/recession/recession.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/recession/recession.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "밝은 상점가: 불 켜진 가게 다섯 곳 · 진열장에 물건이 가득 · 손님들이 걸어옴 → 손님들이 진열장을 보다가 지갑을 닫은 채 그냥 지나감 → 가게 셔터가 첫째 · 둘째 · 셋째 · 넷째 차례로 드르륵 내려가고 불이 꺼짐 → 마지막 가게 주인이 어깨를 늘어뜨린 채 셔터를 끝까지 내림 (거리 전체) → 사람 없는 거리에 종이컵 하나가 굴러감 → 셔터 내린 가게 줄 전체 초록 윤곽 + \"불황\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bldg"
+        ],
+        "description_ko": "상점가 길",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bldg",
+          "owner"
+        ],
+        "description_ko": "어깨를 늘어뜨린 마지막 가게 주인",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "bldg",
+          "owner",
+          "s0",
+          "s1",
+          "s2",
+          "s3",
+          "s4",
+          "link"
+        ],
+        "description_ko": "모두 셔터를 내린 가게 다섯 곳",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12750,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "가게마다 셔터 내린 불황!!!",
+    "anchor_group_id": "s2"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "recession",
+    "spelling_chunks": [
+      "re",
+      "rece",
+      "recession"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/recession/recession.master.svg",
+    "motionRecipePath": "motion_recipes/recession.motion.json",
+    "audioSpecPath": "assets/audio_tts/recession/recession.full.mp3",
+    "assetStatus": "generated"
+  }
+}

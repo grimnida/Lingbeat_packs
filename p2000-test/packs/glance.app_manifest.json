@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.glance.core.v1",
+  "word": "glance",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "glance.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/glance.motion.json",
+    "fallback_svg_path": "assets/images/glance/glance.master.svg",
+    "artboard": "glance",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/glance/glance.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/glance/glance.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/glance/glance.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/glance/glance.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "glance.app_wordpack.json",
+      "bytes": 4903,
+      "sha256": "f47df2b100bffe3f0ac6a4bd921269ee1abb8f79813feea711a47ed9cc83d95c"
+    }
+  ]
+}

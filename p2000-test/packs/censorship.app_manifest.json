@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.censorship.core.v1",
+  "word": "censorship",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "censorship.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/censorship.motion.json",
+    "fallback_svg_path": "assets/images/censorship/censorship.master.svg",
+    "artboard": "censorship",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/censorship/censorship.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/censorship/censorship.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/censorship/censorship.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/censorship/censorship.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "censorship.app_wordpack.json",
+      "bytes": 5264,
+      "sha256": "9535a8acc0311bbd1b1c2e0813c601c0a520763775c36698d52421951883ed2e"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.holy.core.v1",
+  "word": "holy",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "holy.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/holy.motion.json",
+    "fallback_svg_path": "assets/images/holy/holy.master.svg",
+    "artboard": "holy",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/holy/holy.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/holy/holy.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/holy/holy.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/holy/holy.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "holy.app_wordpack.json",
+      "bytes": 4893,
+      "sha256": "190e64a059d7d6550cfde2894b4ad1768a26002f389285889b2bb8388d56826d"
+    }
+  ]
+}

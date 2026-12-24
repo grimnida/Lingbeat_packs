@@ -1,0 +1,194 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.revenue.core.v1",
+  "word": "revenue",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "수익",
+    "accepted_meanings_ko": [
+      "수익",
+      "수입",
+      "매출",
+      "세입",
+      "벌어들인 돈"
+    ],
+    "excluded_meanings_ko": [
+      "손님",
+      "표",
+      "매표소",
+      "지출",
+      "빚"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈrevənuː",
+    "full_audio_asset_id": "assets/audio_tts/revenue/revenue.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈrev",
+        "cumulative_spelling": "rev",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈrevə",
+        "cumulative_spelling": "reve",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈrevənuː",
+        "cumulative_spelling": "revenue",
+        "audio_asset_id": "assets/audio_tts/revenue/revenue.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/revenue/revenue.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "공연장 매표소, 옆 선반에 빈 투명 돈통, 창구 앞에 손님 다섯이 줄 서 있음 → 첫 손님이 지폐를 내고 표를 받음, 지폐가 돈통으로 툭 떨어짐 → 둘째부터 다섯째 손님도 차례로 돈을 내고 표를 받음, 돈통 안 지폐 더미가 한 칸씩 높아짐 → 모두 멈춤 (화면이 가득 찬 돈통으로 다가감) → 돈통에 쌓인 지폐 더미에 초록 윤곽 + \"수익\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "booth",
+          "shelf",
+          "cashbox"
+        ],
+        "description_ko": "매표소와 빈 투명 돈통",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "booth",
+          "shelf",
+          "cashbox",
+          "cust0",
+          "cust1",
+          "cust2",
+          "cust3",
+          "cust4",
+          "tk0",
+          "tk1",
+          "tk2",
+          "tk3",
+          "tk4"
+        ],
+        "description_ko": "줄 선 손님 다섯과 받은 표",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "booth",
+          "shelf",
+          "cashbox",
+          "cust0",
+          "cust1",
+          "cust2",
+          "cust3",
+          "cust4",
+          "tk0",
+          "tk1",
+          "tk2",
+          "tk3",
+          "tk4",
+          "stack0",
+          "stack1",
+          "stack2",
+          "stack3",
+          "stack4",
+          "link"
+        ],
+        "description_ko": "표를 팔아 돈통에 쌓인 지폐 더미",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11350,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "팔아서 들어온 돈, 수익!!!",
+    "anchor_group_id": "stack2"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "revenue",
+    "spelling_chunks": [
+      "rev",
+      "reve",
+      "revenue"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/revenue/revenue.master.svg",
+    "motionRecipePath": "motion_recipes/revenue.motion.json",
+    "audioSpecPath": "assets/audio_tts/revenue/revenue.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.lessen.core.v1",
+  "word": "lessen",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "lessen.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/lessen.motion.json",
+    "fallback_svg_path": "assets/images/lessen/lessen.master.svg",
+    "artboard": "lessen",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/lessen/lessen.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/lessen/lessen.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/lessen/lessen.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/lessen/lessen.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "lessen.app_wordpack.json",
+      "bytes": 4832,
+      "sha256": "8c5b9c8fa2a88d42218fda0d0f4297d02a54944bece61b626ec70c75ef60d916"
+    }
+  ]
+}

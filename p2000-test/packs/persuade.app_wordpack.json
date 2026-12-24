@@ -1,0 +1,165 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.persuade.core.v1",
+  "word": "persuade",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "설득하다",
+    "accepted_meanings_ko": [
+      "설득하다",
+      "납득시키다",
+      "설득해 ~하게 하다",
+      "마음을 바꾸게 하다"
+    ],
+    "excluded_meanings_ko": [
+      "강요하다",
+      "충고하다",
+      "명령하다",
+      "격려하다",
+      "경고하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "pərˈsweɪd",
+    "full_audio_asset_id": "assets/audio_tts/persuade/persuade.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "pər",
+        "cumulative_spelling": "per",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "pərˈsweɪ",
+        "cumulative_spelling": "persua",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "pərˈsweɪd",
+        "cumulative_spelling": "persuade",
+        "audio_asset_id": "assets/audio_tts/persuade/persuade.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/persuade/persuade.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "옆에서 본 자전거 두 대와 벤치: 왼쪽 소녀는 파란 헬멧을 쓰고 손잡이를 잡음 · 오른쪽 소년은 맨머리 · 벤치 위 빨간 헬멧 → 소녀가 헬멧을 가리키자 소년이 고개를 젓고 팔짱 (거절) → 모두 멈추고 소녀 말풍선 \"30km나 가. 넘어지면 크게 다쳐.\" → 소년이 생각하다 끄덕이고 제 손으로 헬멧을 집어 씀 → 턱끈을 채우는 순간 (화면이 다가감) → 소녀 핑크 → 초록 화살표 + \"설득하다\" → 헬멧 쓴 소년 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bikes"
+        ],
+        "description_ko": "자전거 두 대와 벤치 위 헬멧",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bikes",
+          "girl"
+        ],
+        "description_ko": "말하는 소녀",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "bikes",
+          "girl",
+          "boy",
+          "link"
+        ],
+        "description_ko": "스스로 헬멧을 쓴 소년",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 17200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "헬멧을 쓰라고 설득하다!!!",
+    "anchor_group_id": "boy"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "persuade",
+    "spelling_chunks": [
+      "per",
+      "persua",
+      "persuade"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/persuade/persuade.master.svg",
+    "motionRecipePath": "motion_recipes/persuade.motion.json",
+    "audioSpecPath": "assets/audio_tts/persuade/persuade.full.mp3",
+    "assetStatus": "generated"
+  }
+}

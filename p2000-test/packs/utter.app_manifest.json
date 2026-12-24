@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.utter.core.v1",
+  "word": "utter",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "utter.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/utter.motion.json",
+    "fallback_svg_path": "assets/images/utter/utter.master.svg",
+    "artboard": "utter",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/utter/utter.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/utter/utter.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/utter/utter.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/utter/utter.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "utter.app_wordpack.json",
+      "bytes": 4739,
+      "sha256": "1807d940374432152482d60ac9f15c41b778b02a881b53b2c97002b69d507035"
+    }
+  ]
+}

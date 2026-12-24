@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.motivate.core.v1",
+  "word": "motivate",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "동기를 부여하다",
+    "accepted_meanings_ko": [
+      "동기를 부여하다",
+      "의욕을 북돋우다",
+      "자극하다",
+      "의욕을 일으키다",
+      "동기를 주다"
+    ],
+    "excluded_meanings_ko": [
+      "격려하다",
+      "칭찬하다",
+      "돕다",
+      "강요하다",
+      "가르치다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈmoʊtɪveɪt",
+    "full_audio_asset_id": "assets/audio_tts/motivate/motivate.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈmoʊ",
+        "cumulative_spelling": "mo",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈmoʊtɪ",
+        "cumulative_spelling": "moti",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈmoʊtɪveɪt",
+        "cumulative_spelling": "motivate",
+        "audio_asset_id": "assets/audio_tts/motivate/motivate.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/motivate/motivate.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "옆에서 본 운동장 트랙: 아이가 털썩 주저앉아 고개를 숙임 (이마에 땀) · 트랙 안쪽에 모자 쓴 코치 → 아이가 운동화 끈을 풀려 함 → 모두 멈추고 코치 말풍선 \"딱 한 바퀴! 넌 해낼 수 있어!\" → 아이가 고개를 들고 벌떡 일어남 · 뒤꿈치에서 불꽃이 로켓처럼 뿜어지며 쌩 달려 나감 (화면이 달리는 아이로 다가감) → 트랙에 불꽃 자국 · 코치는 제자리 → 코치 핑크 → 초록 화살표 + \"동기를 부여하다\" → 달리는 아이 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "lanes"
+        ],
+        "description_ko": "운동장 트랙",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "lanes",
+          "coach",
+          "trail"
+        ],
+        "description_ko": "트랙 안쪽의 코치",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "lanes",
+          "coach",
+          "trail",
+          "kid",
+          "flame",
+          "link"
+        ],
+        "description_ko": "불꽃을 뿜으며 달려 나가는 아이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 16100,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "코치가 동기를 부여했어!!!",
+    "anchor_group_id": "kid"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "motivate",
+    "spelling_chunks": [
+      "mo",
+      "moti",
+      "motivate"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/motivate/motivate.master.svg",
+    "motionRecipePath": "motion_recipes/motivate.motion.json",
+    "audioSpecPath": "assets/audio_tts/motivate/motivate.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.steep.core.v1",
+  "word": "steep",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "가파른",
+    "accepted_meanings_ko": [
+      "가파른",
+      "경사가 급한",
+      "비탈진",
+      "깎아지른",
+      "급경사의"
+    ],
+    "excluded_meanings_ko": [
+      "높은",
+      "미끄러운",
+      "울퉁불퉁한",
+      "좁은",
+      "수직의"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "stiːp",
+    "full_audio_asset_id": "assets/audio_tts/steep/steep.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "st",
+        "cumulative_spelling": "st",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "stiː",
+        "cumulative_spelling": "stee",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "stiːp",
+        "cumulative_spelling": "steep",
+        "audio_asset_id": "assets/audio_tts/steep/steep.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/steep/steep.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "옆에서 본 마을 찻길: 작은 노란 경차가 평평한 길을 달림 → 앞길이 롤러코스터 첫 오르막처럼 하늘로 거의 곧게 섬, 차가 멈칫 → 오르려는 차가 뒤로 젖혀져 앞바퀴가 들리고 트렁크에서 사과가 떨어져 뒤로 굴러감 (화면이 서 있는 길과 차로 다가감) → 서 있는 도로 핑크 윤곽 → 도로 면에서 차까지 초록 막대 + \"가파른\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "sky",
+          "ground",
+          "base"
+        ],
+        "description_ko": "평평한 찻길과 땅",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "sky",
+          "ground",
+          "base",
+          "apple"
+        ],
+        "description_ko": "굴러 내려간 사과",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "sky",
+          "ground",
+          "base",
+          "apple",
+          "arm",
+          "car",
+          "link"
+        ],
+        "description_ko": "하늘로 거의 곧게 선 오르막 도로",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11400,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "차가 젖혀질 만큼 가파른!!!",
+    "anchor_group_id": "arm"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "steep",
+    "spelling_chunks": [
+      "st",
+      "stee",
+      "steep"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/steep/steep.master.svg",
+    "motionRecipePath": "motion_recipes/steep.motion.json",
+    "audioSpecPath": "assets/audio_tts/steep/steep.full.mp3",
+    "assetStatus": "generated"
+  }
+}

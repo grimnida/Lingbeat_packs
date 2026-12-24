@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.avoid.core.v1",
+  "word": "avoid",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "피하다",
+    "accepted_meanings_ko": [
+      "피하다",
+      "비키다",
+      "비켜 가다",
+      "회피하다",
+      "모면하다"
+    ],
+    "excluded_meanings_ko": [
+      "멈추다",
+      "건너다",
+      "돌다",
+      "빠지다",
+      "뛰어넘다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "əˈvɔɪd",
+    "full_audio_asset_id": "assets/audio_tts/avoid/avoid.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ə",
+        "cumulative_spelling": "a",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "əˈvɔɪ",
+        "cumulative_spelling": "avoi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "əˈvɔɪd",
+        "cumulative_spelling": "avoid",
+        "audio_asset_id": "assets/audio_tts/avoid/avoid.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/avoid/avoid.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈높이로 자전거를 타고 비 그친 공원 흙길을 달림 · 화면 아래 손잡이를 쥔 두 손 · 길 한가운데 큰 흙탕물 웅덩이 → 웅덩이가 빠르게 다가옴 → 두 손이 손잡이를 오른쪽으로 꺾음 → 앞바퀴가 웅덩이 가장자리를 한 뼘 거리로 비켜 지남 · 물이 튀지 않음 (화면이 다가감) → 손잡이가 곧게 돌아오고 웅덩이를 둘러 간 바퀴 자국 → 내 두 손 핑크 → 초록 화살표 + \"피하다\" → 웅덩이 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "비 그친 공원 흙길",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "track",
+          "wheel"
+        ],
+        "description_ko": "둘러 간 바퀴 자국과 앞바퀴",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "track",
+          "wheel",
+          "puddle",
+          "hands",
+          "link"
+        ],
+        "description_ko": "비켜 간 흙탕물 웅덩이와 손잡이를 쥔 두 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13500,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "웅덩이를 피했어!!!",
+    "anchor_group_id": "puddle"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "avoid",
+    "spelling_chunks": [
+      "a",
+      "avoi",
+      "avoid"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/avoid/avoid.master.svg",
+    "motionRecipePath": "motion_recipes/avoid.motion.json",
+    "audioSpecPath": "assets/audio_tts/avoid/avoid.full.mp3",
+    "assetStatus": "generated"
+  }
+}

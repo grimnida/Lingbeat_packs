@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.disease.core.v1",
+  "word": "disease",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "disease.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/disease.motion.json",
+    "fallback_svg_path": "assets/images/disease/disease.master.svg",
+    "artboard": "disease",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/disease/disease.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/disease/disease.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/disease/disease.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/disease/disease.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "disease.app_wordpack.json",
+      "bytes": 4594,
+      "sha256": "2a1e01736a7c8c346297d122c7d8d62acca9471ee7a613a723ec6a998e11d0a3"
+    }
+  ]
+}

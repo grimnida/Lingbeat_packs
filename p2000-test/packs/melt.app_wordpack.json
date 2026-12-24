@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.melt.core.v1",
+  "word": "melt",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "녹다",
+    "accepted_meanings_ko": [
+      "녹다",
+      "녹아내리다",
+      "녹아 없어지다",
+      "용해되다",
+      "풀리다"
+    ],
+    "excluded_meanings_ko": [
+      "사라지다",
+      "줄어들다",
+      "끓다",
+      "얼다",
+      "흐르다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "melt",
+    "full_audio_asset_id": "assets/audio_tts/melt/melt.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "m",
+        "cumulative_spelling": "m",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "mel",
+        "cumulative_spelling": "mel",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "melt",
+        "cumulative_spelling": "melt",
+        "audio_asset_id": "assets/audio_tts/melt/melt.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/melt/melt.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "나무 사우나 방, 머리에 수건을 얹은 눈사람 (당근 코 · 숯 눈 · 무표정) 이 나무 의자에 앉아 있고 옆에 뜨거운 돌 난로 → 국자가 돌에 물을 붓자 김이 확 피어 눈사람을 감쌈 → 머리가 둥글게 흘러내림 → 몸통이 작아짐 → 다 녹아 의자 위 물 웅덩이에 숯 · 수건만 남고 당근이 웅덩이에 퐁 (화면이 웅덩이로 다가감) → 김이 걷힘 → 웅덩이와 당근 핑크 → 처음 머리 높이에서 웅덩이까지 초록 막대 + \"녹다\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bench",
+          "stove"
+        ],
+        "description_ko": "사우나 방 의자와 돌 난로",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bench",
+          "stove"
+        ],
+        "description_ko": "사우나 방 의자와 돌 난로",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "bench",
+          "stove",
+          "pud",
+          "car",
+          "link"
+        ],
+        "description_ko": "의자 위 물 웅덩이와 당근 · 수건",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14000,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "눈사람이 녹다!!!",
+    "anchor_group_id": "pud"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "melt",
+    "spelling_chunks": [
+      "m",
+      "mel",
+      "melt"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/melt/melt.master.svg",
+    "motionRecipePath": "motion_recipes/melt.motion.json",
+    "audioSpecPath": "assets/audio_tts/melt/melt.full.mp3",
+    "assetStatus": "generated"
+  }
+}

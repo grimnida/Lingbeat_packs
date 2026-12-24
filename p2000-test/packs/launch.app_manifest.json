@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.launch.core.v1",
+  "word": "launch",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "launch.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/launch.motion.json",
+    "fallback_svg_path": "assets/images/launch/launch.master.svg",
+    "artboard": "launch",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/launch/launch.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/launch/launch.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/launch/launch.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/launch/launch.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "launch.app_wordpack.json",
+      "bytes": 5015,
+      "sha256": "832b91344caf806d47cbd7b455d14b82dabd464e3bd65b806e7cc3aa64ff63bd"
+    }
+  ]
+}

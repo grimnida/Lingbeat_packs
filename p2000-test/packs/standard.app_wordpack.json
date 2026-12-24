@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.standard.core.v1",
+  "word": "standard",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "기준",
+    "accepted_meanings_ko": [
+      "기준",
+      "표준",
+      "수준",
+      "규격"
+    ],
+    "excluded_meanings_ko": [
+      "높이",
+      "한계",
+      "틀",
+      "규칙",
+      "단계"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈstændərd",
+    "full_audio_asset_id": "assets/audio_tts/standard/standard.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈstæn",
+        "cumulative_spelling": "stan",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈstændər",
+        "cumulative_spelling": "standar",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈstændərd",
+        "cumulative_spelling": "standard",
+        "audio_asset_id": "assets/audio_tts/standard/standard.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/standard/standard.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "빵 공장 컨베이어: 위 공중에 속이 빈 금빛 식빵 틀 하나 → 식빵이 지나갈 때마다 틀이 쿵 내려와 덮어 봄 · 꼭 맞으면 틀이 올라가고 빵은 앞으로 (두 번) → 조금 작은 식빵 · 틀 안에 헐렁한 빈 틈 (화면이 다가감) → 작은 빵은 옆 미끄럼판으로 · 다음 빵은 다시 꼭 맞음 → 금빛 틀 초록 윤곽 + \"기준\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "conv",
+          "slide"
+        ],
+        "description_ko": "빵 공장 컨베이어 · 미끄럼판",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "conv",
+          "slide",
+          "loafD",
+          "small"
+        ],
+        "description_ko": "꼭 맞은 빵 · 미끄럼판의 작은 빵",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "conv",
+          "slide",
+          "loafD",
+          "small",
+          "frame",
+          "link"
+        ],
+        "description_ko": "빵마다 덮어 보는 금빛 틀",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10050,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "모두를 대어 보는 기준!!!",
+    "anchor_group_id": "frame"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "standard",
+    "spelling_chunks": [
+      "stan",
+      "standar",
+      "standard"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/standard/standard.master.svg",
+    "motionRecipePath": "motion_recipes/standard.motion.json",
+    "audioSpecPath": "assets/audio_tts/standard/standard.full.mp3",
+    "assetStatus": "generated"
+  }
+}

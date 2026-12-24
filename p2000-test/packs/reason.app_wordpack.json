@@ -1,0 +1,184 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.reason.core.v1",
+  "word": "reason",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "이유",
+    "accepted_meanings_ko": [
+      "이유",
+      "까닭",
+      "원인",
+      "동기",
+      "근거"
+    ],
+    "excluded_meanings_ko": [
+      "결과",
+      "질문",
+      "효과",
+      "먹이",
+      "배고픔"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈriːzn",
+    "full_audio_asset_id": "assets/audio_tts/reason/reason.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈriː",
+        "cumulative_spelling": "rea",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈriːz",
+        "cumulative_spelling": "reas",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈriːzn",
+        "cumulative_spelling": "reason",
+        "audio_asset_id": "assets/audio_tts/reason/reason.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/reason/reason.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 동네 길: 빨간 우체통 앞에 회색 고양이 열 마리가 한 줄로 얌전히 서 있음 (우체통 윗부분은 화면 밖) → \"왜?\" → 맨 앞 고양이가 고개를 들어 위를 봄 (핑크 점선) → 화면이 우체통을 따라 위로 올라감 — 꼭대기에 커다란 은청색 생선 한 마리, 줄 선 고양이들이 일제히 고개를 듦 (화면이 생선으로 다가감) → 생선 초록 윤곽 + \"이유\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "postbox"
+        ],
+        "description_ko": "동네 길과 빨간 우체통",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "postbox",
+          "cl9",
+          "cl8",
+          "cl7",
+          "cl6",
+          "cl5",
+          "cl4",
+          "cl3",
+          "cl2",
+          "cl1",
+          "cl0"
+        ],
+        "description_ko": "우체통 앞에 한 줄로 선 고양이 열 마리",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "postbox",
+          "cl9",
+          "cl8",
+          "cl7",
+          "cl6",
+          "cl5",
+          "cl4",
+          "cl3",
+          "cl2",
+          "cl1",
+          "cl0",
+          "fish",
+          "link"
+        ],
+        "description_ko": "우체통 꼭대기의 생선 — 줄 선 까닭",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "고양이들이 줄 선 이유!!!",
+    "anchor_group_id": "fish"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "reason",
+    "spelling_chunks": [
+      "rea",
+      "reas",
+      "reason"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/reason/reason.master.svg",
+    "motionRecipePath": "motion_recipes/reason.motion.json",
+    "audioSpecPath": "assets/audio_tts/reason/reason.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.agony.core.v1",
+  "word": "agony",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "고통",
+    "accepted_meanings_ko": [
+      "고통",
+      "극심한 고통",
+      "괴로움",
+      "심한 고통",
+      "격통"
+    ],
+    "excluded_meanings_ko": [
+      "아픔",
+      "부상",
+      "피로",
+      "두려움",
+      "패배"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈæɡəni",
+    "full_audio_asset_id": "assets/audio_tts/agony/agony.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈæ",
+        "cumulative_spelling": "a",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈæɡə",
+        "cumulative_spelling": "ago",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈæɡəni",
+        "cumulative_spelling": "agony",
+        "audio_asset_id": "assets/audio_tts/agony/agony.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/agony/agony.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "마라톤 길: 파란 러닝셔츠 선수가 길에 주저앉아 오른쪽 종아리를 잡음 → 종아리가 툭 굳음 (작은 주황 톱니) → 몸이 빨래 짜듯 비틀리고 땀방울이 뚝뚝 · 이를 악물고 눈을 감음 → 가장 꽉 비틀린 순간 (주황 톱니 집중선) → 비틀린 채 떨리고 땅에 땀 웅덩이 → 비틀린 몸 초록 윤곽 + \"고통\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "마라톤 길",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "puddle"
+        ],
+        "description_ko": "땅에 생긴 땀 웅덩이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "puddle",
+          "tw",
+          "link"
+        ],
+        "description_ko": "비틀리며 이를 악문 선수 — 고통",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10450,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "몸이 비틀리는 고통!!!",
+    "anchor_group_id": "tw"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "agony",
+    "spelling_chunks": [
+      "a",
+      "ago",
+      "agony"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/agony/agony.master.svg",
+    "motionRecipePath": "motion_recipes/agony.motion.json",
+    "audioSpecPath": "assets/audio_tts/agony/agony.full.mp3",
+    "assetStatus": "generated"
+  }
+}

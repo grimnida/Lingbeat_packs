@@ -1,0 +1,201 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.jury.core.v1",
+  "word": "jury",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "배심원단",
+    "accepted_meanings_ko": [
+      "배심원단",
+      "배심원",
+      "배심원들",
+      "심사위원단"
+    ],
+    "excluded_meanings_ko": [
+      "판사",
+      "청중",
+      "위원회",
+      "증인",
+      "법원"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈdʒʊri",
+    "full_audio_asset_id": "assets/audio_tts/jury/jury.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "dʒʊ",
+        "cumulative_spelling": "ju",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈdʒʊr",
+        "cumulative_spelling": "jur",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈdʒʊri",
+        "cumulative_spelling": "jury",
+        "audio_asset_id": "assets/audio_tts/jury/jury.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/jury/jury.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "법정 옆모습: 왼쪽 높은 판사석 · 가운데 증인석 · 오른쪽 난간 두른 빈 좌석 칸 두 줄 → 보통 사람 12명이 한 줄로 들어와 두 줄에 6명씩 앉음 → 증인석에서 손이 서류 한 장을 들어 올리자 12명이 동시에 그쪽으로 고개를 돌림 → 12명이 같은 쪽을 본 채 멈춤 (화면이 좌석 칸으로 다가감 · 흰 집중선 · 나머지 회색) → 맨 앞 한 사람이 메모장에 적음 → 좌석 칸 + 12명 초록 윤곽 + \"배심원단\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "judge",
+          "witness",
+          "paper",
+          "box_top",
+          "box_mid",
+          "box_rail"
+        ],
+        "description_ko": "법정 — 판사석 · 증인석 · 빈 좌석 칸",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "judge",
+          "witness",
+          "paper",
+          "box_top",
+          "box_mid",
+          "box_rail",
+          "bf0",
+          "bf1",
+          "bf2",
+          "bf3",
+          "bf4",
+          "bf5",
+          "ff0",
+          "ff1",
+          "ff2",
+          "ff3",
+          "ff4",
+          "ff5"
+        ],
+        "description_ko": "좌석 칸에 앉은 보통 사람 12명",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "judge",
+          "witness",
+          "paper",
+          "box_top",
+          "box_mid",
+          "box_rail",
+          "bt0",
+          "bt1",
+          "bt2",
+          "bt3",
+          "bt4",
+          "bt5",
+          "ft1",
+          "ft2",
+          "ft3",
+          "ft4",
+          "ft5",
+          "writer",
+          "link"
+        ],
+        "description_ko": "증인석 쪽으로 함께 고개를 돌린 12명 한 무리",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10450,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "함께 판단하는 배심원단!!!",
+    "anchor_group_id": "box_rail"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "jury",
+    "spelling_chunks": [
+      "ju",
+      "jur",
+      "jury"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/jury/jury.master.svg",
+    "motionRecipePath": "motion_recipes/jury.motion.json",
+    "audioSpecPath": "assets/audio_tts/jury/jury.full.mp3",
+    "assetStatus": "generated"
+  }
+}

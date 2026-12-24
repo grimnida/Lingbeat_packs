@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.applause.core.v1",
+  "word": "applause",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "applause.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/applause.motion.json",
+    "fallback_svg_path": "assets/images/applause/applause.master.svg",
+    "artboard": "applause",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/applause/applause.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/applause/applause.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/applause/applause.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/applause/applause.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "applause.app_wordpack.json",
+      "bytes": 4868,
+      "sha256": "234de3a5f958229aa2bcf3679695352cf6e3e00549fb0458df0f1f6f2bf8e7e0"
+    }
+  ]
+}

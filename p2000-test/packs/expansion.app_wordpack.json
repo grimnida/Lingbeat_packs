@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.expansion.core.v1",
+  "word": "expansion",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "확장",
+    "accepted_meanings_ko": [
+      "확장",
+      "확대",
+      "팽창",
+      "넓힘",
+      "증설",
+      "확장하기"
+    ],
+    "excluded_meanings_ko": [
+      "성장",
+      "증가",
+      "건설",
+      "이동",
+      "감소"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ɪkˈspænʃən",
+    "full_audio_asset_id": "assets/audio_tts/expansion/expansion.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ɪk",
+        "cumulative_spelling": "ex",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ɪkˈspæn",
+        "cumulative_spelling": "expan",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ɪkˈspænʃən",
+        "cumulative_spelling": "expansion",
+        "audio_asset_id": "assets/audio_tts/expansion/expansion.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/expansion/expansion.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "위에서 비스듬히 본 상가 · 노란 타일 바닥의 작은 분식집 (빨간 탁자 둘) 에 손님이 꽉 참 · 밖에 줄 선 손님 · 옆 칸은 회색 바닥의 빈 가게 → 주황 앞치마 주인이 큰 망치로 사이 벽을 쿵 → 벽이 걷히고 노란 타일 바닥이 옆 칸 끝까지 천천히 쭉 깔려 나가며 탁자가 다섯으로 · 줄 선 손님들이 앉음 → 원래 벽 자리에 회색 점선 · 화면이 넓어진 가게로 다가감 (흰 집중선 · 거리 회색) → 넓어진 가게 전체 초록 윤곽 + 아래 \"확장\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "거리",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "dash"
+        ],
+        "description_ko": "원래 벽 자리 점선",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "dash",
+          "wide",
+          "cs1",
+          "cs2",
+          "owner",
+          "link"
+        ],
+        "description_ko": "옆 칸 끝까지 넓어진 가게 — 확장",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10650,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "가게를 옆 칸까지 확장!!!",
+    "anchor_group_id": "wide"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "expansion",
+    "spelling_chunks": [
+      "ex",
+      "expan",
+      "expansion"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/expansion/expansion.master.svg",
+    "motionRecipePath": "motion_recipes/expansion.motion.json",
+    "audioSpecPath": "assets/audio_tts/expansion/expansion.full.mp3",
+    "assetStatus": "generated"
+  }
+}

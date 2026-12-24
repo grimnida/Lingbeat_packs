@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.cavity.core.v1",
+  "word": "cavity",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "충치",
+    "accepted_meanings_ko": [
+      "충치",
+      "썩은 이",
+      "이의 구멍",
+      "치아 우식",
+      "벌레 먹은 이"
+    ],
+    "excluded_meanings_ko": [
+      "치통",
+      "이",
+      "치과 의사",
+      "동굴",
+      "잇몸"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈkævəti",
+    "full_audio_asset_id": "assets/audio_tts/cavity/cavity.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈkæ",
+        "cumulative_spelling": "ca",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈkævə",
+        "cumulative_spelling": "cavi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈkævəti",
+        "cumulative_spelling": "cavity",
+        "audio_asset_id": "assets/audio_tts/cavity/cavity.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/cavity/cavity.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 세면대 거울 · 하늘색 잠옷의 내 얼굴 · 내 손이 찬물 컵을 듦 → 한 모금 머금음 → 거울 속 얼굴이 찌릿 한쪽 눈을 감고 찡그리며 볼을 감쌈 → 검지로 입꼬리를 당겨 입을 크게 벌리고 거울에 가까이 → 오른쪽 아래 어금니 윗면의 까만 구멍 (갈색 둘레) 으로 크게 다가감 (흰 집중선) → 어금니 + 까만 구멍 초록 윤곽 + \"충치\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "mirror"
+        ],
+        "description_ko": "세면대 거울",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "mirror",
+          "f_open"
+        ],
+        "description_ko": "입을 벌린 거울 속 내 얼굴",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "mirror",
+          "f_open",
+          "molar",
+          "link"
+        ],
+        "description_ko": "윗면에 까맣게 파인 구멍이 난 어금니 — 충치",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11050,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "어금니에 까맣게 생긴 충치!!!",
+    "anchor_group_id": "molar"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "cavity",
+    "spelling_chunks": [
+      "ca",
+      "cavi",
+      "cavity"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/cavity/cavity.master.svg",
+    "motionRecipePath": "motion_recipes/cavity.motion.json",
+    "audioSpecPath": "assets/audio_tts/cavity/cavity.full.mp3",
+    "assetStatus": "generated"
+  }
+}

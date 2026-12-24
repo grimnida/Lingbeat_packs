@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.millionaire.core.v1",
+  "word": "millionaire",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "millionaire.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/millionaire.motion.json",
+    "fallback_svg_path": "assets/images/millionaire/millionaire.master.svg",
+    "artboard": "millionaire",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/millionaire/millionaire.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/millionaire/millionaire.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/millionaire/millionaire.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/millionaire/millionaire.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "millionaire.app_wordpack.json",
+      "bytes": 5019,
+      "sha256": "8fc61b67665f771668770630870ee25df4b78ad2ae5225d7dcb6f53d6268f37f"
+    }
+  ]
+}

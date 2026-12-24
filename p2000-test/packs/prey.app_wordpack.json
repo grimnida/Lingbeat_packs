@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.prey.core.v1",
+  "word": "prey",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "먹이",
+    "accepted_meanings_ko": [
+      "먹이",
+      "사냥감",
+      "희생물",
+      "먹잇감"
+    ],
+    "excluded_meanings_ko": [
+      "포식자",
+      "사냥",
+      "미끼",
+      "희생자",
+      "얼룩말"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "preɪ",
+    "full_audio_asset_id": "assets/audio_tts/prey/prey.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "p",
+        "cumulative_spelling": "p",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "pr",
+        "cumulative_spelling": "pr",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "preɪ",
+        "cumulative_spelling": "prey",
+        "audio_asset_id": "assets/audio_tts/prey/prey.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/prey/prey.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "마른 초원 · 멀리 풀을 뜯는 얼룩말 무리 · 앞쪽 키 큰 풀숲 → 풀숲에서 암사자 머리가 천천히 올라옴 → 사자 시선 점선이 무리를 훑다 가장자리의 새끼 얼룩말에 멈춤 → 사자가 몸을 낮춰 다가가고 다른 얼룩말은 흐려짐 → 새끼가 고개를 들어 귀를 세움 (흰 집중선) · 잡는 장면 없음 → 새끼 얼룩말 초록 윤곽 + \"먹이\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "herd",
+          "grass"
+        ],
+        "description_ko": "초원 · 얼룩말 무리 · 풀숲",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "herd",
+          "grass",
+          "lion"
+        ],
+        "description_ko": "몸을 낮춘 암사자",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "herd",
+          "grass",
+          "lion",
+          "young",
+          "link"
+        ],
+        "description_ko": "노려지는 새끼 얼룩말 한 마리",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11450,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "노려지는 먹이!!!",
+    "anchor_group_id": "young"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "prey",
+    "spelling_chunks": [
+      "p",
+      "pr",
+      "prey"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/prey/prey.master.svg",
+    "motionRecipePath": "motion_recipes/prey.motion.json",
+    "audioSpecPath": "assets/audio_tts/prey/prey.full.mp3",
+    "assetStatus": "generated"
+  }
+}

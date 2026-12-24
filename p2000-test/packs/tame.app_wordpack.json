@@ -1,0 +1,171 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.tame.core.v1",
+  "word": "tame",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "길들이다",
+    "accepted_meanings_ko": [
+      "길들이다",
+      "길들여 얌전하게 하다",
+      "순하게 만들다",
+      "다스리다",
+      "길을 들이다"
+    ],
+    "excluded_meanings_ko": [
+      "먹이를 주다",
+      "진정시키다",
+      "훈련시키다",
+      "잡다",
+      "쓰다듬다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "teɪm",
+    "full_audio_asset_id": "assets/audio_tts/tame/tame.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "t",
+        "cumulative_spelling": "t",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "teɪ",
+        "cumulative_spelling": "ta",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "teɪm",
+        "cumulative_spelling": "tame",
+        "audio_asset_id": "assets/audio_tts/tame/tame.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/tame/tame.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "대나무 숲 빈터, 큰 호랑이가 이빨을 드러내고 포효하며 앞발로 땅을 긁음 → 노란 비옷 아이가 큰 나무 빗을 들고 차분히 걸어 들어옴 → 빗이 목덜미를 쓸자 포효가 그치고 앉음 → 등을 쓸자 엎드림 → 머리를 쓸자 아이 무릎에 큰 머리를 올리고 눈을 감음, 크기는 처음 그대로 (화면이 빗 든 손과 호랑이 머리로 다가감) → 빗 든 손 핑크 → 초록 화살표 + \"길들이다\" → 호랑이 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bam0",
+          "bam1",
+          "bam2"
+        ],
+        "description_ko": "대나무 숲",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bam0",
+          "bam1",
+          "bam2"
+        ],
+        "description_ko": "대나무 숲",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "bam0",
+          "bam1",
+          "bam2",
+          "tiger",
+          "kid",
+          "link"
+        ],
+        "description_ko": "빗질 세 번에 아이 무릎을 벤 호랑이와 빗 든 아이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 15700,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "사나운 호랑이를 길들이다!!!",
+    "anchor_group_id": "tiger"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "tame",
+    "spelling_chunks": [
+      "t",
+      "ta",
+      "tame"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/tame/tame.master.svg",
+    "motionRecipePath": "motion_recipes/tame.motion.json",
+    "audioSpecPath": "assets/audio_tts/tame/tame.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.intend.core.v1",
+  "word": "intend",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "의도하다",
+    "accepted_meanings_ko": [
+      "의도하다",
+      "작정하다",
+      "~하려고 하다",
+      "계획하다",
+      "목적으로 하다",
+      "의미하다"
+    ],
+    "excluded_meanings_ko": [
+      "예측하다",
+      "겨냥하다",
+      "보내다",
+      "만들다",
+      "초대하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ɪnˈtend",
+    "full_audio_asset_id": "assets/audio_tts/intend/intend.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ɪn",
+        "cumulative_spelling": "in",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ɪnˈten",
+        "cumulative_spelling": "inten",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ɪnˈtend",
+        "cumulative_spelling": "intend",
+        "audio_asset_id": "assets/audio_tts/intend/intend.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/intend/intend.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "옆에서 본 마당: 나무 낮은 가지에 빈 못, 아이가 둥근 구멍이 뚫린 세모 지붕 나무 상자를 들고 섬, 먼 담 위에 참새 → 아이가 담 위 참새를 바라봄 (핑크 점선) → 모두 멈추고 말풍선 \"이건 새가 살 집이야.\" (구멍으로 새 머리가 나온 작은 그림) → 아이가 제 손으로 상자를 못에 걸고 물러섬 → 참새가 날아와 지붕에 앉았다가 구멍으로 쏙 들어가 얼굴을 내밈 (화면이 다가감) → 아이 상반신 · 손 핑크 → 초록 화살표 + \"의도하다\" → 참새가 든 새집 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "scene"
+        ],
+        "description_ko": "마당 나무와 담",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "scene",
+          "kid"
+        ],
+        "description_ko": "상자를 건 아이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "scene",
+          "kid",
+          "bh",
+          "head",
+          "link"
+        ],
+        "description_ko": "참새가 들어가 얼굴을 내민 새집",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 17800,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "새집으로 쓰려고 의도했어!!!",
+    "anchor_group_id": "bh"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "intend",
+    "spelling_chunks": [
+      "in",
+      "inten",
+      "intend"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/intend/intend.master.svg",
+    "motionRecipePath": "motion_recipes/intend.motion.json",
+    "audioSpecPath": "assets/audio_tts/intend/intend.full.mp3",
+    "assetStatus": "generated"
+  }
+}

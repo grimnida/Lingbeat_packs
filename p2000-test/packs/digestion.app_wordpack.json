@@ -1,0 +1,163 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.digestion.core.v1",
+  "word": "digestion",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "소화",
+    "accepted_meanings_ko": [
+      "소화",
+      "소화 작용",
+      "소화 과정",
+      "소화하기"
+    ],
+    "excluded_meanings_ko": [
+      "위",
+      "식욕",
+      "영양",
+      "삼키다",
+      "호흡"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "daɪˈdʒestʃən",
+    "full_audio_asset_id": "assets/audio_tts/digestion/digestion.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "daɪ",
+        "cumulative_spelling": "di",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "daɪˈdʒes",
+        "cumulative_spelling": "diges",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "daɪˈdʒestʃən",
+        "cumulative_spelling": "digestion",
+        "audio_asset_id": "assets/audio_tts/digestion/digestion.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/digestion/digestion.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 · 식탁 위 밥그릇 · 국그릇: 남색 소매 내 손이 숟가락에 밥과 고기 한 입 → 한 입 넣고 꼭꼭 씹어 삼킴 → 배가 반투명해져 둥근 주머니와 아래로 이어진 관이 비침 → 주머니 속 큰 덩어리가 작은 조각 → 알갱이 → 죽처럼 고운 것으로 풀림 → 고운 것이 주머니 아래 출구로 흘러 내려감 (노랑 집중선) → 주머니가 가볍게 빔 → 주머니 + 고운 것 + 흐르는 길 초록 윤곽 + \"소화\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "식탁",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "belly"
+        ],
+        "description_ko": "반투명한 배 속 주머니와 관",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "belly",
+          "mush",
+          "flow",
+          "link"
+        ],
+        "description_ko": "음식이 곱게 풀려 아래로 흘러가는 주머니",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11050,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "곱게 풀리는 소화!!!",
+    "anchor_group_id": "mush"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "digestion",
+    "spelling_chunks": [
+      "di",
+      "diges",
+      "digestion"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/digestion/digestion.master.svg",
+    "motionRecipePath": "motion_recipes/digestion.motion.json",
+    "audioSpecPath": "assets/audio_tts/digestion/digestion.full.mp3",
+    "assetStatus": "generated"
+  }
+}

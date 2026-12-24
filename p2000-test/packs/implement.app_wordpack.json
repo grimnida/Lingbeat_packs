@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.implement.core.v1",
+  "word": "implement",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "시행하다",
+    "accepted_meanings_ko": [
+      "시행하다",
+      "실행하다",
+      "실시하다",
+      "이행하다",
+      "실천하다"
+    ],
+    "excluded_meanings_ko": [
+      "계획하다",
+      "따르다",
+      "짓다",
+      "설계하다",
+      "조직하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈɪmplɪment",
+    "full_audio_asset_id": "assets/audio_tts/implement/implement.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈɪm",
+        "cumulative_spelling": "im",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈɪmplɪ",
+        "cumulative_spelling": "imple",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈɪmplɪment",
+        "cumulative_spelling": "implement",
+        "audio_asset_id": "assets/audio_tts/implement/implement.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/implement/implement.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "빈 광장, 남색 조끼 시청 직원이 파란 길 선과 표지판 그림이 있는 큰 도면을 두 손으로 들고 섬 → 도면을 바닥에 활짝 펼쳐 내려놓음 → 도면 속 파란 길 선이 솟아 땅 위로 뻗어 실제 자전거 길이 되고 표지판 그림도 일어나 실제 표지판이 됨, 도면은 빈 종이 → 배달 세발자전거가 새 길로 들어와 달림 (화면이 다가감) → 직원 두 손 핑크 → 초록 화살표 + \"시행하다\" → 자전거 길과 표지판 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "빈 광장",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "paper"
+        ],
+        "description_ko": "도면을 바닥에 펼친 직원과 빈 종이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "paper",
+          "off",
+          "lane",
+          "sign",
+          "trike",
+          "link"
+        ],
+        "description_ko": "도면에서 솟아 실제가 된 자전거 길과 표지판",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13700,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "계획을 실제로 시행하다!!!",
+    "anchor_group_id": "lane"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "implement",
+    "spelling_chunks": [
+      "im",
+      "imple",
+      "implement"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/implement/implement.master.svg",
+    "motionRecipePath": "motion_recipes/implement.motion.json",
+    "audioSpecPath": "assets/audio_tts/implement/implement.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.inspiration.core.v1",
+  "word": "inspiration",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "inspiration.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/inspiration.motion.json",
+    "fallback_svg_path": "assets/images/inspiration/inspiration.master.svg",
+    "artboard": "inspiration",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/inspiration/inspiration.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/inspiration/inspiration.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/inspiration/inspiration.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/inspiration/inspiration.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "inspiration.app_wordpack.json",
+      "bytes": 4891,
+      "sha256": "9786f3428d134cf576ccd4dc5ad3d8ed573ec1af26df6b47000c6049ab80e753"
+    }
+  ]
+}

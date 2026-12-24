@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.adapt-oneself-to.core.v1",
+  "word": "adapt (oneself) to",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "적응하다",
+    "accepted_meanings_ko": [
+      "적응하다",
+      "익숙해지다",
+      "맞춰 가다",
+      "순응하다",
+      "적응해 나가다"
+    ],
+    "excluded_meanings_ko": [
+      "견디다",
+      "받아들이다",
+      "의지하다",
+      "벗어나다",
+      "찾다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "əˈdæpt tə",
+    "full_audio_asset_id": "assets/audio_tts/adapt-oneself-to/adapt-oneself-to.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ə",
+        "cumulative_spelling": "a",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "əˈdæpt",
+        "cumulative_spelling": "adapt",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "əˈdæpt tə",
+        "cumulative_spelling": "adapt to",
+        "audio_asset_id": "assets/audio_tts/adapt-oneself-to/adapt-oneself-to.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/adapt-oneself-to/adapt-oneself-to.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "실내 수영장 가장자리, 물속 계단 네 칸과 손잡이 · 수영복 입은 10살 아이가 물 앞에 섬 → 계단 첫 칸에 발끝을 담그자 움찔, 어깨가 귀까지 올라가고 몸을 끌어안음, 떨림 선 → 한 칸씩 내려감: 무릎까지 아직 떨림 → 허리까지 떨림이 줄고 팔을 풂 → 어깨까지 떨림 없이 어깨가 내려가고 \"후\" → 물 위에 등을 대고 누워 둥둥, 느긋한 얼굴 (화면이 다가감) → 팔을 한 번 저어 떠감 → 아이 핑크 → 아이 몸 ↔ 물 초록 막대 + \"적응하다\" → 수영장 물 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "pool"
+        ],
+        "description_ko": "실내 수영장",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "pool",
+          "k3"
+        ],
+        "description_ko": "물에 어깨까지 잠겨 숨을 내쉬는 아이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "pool",
+          "kid",
+          "link",
+          "omk"
+        ],
+        "description_ko": "찬물 위에 편히 누워 뜬 아이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14900,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "찬물에도 적응했어!!!",
+    "anchor_group_id": "kid"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "adapt (oneself) to",
+    "spelling_chunks": [
+      "a",
+      "adapt",
+      "adapt to"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/adapt-oneself-to/adapt-oneself-to.master.svg",
+    "motionRecipePath": "motion_recipes/adapt-oneself-to.motion.json",
+    "audioSpecPath": "assets/audio_tts/adapt-oneself-to/adapt-oneself-to.full.mp3",
+    "assetStatus": "generated"
+  }
+}

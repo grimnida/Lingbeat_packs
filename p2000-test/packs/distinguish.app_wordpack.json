@@ -1,0 +1,184 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.distinguish.core.v1",
+  "word": "distinguish",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "구별하다",
+    "accepted_meanings_ko": [
+      "구별하다",
+      "구분하다",
+      "분간하다",
+      "식별하다",
+      "가려내다"
+    ],
+    "excluded_meanings_ko": [
+      "비교하다",
+      "발견하다",
+      "관찰하다",
+      "분리하다",
+      "알아보다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "dɪˈstɪŋɡwɪʃ",
+    "full_audio_asset_id": "assets/audio_tts/distinguish/distinguish.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "dɪs",
+        "cumulative_spelling": "dis",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "dɪˈstɪŋ",
+        "cumulative_spelling": "disting",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "dɪˈstɪŋɡwɪʃ",
+        "cumulative_spelling": "distinguish",
+        "audio_asset_id": "assets/audio_tts/distinguish/distinguish.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/distinguish/distinguish.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "푸른 들판: 똑같은 흰 양 아홉 마리가 한 줄 (하나는 양털을 뒤집어쓴 늑대 · 겉은 똑같음) · 목동 소녀가 돋보기를 듦 → 줄을 따라 걸으며 돋보기로 발을 비춤 (둥근 발굽) → 한 마리 앞에서 돋보기 속에 회색 발톱 달린 발 → 그 한 마리와 양 떼 사이 땅에 흰 선이 쭉 · 늑대 꼬리 끝 움찔 (화면이 다가감) → 소녀 핑크 → 초록 화살표 + \"구별하다\" → 양 떼와 늑대 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "s0",
+          "s1",
+          "s2",
+          "s3",
+          "s4",
+          "s5"
+        ],
+        "description_ko": "들판의 양 떼",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "s0",
+          "s1",
+          "s2",
+          "s3",
+          "s4",
+          "s5",
+          "girl"
+        ],
+        "description_ko": "돋보기 든 소녀",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "s0",
+          "s1",
+          "s2",
+          "s3",
+          "s4",
+          "s5",
+          "girl",
+          "s6",
+          "s7",
+          "wolf",
+          "line",
+          "link"
+        ],
+        "description_ko": "흰 선으로 갈린 양 떼와 늑대",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12400,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "양과 늑대를 구별하다!!!",
+    "anchor_group_id": "wolf"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "distinguish",
+    "spelling_chunks": [
+      "dis",
+      "disting",
+      "distinguish"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/distinguish/distinguish.master.svg",
+    "motionRecipePath": "motion_recipes/distinguish.motion.json",
+    "audioSpecPath": "assets/audio_tts/distinguish/distinguish.full.mp3",
+    "assetStatus": "generated"
+  }
+}

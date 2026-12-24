@@ -1,0 +1,179 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.attribute.core.v1",
+  "word": "attribute",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "탓으로 보다",
+    "accepted_meanings_ko": [
+      "탓으로 보다",
+      "덕분으로 보다",
+      "탓으로 돌리다",
+      "원인으로 보다",
+      "~의 탓이라고 생각하다"
+    ],
+    "excluded_meanings_ko": [
+      "발견하다",
+      "예측하다",
+      "벌주다",
+      "비교하다",
+      "무시하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "əˈtrɪbjuːt",
+    "full_audio_asset_id": "assets/audio_tts/attribute/attribute.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ət",
+        "cumulative_spelling": "at",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "əˈtrɪ",
+        "cumulative_spelling": "attri",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "əˈtrɪbjuːt",
+        "cumulative_spelling": "attribute",
+        "audio_asset_id": "assets/audio_tts/attribute/attribute.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/attribute/attribute.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 부엌 식탁: 유리컵이 넘어져 하얀 우유 웅덩이가 퍼져 있음 → 내 시선 (핑크 점선) 이 열린 창 → 탁상 선풍기 → 식탁 끝 고양이 (앞발이 하얗게 젖음) 에 멈춤 → 내 검지가 웅덩이를 짚음 → 웅덩이에서 고양이 앞발까지 우유 발자국이 하나씩 밝아짐 (화면이 다가감, 창 · 선풍기는 회색) → 내 검지 핑크 → 초록 화살표 + \"탓으로 보다\" → 우유 웅덩이 초록 · 고양이 연한 초록 점선 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "win",
+          "fan"
+        ],
+        "description_ko": "부엌 식탁과 창 · 선풍기",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "win",
+          "fan",
+          "cat",
+          "puddle",
+          "cup"
+        ],
+        "description_ko": "넘어진 컵 · 우유 웅덩이 · 고양이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "win",
+          "fan",
+          "cat",
+          "puddle",
+          "cup",
+          "pp0",
+          "pp1",
+          "pp2",
+          "pp3",
+          "pp4",
+          "hand",
+          "catdot",
+          "link"
+        ],
+        "description_ko": "웅덩이에서 고양이 앞발까지 이어진 우유 발자국과 내 검지",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 15400,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "쏟아진 우유를 고양이 탓으로 봤어!!!",
+    "anchor_group_id": "puddle"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "attribute",
+    "spelling_chunks": [
+      "at",
+      "attri",
+      "attribute"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/attribute/attribute.master.svg",
+    "motionRecipePath": "motion_recipes/attribute.motion.json",
+    "audioSpecPath": "assets/audio_tts/attribute/attribute.full.mp3",
+    "assetStatus": "generated"
+  }
+}

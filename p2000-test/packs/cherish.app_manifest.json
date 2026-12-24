@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.cherish.core.v1",
+  "word": "cherish",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "cherish.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/cherish.motion.json",
+    "fallback_svg_path": "assets/images/cherish/cherish.master.svg",
+    "artboard": "cherish",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/cherish/cherish.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/cherish/cherish.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/cherish/cherish.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/cherish/cherish.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "cherish.app_wordpack.json",
+      "bytes": 5104,
+      "sha256": "19eaeb9e213746492e516ea4176c33773f244bf7ef9ea872cfdd19fa8a7b81ce"
+    }
+  ]
+}

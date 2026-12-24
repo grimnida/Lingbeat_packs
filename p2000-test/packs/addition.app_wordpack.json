@@ -1,0 +1,176 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.addition.core.v1",
+  "word": "in addition",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adverb",
+    "core_meaning_ko": "~에 더하여",
+    "accepted_meanings_ko": [
+      "~에 더하여",
+      "게다가",
+      "~뿐만 아니라",
+      "덧붙여",
+      "추가로"
+    ],
+    "excluded_meanings_ko": [
+      "대신에",
+      "그러나",
+      "그러므로",
+      "~을 제외하고",
+      "보너스"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ɪn əˈdɪʃən",
+    "full_audio_asset_id": "assets/audio_tts/addition/addition.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ɪn",
+        "cumulative_spelling": "in",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ɪn əˈdɪ",
+        "cumulative_spelling": "in addi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ɪn əˈdɪʃən",
+        "cumulative_spelling": "in addition",
+        "audio_asset_id": "assets/audio_tts/addition/addition.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/addition/addition.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "거리 공연: 빨강 · 흰 줄무늬 옷 공연자가 빨강 · 노랑 · 파랑 공 셋을 일정한 박자로 돌림 → 옆 하늘색 옷 아이가 큰 주황 호박을 공연자 쪽으로 툭 던짐 → 공연자가 공 셋을 멈추지 않은 채 호박까지 받아 함께 돌림 · 공 셋 원 위로 호박이 크게 돎 → 공 셋과 호박이 한 원에 뜬 순간 (흰 집중선 · 거리 회색) → 넷이 한 바퀴 더 · 하나도 안 떨어짐 → 공 셋 연회색 윤곽 · 호박 초록 윤곽 · 둘 사이 초록 막대 + \"~에 더하여\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "kid",
+          "jug_s"
+        ],
+        "description_ko": "거리 공연자와 아이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "kid",
+          "jug_s",
+          "b_red",
+          "b_yel",
+          "b_blu",
+          "ringsA"
+        ],
+        "description_ko": "공연자가 돌리던 공 셋",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "kid",
+          "jug_s",
+          "b_red",
+          "b_yel",
+          "b_blu",
+          "ringsA",
+          "pumpkin",
+          "barAB",
+          "link"
+        ],
+        "description_ko": "공 셋에 더해 함께 도는 호박",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "공 셋에 더하여 호박까지!!!",
+    "anchor_group_id": "pumpkin"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "in addition",
+    "spelling_chunks": [
+      "in",
+      "in addi",
+      "in addition"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/addition/addition.master.svg",
+    "motionRecipePath": "motion_recipes/addition.motion.json",
+    "audioSpecPath": "assets/audio_tts/addition/addition.full.mp3",
+    "assetStatus": "generated"
+  }
+}

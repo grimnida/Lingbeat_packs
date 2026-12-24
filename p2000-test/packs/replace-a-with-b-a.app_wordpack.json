@@ -1,0 +1,179 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.replace-a-with-b-a.core.v1",
+  "word": "replace A with B",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "A를 B로 바꾸다",
+    "accepted_meanings_ko": [
+      "A를 B로 바꾸다",
+      "A를 B로 교체하다",
+      "바꾸다",
+      "교체하다",
+      "A 대신 B를 넣다",
+      "갈다"
+    ],
+    "excluded_meanings_ko": [
+      "A에게 B를 주다",
+      "A를 B와 비교하다",
+      "A를 B로 채우다",
+      "A를 B와 섞다",
+      "A를 B와 혼동하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "rɪˈpleɪs eɪ wɪð biː",
+    "full_audio_asset_id": "assets/audio_tts/replace-a-with-b-a/replace-a-with-b-a.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "rɪ",
+        "cumulative_spelling": "re",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "rɪˈpleɪs eɪ",
+        "cumulative_spelling": "replace A",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "rɪˈpleɪs eɪ wɪð biː",
+        "cumulative_spelling": "replace A with B",
+        "audio_asset_id": "assets/audio_tts/replace-a-with-b-a/replace-a-with-b-a.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/replace-a-with-b-a/replace-a-with-b-a.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "흐린 낮 바닷가의 빨간 띠 등대: 꼭대기의 집채만 한 그을린 전구가 지직 깜빡이다 꺼짐 · 옆에 작은 주황 크레인과 조종대 앞 등대지기 · 바닥 나무 틀에 맑은 새 전구 → 등대지기가 손잡이를 당기자 집게가 낡은 전구를 끼릭끼릭 돌려 빼 옆 바닥에 내려놓음 → 빈 소켓 → 집게가 맑은 전구를 들어 소켓에 끼릭 끼릭 딱 돌려 끼움 → 환하게 켜지고 흰 빛줄기가 바다로 (화면이 다가감 · 흰 선) → 빛줄기가 한 번 돎 → 등대지기 손 핑크 → 초록 화살표 + \"A를 B로 바꾸다\" → 소켓의 새 전구 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "lh",
+          "stand",
+          "crane"
+        ],
+        "description_ko": "바닷가 등대와 크레인",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "lh",
+          "stand",
+          "crane",
+          "old",
+          "cable",
+          "claw"
+        ],
+        "description_ko": "꺼진 그을린 전구",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "lh",
+          "stand",
+          "crane",
+          "old",
+          "cable",
+          "claw",
+          "new",
+          "beam",
+          "keeper",
+          "link"
+        ],
+        "description_ko": "그을린 전구 자리에 끼워 켜진 새 전구와 등대지기",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14500,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "낡은 전구를 새 전구로 바꿨어!!!",
+    "anchor_group_id": "new"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "replace A with B",
+    "spelling_chunks": [
+      "re",
+      "replace A",
+      "replace A with B"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/replace-a-with-b-a/replace-a-with-b-a.master.svg",
+    "motionRecipePath": "motion_recipes/replace-a-with-b-a.motion.json",
+    "audioSpecPath": "assets/audio_tts/replace-a-with-b-a/replace-a-with-b-a.full.mp3",
+    "assetStatus": "generated"
+  }
+}

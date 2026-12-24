@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.rainfall.core.v1",
+  "word": "rainfall",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "rainfall.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/rainfall.motion.json",
+    "fallback_svg_path": "assets/images/rainfall/rainfall.master.svg",
+    "artboard": "rainfall",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/rainfall/rainfall.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/rainfall/rainfall.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/rainfall/rainfall.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/rainfall/rainfall.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "rainfall.app_wordpack.json",
+      "bytes": 5106,
+      "sha256": "cfac869cfd89dfa88153a2ee814d9d431729501d119d1bdd2f549622e9bac803"
+    }
+  ]
+}

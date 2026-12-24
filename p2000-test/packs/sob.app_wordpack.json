@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.sob.core.v1",
+  "word": "sob",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "흐느껴 울다",
+    "accepted_meanings_ko": [
+      "흐느껴 울다",
+      "흐느끼다",
+      "훌쩍이며 울다",
+      "울다",
+      "흑흑 울다"
+    ],
+    "excluded_meanings_ko": [
+      "통곡하다",
+      "한숨 쉬다",
+      "넘어지다",
+      "코를 훌쩍이다",
+      "소리치다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "sɑːb",
+    "full_audio_asset_id": "assets/audio_tts/sob/sob.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "s",
+        "cumulative_spelling": "s",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "sɑː",
+        "cumulative_spelling": "so",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "sɑːb",
+        "cumulative_spelling": "sob",
+        "audio_asset_id": "assets/audio_tts/sob/sob.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/sob/sob.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "시골 흙길, 하늘색 원피스 소녀가 뒷걸음질하다 돌부리에 발이 걸림 → 앞으로 털썩 넘어져 흙먼지 · 무릎이 까져 빨감 → 무릎을 보고 입술이 떨림 → 얼굴을 팔에 묻고 엎드려 흑 숨마다 어깨가 크게 들썩 (셋째가 가장 큼) · 눈물 방울이 흙에 떨어져 자국이 넓어짐 → 가장 높이 들썩인 어깨와 젖은 얼굴 · 눈물 자국으로 화면이 다가감 → 작은 들썩임 두 번 → 소녀 상반신 핑크 → 얼굴과 눈물 자국 사이 초록 막대 + \"흐느껴 울다\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "road"
+        ],
+        "description_ko": "시골 흙길",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "road",
+          "girl"
+        ],
+        "description_ko": "흙 위 눈물 자국",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "road",
+          "girl",
+          "spot",
+          "link"
+        ],
+        "description_ko": "엎드려 들썩이며 흐느끼는 소녀",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13600,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "흑흑, 흐느껴 울다!!!",
+    "anchor_group_id": "girl"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "sob",
+    "spelling_chunks": [
+      "s",
+      "so",
+      "sob"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/sob/sob.master.svg",
+    "motionRecipePath": "motion_recipes/sob.motion.json",
+    "audioSpecPath": "assets/audio_tts/sob/sob.full.mp3",
+    "assetStatus": "generated"
+  }
+}

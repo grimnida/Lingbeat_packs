@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.convey.core.v1",
+  "word": "convey",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "convey.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/convey.motion.json",
+    "fallback_svg_path": "assets/images/convey/convey.master.svg",
+    "artboard": "convey",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/convey/convey.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/convey/convey.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/convey/convey.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/convey/convey.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "convey.app_wordpack.json",
+      "bytes": 4902,
+      "sha256": "413594e2ea81e60f8ca9192edf083c0be0e6f4bfba7340190f4113b480653f7c"
+    }
+  ]
+}

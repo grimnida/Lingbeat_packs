@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.optimistic.core.v1",
+  "word": "optimistic",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "낙관적인",
+    "accepted_meanings_ko": [
+      "낙관적인",
+      "낙관하는",
+      "희망적인",
+      "긍정적인",
+      "잘 될 거라 믿는"
+    ],
+    "excluded_meanings_ko": [
+      "쾌활한",
+      "비관적인",
+      "용감한",
+      "참을성 있는",
+      "자신감 있는"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˌɑptəˈmɪstɪk",
+    "full_audio_asset_id": "assets/audio_tts/optimistic/optimistic.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˌɑp",
+        "cumulative_spelling": "op",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˌɑptə",
+        "cumulative_spelling": "opti",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˌɑptəˈmɪstɪk",
+        "cumulative_spelling": "optimistic",
+        "audio_asset_id": "assets/audio_tts/optimistic/optimistic.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/optimistic/optimistic.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "집 마당, 밀짚모자 소년이 빈 토분에 씨앗을 심고 물을 줌 (흙만 보임) → 흙을 보며 활짝 웃고 뛰어 들어감 → 하늘까지 닿는 긴 사다리, 과일 바구니와 장대, 줄 서는 울타리를 차례로 가져다 놓음 (화분은 여전히 흙뿐) → 작은 흙 화분과 거대한 사다리 옆 웃는 소년 (화면이 다가감) → 사다리 아래 의자에 앉아 바구니를 무릎에 얹고 화분을 바라봄 → 소년 핑크 윤곽 → 소년 아래 초록 막대 + \"낙관적인\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "pot"
+        ],
+        "description_ko": "씨앗을 심은 흙뿐인 작은 화분",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "pot",
+          "ladder",
+          "basket",
+          "fence"
+        ],
+        "description_ko": "하늘까지 닿는 사다리 · 바구니 · 울타리",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "pot",
+          "ladder",
+          "basket",
+          "fence",
+          "boy",
+          "link"
+        ],
+        "description_ko": "수확을 기다리며 앉은 웃는 소년",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13600,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "싹도 안 났는데 수확 준비, 낙관적인!!!",
+    "anchor_group_id": "boy"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "optimistic",
+    "spelling_chunks": [
+      "op",
+      "opti",
+      "optimistic"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/optimistic/optimistic.master.svg",
+    "motionRecipePath": "motion_recipes/optimistic.motion.json",
+    "audioSpecPath": "assets/audio_tts/optimistic/optimistic.full.mp3",
+    "assetStatus": "generated"
+  }
+}

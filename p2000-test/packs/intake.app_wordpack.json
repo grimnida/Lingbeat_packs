@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.intake.core.v1",
+  "word": "intake",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "섭취(량)",
+    "accepted_meanings_ko": [
+      "섭취(량)",
+      "섭취",
+      "섭취량",
+      "먹은 양",
+      "마신 양",
+      "흡입"
+    ],
+    "excluded_meanings_ko": [
+      "음료",
+      "설탕",
+      "식단",
+      "식욕",
+      "쓰레기"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈɪnteɪk",
+    "full_audio_asset_id": "assets/audio_tts/intake/intake.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈɪn",
+        "cumulative_spelling": "in",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈɪnteɪ",
+        "cumulative_spelling": "inta",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈɪnteɪk",
+        "cumulative_spelling": "intake",
+        "audio_asset_id": "assets/audio_tts/intake/intake.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/intake/intake.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 공부 책상, 펼친 빈 공책과 구석의 탁상 달력 (빨간 동그라미 하나 — 오늘 하루) → 회색 후드 소매의 내 손이 주황 캔 음료를 입 쪽으로 기울여 다 마시고 빈 캔을 오른쪽에 탁 → 둘째 캔 탁 → 셋째 캔 탁, 빈 캔 세 개가 한 줄 → 캔 줄에 화면이 다가감 · 달력은 같은 하루 → 캔 세 개 줄 초록 윤곽 + \"섭취(량)\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "notebook"
+        ],
+        "description_ko": "공부 책상과 펼친 공책",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "notebook",
+          "calendar"
+        ],
+        "description_ko": "같은 하루를 표시한 탁상 달력",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "notebook",
+          "calendar",
+          "can0",
+          "can1",
+          "can2",
+          "link"
+        ],
+        "description_ko": "하루에 마신 빈 캔 세 개 줄 — 섭취량",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11250,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "하루 섭취(량)이 캔 세 개!!!",
+    "anchor_group_id": "can1"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "intake",
+    "spelling_chunks": [
+      "in",
+      "inta",
+      "intake"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/intake/intake.master.svg",
+    "motionRecipePath": "motion_recipes/intake.motion.json",
+    "audioSpecPath": "assets/audio_tts/intake/intake.full.mp3",
+    "assetStatus": "generated"
+  }
+}

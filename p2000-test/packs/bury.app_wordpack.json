@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.bury.core.v1",
+  "word": "bury",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "묻다",
+    "accepted_meanings_ko": [
+      "묻다",
+      "파묻다",
+      "땅에 묻다",
+      "매장하다",
+      "묻어 두다"
+    ],
+    "excluded_meanings_ko": [
+      "심다",
+      "파다",
+      "덮다",
+      "떨어뜨리다",
+      "저장하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈbɛri",
+    "full_audio_asset_id": "assets/audio_tts/bury/bury.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "b",
+        "cumulative_spelling": "b",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈbɛ",
+        "cumulative_spelling": "bu",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈbɛri",
+        "cumulative_spelling": "bury",
+        "audio_asset_id": "assets/audio_tts/bury/bury.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/bury/bury.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "옆에서 자른 마당 · 밝은 갈색 강아지가 큰 뼈를 물고 앉음 · 앞에 구덩이 · 옆에 둘둘 말린 잔디 조각 → 뼈를 구덩이 바닥에 툭 → 앞발로 흙을 슥슥 끌어 덮음, 뼈가 흙 속으로 → 말린 잔디 조각이 카펫처럼 쫙 펴져 그 자리를 덮음 (땅 위엔 흔적 없음) → 위는 매끈한 잔디 · 땅 속 단면엔 뼈 (화면이 다가감) → 강아지가 그 위에 앉아 꼬리를 흔듦 → 강아지 핑크 → 초록 화살표 (아래로) + \"묻다\" → 땅 속 뼈 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "ground"
+        ],
+        "description_ko": "옆에서 자른 마당과 구덩이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "ground",
+          "dirt",
+          "turf"
+        ],
+        "description_ko": "흙과 잔디로 덮인 자리",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "ground",
+          "dirt",
+          "turf",
+          "bone",
+          "dog",
+          "link"
+        ],
+        "description_ko": "땅 속 뼈와 그 위에 앉은 강아지",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13100,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "강아지가 뼈를 땅에 묻었어!!!",
+    "anchor_group_id": "bone"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "bury",
+    "spelling_chunks": [
+      "b",
+      "bu",
+      "bury"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/bury/bury.master.svg",
+    "motionRecipePath": "motion_recipes/bury.motion.json",
+    "audioSpecPath": "assets/audio_tts/bury/bury.full.mp3",
+    "assetStatus": "generated"
+  }
+}

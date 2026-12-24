@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.astonish.core.v1",
+  "word": "astonish",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "깜짝 놀라게 하다",
+    "accepted_meanings_ko": [
+      "깜짝 놀라게 하다",
+      "놀라게 하다",
+      "경악하게 하다",
+      "놀래다",
+      "깜짝 놀래다"
+    ],
+    "excluded_meanings_ko": [
+      "겁주다",
+      "기쁘게 하다",
+      "혼란스럽게 하다",
+      "지루하게 하다",
+      "먹이를 주다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "əˈstɑːnɪʃ",
+    "full_audio_asset_id": "assets/audio_tts/astonish/astonish.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "əs",
+        "cumulative_spelling": "as",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "əˈstɑːn",
+        "cumulative_spelling": "aston",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "əˈstɑːnɪʃ",
+        "cumulative_spelling": "astonish",
+        "audio_asset_id": "assets/audio_tts/astonish/astonish.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/astonish/astonish.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "옆에서 본 거실: 나무 선반 위 손바닥만 한 둥근 어항 (물풀 하나) · 주황 옷 아이가 빨간 먹이 통을 들고 무덤덤하게 섬 → 먹이 한 알을 어항에 톡 → 물이 출렁 → 어항 입구에서 파란 고래가 물보라와 함께 천장까지 솟구침 → 아이 눈이 동그래짐 → 먹이 통이 손에서 미끄러짐 → 입이 쩍 벌어지고 몸이 뒤로 젖혀짐 (화면이 다가감) → 고래 핑크 → 초록 화살표 + \"깜짝 놀라게 하다\" → 아이 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bowl"
+        ],
+        "description_ko": "선반 위 작은 어항",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bowl",
+          "can"
+        ],
+        "description_ko": "떨어지는 먹이 통",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "bowl",
+          "can",
+          "whale",
+          "kid",
+          "link"
+        ],
+        "description_ko": "어항에서 솟구친 고래와 입이 쩍 벌어진 아이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13500,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "고래가 아이를 깜짝 놀라게 하다!!!",
+    "anchor_group_id": "whale"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "astonish",
+    "spelling_chunks": [
+      "as",
+      "aston",
+      "astonish"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/astonish/astonish.master.svg",
+    "motionRecipePath": "motion_recipes/astonish.motion.json",
+    "audioSpecPath": "assets/audio_tts/astonish/astonish.full.mp3",
+    "assetStatus": "generated"
+  }
+}

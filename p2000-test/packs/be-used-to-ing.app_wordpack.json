@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.be-used-to-ing.core.v1",
+  "word": "be used to -ing",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "익숙하다",
+    "accepted_meanings_ko": [
+      "익숙하다",
+      "익숙해지다",
+      "길들다",
+      "적응하다",
+      "익숙해져 있다"
+    ],
+    "excluded_meanings_ko": [
+      "참다",
+      "견디다",
+      "연습하다",
+      "편안하다",
+      "예전에 ~했다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "bi juːst tə",
+    "full_audio_asset_id": "assets/audio_tts/be-used-to-ing/be-used-to-ing.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "bi juːst",
+        "cumulative_spelling": "be used",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "bi juːst tə",
+        "cumulative_spelling": "be used to",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "bi juːst tə ɪŋ",
+        "cumulative_spelling": "be used to -ing",
+        "audio_asset_id": "assets/audio_tts/be-used-to-ing/be-used-to-ing.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/be-used-to-ing/be-used-to-ing.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "식탁에 노란 옷 소년 · 흰 접시에 빨간 고추 → 첫날 한 입, 입에서 소년 키만 한 불길이 확 · 눈 질끈 · 몸이 뒤로 젖혀짐 → 다음 날 (접시 옆 빈 꼭지 하나) → 둘째 날 한 입, 불길은 머리만 · 덜 젖혀짐 → 다음 날 → 셋째 날 한 입, 촛불만 한 불꽃 하나가 퐁 · 소년은 차분히 다음 입을 묾 (화면이 다가감 · 왼쪽 위 작은 칸에 첫날 큰 불길 연회색) → 소년 입 핑크 → 입에서 고추까지 초록 막대 + \"익숙하다\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "table"
+        ],
+        "description_ko": "식탁과 접시",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "table",
+          "stem1",
+          "stem2"
+        ],
+        "description_ko": "날마다 늘어난 빈 고추 꼭지",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "table",
+          "stem1",
+          "stem2",
+          "boy",
+          "pepper",
+          "link"
+        ],
+        "description_ko": "촛불만 한 불꽃에도 차분한 소년과 고추",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14000,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "매운 고추에 익숙해!!!",
+    "anchor_group_id": "pepper"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "be used to -ing",
+    "spelling_chunks": [
+      "be used",
+      "be used to",
+      "be used to -ing"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/be-used-to-ing/be-used-to-ing.master.svg",
+    "motionRecipePath": "motion_recipes/be-used-to-ing.motion.json",
+    "audioSpecPath": "assets/audio_tts/be-used-to-ing/be-used-to-ing.full.mp3",
+    "assetStatus": "generated"
+  }
+}

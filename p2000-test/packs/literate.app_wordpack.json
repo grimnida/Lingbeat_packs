@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.literate.core.v1",
+  "word": "literate",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "읽고 쓸 줄 아는",
+    "accepted_meanings_ko": [
+      "읽고 쓸 줄 아는",
+      "글을 아는",
+      "문맹이 아닌",
+      "글을 읽고 쓸 줄 아는",
+      "박식한"
+    ],
+    "excluded_meanings_ko": [
+      "똑똑한",
+      "늙은",
+      "편지",
+      "공부하다",
+      "예의 바른"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈlɪtərət",
+    "full_audio_asset_id": "assets/audio_tts/literate/literate.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈlɪ",
+        "cumulative_spelling": "li",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈlɪtər",
+        "cumulative_spelling": "liter",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈlɪtərət",
+        "cumulative_spelling": "literate",
+        "audio_asset_id": "assets/audio_tts/literate/literate.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/literate/literate.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "마루의 할머니가 손주 사진이 붙은 편지 봉투를 받음 → (흑백 테두리 · 지난 모습) 편지를 눈앞에 들고 찡그리다 이웃 아주머니에게 내밂 → 테두리가 사라지고 지금: 책상의 글자 연습 공책을 옆으로 밀고 편지를 폄 → 손가락으로 줄을 따라 입을 벌려 소리 내 읽음 → 연필로 종이에 또박또박 씀 → 모두 멈춤 (손 · 연필 · 쓴 종이, 흰 집중선) → 봉투를 책상에 놓음 → 할머니 핑크 → 손 쪽에서 초록 막대 + \"읽고 쓸 줄 아는\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "desk",
+          "note"
+        ],
+        "description_ko": "마루와 책상 · 글자 연습 공책",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "desk",
+          "note",
+          "env"
+        ],
+        "description_ko": "손주가 보낸 편지 봉투",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "desk",
+          "note",
+          "env",
+          "gma",
+          "link"
+        ],
+        "description_ko": "스스로 읽고 답장을 쓰는 할머니",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13600,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "이제 스스로 읽고 쓸 줄 아는 할머니!!!",
+    "anchor_group_id": "gma"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "literate",
+    "spelling_chunks": [
+      "li",
+      "liter",
+      "literate"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/literate/literate.master.svg",
+    "motionRecipePath": "motion_recipes/literate.motion.json",
+    "audioSpecPath": "assets/audio_tts/literate/literate.full.mp3",
+    "assetStatus": "generated"
+  }
+}

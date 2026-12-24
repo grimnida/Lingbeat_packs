@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.take-sides.core.v1",
+  "word": "take-sides",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "phrase",
+    "core_meaning_ko": "편을 들다",
+    "accepted_meanings_ko": [
+      "편을 들다",
+      "한쪽 편에 서다",
+      "편들다",
+      "지지하다"
+    ],
+    "excluded_meanings_ko": [
+      "함께하다",
+      "다투다",
+      "속이다",
+      "교대로 하다",
+      "떼어 놓다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "teɪk saɪdz",
+    "full_audio_asset_id": "assets/audio_tts/take-sides/take-sides.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "teɪk",
+        "cumulative_spelling": "take",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "teɪk saɪ",
+        "cumulative_spelling": "take si",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "teɪk saɪdz",
+        "cumulative_spelling": "take sides",
+        "audio_asset_id": "assets/audio_tts/take-sides/take-sides.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/take-sides/take-sides.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "교실 뒤, 주황 티 아이와 보라 티 아이가 마주 보고 손가락질하며 낙서 말풍선 · 둘 사이 바닥 흰 줄 위에 노란 티 아이 → 노란 아이가 양쪽을 번갈아 봄 → 줄을 떠나 왼쪽으로 걸어감 → 주황 아이 옆에 나란히 서서 보라 쪽을 보고 주황 어깨에 손을 턱 얹음 (화면이 다가감) → 왼쪽에 나란한 둘 · 가운데 빈 흰 줄 · 오른쪽에 혼자 선 보라 아이 → 노란 아이 핑크 → 초록 화살표 + \"편을 들다\" → 주황 아이 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "line"
+        ],
+        "description_ko": "교실 뒤 바닥의 흰 줄",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "line",
+          "kid_p"
+        ],
+        "description_ko": "혼자 선 보라 티 아이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "line",
+          "kid_p",
+          "kid_y",
+          "kid_o",
+          "link"
+        ],
+        "description_ko": "주황 티 아이 어깨에 손을 얹고 나란히 선 노란 티 아이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13300,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "한쪽 편을 들었어!!!",
+    "anchor_group_id": "kid_o"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "take-sides",
+    "spelling_chunks": [
+      "take",
+      "take si",
+      "take sides"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/take-sides/take-sides.master.svg",
+    "motionRecipePath": "motion_recipes/take-sides.motion.json",
+    "audioSpecPath": "assets/audio_tts/take-sides/take-sides.full.mp3",
+    "assetStatus": "generated"
+  }
+}

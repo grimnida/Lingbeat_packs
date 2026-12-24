@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.cure.core.v1",
+  "word": "cure",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "cure.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/cure.motion.json",
+    "fallback_svg_path": "assets/images/cure/cure.master.svg",
+    "artboard": "cure",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/cure/cure.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/cure/cure.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/cure/cure.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/cure/cure.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "cure.app_wordpack.json",
+      "bytes": 4679,
+      "sha256": "35da609ab9c0b3cb5b8d2c6781a66172cf2b351a84d8a7d4a6ff553a48600639"
+    }
+  ]
+}

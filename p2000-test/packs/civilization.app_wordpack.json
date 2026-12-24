@@ -1,0 +1,173 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.civilization.core.v1",
+  "word": "civilization",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "문명",
+    "accepted_meanings_ko": [
+      "문명",
+      "문명사회",
+      "고대 문명",
+      "사회"
+    ],
+    "excluded_meanings_ko": [
+      "도시",
+      "역사",
+      "문화",
+      "마을",
+      "건물"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˌsɪvələˈzeɪʃn",
+    "full_audio_asset_id": "assets/audio_tts/civilization/civilization.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˌsɪ",
+        "cumulative_spelling": "ci",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˌsɪvələ",
+        "cumulative_spelling": "civili",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˌsɪvələˈzeɪʃn",
+        "cumulative_spelling": "civilization",
+        "audio_asset_id": "assets/audio_tts/civilization/civilization.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/civilization/civilization.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 박물관: 유리 상자 속 강이 굽이도는 빈 흙 들판 · 내 검지가 빨간 버튼을 누름 → 강가에 밭 이랑이 솟음 → 흙집들이 톡톡 → 흙벽돌 성벽과 가운데 계단 신전 → 점토판과 대장간 화덕 → 모든 부분이 탁 맞물려 한 덩어리 옛 도시 (화면이 다가감) → 도시 덩어리 초록 윤곽 + \"문명\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "case"
+        ],
+        "description_ko": "박물관 유리 상자 속 빈 들판",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "case",
+          "finger"
+        ],
+        "description_ko": "버튼을 누른 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "case",
+          "finger",
+          "f1",
+          "f2",
+          "h1",
+          "h2",
+          "h3",
+          "h4",
+          "wall",
+          "temple",
+          "tab",
+          "link"
+        ],
+        "description_ko": "강가에 한 덩어리로 선 옛 도시",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12950,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "강가에 선 옛 문명!!!",
+    "anchor_group_id": "temple"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "civilization",
+    "spelling_chunks": [
+      "ci",
+      "civili",
+      "civilization"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/civilization/civilization.master.svg",
+    "motionRecipePath": "motion_recipes/civilization.motion.json",
+    "audioSpecPath": "assets/audio_tts/civilization/civilization.full.mp3",
+    "assetStatus": "generated"
+  }
+}

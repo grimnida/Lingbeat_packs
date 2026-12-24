@@ -1,0 +1,171 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.desperate.core.v1",
+  "word": "desperate",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "필사적인",
+    "accepted_meanings_ko": [
+      "필사적인",
+      "절박한",
+      "죽을힘을 다하는",
+      "간절한",
+      "필사의"
+    ],
+    "excluded_meanings_ko": [
+      "느긋한",
+      "늦은",
+      "빠른",
+      "피곤한",
+      "용감한"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈdespərət",
+    "full_audio_asset_id": "assets/audio_tts/desperate/desperate.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "des",
+        "cumulative_spelling": "des",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈdespə",
+        "cumulative_spelling": "despe",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈdespərət",
+        "cumulative_spelling": "desperate",
+        "audio_asset_id": "assets/audio_tts/desperate/desperate.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/desperate/desperate.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "밤 버스 정류장, 마지막 버스가 출발함 → 무거운 백팩을 멘 고등학생이 튀어나와 버스를 보고 눈이 커짐 → 한 팔을 머리 위로 흔들며 전력으로 달림, 운동화 한 짝이 벗겨져 굴러가도 멈추지 않음 → 뻗은 손끝이 버스 뒤에 거의 닿음 → 모두 멈춤 (화면이 학생으로 다가감) → 이를 악물고 팔을 뻗은 채 머묾 → 학생에 핑크 윤곽 → 머리 위 초록 막대 + \"필사적인\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "stop",
+          "bench"
+        ],
+        "description_ko": "밤의 버스 정류장과 길",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "stop",
+          "bench",
+          "bus",
+          "shoe"
+        ],
+        "description_ko": "멀어지는 버스와 벗겨진 운동화 한 짝",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "stop",
+          "bench",
+          "bus",
+          "shoe",
+          "reach",
+          "link"
+        ],
+        "description_ko": "이를 악물고 팔을 뻗어 달리는 학생",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11900,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "놓치면 끝이라 죽을힘을 다하는, 필사적인!!!",
+    "anchor_group_id": "reach"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "desperate",
+    "spelling_chunks": [
+      "des",
+      "despe",
+      "desperate"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/desperate/desperate.master.svg",
+    "motionRecipePath": "motion_recipes/desperate.motion.json",
+    "audioSpecPath": "assets/audio_tts/desperate/desperate.full.mp3",
+    "assetStatus": "generated"
+  }
+}

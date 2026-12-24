@@ -1,0 +1,171 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.designate.core.v1",
+  "word": "designated",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "지정된",
+    "accepted_meanings_ko": [
+      "지정된",
+      "정해진",
+      "지정한",
+      "할당된",
+      "배정된"
+    ],
+    "excluded_meanings_ko": [
+      "예약된",
+      "제한된",
+      "주차된",
+      "고정된",
+      "공공의"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈdezɪɡneɪtɪd",
+    "full_audio_asset_id": "assets/audio_tts/designate/designate.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈde",
+        "cumulative_spelling": "de",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈdezɪɡneɪ",
+        "cumulative_spelling": "designa",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈdezɪɡneɪtɪd",
+        "cumulative_spelling": "designated",
+        "audio_asset_id": "assets/audio_tts/designate/designate.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/designate/designate.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "위에서 내려본 넓은 빈 광장, 노란 자전거 8대가 여기저기 흩어져 몇 대는 쓰러지고 몇 대는 비스듬히 → 구름 사이에서 거대한 검지가 곧게 내려와 바닥 한 곳을 콕 → 그 자리부터 흰 선이 사각형으로 그어지고 칸 바닥에 자전거 그림, 손가락은 올라가 사라짐 → 자전거 8대가 스르르 미끄러져 그 흰 선 칸 안으로만 들어가 나란히 섬 (화면이 칸으로 다가감) → 흰 선 칸 핑크 → 칸 윗변을 따라 초록 막대 + \"지정된\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "텅 빈 광장",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "mark"
+        ],
+        "description_ko": "칸 바닥의 자전거 그림",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "mark",
+          "zone",
+          "b0",
+          "b1",
+          "b2",
+          "b3",
+          "b4",
+          "b5",
+          "b6",
+          "b7",
+          "link"
+        ],
+        "description_ko": "흰 선 칸 안에 나란히 선 자전거 8대",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12700,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "자전거를 세우도록 지정된 칸!!!",
+    "anchor_group_id": "zone"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "designated",
+    "spelling_chunks": [
+      "de",
+      "designa",
+      "designated"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/designate/designate.master.svg",
+    "motionRecipePath": "motion_recipes/designate.motion.json",
+    "audioSpecPath": "assets/audio_tts/designate/designate.full.mp3",
+    "assetStatus": "generated"
+  }
+}

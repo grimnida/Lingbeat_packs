@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.infant.core.v1",
+  "word": "infant",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "infant.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/infant.motion.json",
+    "fallback_svg_path": "assets/images/infant/infant.master.svg",
+    "artboard": "infant",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/infant/infant.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/infant/infant.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/infant/infant.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/infant/infant.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "infant.app_wordpack.json",
+      "bytes": 4740,
+      "sha256": "8c3935d5215c52bcc597cef93c5a1a4b4a89fe58d0743df0e3e2dc2436491fb5"
+    }
+  ]
+}

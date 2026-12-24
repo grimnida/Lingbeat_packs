@@ -1,0 +1,183 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.limit.core.v1",
+  "word": "limit",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "제한하다",
+    "accepted_meanings_ko": [
+      "제한하다",
+      "한정하다",
+      "제한을 두다",
+      "한계를 정하다"
+    ],
+    "excluded_meanings_ko": [
+      "막다",
+      "세다",
+      "줄을 서다",
+      "금지하다",
+      "나누다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈlɪmɪt",
+    "full_audio_asset_id": "assets/audio_tts/limit/limit.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈlɪ",
+        "cumulative_spelling": "li",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈlɪm",
+        "cumulative_spelling": "lim",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈlɪmɪt",
+        "cumulative_spelling": "limit",
+        "audio_asset_id": "assets/audio_tts/limit/limit.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/limit/limit.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "옆에서 본 요리 체험 교실 문 앞 · 왼쪽 교실에 도마 놓인 조리대 다섯 자리 (비어 있음) · 오른쪽 문밖에 아이 여덟 줄 · 문 옆 앞치마 직원 · 줄 거는 은색 기둥 팻말 \"5명\" → 아이들이 한 명씩 들어가 조리대 앞에 섬 (직원이 손가락을 꼽음 · 넷째까지 빠르게 · 다섯째 천천히) → 직원이 빨간 줄 끝 고리를 쥐고 맞은편 기둥에 찰칵 — 다섯째 뒤 · 여섯째 앞 (화면이 걸린 줄 · 안쪽 다섯 명 · 여섯째 발로 다가감 · 흰 집중선) → 안의 다섯은 앞치마 · 밖의 셋은 줄 앞에 그대로 → 직원 핑크 → 초록 화살표 + \"제한하다\" → 방 안 다섯 명 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "stations",
+          "sign",
+          "ko5",
+          "ko6",
+          "ko7"
+        ],
+        "description_ko": "교실 조리대 · 팻말 · 밖에 선 아이 셋",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "stations",
+          "sign",
+          "ko5",
+          "ko6",
+          "ko7",
+          "posts",
+          "staff"
+        ],
+        "description_ko": "빨간 줄을 건 직원",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "stations",
+          "sign",
+          "ko5",
+          "ko6",
+          "ko7",
+          "posts",
+          "staff",
+          "ka0",
+          "ka1",
+          "ka2",
+          "ka3",
+          "ka4",
+          "link"
+        ],
+        "description_ko": "줄 안쪽 다섯 명 (앞치마)",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13300,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "다섯 명으로 제한했어!!!",
+    "anchor_group_id": "ka4"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "limit",
+    "spelling_chunks": [
+      "li",
+      "lim",
+      "limit"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/limit/limit.master.svg",
+    "motionRecipePath": "motion_recipes/limit.motion.json",
+    "audioSpecPath": "assets/audio_tts/limit/limit.full.mp3",
+    "assetStatus": "generated"
+  }
+}

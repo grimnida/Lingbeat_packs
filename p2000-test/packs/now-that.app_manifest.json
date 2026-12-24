@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.now-that.core.v1",
+  "word": "now (that)",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "now-that.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/now-that.motion.json",
+    "fallback_svg_path": "assets/images/now-that/now-that.master.svg",
+    "artboard": "now-that",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/now-that/now-that.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/now-that/now-that.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/now-that/now-that.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/now-that/now-that.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "now-that.app_wordpack.json",
+      "bytes": 4961,
+      "sha256": "5a7b764843562507ead10ccbdd41f412c845c4a8cbef43545bc34fc8236551bf"
+    }
+  ]
+}

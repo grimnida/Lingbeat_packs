@@ -1,0 +1,176 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.burst.core.v1",
+  "word": "burst",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "터지다",
+    "accepted_meanings_ko": [
+      "터지다",
+      "웃음이 터지다",
+      "터져 나오다",
+      "갑자기 ~하다",
+      "폭발하듯 터지다"
+    ],
+    "excluded_meanings_ko": [
+      "웃다",
+      "폭발하다",
+      "펑 터지다",
+      "소리치다",
+      "킥킥 웃다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "bɜːrst",
+    "full_audio_asset_id": "assets/audio_tts/burst/burst.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "b",
+        "cumulative_spelling": "b",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "bɜːr",
+        "cumulative_spelling": "bur",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "bɜːrst",
+        "cumulative_spelling": "burst",
+        "audio_asset_id": "assets/audio_tts/burst/burst.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/burst/burst.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "조용한 교실, 남색 교복 아이 셋이 책상에 나란히 앉아 책을 봄 → 창으로 흰 깃털이 날아들어 가운데 아이 코끝에 내려앉음 → 셋이 웃음을 참아 입을 꾹 다물고 볼이 빵빵 · 얼굴이 빨개지고 어깨가 들썩 → 한순간에 셋의 입이 활짝 열리고 몸이 뒤로 젖혀지며 노랑 별 · 주황 물방울 조각이 입에서 사방으로 튀어 나감 (화면이 다가감) → 웃는 셋 핑크 → 입에서 조각 가운데까지 초록 막대 + \"터지다\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "교실의 아이 셋",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "kids"
+        ],
+        "description_ko": "웃음이 터진 아이 셋",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "kids",
+          "fr0",
+          "fr1",
+          "fr2",
+          "fr3",
+          "fr4",
+          "fr5",
+          "fr6",
+          "fr7",
+          "fr8",
+          "fr9",
+          "fr10",
+          "fr11",
+          "fr12",
+          "fr13",
+          "link"
+        ],
+        "description_ko": "웃음이 터진 아이 셋과 사방으로 튄 웃음 조각",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12600,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "참던 웃음이 터졌어!!!",
+    "anchor_group_id": "kids"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "burst",
+    "spelling_chunks": [
+      "b",
+      "bur",
+      "burst"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/burst/burst.master.svg",
+    "motionRecipePath": "motion_recipes/burst.motion.json",
+    "audioSpecPath": "assets/audio_tts/burst/burst.full.mp3",
+    "assetStatus": "generated"
+  }
+}

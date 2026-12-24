@@ -1,0 +1,173 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.protect.core.v1",
+  "word": "protect",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "보호하다",
+    "accepted_meanings_ko": [
+      "보호하다",
+      "지키다",
+      "막아 주다",
+      "보호해 주다",
+      "안전하게 지키다"
+    ],
+    "excluded_meanings_ko": [
+      "구하다",
+      "보존하다",
+      "방어하다",
+      "숨다",
+      "감시하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "prəˈtekt",
+    "full_audio_asset_id": "assets/audio_tts/protect/protect.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "prə",
+        "cumulative_spelling": "pro",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "prəˈtek",
+        "cumulative_spelling": "protec",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "prəˈtekt",
+        "cumulative_spelling": "protect",
+        "audio_asset_id": "assets/audio_tts/protect/protect.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/protect/protect.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "맑은 초여름 들판, 갈색 어미 닭 곁에서 노란 병아리 다섯이 풀씨를 쫌 · 높은 하늘에 매 → 매 그림자가 지나가고 어미가 하늘을 봄 → 어미가 몸을 낮추며 두 날개를 활짝 펼쳐 병아리 다섯을 지붕처럼 덮음 → 매가 내리꽂아 발톱이 날개에 닿자 \"깡\" 하고 튕겨 나감, 어미는 꿈쩍 않음 (화면이 다가감) → 매는 빈 발로 날아가고 깃털 둘이 떨어짐 → 날개 밑에서 병아리 다섯이 처음 모습 그대로 나옴 → 어미 닭 핑크 → 초록 화살표 + \"보호하다\" → 병아리 다섯 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "grass"
+        ],
+        "description_ko": "들판",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "grass",
+          "fe1",
+          "fe2"
+        ],
+        "description_ko": "들판과 떨어진 깃털",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "grass",
+          "fe1",
+          "fe2",
+          "hen",
+          "ch0",
+          "ch1",
+          "ch2",
+          "ch3",
+          "ch4",
+          "link"
+        ],
+        "description_ko": "날개를 든 어미 닭과 다치지 않은 병아리 다섯",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13500,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "날개로 덮어 보호하다!!!",
+    "anchor_group_id": "hen"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "protect",
+    "spelling_chunks": [
+      "pro",
+      "protec",
+      "protect"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/protect/protect.master.svg",
+    "motionRecipePath": "motion_recipes/protect.motion.json",
+    "audioSpecPath": "assets/audio_tts/protect/protect.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,179 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.subject.core.v1",
+  "word": "subject",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "대상",
+    "accepted_meanings_ko": [
+      "대상",
+      "실험 대상",
+      "피실험자",
+      "연구 대상",
+      "실험 참가자"
+    ],
+    "excluded_meanings_ko": [
+      "환자",
+      "실험",
+      "과학자",
+      "주제",
+      "과목"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈsʌbdʒɪkt",
+    "full_audio_asset_id": "assets/audio_tts/subject/subject.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈsʌb",
+        "cumulative_spelling": "sub",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈsʌbdʒɪ",
+        "cumulative_spelling": "subje",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈsʌbdʒɪkt",
+        "cumulative_spelling": "subject",
+        "audio_asset_id": "assets/audio_tts/subject/subject.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/subject/subject.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "하얀 실험실, 센서 머리띠를 쓴 주황 후드 대학생이 의자에 앉아 있고 옆 책상에 흰 가운 연구자와 모니터 → 연구자가 단추를 누르자 대학생 앞 작은 화면에 빨간 사과 → 대학생 눈이 커지고 모니터 물결선이 솟고 연구자가 체크 → 한 번 더 강아지 → 물결선 → 체크 → 연구자의 시선 · 센서 선 · 화면이 모두 대학생에게 모임 (화면이 다가감) → 대학생은 가만히 앉아 기다리고 연구자는 기록 → 대학생 초록 윤곽 + \"대상\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "desk",
+          "monitor",
+          "wave",
+          "pole"
+        ],
+        "description_ko": "실험실 책상 · 모니터 · 받침 위 작은 화면",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "desk",
+          "monitor",
+          "wave",
+          "pole",
+          "res",
+          "scr_d",
+          "cable"
+        ],
+        "description_ko": "기록판을 든 연구자와 그림이 뜬 화면 · 센서 선",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "desk",
+          "monitor",
+          "wave",
+          "pole",
+          "res",
+          "scr_d",
+          "cable",
+          "student",
+          "link"
+        ],
+        "description_ko": "센서 머리띠를 쓰고 의자에 앉은 대학생",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 9850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "실험의 대상!!!",
+    "anchor_group_id": "student"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "subject",
+    "spelling_chunks": [
+      "sub",
+      "subje",
+      "subject"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/subject/subject.master.svg",
+    "motionRecipePath": "motion_recipes/subject.motion.json",
+    "audioSpecPath": "assets/audio_tts/subject/subject.full.mp3",
+    "assetStatus": "generated"
+  }
+}

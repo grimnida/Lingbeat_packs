@@ -1,0 +1,163 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.break-into.core.v1",
+  "word": "break into",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "침입하다",
+    "accepted_meanings_ko": [
+      "침입하다",
+      "몰래 들어가다",
+      "부수고 들어가다",
+      "침투하다",
+      "쳐들어가다"
+    ],
+    "excluded_meanings_ko": [
+      "탈출하다",
+      "들여다보다",
+      "고장 나다",
+      "도망가다",
+      "노크하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "breɪk ˈɪntuː",
+    "full_audio_asset_id": "assets/audio_tts/break-into/break-into.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "breɪk",
+        "cumulative_spelling": "break",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "breɪk ɪn",
+        "cumulative_spelling": "break in",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "breɪk ˈɪntuː",
+        "cumulative_spelling": "break into",
+        "audio_asset_id": "assets/audio_tts/break-into/break-into.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/break-into/break-into.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "작은 단층집, 문도 창문도 닫혀 있고 창 걸쇠가 잠겨 있음 → 눈가리개 복면에 줄무늬 옷 도둑이 쇠지렛대를 들고 닫힌 창 앞으로 다가옴 → 지렛대를 창틈에 끼워 젖히자 걸쇠가 뚝 부러져 떨어짐 → 창이 밀려 열리고 도둑이 한 다리와 윗몸을 창틀 너머 집 안으로 넘김 (화면이 다가감) → 도둑 핑크 → 초록 화살표 + \"침입하다\" → 집 전체 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "맑은 날 바깥",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "house"
+        ],
+        "description_ko": "창이 닫힌 작은 단층집",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "house",
+          "thief",
+          "link"
+        ],
+        "description_ko": "걸쇠를 부수고 창을 넘어 들어가는 복면 도둑",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13100,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "창을 부수고 집에 침입하다!!!",
+    "anchor_group_id": "thief"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "break into",
+    "spelling_chunks": [
+      "break",
+      "break in",
+      "break into"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/break-into/break-into.master.svg",
+    "motionRecipePath": "motion_recipes/break-into.motion.json",
+    "audioSpecPath": "assets/audio_tts/break-into/break-into.full.mp3",
+    "assetStatus": "generated"
+  }
+}

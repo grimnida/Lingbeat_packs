@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.float.core.v1",
+  "word": "float",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "뜨다",
+    "accepted_meanings_ko": [
+      "뜨다",
+      "떠 있다",
+      "물에 뜨다",
+      "떠다니다",
+      "둥둥 뜨다"
+    ],
+    "excluded_meanings_ko": [
+      "가라앉다",
+      "오르다",
+      "헤엄치다",
+      "흘러가다",
+      "흐르다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "floʊt",
+    "full_audio_asset_id": "assets/audio_tts/float/float.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "fl",
+        "cumulative_spelling": "fl",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "floʊ",
+        "cumulative_spelling": "flo",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "floʊt",
+        "cumulative_spelling": "float",
+        "audio_asset_id": "assets/audio_tts/float/float.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/float/float.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 계곡 물웅덩이 단면 (물속이 보임) · 내 왼손 아래 회색 돌 · 오른손 아래 뚜껑 닫힌 빈 페트병 → 두 손이 돌과 페트병을 함께 물속 바닥까지 꾹 눌러 넣음 → 두 손을 활짝 펴서 놓음 → 돌은 바닥에 그대로 · 페트병만 천천히 솟아 수면 위로 퐁 → 수면에 얹혀 출렁 멈춤 (화면이 페트병과 수면으로 다가감) → 수면에서 둥둥 흔들림 → 페트병 핑크 → 수면을 따라 초록 막대 + \"뜨다\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "pool"
+        ],
+        "description_ko": "계곡 물웅덩이 단면",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "pool",
+          "stone"
+        ],
+        "description_ko": "바닥에 가라앉은 돌",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "pool",
+          "stone",
+          "bottle",
+          "link"
+        ],
+        "description_ko": "수면에 떠 있는 빈 페트병",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12000,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "페트병이 물 위에 떴어!!!",
+    "anchor_group_id": "bottle"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "float",
+    "spelling_chunks": [
+      "fl",
+      "flo",
+      "float"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/float/float.master.svg",
+    "motionRecipePath": "motion_recipes/float.motion.json",
+    "audioSpecPath": "assets/audio_tts/float/float.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.ashamed.core.v1",
+  "word": "ashamed",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "부끄러운",
+    "accepted_meanings_ko": [
+      "부끄러운",
+      "창피한",
+      "수치스러운",
+      "면목 없는",
+      "낯 뜨거운"
+    ],
+    "excluded_meanings_ko": [
+      "자랑스러운",
+      "화난",
+      "슬픈",
+      "겁먹은",
+      "안도한"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "əˈʃeɪmd",
+    "full_audio_asset_id": "assets/audio_tts/ashamed/ashamed.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ə",
+        "cumulative_spelling": "a",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "əˈʃeɪ",
+        "cumulative_spelling": "asha",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "əˈʃeɪmd",
+        "cumulative_spelling": "ashamed",
+        "audio_asset_id": "assets/audio_tts/ashamed/ashamed.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/ashamed/ashamed.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "거실, 형이 가슴을 펴고 우쭐하게 축구공을 참 → 공이 튀어 동생의 높은 블록 탑이 와르르 → 형은 공을 쿠션 밑에 숨기고 딴청 → 동생이 울먹이며 블록 하나를 형에게 내밂 → 형 몸이 쭉 쪼그라들어 동생 무릎만 해짐 (화면이 다가감) → 작아진 형이 공을 두 팔로 안고 고개를 숙임 → 작아진 형 핑크 윤곽 → 위 초록 막대 + \"부끄러운\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "sofa",
+          "sis"
+        ],
+        "description_ko": "거실 소파와 울먹이는 동생",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "sofa",
+          "sis",
+          "blocks"
+        ],
+        "description_ko": "무너진 블록 탑",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "sofa",
+          "sis",
+          "blocks",
+          "boy",
+          "link"
+        ],
+        "description_ko": "공을 안고 고개 숙인 작아진 형",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "내 잘못이라 부끄러운!!!",
+    "anchor_group_id": "boy"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "ashamed",
+    "spelling_chunks": [
+      "a",
+      "asha",
+      "ashamed"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/ashamed/ashamed.master.svg",
+    "motionRecipePath": "motion_recipes/ashamed.motion.json",
+    "audioSpecPath": "assets/audio_tts/ashamed/ashamed.full.mp3",
+    "assetStatus": "generated"
+  }
+}

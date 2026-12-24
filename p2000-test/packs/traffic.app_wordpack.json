@@ -1,0 +1,177 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.traffic.core.v1",
+  "word": "traffic",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "교통량",
+    "accepted_meanings_ko": [
+      "교통량",
+      "교통",
+      "차량 흐름",
+      "교통 체증",
+      "차들",
+      "정체"
+    ],
+    "excluded_meanings_ko": [
+      "길",
+      "지연",
+      "군중",
+      "사고",
+      "차량"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈtræfɪk",
+    "full_audio_asset_id": "assets/audio_tts/traffic/traffic.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈtræ",
+        "cumulative_spelling": "tra",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈtræf",
+        "cumulative_spelling": "traf",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈtræfɪk",
+        "cumulative_spelling": "traffic",
+        "audio_asset_id": "assets/audio_tts/traffic/traffic.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/traffic/traffic.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 택시 뒷자리: 무릎에 비행기표 · 앞 유리 너머 길에 차 한 대, 길가 나무가 휙휙 지나감 → 앞 차선에 차가 줄줄이 늘고 나무가 지나가는 빠르기가 점점 느려짐 → 지평선까지 차로 꽉 차 모두 멈춤 · 빨간 브레이크 등 줄줄이 (화면이 차 무리로 다가감) → 대시보드 시계 분침만 한 칸 · 내 손이 비행기표를 구김 → 길 위 차 무리 초록 윤곽 + \"교통량\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "taxi",
+          "hourh",
+          "minh"
+        ],
+        "description_ko": "택시 뒷자리에서 본 앞 유리 · 대시보드 시계",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "taxi",
+          "hourh",
+          "minh",
+          "tree_l",
+          "tree_r",
+          "hand_c"
+        ],
+        "description_ko": "길가 나무와 구겨진 비행기표",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "taxi",
+          "hourh",
+          "minh",
+          "tree_l",
+          "tree_r",
+          "hand_c",
+          "cars",
+          "link"
+        ],
+        "description_ko": "지평선까지 길을 꽉 채운 차 무리",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 9450,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "길을 꽉 채운 교통량!!!",
+    "anchor_group_id": "cars"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "traffic",
+    "spelling_chunks": [
+      "tra",
+      "traf",
+      "traffic"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/traffic/traffic.master.svg",
+    "motionRecipePath": "motion_recipes/traffic.motion.json",
+    "audioSpecPath": "assets/audio_tts/traffic/traffic.full.mp3",
+    "assetStatus": "generated"
+  }
+}

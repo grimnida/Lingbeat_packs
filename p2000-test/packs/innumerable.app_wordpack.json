@@ -1,0 +1,176 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.innumerable.core.v1",
+  "word": "innumerable",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "무수한",
+    "accepted_meanings_ko": [
+      "무수한",
+      "셀 수 없이 많은",
+      "셀 수 없는",
+      "수많은",
+      "헤아릴 수 없는"
+    ],
+    "excluded_meanings_ko": [
+      "많은",
+      "붐비는",
+      "끝없는",
+      "아주 작은",
+      "밝은"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ɪˈnumərəbəl",
+    "full_audio_asset_id": "assets/audio_tts/innumerable/innumerable.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ɪ",
+        "cumulative_spelling": "in",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ɪˈnu",
+        "cumulative_spelling": "innu",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ɪˈnumərəbəl",
+        "cumulative_spelling": "innumerable",
+        "audio_asset_id": "assets/audio_tts/innumerable/innumerable.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/innumerable/innumerable.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "캠핑 밤, 텐트 앞에 누워 올려다본 1인칭 화면, 좁게 보이는 하늘에 별 셋 → 내 검지가 별을 하나씩 짚고 숫자 1 · 2 · 3 이 붙음 → 화면이 뒤로 물러나며 별이 수십 개로 늘어 4 · 5 · 6 빨라짐 → 수백 개가 되어 27 에서 손가락이 헤맴 → 하늘 전체가 별로 꽉 차고 숫자가 흐려져 사라지며 손가락이 멈춤 (화면이 다가감) → 손이 툭 내려감 → 별 무리 핑크 윤곽 → 아래 초록 막대 + \"무수한\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "tent",
+          "s0",
+          "s1",
+          "s2"
+        ],
+        "description_ko": "좁게 본 밤하늘의 별 셋과 세는 손가락",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "tent",
+          "s0",
+          "s1",
+          "s2",
+          "handd"
+        ],
+        "description_ko": "수십 개로 늘어난 별",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "tent",
+          "s0",
+          "s1",
+          "s2",
+          "handd",
+          "mid",
+          "full",
+          "link"
+        ],
+        "description_ko": "하늘 전체를 꽉 채운 셀 수 없는 별",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14000,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "세다가 포기, 무수한!!!",
+    "anchor_group_id": "full"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "innumerable",
+    "spelling_chunks": [
+      "in",
+      "innu",
+      "innumerable"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/innumerable/innumerable.master.svg",
+    "motionRecipePath": "motion_recipes/innumerable.motion.json",
+    "audioSpecPath": "assets/audio_tts/innumerable/innumerable.full.mp3",
+    "assetStatus": "generated"
+  }
+}

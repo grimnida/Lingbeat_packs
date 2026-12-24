@@ -1,0 +1,165 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.wipe.core.v1",
+  "word": "wipe",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "닦다",
+    "accepted_meanings_ko": [
+      "닦다",
+      "닦아 내다",
+      "훔치다",
+      "깨끗이 닦다",
+      "문질러 닦다"
+    ],
+    "excluded_meanings_ko": [
+      "씻다",
+      "광내다",
+      "없애다",
+      "긁다",
+      "칠하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "waɪp",
+    "full_audio_asset_id": "assets/audio_tts/wipe/wipe.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "w",
+        "cumulative_spelling": "w",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "waɪ",
+        "cumulative_spelling": "wi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "waɪp",
+        "cumulative_spelling": "wipe",
+        "audio_asset_id": "assets/audio_tts/wipe/wipe.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/wipe/wipe.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭: 눈앞에 뽀얀 먼지로 덮여 너머가 안 보이는 차 앞 유리 · 화면 아래 내 오른손이 접은 노란 천을 쥠 → 손이 천을 유리 왼쪽 끝에 꾹 댐 → 손이 오른쪽으로 길게 쓱 지나가고 천이 지나간 자리만 먼지가 걷혀 맑은 가로 띠가 열림 · 너머 길가 나무가 또렷이 (화면이 경계로 다가감) → 천을 쥔 내 손 핑크 → 맑은 띠 가운데를 지나는 초록 화살표 + \"닦다\" → 유리 판 전체 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "glass"
+        ],
+        "description_ko": "먼지로 뿌연 차 앞 유리",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "glass"
+        ],
+        "description_ko": "먼지로 뿌연 차 앞 유리",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "glass",
+          "view",
+          "hand",
+          "link"
+        ],
+        "description_ko": "천을 쥔 내 손이 닦아 낸 맑은 띠",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13100,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "먼지 낀 유리를 쓱 닦았어!!!",
+    "anchor_group_id": "view"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "wipe",
+    "spelling_chunks": [
+      "w",
+      "wi",
+      "wipe"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/wipe/wipe.master.svg",
+    "motionRecipePath": "motion_recipes/wipe.motion.json",
+    "audioSpecPath": "assets/audio_tts/wipe/wipe.full.mp3",
+    "assetStatus": "generated"
+  }
+}

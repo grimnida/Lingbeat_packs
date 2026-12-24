@@ -1,0 +1,171 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.pioneer.core.v1",
+  "word": "pioneer",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "선구자",
+    "accepted_meanings_ko": [
+      "선구자",
+      "개척자",
+      "선각자",
+      "첫 길을 낸 사람",
+      "앞장선 사람"
+    ],
+    "excluded_meanings_ko": [
+      "지도자",
+      "탐험가",
+      "승자",
+      "안내자",
+      "추종자"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˌpaɪəˈnɪr",
+    "full_audio_asset_id": "assets/audio_tts/pioneer/pioneer.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˌpaɪ",
+        "cumulative_spelling": "pi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˌpaɪə",
+        "cumulative_spelling": "pio",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˌpaɪəˈnɪr",
+        "cumulative_spelling": "pioneer",
+        "audio_asset_id": "assets/audio_tts/pioneer/pioneer.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/pioneer/pioneer.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "발자국 하나 없는 넓고 흰 눈밭 · 왼쪽 아래 가장자리에 사람들이 모여 망설이며 발끝으로 눈을 찔러 봄 → 빨간 겉옷 한 명이 무리에서 나와 첫 발을 푹 내디딤 → 푹 · 푹 · 푹 · 푹 걸을 때마다 깊은 발자국이 하나씩 남아 흰 눈밭에 한 줄 길이 그어짐 → 맨 앞 사람 · 뒤 발자국 · 앞쪽 흰 눈 (화면이 다가감) → 뒤의 여섯이 그 발자국을 밟으며 한 줄로 따라옴 (작게) · 맨 앞 사람은 앞만 봄 → 맨 앞 빨간 겉옷 사람 초록 윤곽 + \"선구자\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "손대지 않은 흰 눈밭",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "fp1",
+          "fp2",
+          "fp3",
+          "fp4",
+          "fp5"
+        ],
+        "description_ko": "한 줄로 남은 깊은 발자국",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "fp1",
+          "fp2",
+          "fp3",
+          "fp4",
+          "fp5",
+          "red",
+          "link"
+        ],
+        "description_ko": "맨 먼저 길을 낸 빨간 겉옷 사람",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11550,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "맨 먼저 길을 낸 선구자!!!",
+    "anchor_group_id": "red"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "pioneer",
+    "spelling_chunks": [
+      "pi",
+      "pio",
+      "pioneer"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/pioneer/pioneer.master.svg",
+    "motionRecipePath": "motion_recipes/pioneer.motion.json",
+    "audioSpecPath": "assets/audio_tts/pioneer/pioneer.full.mp3",
+    "assetStatus": "generated"
+  }
+}

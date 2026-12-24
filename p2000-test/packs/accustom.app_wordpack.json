@@ -1,0 +1,175 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.accustom.core.v1",
+  "word": "accustom",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "익숙해지다",
+    "accepted_meanings_ko": [
+      "익숙해지다",
+      "익숙하게 하다",
+      "길들다",
+      "적응하다",
+      "습관이 되다"
+    ],
+    "excluded_meanings_ko": [
+      "무시하다",
+      "참다",
+      "길들이다",
+      "알아차리다",
+      "겁주다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "əˈkʌstəm",
+    "full_audio_asset_id": "assets/audio_tts/accustom/accustom.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ə",
+        "cumulative_spelling": "ac",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "əˈkʌs",
+        "cumulative_spelling": "accus",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "əˈkʌstəm",
+        "cumulative_spelling": "accustom",
+        "audio_asset_id": "assets/audio_tts/accustom/accustom.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/accustom/accustom.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "바닷가 민박 방 안: 아이가 바닥에 앉아 책을 들고 있고 벽에 노란 포스트잇 줄 하나 (첫째 날) → 벽 너머 파도 소리 — 굵은 흰 소리 물결 셋이 아이 쪽으로 옴 · 아이가 두 손으로 귀를 막고 눈을 질끈 감음 · 책이 떨어짐 → 포스트잇 줄 둘 (둘째 날) · 같은 물결 · 어깨만 살짝 움찔하고 책은 계속 듦 → 포스트잇 줄 셋 (셋째 날) · 같은 물결이 귀 바로 옆까지 와도 아이는 그대로 책장을 넘김 (화면이 다가감 · 흰 집중선) → 아이 얼굴 핑크 → 얼굴과 소리 물결 사이 초록 막대 + \"익숙해지다\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "postit",
+          "tally0",
+          "tally1",
+          "tally2"
+        ],
+        "description_ko": "민박 방 벽의 포스트잇 (날마다 줄 하나)",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "postit",
+          "tally0",
+          "tally1",
+          "tally2",
+          "waves"
+        ],
+        "description_ko": "날마다 같은 크기로 오는 파도 소리 물결",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "postit",
+          "tally0",
+          "tally1",
+          "tally2",
+          "waves",
+          "kid",
+          "link"
+        ],
+        "description_ko": "물결이 귀 옆에 와도 태연히 책을 읽는 아이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13900,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "파도 소리에 익숙해졌어!!!",
+    "anchor_group_id": "kid"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "accustom",
+    "spelling_chunks": [
+      "ac",
+      "accus",
+      "accustom"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/accustom/accustom.master.svg",
+    "motionRecipePath": "motion_recipes/accustom.motion.json",
+    "audioSpecPath": "assets/audio_tts/accustom/accustom.full.mp3",
+    "assetStatus": "generated"
+  }
+}

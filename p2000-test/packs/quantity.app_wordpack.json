@@ -1,0 +1,163 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.quantity.core.v1",
+  "word": "quantity",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "양",
+    "accepted_meanings_ko": [
+      "양",
+      "수량",
+      "분량",
+      "많은 양",
+      "수"
+    ],
+    "excluded_meanings_ko": [
+      "질",
+      "더미",
+      "뷔페",
+      "재다",
+      "탐욕"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈkwɑːntəti",
+    "full_audio_asset_id": "assets/audio_tts/quantity/quantity.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈkwɑːn",
+        "cumulative_spelling": "quan",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈkwɑːntə",
+        "cumulative_spelling": "quanti",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈkwɑːntəti",
+        "cumulative_spelling": "quantity",
+        "audio_asset_id": "assets/audio_tts/quantity/quantity.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/quantity/quantity.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 부엌 조리대: 눈금 계량컵 하나와 우유 팩 → 내 손이 우유를 부어 셋째 눈금까지 참 → 계속 붓자 컵이 눈금째 위로 쑥쑥 늘어나며 눈금 줄이 더 생김 → 찬장을 지나 천장까지 닿는 우유 기둥 → 화면이 물러나 천장까지 닿은 눈금 기둥과 맨 위 우유 수면 (흰 집중선) → 우유 기둥 초록 윤곽 + \"양\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "부엌 벽과 조리대",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "cab"
+        ],
+        "description_ko": "찬장",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "cab",
+          "col",
+          "link"
+        ],
+        "description_ko": "천장까지 닿은 눈금 우유 기둥",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10050,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "천장까지 닿은 엄청난 양!!!",
+    "anchor_group_id": "col"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "quantity",
+    "spelling_chunks": [
+      "quan",
+      "quanti",
+      "quantity"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/quantity/quantity.master.svg",
+    "motionRecipePath": "motion_recipes/quantity.motion.json",
+    "audioSpecPath": "assets/audio_tts/quantity/quantity.full.mp3",
+    "assetStatus": "generated"
+  }
+}

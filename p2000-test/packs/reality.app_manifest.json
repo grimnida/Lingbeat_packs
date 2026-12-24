@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.reality.core.v1",
+  "word": "reality",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "reality.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/reality.motion.json",
+    "fallback_svg_path": "assets/images/reality/reality.master.svg",
+    "artboard": "reality",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/reality/reality.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/reality/reality.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/reality/reality.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/reality/reality.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "reality.app_wordpack.json",
+      "bytes": 4562,
+      "sha256": "fff943163ed293d88015cfa4bd849c902ce8519464d5abae7e18d3001ca28fed"
+    }
+  ]
+}

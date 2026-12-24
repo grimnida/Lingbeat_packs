@@ -1,0 +1,193 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.fundamental.core.v1",
+  "word": "fundamental",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "근본적인",
+    "accepted_meanings_ko": [
+      "근본적인",
+      "기본적인",
+      "기초적인",
+      "핵심적인",
+      "바탕이 되는"
+    ],
+    "excluded_meanings_ko": [
+      "맨 아래의",
+      "약한",
+      "무거운",
+      "불안정한",
+      "거대한"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˌfʌndəˈmɛntəl",
+    "full_audio_asset_id": "assets/audio_tts/fundamental/fundamental.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "fʌn",
+        "cumulative_spelling": "fun",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˌfʌndə",
+        "cumulative_spelling": "funda",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˌfʌndəˈmɛntəl",
+        "cumulative_spelling": "fundamental",
+        "audio_asset_id": "assets/audio_tts/fundamental/fundamental.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/fundamental/fundamental.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 책상 위, 나무 블록이 열다섯 층 높이로 쌓인 탑, 맨 아래 층은 블록 하나뿐 → 내 검지가 맨 아래 블록을 살짝 밂 → 위 열다섯 층 전체가 한꺼번에 기울어 와르르 무너지고 맨 아래 블록 하나만 남음 → 흩어진 블록 더미와 맨 아래 블록에서 멈춤 → 처음 탑 모양이 흐린 선으로 겹침 → 맨 아래 블록 핑크 윤곽 → 위쪽 탑 모양까지 세로 초록 막대 + \"근본적인\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "책상",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "pile",
+          "k1",
+          "k2",
+          "k3",
+          "k4",
+          "k5",
+          "k6",
+          "k7",
+          "k8",
+          "k9",
+          "k10",
+          "k11",
+          "k12",
+          "k13",
+          "k14",
+          "k15"
+        ],
+        "description_ko": "무너진 위 블록들 (처음 탑 모양 흐리게)",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "pile",
+          "k1",
+          "k2",
+          "k3",
+          "k4",
+          "k5",
+          "k6",
+          "k7",
+          "k8",
+          "k9",
+          "k10",
+          "k11",
+          "k12",
+          "k13",
+          "k14",
+          "k15",
+          "bottom",
+          "link"
+        ],
+        "description_ko": "맨 아래 블록 하나",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "맨 아래가 모두를 받쳐, 근본적인!!!",
+    "anchor_group_id": "bottom"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "fundamental",
+    "spelling_chunks": [
+      "fun",
+      "funda",
+      "fundamental"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/fundamental/fundamental.master.svg",
+    "motionRecipePath": "motion_recipes/fundamental.motion.json",
+    "audioSpecPath": "assets/audio_tts/fundamental/fundamental.full.mp3",
+    "assetStatus": "generated"
+  }
+}

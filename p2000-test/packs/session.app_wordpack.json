@@ -1,0 +1,177 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.session.core.v1",
+  "word": "session",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "(활동) 시간, 회",
+    "accepted_meanings_ko": [
+      "(활동) 시간, 회",
+      "시간",
+      "회",
+      "수업 시간",
+      "한 차례",
+      "기간"
+    ],
+    "excluded_meanings_ko": [
+      "쉬는 시간",
+      "일정",
+      "마감",
+      "수업",
+      "종"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈseʃn",
+    "full_audio_asset_id": "assets/audio_tts/session/session.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈse",
+        "cumulative_spelling": "se",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈses",
+        "cumulative_spelling": "sess",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈseʃn",
+        "cumulative_spelling": "session",
+        "audio_asset_id": "assets/audio_tts/session/session.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/session/session.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 도자기 공방 긴 탁자 · 내 앞에 흙덩이 · 양옆 앞치마 두 사람은 손을 무릎에 · 앞에 손종 든 강사 · 화면 맨 위에 빈 가로 띠 → 강사가 땡, 띠 왼쪽 끝에 종 표시 → 나와 양옆 사람들이 함께 흙을 빚는 동안 띠가 일정하게 흰색으로 참 · 흙덩이가 그릇이 됨 → 다시 땡, 오른쪽 끝에 종 표시 — 종 ~ 종 한 칸이 닫히고 모두 손을 뗌 (흰 집중선) → 옆에 빈 칸 하나 → 닫힌 칸 초록 윤곽 + 아래 \"(활동) 시간, 회\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "teacher",
+          "table",
+          "frame"
+        ],
+        "description_ko": "공방 탁자 · 강사 · 빈 띠",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "teacher",
+          "table",
+          "frame",
+          "bowl",
+          "next"
+        ],
+        "description_ko": "다 된 그릇 · 다음 빈 칸",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "teacher",
+          "table",
+          "frame",
+          "bowl",
+          "next",
+          "cell",
+          "bellL",
+          "bellR",
+          "link"
+        ],
+        "description_ko": "종에서 종까지 닫힌 띠 한 칸",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "종에서 종까지 한 회, 활동 시간!!!",
+    "anchor_group_id": "cell"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "session",
+    "spelling_chunks": [
+      "se",
+      "sess",
+      "session"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/session/session.master.svg",
+    "motionRecipePath": "motion_recipes/session.motion.json",
+    "audioSpecPath": "assets/audio_tts/session/session.full.mp3",
+    "assetStatus": "generated"
+  }
+}

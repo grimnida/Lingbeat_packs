@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.character.core.v1",
+  "word": "character",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "등장인물",
+    "accepted_meanings_ko": [
+      "등장인물",
+      "인물",
+      "캐릭터",
+      "주인공",
+      "배역"
+    ],
+    "excluded_meanings_ko": [
+      "만화",
+      "성격",
+      "관객",
+      "영웅",
+      "작가"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈkærəktər",
+    "full_audio_asset_id": "assets/audio_tts/character/character.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈkæ",
+        "cumulative_spelling": "ca",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈkærək",
+        "cumulative_spelling": "charac",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈkærəktər",
+        "cumulative_spelling": "character",
+        "audio_asset_id": "assets/audio_tts/character/character.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/character/character.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈높이 · 책상 위 펼친 스케치북 · 화면 아래 내 손에 연필 → 내 손이 빠르게 소녀 한 명을 그림 (머리 → 몸 → 노란 우비) → 연필을 내려놓음 → 그림 속 소녀가 종이에서 몸을 일으킴 → 스케치북 가장자리를 걸어 나와 책상 위에 섬 (화면이 다가가 멈춤 · 흰 집중선) → 소녀가 나를 보고 손을 흔듦 · 뒤 스케치북엔 소녀 자리만 하얗게 빔 → 소녀 초록 윤곽 + \"등장인물\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "hand_n"
+        ],
+        "description_ko": "책상 · 내려놓은 연필과 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "hand_n",
+          "sk_hole"
+        ],
+        "description_ko": "소녀 자리만 빈 스케치북",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "hand_n",
+          "sk_hole",
+          "girl",
+          "link"
+        ],
+        "description_ko": "그림에서 걸어 나온 소녀 = 등장인물",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11450,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "그림에서 나온 등장인물!!!",
+    "anchor_group_id": "girl"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "character",
+    "spelling_chunks": [
+      "ca",
+      "charac",
+      "character"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/character/character.master.svg",
+    "motionRecipePath": "motion_recipes/character.motion.json",
+    "audioSpecPath": "assets/audio_tts/character/character.full.mp3",
+    "assetStatus": "generated"
+  }
+}

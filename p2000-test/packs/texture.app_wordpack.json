@@ -1,0 +1,165 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.texture.core.v1",
+  "word": "texture",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "질감",
+    "accepted_meanings_ko": [
+      "질감",
+      "감촉",
+      "결",
+      "조직감"
+    ],
+    "excluded_meanings_ko": [
+      "만지다",
+      "표면",
+      "맛",
+      "모양",
+      "무늬"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈtekstʃər",
+    "full_audio_asset_id": "assets/audio_tts/texture/texture.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈteks",
+        "cumulative_spelling": "tex",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈtekstʃ",
+        "cumulative_spelling": "textu",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈtekstʃər",
+        "cumulative_spelling": "texture",
+        "audio_asset_id": "assets/audio_tts/texture/texture.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/texture/texture.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 식탁, 나무 도마에 껍질이 갈라지고 오톨도톨한 갓 구운 둥근 빵 → 내 검지가 껍질 위를 천천히 쓸어 감 · 껍질이 손끝을 톡톡 밀어 올리고 손끝 아래 짧은 지그재그 → 빵이 반으로 찢겨 크림색 속살이 드러남 → 검지가 속살을 꾹 누르자 폭신하게 들어갔다 돌아옴 · 부드러운 물결 선 (화면이 껍질과 속으로 다가감) → 손끝이 껍질에서 속으로 한 번 더 오감 → 찢긴 빵 초록 윤곽 + \"질감\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "board"
+        ],
+        "description_ko": "식탁 위 나무 도마",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "board",
+          "fs"
+        ],
+        "description_ko": "빵을 만지는 내 검지",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "board",
+          "fs",
+          "bt",
+          "link"
+        ],
+        "description_ko": "거친 껍질과 폭신한 속이 드러난 찢긴 빵",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "거칠고 폭신한 질감!!!",
+    "anchor_group_id": "bt"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "texture",
+    "spelling_chunks": [
+      "tex",
+      "textu",
+      "texture"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/texture/texture.master.svg",
+    "motionRecipePath": "motion_recipes/texture.motion.json",
+    "audioSpecPath": "assets/audio_tts/texture/texture.full.mp3",
+    "assetStatus": "generated"
+  }
+}

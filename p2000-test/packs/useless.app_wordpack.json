@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.useless.core.v1",
+  "word": "useless",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "쓸모없는",
+    "accepted_meanings_ko": [
+      "쓸모없는",
+      "소용없는",
+      "쓸데없는",
+      "무익한",
+      "도움이 안 되는"
+    ],
+    "excluded_meanings_ko": [
+      "고장 난",
+      "텅 빈",
+      "무거운",
+      "비싼",
+      "이상한"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈjuːsləs",
+    "full_audio_asset_id": "assets/audio_tts/useless/useless.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈjuːs",
+        "cumulative_spelling": "use",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈjuːslə",
+        "cumulative_spelling": "usele",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈjuːsləs",
+        "cumulative_spelling": "useless",
+        "audio_asset_id": "assets/audio_tts/useless/useless.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/useless/useless.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 끝없는 모래 언덕, 내 손의 물병이 텅 빔 (거꾸로 흔들어도 한 방울 없음) → 물병을 모래 위에 세우고 묵직한 배낭을 털썩 내려 지퍼를 엶 → 금괴가 가득 → 하나를 들어 입에 대 보지만 쇳덩이 · 물은 없음 → 금괴를 배낭 속으로 털썩 되돌림 → 금괴 배낭과 빈 물병이 한 화면에 멈춤 (흰 집중선) → 모래가 금괴 위로 살살 덮임 → 배낭 윤곽 → 배낭에서 빈 물병으로 막대 + \"쓸모없는\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "dunes"
+        ],
+        "description_ko": "끝없는 모래 언덕",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "dunes",
+          "bottle"
+        ],
+        "description_ko": "텅 빈 물병",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "dunes",
+          "bottle",
+          "bag",
+          "sand",
+          "link"
+        ],
+        "description_ko": "금괴가 가득한 배낭",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11400,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "목마를 땐 금괴도 쓸모없는 것!!!",
+    "anchor_group_id": "bag"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "useless",
+    "spelling_chunks": [
+      "use",
+      "usele",
+      "useless"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/useless/useless.master.svg",
+    "motionRecipePath": "motion_recipes/useless.motion.json",
+    "audioSpecPath": "assets/audio_tts/useless/useless.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.awkward.core.v1",
+  "word": "awkward",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "어색한",
+    "accepted_meanings_ko": [
+      "어색한",
+      "거북한",
+      "불편한",
+      "서투른",
+      "난처한"
+    ],
+    "excluded_meanings_ko": [
+      "수줍은",
+      "조용한",
+      "화난",
+      "지루한",
+      "외로운"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈɔːkwərd",
+    "full_audio_asset_id": "assets/audio_tts/awkward/awkward.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈɔːk",
+        "cumulative_spelling": "awk",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈɔːkwər",
+        "cumulative_spelling": "awkwar",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈɔːkwərd",
+        "cumulative_spelling": "awkward",
+        "audio_asset_id": "assets/audio_tts/awkward/awkward.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/awkward/awkward.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "좁은 엘리베이터 안 교복 여학생 혼자, 문이 닫히려 함 → 문이 다시 열리고 같은 교복 남학생이 들어와 문이 닫힘 → 두 사람 눈이 딱 마주침 → 동시에 홱 시선을 피함 (천장 · 바닥) · 이마에 땀 · 둘 사이 한 걸음 빈 틈 · 층수가 한 칸씩 (화면이 굳은 두 사람으로 다가감) → 두 사람 핑크 → 어깨에서 어깨까지 초록 막대 + \"어색한\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "inside",
+          "display",
+          "num3"
+        ],
+        "description_ko": "좁은 엘리베이터 안과 층수 표시",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "inside",
+          "display",
+          "num3",
+          "girl"
+        ],
+        "description_ko": "천장을 보는 여학생",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "inside",
+          "display",
+          "num3",
+          "girl",
+          "boy",
+          "sweat",
+          "link"
+        ],
+        "description_ko": "바닥을 보는 남학생",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13000,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "눈이 마주치자 너무 어색한!!!",
+    "anchor_group_id": "boy"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "awkward",
+    "spelling_chunks": [
+      "awk",
+      "awkwar",
+      "awkward"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/awkward/awkward.master.svg",
+    "motionRecipePath": "motion_recipes/awkward.motion.json",
+    "audioSpecPath": "assets/audio_tts/awkward/awkward.full.mp3",
+    "assetStatus": "generated"
+  }
+}

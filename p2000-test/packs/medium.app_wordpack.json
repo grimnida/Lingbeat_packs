@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.medium.core.v1",
+  "word": "medium",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "매체",
+    "accepted_meanings_ko": [
+      "매체",
+      "대중 매체",
+      "미디어",
+      "언론 매체",
+      "수단",
+      "전달 수단"
+    ],
+    "excluded_meanings_ko": [
+      "뉴스",
+      "화면",
+      "청중",
+      "메시지",
+      "기자"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈmiːdiəm",
+    "full_audio_asset_id": "assets/audio_tts/medium/medium.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈmiː",
+        "cumulative_spelling": "me",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈmiːdi",
+        "cumulative_spelling": "medi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈmiːdiəm",
+        "cumulative_spelling": "medium",
+        "audio_asset_id": "assets/audio_tts/medium/medium.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/medium/medium.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "넓은 광장 가운데 사람 키 두 배인 폰 · TV · 신문이 문처럼 나란히 섬, 왼쪽에 사진 한 장 (우승컵 든 선수) 을 든 기자, 오른쪽에 빈손인 사람들 → 기자가 걸어가 폰에 사진을 밀어 넣음 → 폰 화면이 번쩍 켜지며 그 사진이 뜸 → 폰에서 같은 사진이 쏟아져 오른쪽 사람들 손마다 한 장씩 닿고, TV 화면과 신문 지면에도 같은 사진이 떠 쏟아짐 (화면이 가운데 셋으로 다가감, 흰 집중선) → 사람들이 손의 사진을 내려다봄 → 폰 · TV · 신문 셋에 초록 윤곽 + 위에 \"매체\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "rep"
+        ],
+        "description_ko": "사진을 넣은 기자",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "rep",
+          "crowd"
+        ],
+        "description_ko": "사진을 받은 사람들",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "rep",
+          "crowd",
+          "phone",
+          "tv",
+          "news",
+          "p_ph",
+          "p_tv",
+          "p_nw",
+          "link"
+        ],
+        "description_ko": "같은 사진을 실어 나른 폰 · TV · 신문",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10750,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "소식을 실어 나르는 매체!!!",
+    "anchor_group_id": "phone"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "medium",
+    "spelling_chunks": [
+      "me",
+      "medi",
+      "medium"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/medium/medium.master.svg",
+    "motionRecipePath": "motion_recipes/medium.motion.json",
+    "audioSpecPath": "assets/audio_tts/medium/medium.full.mp3",
+    "assetStatus": "generated"
+  }
+}

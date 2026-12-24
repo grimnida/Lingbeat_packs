@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.dairy.core.v1",
+  "word": "dairy",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "dairy.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/dairy.motion.json",
+    "fallback_svg_path": "assets/images/dairy/dairy.master.svg",
+    "artboard": "dairy",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/dairy/dairy.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/dairy/dairy.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/dairy/dairy.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/dairy/dairy.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "dairy.app_wordpack.json",
+      "bytes": 4968,
+      "sha256": "fab5a48e7764f2fbefc307b431309dacebf0dacac505c2dc47cd83c13cc83e20"
+    }
+  ]
+}

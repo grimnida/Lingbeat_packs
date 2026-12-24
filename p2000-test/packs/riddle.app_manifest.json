@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.riddle.core.v1",
+  "word": "riddle",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "riddle.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/riddle.motion.json",
+    "fallback_svg_path": "assets/images/riddle/riddle.master.svg",
+    "artboard": "riddle",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/riddle/riddle.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/riddle/riddle.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/riddle/riddle.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/riddle/riddle.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "riddle.app_wordpack.json",
+      "bytes": 4824,
+      "sha256": "e8cc5b62ef34f84cfb35926fb2ec58396a067412aeb276a308dfe4b581d62167"
+    }
+  ]
+}

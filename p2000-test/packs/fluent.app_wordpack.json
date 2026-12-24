@@ -1,0 +1,185 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.fluent.core.v1",
+  "word": "fluent",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "유창한",
+    "accepted_meanings_ko": [
+      "유창한",
+      "막힘없는",
+      "술술 말하는",
+      "능숙한",
+      "거침없는"
+    ],
+    "excluded_meanings_ko": [
+      "시끄러운",
+      "외국의",
+      "공손한",
+      "조용한",
+      "수다스러운"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈfluːənt",
+    "full_audio_asset_id": "assets/audio_tts/fluent/fluent.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "fluː",
+        "cumulative_spelling": "flu",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈfluːə",
+        "cumulative_spelling": "flue",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈfluːənt",
+        "cumulative_spelling": "fluent",
+        "audio_asset_id": "assets/audio_tts/fluent/fluent.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/fluent/fluent.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "국제 회의장, 원탁에 옷차림이 서로 다른 다섯 사람이 앉아 있고 한 사람이 서 있음 → 서 있는 사람이 입을 엶 → 입에서 말이 매끄러운 하늘색 물줄기로 흘러나와 다섯 갈래로 갈라져 다섯 사람에게 차례로 닿음, 한 번도 끊기지 않음 → 모두 멈춤 → 다섯 사람이 함께 끄덕임 → 말하는 사람에 핑크 윤곽 → 물줄기 위 초록 막대 + \"유창한\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "table",
+          "l0",
+          "l1",
+          "l2",
+          "l3",
+          "l4"
+        ],
+        "description_ko": "원탁에 둘러앉은 다섯 사람",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "table",
+          "l0",
+          "l1",
+          "l2",
+          "l3",
+          "l4",
+          "speaker"
+        ],
+        "description_ko": "서서 말하는 사람",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "table",
+          "l0",
+          "l1",
+          "l2",
+          "l3",
+          "l4",
+          "speaker",
+          "s0",
+          "s1",
+          "s2",
+          "s3",
+          "s4",
+          "link"
+        ],
+        "description_ko": "입에서 끊기지 않고 흘러나오는 말 줄기",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12400,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "말이 물 흐르듯 막힘없이, 유창한!!!",
+    "anchor_group_id": "speaker"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "fluent",
+    "spelling_chunks": [
+      "flu",
+      "flue",
+      "fluent"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/fluent/fluent.master.svg",
+    "motionRecipePath": "motion_recipes/fluent.motion.json",
+    "audioSpecPath": "assets/audio_tts/fluent/fluent.full.mp3",
+    "assetStatus": "generated"
+  }
+}

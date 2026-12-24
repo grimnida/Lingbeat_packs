@@ -1,0 +1,178 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.trend.core.v1",
+  "word": "trend",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "추세",
+    "accepted_meanings_ko": [
+      "추세",
+      "경향",
+      "동향",
+      "흐름",
+      "트렌드"
+    ],
+    "excluded_meanings_ko": [
+      "증가",
+      "패턴",
+      "방향",
+      "패션",
+      "진보"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "trɛnd",
+    "full_audio_asset_id": "assets/audio_tts/trend/trend.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "tr",
+        "cumulative_spelling": "tr",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "trɛ",
+        "cumulative_spelling": "tre",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "trɛnd",
+        "cumulative_spelling": "trend",
+        "audio_asset_id": "assets/audio_tts/trend/trend.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/trend/trend.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 책상 위 태블릿: 연한 눈금 칸만 있음 → 내 검지가 왼쪽부터 짙은 파랑 점 7개를 톡톡 (위 · 아래 · 위 · 조금 아래 … 들쭉날쭉하지만 뒤로 갈수록 높아짐) → 손가락이 빠짐 → 첫 점에서 반투명 연파랑 굵은 띠가 점들 가운데를 곧게 꿰며 오른쪽 위로 쭉 뻗어 칸 끝에 닿음 (화면이 띠로 다가감) → 점들은 들쭉날쭉, 띠만 한 방향 → 점 7개 + 띠 초록 윤곽 + \"추세\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "tablet"
+        ],
+        "description_ko": "책상 위 태블릿의 빈 눈금 칸",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "tablet",
+          "dot0",
+          "dot1",
+          "dot2",
+          "dot3",
+          "dot4",
+          "dot5",
+          "dot6"
+        ],
+        "description_ko": "들쭉날쭉한 점 7개",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "tablet",
+          "dot0",
+          "dot1",
+          "dot2",
+          "dot3",
+          "dot4",
+          "dot5",
+          "dot6",
+          "band",
+          "link"
+        ],
+        "description_ko": "점들 가운데를 곧게 꿰며 오른쪽 위로 뻗은 띠",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12650,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "오르내려도 한 방향, 추세!!!",
+    "anchor_group_id": "band"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "trend",
+    "spelling_chunks": [
+      "tr",
+      "tre",
+      "trend"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/trend/trend.master.svg",
+    "motionRecipePath": "motion_recipes/trend.motion.json",
+    "audioSpecPath": "assets/audio_tts/trend/trend.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.routine.core.v1",
+  "word": "routine",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "routine.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/routine.motion.json",
+    "fallback_svg_path": "assets/images/routine/routine.master.svg",
+    "artboard": "routine",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/routine/routine.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/routine/routine.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/routine/routine.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/routine/routine.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "routine.app_wordpack.json",
+      "bytes": 4919,
+      "sha256": "7115c6b81c69dc4ad3fbf8c4481629636c1601502e909fb01874bbafc383282c"
+    }
+  ]
+}

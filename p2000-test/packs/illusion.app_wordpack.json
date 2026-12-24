@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.illusion.core.v1",
+  "word": "illusion",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "착각",
+    "accepted_meanings_ko": [
+      "착각",
+      "환상",
+      "착시",
+      "잘못된 믿음",
+      "오해",
+      "망상",
+      "통제 착각"
+    ],
+    "excluded_meanings_ko": [
+      "속임수",
+      "실수",
+      "마술",
+      "우연",
+      "자신감"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ɪˈluːʒən",
+    "full_audio_asset_id": "assets/audio_tts/illusion/illusion.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ɪ",
+        "cumulative_spelling": "i",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ɪˈluː",
+        "cumulative_spelling": "illu",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ɪˈluːʒən",
+        "cumulative_spelling": "illusion",
+        "audio_asset_id": "assets/audio_tts/illusion/illusion.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/illusion/illusion.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "사무실, 직원이 두 팔을 문지르며 추워함 · 벽에 둥근 온도 다이얼 (파랑 ↔ 빨강) → 손으로 다이얼을 빨강 쪽으로 드르륵 돌림 → 어깨를 펴고 \"따뜻해졌다\" → 벽이 옆에서 자른 단면으로 보임 — 다이얼 뒤 짧은 축이 벽 속 허공에서 그냥 끝남 · 전선 없음 · 먼 곳에 자물쇠 채운 회색 조절 상자 (화면이 축 끝으로 다가감) → 뿌듯한 직원과 끊긴 축이 한 화면 → 직원 + 다이얼 + 끊긴 축 초록 윤곽 + \"착각\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "사무실 벽",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "rbox"
+        ],
+        "description_ko": "자물쇠 채운 진짜 조절 상자",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "rbox",
+          "wall",
+          "worker",
+          "link"
+        ],
+        "description_ko": "다이얼을 돌리고 뿌듯한 직원과 아무 데도 안 이어진 축",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "아무 데도 안 이어진 착각!!!",
+    "anchor_group_id": "wall"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "illusion",
+    "spelling_chunks": [
+      "i",
+      "illu",
+      "illusion"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/illusion/illusion.master.svg",
+    "motionRecipePath": "motion_recipes/illusion.motion.json",
+    "audioSpecPath": "assets/audio_tts/illusion/illusion.full.mp3",
+    "assetStatus": "generated"
+  }
+}

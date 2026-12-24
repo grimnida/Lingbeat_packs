@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.role.core.v1",
+  "word": "role",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "역할",
+    "accepted_meanings_ko": [
+      "역할",
+      "구실",
+      "몫",
+      "임무",
+      "맡은 일"
+    ],
+    "excluded_meanings_ko": [
+      "도움",
+      "의무",
+      "통과",
+      "팀",
+      "일"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "roʊl",
+    "full_audio_asset_id": "assets/audio_tts/role/role.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "r",
+        "cumulative_spelling": "r",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "roʊ",
+        "cumulative_spelling": "ro",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "roʊl",
+        "cumulative_spelling": "role",
+        "audio_asset_id": "assets/audio_tts/role/role.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/role/role.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 시계탑 안: 톱니들이 위로 줄지어 맞물림 · 맨 위 시곗바늘 · 내 손이 놋쇠 톱니 손잡이를 쥠 → 손잡이를 한 바퀴 돌리자 톱니들이 차례로 돌고 바늘이 한 칸 찰칵 → 손을 떼자 모두 멈춤 → 다시 돌리자 다시 돌고 바늘이 크게 찰칵 (화면이 내 손과 내 톱니로 다가감) → 내 손 + 내 톱니 초록 윤곽 + \"역할\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "시계탑 벽",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "g1",
+          "g2",
+          "clock"
+        ],
+        "description_ko": "맞물린 회색 톱니들과 시곗바늘",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "g1",
+          "g2",
+          "clock",
+          "gear",
+          "hand",
+          "link"
+        ],
+        "description_ko": "손잡이를 돌리는 내 손과 내 놋쇠 톱니",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12050,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "톱니 하나의 역할!!!",
+    "anchor_group_id": "gear"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "role",
+    "spelling_chunks": [
+      "r",
+      "ro",
+      "role"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/role/role.master.svg",
+    "motionRecipePath": "motion_recipes/role.motion.json",
+    "audioSpecPath": "assets/audio_tts/role/role.full.mp3",
+    "assetStatus": "generated"
+  }
+}

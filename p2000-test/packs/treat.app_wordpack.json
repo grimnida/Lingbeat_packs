@@ -1,0 +1,176 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.treat.core.v1",
+  "word": "treat",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "대하다",
+    "accepted_meanings_ko": [
+      "대하다",
+      "대우하다",
+      "다루다",
+      "대접하다",
+      "모시다"
+    ],
+    "excluded_meanings_ko": [
+      "주다",
+      "돕다",
+      "인사하다",
+      "감사하다",
+      "시중들다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "triːt",
+    "full_audio_asset_id": "assets/audio_tts/treat/treat.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "t",
+        "cumulative_spelling": "t",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "triː",
+        "cumulative_spelling": "tre",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "triːt",
+        "cumulative_spelling": "treat",
+        "audio_asset_id": "assets/audio_tts/treat/treat.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/treat/treat.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "숲 속 통나무 식탁: 큰 불곰 셋 · 문 앞에 작은 다람쥐가 쭈뼛 → 곰 둘은 다람쥐를 보지도 않고 식탁을 쿵쿵 치며 먹음, 도토리가 튀어 다람쥐 앞에 떨어짐 → 셋째 곰이 먹기를 멈춤 → 무릎을 꿇어 다람쥐 눈높이로 낮추고 작은 의자를 빼 주고 도토리를 두 발로 공손히 내밂 (화면이 다가감) → 다람쥐가 작은 의자에 앉음 → 곰 핑크 → 초록 화살표 + \"대하다\" → 다람쥐 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bear_a",
+          "bear_b",
+          "table",
+          "acorn"
+        ],
+        "description_ko": "숲 속 식탁에서 먹는 곰들",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bear_a",
+          "bear_b",
+          "table",
+          "acorn",
+          "chair"
+        ],
+        "description_ko": "빼 준 작은 의자",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "bear_a",
+          "bear_b",
+          "table",
+          "acorn",
+          "chair",
+          "bear",
+          "squirrel",
+          "link"
+        ],
+        "description_ko": "무릎 꿇고 도토리를 내미는 큰 곰과 작은 다람쥐",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13900,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "작은 손님을 공손히 대하다!!!",
+    "anchor_group_id": "bear"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "treat",
+    "spelling_chunks": [
+      "t",
+      "tre",
+      "treat"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/treat/treat.master.svg",
+    "motionRecipePath": "motion_recipes/treat.motion.json",
+    "audioSpecPath": "assets/audio_tts/treat/treat.full.mp3",
+    "assetStatus": "generated"
+  }
+}

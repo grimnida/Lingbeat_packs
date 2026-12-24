@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.defect.core.v1",
+  "word": "defect",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "결함",
+    "accepted_meanings_ko": [
+      "결함",
+      "결점",
+      "흠",
+      "하자",
+      "불량"
+    ],
+    "excluded_meanings_ko": [
+      "문제점",
+      "손상",
+      "누출",
+      "오류",
+      "금"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈdiːfekt",
+    "full_audio_asset_id": "assets/audio_tts/defect/defect.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈdiː",
+        "cumulative_spelling": "de",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈdiːfe",
+        "cumulative_spelling": "defe",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈdiːfekt",
+        "cumulative_spelling": "defect",
+        "audio_asset_id": "assets/audio_tts/defect/defect.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/defect/defect.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "공장 생산줄: 회색 벨트 위로 똑같은 주황 장난감 차들이 줄지어 지나가 끝 경사로를 굴러 내려가 곧게 나감 → 다섯째 차는 앞바퀴 하나가 비뚤게 붙어 있음 · 경사로를 내려가며 덜컹 · 기우뚱하다 멈춤 (화면이 비뚤어진 바퀴로 다가감 · 주황 톱니) → 흰 장갑 손이 그 차를 집어 들어 바퀴를 들여다봄 · 바퀴가 덜렁 → 비뚤게 붙은 앞바퀴 초록 윤곽 + \"결함\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "belt"
+        ],
+        "description_ko": "공장 벨트와 경사로",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "belt",
+          "hand"
+        ],
+        "description_ko": "차를 집어 든 흰 장갑 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "belt",
+          "hand",
+          "held",
+          "link"
+        ],
+        "description_ko": "앞바퀴가 비뚤게 붙은 장난감 차",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10050,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "바퀴가 비뚤어진 결함!!!",
+    "anchor_group_id": "held"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "defect",
+    "spelling_chunks": [
+      "de",
+      "defe",
+      "defect"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/defect/defect.master.svg",
+    "motionRecipePath": "motion_recipes/defect.motion.json",
+    "audioSpecPath": "assets/audio_tts/defect/defect.full.mp3",
+    "assetStatus": "generated"
+  }
+}

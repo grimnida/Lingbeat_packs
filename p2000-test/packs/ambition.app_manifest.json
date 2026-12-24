@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.ambition.core.v1",
+  "word": "ambition",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "ambition.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/ambition.motion.json",
+    "fallback_svg_path": "assets/images/ambition/ambition.master.svg",
+    "artboard": "ambition",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/ambition/ambition.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/ambition/ambition.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/ambition/ambition.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/ambition/ambition.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "ambition.app_wordpack.json",
+      "bytes": 4915,
+      "sha256": "6c92f5caa10845e8d3e6c7b141b80f271928da89ff1a17d1e9954aca2777bafb"
+    }
+  ]
+}

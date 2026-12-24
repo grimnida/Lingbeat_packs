@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.obey.core.v1",
+  "word": "obey",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "지키다",
+    "accepted_meanings_ko": [
+      "지키다",
+      "따르다",
+      "준수하다",
+      "복종하다",
+      "순종하다",
+      "규칙을 지키다"
+    ],
+    "excluded_meanings_ko": [
+      "멈추다",
+      "늦추다",
+      "줄이다",
+      "타다",
+      "확인하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "oʊˈbeɪ",
+    "full_audio_asset_id": "assets/audio_tts/obey/obey.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "oʊ",
+        "cumulative_spelling": "o",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "oʊb",
+        "cumulative_spelling": "ob",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "oʊˈbeɪ",
+        "cumulative_spelling": "obey",
+        "audio_asset_id": "assets/audio_tts/obey/obey.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/obey/obey.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "텅 빈 동네 횡단보도: 장바구니를 입에 문 순한 사자가 인도를 성큼 달려옴, 보행 신호는 청록 사람이 깜빡임 → 신호가 빨간 사람으로 바뀜 (차는 없음) → 사자가 정지선 바로 앞에서 네 발로 버티며 딱 멈춤 → 꼬리를 내리고 앞발을 정지선에 맞춰 똑바로 앉아 빨간불을 올려다봄 (화면이 다가감) → 사자 핑크 → 초록 화살표 + \"지키다\" → 신호등 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "road"
+        ],
+        "description_ko": "텅 빈 횡단보도",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "road",
+          "signal",
+          "off_w"
+        ],
+        "description_ko": "빨간 사람으로 바뀐 보행 신호",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "road",
+          "signal",
+          "off_w",
+          "lion",
+          "link"
+        ],
+        "description_ko": "정지선 앞에 똑바로 앉은 사자",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12900,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "사자가 신호를 지켰어!!!",
+    "anchor_group_id": "signal"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "obey",
+    "spelling_chunks": [
+      "o",
+      "ob",
+      "obey"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/obey/obey.master.svg",
+    "motionRecipePath": "motion_recipes/obey.motion.json",
+    "audioSpecPath": "assets/audio_tts/obey/obey.full.mp3",
+    "assetStatus": "generated"
+  }
+}

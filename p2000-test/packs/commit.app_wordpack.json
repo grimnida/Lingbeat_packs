@@ -1,0 +1,210 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.commit.core.v1",
+  "word": "commit",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "헌신하다",
+    "accepted_meanings_ko": [
+      "헌신하다",
+      "전념하다",
+      "몰두하다",
+      "바치다",
+      "매진하다"
+    ],
+    "excluded_meanings_ko": [
+      "되풀이하다",
+      "끝내다",
+      "연습하다",
+      "약속하다",
+      "집중하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "kəˈmɪt",
+    "full_audio_asset_id": "assets/audio_tts/commit/commit.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "kə",
+        "cumulative_spelling": "co",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "kəˈm",
+        "cumulative_spelling": "comm",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "kəˈmɪt",
+        "cumulative_spelling": "commit",
+        "audio_asset_id": "assets/audio_tts/commit/commit.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/commit/commit.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 방: 줄넘기 계획 두루마리가 벽 위에서 바닥을 지나 방 끝까지 펼쳐짐 → 말풍선 \"이것만 끝까지!\" → 내 손이 휴대폰 · 게임기 · 만화책을 서랍에 넣고 닫음 → 첫 칸에 도장 꾹 (빨간 별) → 하루씩 줄넘기 · 도장, 화면이 두루마리를 따라 흐르며 점점 빠르게 칸이 채워지고 줄넘기가 닳음 → 방 끝 마지막 칸 · 화면이 물러나 별로 가득 찬 두루마리 → 도장 쥔 내 손 핑크 → 초록 화살표 + \"헌신하다\" → 두루마리 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "drawer"
+        ],
+        "description_ko": "방과 서랍",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "drawer",
+          "rope0",
+          "rope1"
+        ],
+        "description_ko": "닳은 줄넘기 둘",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "drawer",
+          "rope0",
+          "rope1",
+          "sc0",
+          "sc1",
+          "sc2",
+          "sc3",
+          "sc4",
+          "st0",
+          "st1",
+          "st2",
+          "st3",
+          "st4",
+          "st5",
+          "st6",
+          "st7",
+          "st8",
+          "st9",
+          "st10",
+          "st11",
+          "st12",
+          "st13",
+          "st14",
+          "st15",
+          "st16",
+          "st17",
+          "st18",
+          "st19",
+          "st20",
+          "st21",
+          "st22",
+          "st23",
+          "st24",
+          "st25",
+          "st26",
+          "st27",
+          "st28",
+          "st29",
+          "st30",
+          "st31",
+          "st32",
+          "st33",
+          "st34",
+          "st35",
+          "st36",
+          "hand",
+          "link"
+        ],
+        "description_ko": "별로 가득 찬 긴 계획 두루마리와 도장 쥔 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 18800,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "계획에 끝까지 헌신했어!!!",
+    "anchor_group_id": "sc2"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "commit",
+    "spelling_chunks": [
+      "co",
+      "comm",
+      "commit"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/commit/commit.master.svg",
+    "motionRecipePath": "motion_recipes/commit.motion.json",
+    "audioSpecPath": "assets/audio_tts/commit/commit.full.mp3",
+    "assetStatus": "generated"
+  }
+}

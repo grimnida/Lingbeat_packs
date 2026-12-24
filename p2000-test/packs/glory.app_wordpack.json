@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.glory.core.v1",
+  "word": "glory",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "영광",
+    "accepted_meanings_ko": [
+      "영광",
+      "영예",
+      "명예",
+      "찬란함",
+      "영화"
+    ],
+    "excluded_meanings_ko": [
+      "승리",
+      "메달",
+      "명성",
+      "추억",
+      "자부심"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈɡlɔri",
+    "full_audio_asset_id": "assets/audio_tts/glory/glory.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈɡlɔ",
+        "cumulative_spelling": "glo",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈɡlɔr",
+        "cumulative_spelling": "glor",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈɡlɔri",
+        "cumulative_spelling": "glory",
+        "audio_asset_id": "assets/audio_tts/glory/glory.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/glory/glory.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "어두운 경기장 시상대, 세 단 위 선수 셋 · 맨 위 파란 운동복 선수가 차렷 → 시상자의 손이 빨간 리본 금메달을 목에 걸어 줌 → 위에서 금빛 조명 기둥이 그 선수에게만 천천히 내려오고 선수가 메달을 쥐고 두 팔을 하늘로 → 기둥 속 두 팔 든 선수가 크게 보이며 멈춤 (노란 집중선 · 반짝임) → 눈을 감고 벅찬 얼굴로 그대로 섬 → 선수와 메달 초록 윤곽 + \"영광\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "pod",
+          "o1",
+          "o2"
+        ],
+        "description_ko": "어두운 시상대와 아래 두 단의 선수",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "pod",
+          "o1",
+          "o2",
+          "beam"
+        ],
+        "description_ko": "맨 위 선수에게만 내려온 금빛 기둥",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "pod",
+          "o1",
+          "o2",
+          "beam",
+          "a1",
+          "link"
+        ],
+        "description_ko": "금메달을 걸고 두 팔을 든 맨 위 선수",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10950,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "시상대 맨 위의 영광!!!",
+    "anchor_group_id": "a1"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "glory",
+    "spelling_chunks": [
+      "glo",
+      "glor",
+      "glory"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/glory/glory.master.svg",
+    "motionRecipePath": "motion_recipes/glory.motion.json",
+    "audioSpecPath": "assets/audio_tts/glory/glory.full.mp3",
+    "assetStatus": "generated"
+  }
+}

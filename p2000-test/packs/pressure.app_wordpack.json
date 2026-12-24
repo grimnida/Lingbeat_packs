@@ -1,0 +1,188 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.pressure.core.v1",
+  "word": "pressure",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "압박",
+    "accepted_meanings_ko": [
+      "압박",
+      "압력",
+      "압박감",
+      "부담",
+      "또래 압력"
+    ],
+    "excluded_meanings_ko": [
+      "스트레스",
+      "괴롭힘",
+      "수치심",
+      "규칙",
+      "유행"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈpreʃər",
+    "full_audio_asset_id": "assets/audio_tts/pressure/pressure.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈpre",
+        "cumulative_spelling": "pre",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈpreʃ",
+        "cumulative_spelling": "pres",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈpreʃər",
+        "cumulative_spelling": "pressure",
+        "audio_asset_id": "assets/audio_tts/pressure/pressure.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/pressure/pressure.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "교실: 반 아이들 모두 흰 운동화 · 가운데 소년만 빨간 운동화, 얼굴이 밝음 → 아이들이 하나씩 소년의 발을 봄 · 회색 눈길 점선이 늘어 소년에게 모임 (아무도 말하지 않음) → 소년이 어깨를 움츠리고 발을 의자 밑으로 숨김 · 진땀 (화면이 다가감) → 다음 날 아침 현관: 빨간 운동화를 신발장 구석에 내려놓고 흰 운동화를 신은 소년, 어깨가 처짐 → 교실로 돌아와 소년에게 모인 눈길 점선 다발 초록 윤곽 + \"압박\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "s3",
+          "s6",
+          "s5",
+          "s1",
+          "s2",
+          "s4"
+        ],
+        "description_ko": "교실과 흰 운동화를 신은 아이들",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "s3",
+          "s6",
+          "s5",
+          "s1",
+          "s2",
+          "s4",
+          "boy",
+          "sweat"
+        ],
+        "description_ko": "움츠린 소년",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "s3",
+          "s6",
+          "s5",
+          "s1",
+          "s2",
+          "s4",
+          "boy",
+          "sweat",
+          "g0",
+          "g1",
+          "g2",
+          "g3",
+          "g4",
+          "g5",
+          "link"
+        ],
+        "description_ko": "소년에게 모인 눈길 점선 다발",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12250,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "눈길이 주는 압박!!!",
+    "anchor_group_id": "g0"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "pressure",
+    "spelling_chunks": [
+      "pre",
+      "pres",
+      "pressure"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/pressure/pressure.master.svg",
+    "motionRecipePath": "motion_recipes/pressure.motion.json",
+    "audioSpecPath": "assets/audio_tts/pressure/pressure.full.mp3",
+    "assetStatus": "generated"
+  }
+}

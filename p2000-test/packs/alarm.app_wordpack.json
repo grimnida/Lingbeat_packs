@@ -1,0 +1,171 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.alarm.core.v1",
+  "word": "alarm",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "경보음",
+    "accepted_meanings_ko": [
+      "경보음",
+      "경보",
+      "알람",
+      "경보 벨",
+      "비상벨",
+      "경고음"
+    ],
+    "excluded_meanings_ko": [
+      "종",
+      "소음",
+      "시계",
+      "신호",
+      "메아리"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "əˈlɑːrm",
+    "full_audio_asset_id": "assets/audio_tts/alarm/alarm.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ə",
+        "cumulative_spelling": "a",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "əˈlɑːr",
+        "cumulative_spelling": "alar",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "əˈlɑːrm",
+        "cumulative_spelling": "alarm",
+        "audio_asset_id": "assets/audio_tts/alarm/alarm.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/alarm/alarm.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "옆에서 자른 개미굴: 둥근 방 넷에서 개미들이 쉼 · 입구 벽에 빨간 벨과 단추 → 입구 밖으로 딱정벌레의 회색 그림자가 다가오고 입구 개미가 단추를 누름 → 빨간 벨이 떨리며 울림 → 흰 소리 물결이 굴 전체로 퍼지고 방마다 개미들이 벌떡 일어나 입구로 쏟아져 올라감 (화면이 다가감) → 벨은 계속 떨림 → 빨간 벨 + 소리 물결 초록 윤곽 + \"경보음\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "nest",
+          "beetle"
+        ],
+        "description_ko": "개미굴과 다가온 딱정벌레 그림자",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "nest",
+          "beetle",
+          "guard"
+        ],
+        "description_ko": "단추를 누른 입구 개미",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "nest",
+          "beetle",
+          "guard",
+          "bell",
+          "waves",
+          "link"
+        ],
+        "description_ko": "울리는 빨간 벨과 퍼지는 소리 물결",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11050,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "위험을 알리는 경보음!!!",
+    "anchor_group_id": "bell"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "alarm",
+    "spelling_chunks": [
+      "a",
+      "alar",
+      "alarm"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/alarm/alarm.master.svg",
+    "motionRecipePath": "motion_recipes/alarm.motion.json",
+    "audioSpecPath": "assets/audio_tts/alarm/alarm.full.mp3",
+    "assetStatus": "generated"
+  }
+}

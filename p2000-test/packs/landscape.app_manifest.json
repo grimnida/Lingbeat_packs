@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.landscape.core.v1",
+  "word": "landscape",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "landscape.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/landscape.motion.json",
+    "fallback_svg_path": "assets/images/landscape/landscape.master.svg",
+    "artboard": "landscape",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/landscape/landscape.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/landscape/landscape.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/landscape/landscape.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/landscape/landscape.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "landscape.app_wordpack.json",
+      "bytes": 4760,
+      "sha256": "f1b7fc168e3fba95b4e5e424c3c8b9cb4dec9125b4a58df03777a5b00cad3af0"
+    }
+  ]
+}

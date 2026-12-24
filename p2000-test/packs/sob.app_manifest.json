@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.sob.core.v1",
+  "word": "sob",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "sob.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/sob.motion.json",
+    "fallback_svg_path": "assets/images/sob/sob.master.svg",
+    "artboard": "sob",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/sob/sob.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/sob/sob.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/sob/sob.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/sob/sob.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "sob.app_wordpack.json",
+      "bytes": 4759,
+      "sha256": "ec4a2d9b7a719d49792447f62e0209b7f9e9d3369d7faf9518dab04ec33cd7d5"
+    }
+  ]
+}

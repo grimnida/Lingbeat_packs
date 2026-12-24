@@ -1,0 +1,164 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.inevitable.core.v1",
+  "word": "inevitable",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "피할 수 없는",
+    "accepted_meanings_ko": [
+      "피할 수 없는",
+      "필연적인",
+      "불가피한",
+      "어쩔 수 없는",
+      "반드시 일어나는"
+    ],
+    "excluded_meanings_ko": [
+      "갑작스러운",
+      "위험한",
+      "일시적인",
+      "선택적인",
+      "게으른"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ɪˈnevɪtəbəl",
+    "full_audio_asset_id": "assets/audio_tts/inevitable/inevitable.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ɪn",
+        "cumulative_spelling": "in",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ɪˈnevə",
+        "cumulative_spelling": "ineva",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ɪˈnevɪtəbəl",
+        "cumulative_spelling": "inevitable",
+        "audio_asset_id": "assets/audio_tts/inevitable/inevitable.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/inevitable/inevitable.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 롤러코스터 맨 앞 칸, 내 두 손이 노란 안전바를 쥐고 덜컹덜컹 오르막을 오름 → 꼭대기가 다가오고 레일 끝이 아래로 꺾임 → 손으로 안전바를 당겨 보지만 잠겨 꿈쩍 않음, 고개를 돌리면 왼쪽은 낭떠러지 뒤는 줄지은 칸들 → 꼭대기에서 멈칫, 앞으로 기우는 순간 화면이 낙하 레일로 다가감 → 손은 안전바 위에 그대로 힘이 빠짐 → 낙하 레일 핑크 + 초록 막대 + \"피할 수 없는\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "hands"
+        ],
+        "description_ko": "안전바를 쥔 내 두 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "hands"
+        ],
+        "description_ko": "잠긴 안전바 · 낭떠러지 · 뒤의 칸들",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "rail",
+          "hands",
+          "link"
+        ],
+        "description_ko": "꼭대기 너머 하나뿐인 낙하 레일",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13000,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "이제 떨어지는 건 피할 수 없어!!!",
+    "anchor_group_id": "rail"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "inevitable",
+    "spelling_chunks": [
+      "in",
+      "ineva",
+      "inevitable"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/inevitable/inevitable.master.svg",
+    "motionRecipePath": "motion_recipes/inevitable.motion.json",
+    "audioSpecPath": "assets/audio_tts/inevitable/inevitable.full.mp3",
+    "assetStatus": "generated"
+  }
+}

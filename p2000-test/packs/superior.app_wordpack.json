@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.superior.core.v1",
+  "word": "superior",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "우수한",
+    "accepted_meanings_ko": [
+      "우수한",
+      "더 나은",
+      "뛰어난",
+      "우월한",
+      "상급의"
+    ],
+    "excluded_meanings_ko": [
+      "같은",
+      "운 좋은",
+      "빠른",
+      "비슷한",
+      "똑똑한"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "suˈpɪriər",
+    "full_audio_asset_id": "assets/audio_tts/superior/superior.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "su",
+        "cumulative_spelling": "su",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "suˈpɪ",
+        "cumulative_spelling": "supe",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "suˈpɪriər",
+        "cumulative_spelling": "superior",
+        "audio_asset_id": "assets/audio_tts/superior/superior.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/superior/superior.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "빈 교실 뒤쪽 1인칭, 왼손에 대충 접은 흰 종이비행기, 오른손에 반듯한 파란 종이비행기 → 같은 높이 같은 힘으로 동시에 날림 → 흰 것은 앞줄에서 툭 고꾸라져 바닥에 떨어짐 · 파란 것은 곧게 날아 칠판 분필받이에 착 내려앉음 → 바닥의 흰 비행기와 칠판의 파란 비행기 사이 긴 거리 (화면이 다가감) → 화면이 파란 비행기로 다가감 → 파란 비행기 핑크 윤곽 → 아래 초록 막대 + \"우수한\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "room"
+        ],
+        "description_ko": "빈 교실과 칠판",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "room",
+          "white"
+        ],
+        "description_ko": "앞에서 고꾸라진 흰 종이비행기",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "room",
+          "white",
+          "blue",
+          "link"
+        ],
+        "description_ko": "칠판까지 곧게 날아간 파란 종이비행기",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13400,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "훨씬 멀리 곧게, 우수한!!!",
+    "anchor_group_id": "blue"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "superior",
+    "spelling_chunks": [
+      "su",
+      "supe",
+      "superior"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/superior/superior.master.svg",
+    "motionRecipePath": "motion_recipes/superior.motion.json",
+    "audioSpecPath": "assets/audio_tts/superior/superior.full.mp3",
+    "assetStatus": "generated"
+  }
+}

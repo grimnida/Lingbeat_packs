@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.by-no-means.core.v1",
+  "word": "by no means",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adverb",
+    "core_meaning_ko": "결코 ~이 아닌",
+    "accepted_meanings_ko": [
+      "결코 ~이 아닌",
+      "결코 ~아니다",
+      "전혀 ~이 아닌",
+      "절대 ~이 아닌",
+      "조금도 ~이 아닌"
+    ],
+    "excluded_meanings_ko": [
+      "반드시",
+      "~에 의하여",
+      "마침내",
+      "다소",
+      "여느 때처럼"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "baɪ noʊ miːnz",
+    "full_audio_asset_id": "assets/audio_tts/by-no-means/by-no-means.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "baɪ",
+        "cumulative_spelling": "by",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "baɪ noʊ",
+        "cumulative_spelling": "by no",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "baɪ noʊ miːnz",
+        "cumulative_spelling": "by no means",
+        "audio_asset_id": "assets/audio_tts/by-no-means/by-no-means.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/by-no-means/by-no-means.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈높이 빈 탁자, 내 두 손 앞에 작은 파란 퍼즐 상자 (뚜껑 그림 = 큰 조각 4개로 나뉜 노란 오리) → 손이 뚜껑을 엶 → 손톱만 한 조각이 촤르르 쏟아져 탁자를 덮고 손목까지 차는 산이 됨 → 산 위에 얹힌 작은 상자 뚜껑의 네 조각 오리 (화면이 다가감) → 조각 하나를 집어 들어 봄 → 조각 산 핑크 → 조각 산과 뚜껑 그림 사이 초록 막대 + \"결코 ~이 아닌\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "hl"
+        ],
+        "description_ko": "탁자 위 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "hl",
+          "hp"
+        ],
+        "description_ko": "큰 조각 4개짜리 오리 그림 상자",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "hl",
+          "hp",
+          "box",
+          "pile",
+          "link"
+        ],
+        "description_ko": "손목까지 차오른 손톱만 한 조각 산",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13300,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "네 조각? 결코 쉬운 게 아닌!!!",
+    "anchor_group_id": "pile"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "by no means",
+    "spelling_chunks": [
+      "by",
+      "by no",
+      "by no means"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/by-no-means/by-no-means.master.svg",
+    "motionRecipePath": "motion_recipes/by-no-means.motion.json",
+    "audioSpecPath": "assets/audio_tts/by-no-means/by-no-means.full.mp3",
+    "assetStatus": "generated"
+  }
+}

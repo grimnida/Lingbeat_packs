@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.beverage.core.v1",
+  "word": "beverage",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "음료",
+    "accepted_meanings_ko": [
+      "음료",
+      "마실 것",
+      "음료수",
+      "마실거리",
+      "드링크",
+      "청량음료"
+    ],
+    "excluded_meanings_ko": [
+      "간식",
+      "액체",
+      "디저트",
+      "병",
+      "식사"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈbevərɪdʒ",
+    "full_audio_asset_id": "assets/audio_tts/beverage/beverage.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈbev",
+        "cumulative_spelling": "bev",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈbevər",
+        "cumulative_spelling": "bever",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈbevərɪdʒ",
+        "cumulative_spelling": "beverage",
+        "audio_asset_id": "assets/audio_tts/beverage/beverage.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/beverage/beverage.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 체크무늬 돗자리 · 샌드위치와 과일 도시락 · 옆에 닫힌 파란 아이스박스 → 내 오른손이 뚜껑을 위로 엶 → 얼음 사이로 주스병 · 탄산 캔 · 우유 팩 · 커피병이 줄지어 드러남 (차가운 김 · 물방울) → 화면이 박스 속 병과 캔으로 다가감 (흰 집중선) → 내 손이 주스병 하나를 꺼내 듦 → 박스 속 마실 것들 + 손에 든 병 초록 윤곽 + \"음료\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "mat"
+        ],
+        "description_ko": "돗자리와 도시락",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "mat",
+          "c_open"
+        ],
+        "description_ko": "열린 아이스박스",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "mat",
+          "c_open",
+          "drinks",
+          "hand_b",
+          "link"
+        ],
+        "description_ko": "박스 속 병 · 캔 · 팩과 손에 든 주스병 — 음료",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 9850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "시원한 음료!!!",
+    "anchor_group_id": "drinks"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "beverage",
+    "spelling_chunks": [
+      "bev",
+      "bever",
+      "beverage"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/beverage/beverage.master.svg",
+    "motionRecipePath": "motion_recipes/beverage.motion.json",
+    "audioSpecPath": "assets/audio_tts/beverage/beverage.full.mp3",
+    "assetStatus": "generated"
+  }
+}

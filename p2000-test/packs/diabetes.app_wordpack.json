@@ -1,0 +1,173 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.diabetes.core.v1",
+  "word": "diabetes",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "당뇨병",
+    "accepted_meanings_ko": [
+      "당뇨병",
+      "당뇨",
+      "고혈당",
+      "당뇨 질환"
+    ],
+    "excluded_meanings_ko": [
+      "비만",
+      "암",
+      "알레르기",
+      "설탕",
+      "열"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˌdaɪəˈbiːtiːz",
+    "full_audio_asset_id": "assets/audio_tts/diabetes/diabetes.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˌdaɪə",
+        "cumulative_spelling": "dia",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˌdaɪəˈbiː",
+        "cumulative_spelling": "diabe",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˌdaɪəˈbiːtiːz",
+        "cumulative_spelling": "diabetes",
+        "audio_asset_id": "assets/audio_tts/diabetes/diabetes.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/diabetes/diabetes.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "거실 소파: 밤색 카디건 할아버지 · 앞 탁자에 사탕 그릇 · 측정기 · 침 · 파란 인슐린 펜 → 손끝을 침으로 톡 · 빨간 피 한 방울 → 측정기 시험지 끝을 피에 댐 → 화면에 점 세 개 깜빡 → 숫자가 쭉 올라 250 · 화면 테두리 주황 깜빡 (측정기와 손끝으로 화면이 다가감 · 거실 회색) → 할아버지가 한숨 · 인슐린 펜을 쥠 → 측정기 · 피 맺힌 손끝 · 인슐린 펜에 초록 윤곽 + \"당뇨병\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "table",
+          "g_sigh"
+        ],
+        "description_ko": "거실 소파의 할아버지와 사탕 그릇",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "table",
+          "g_sigh",
+          "finger",
+          "drop"
+        ],
+        "description_ko": "피 한 방울 맺힌 손끝",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "table",
+          "g_sigh",
+          "finger",
+          "drop",
+          "meter",
+          "n250",
+          "scr",
+          "penhand",
+          "link"
+        ],
+        "description_ko": "혈당 250 측정기와 인슐린 펜 — 당뇨병",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11150,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "혈당 250, 당뇨병!!!",
+    "anchor_group_id": "meter"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "diabetes",
+    "spelling_chunks": [
+      "dia",
+      "diabe",
+      "diabetes"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/diabetes/diabetes.master.svg",
+    "motionRecipePath": "motion_recipes/diabetes.motion.json",
+    "audioSpecPath": "assets/audio_tts/diabetes/diabetes.full.mp3",
+    "assetStatus": "generated"
+  }
+}

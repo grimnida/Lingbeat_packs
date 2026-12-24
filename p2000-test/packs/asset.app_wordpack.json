@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.asset.core.v1",
+  "word": "asset",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "자산",
+    "accepted_meanings_ko": [
+      "자산",
+      "재산",
+      "가치 있는 것",
+      "강점",
+      "이점",
+      "귀중한 것"
+    ],
+    "excluded_meanings_ko": [
+      "보물",
+      "재능",
+      "수입",
+      "이익",
+      "혜택"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈæset",
+    "full_audio_asset_id": "assets/audio_tts/asset/asset.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈæ",
+        "cumulative_spelling": "as",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈæs",
+        "cumulative_spelling": "ass",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈæset",
+        "cumulative_spelling": "asset",
+        "audio_asset_id": "assets/audio_tts/asset/asset.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/asset/asset.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭: 책장 아래 작은 진회색 쇠 금고 → 화면 아래에서 내 손 (하늘색 소매) 이 올라와 다이얼을 돌림 → 딸깍 금고 문이 열림 → 안쪽에 빛이 번지며 금괴 3개 · 남색 통장 · 집 열쇠가 차례로 보임 → 내 손이 금괴 하나를 천천히 들어 올림 (손 위 금괴와 금고 안으로 화면이 다가감 · 둘레 회색) → 금괴가 손 위에서 묵직하게 빛남 → 금괴 · 통장 · 열쇠에 초록 윤곽 + \"자산\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "shelf",
+          "safe_o"
+        ],
+        "description_ko": "책장 아래 열린 금고",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "shelf",
+          "safe_o",
+          "hand_p"
+        ],
+        "description_ko": "금괴를 받쳐 든 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "shelf",
+          "safe_o",
+          "hand_p",
+          "gold",
+          "link"
+        ],
+        "description_ko": "손 위 금괴와 금고 안 통장 · 열쇠 — 내가 가진 값진 것",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 9850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "내가 가진 값진 자산!!!",
+    "anchor_group_id": "gold"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "asset",
+    "spelling_chunks": [
+      "as",
+      "ass",
+      "asset"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/asset/asset.master.svg",
+    "motionRecipePath": "motion_recipes/asset.motion.json",
+    "audioSpecPath": "assets/audio_tts/asset/asset.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.make-the-most-best-of.core.v1",
+  "word": "make the most of",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "최대한 활용하다",
+    "accepted_meanings_ko": [
+      "최대한 활용하다",
+      "최대한 이용하다",
+      "최대한 살리다",
+      "알뜰히 다 쓰다",
+      "십분 활용하다"
+    ],
+    "excluded_meanings_ko": [
+      "다 써 버리다",
+      "아끼다",
+      "낭비하다",
+      "요리하다",
+      "나누다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "meɪk ðə moʊst ʌv",
+    "full_audio_asset_id": "assets/audio_tts/make-the-most-best-of/make-the-most-best-of.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "meɪk",
+        "cumulative_spelling": "make",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "meɪk ðə moʊst",
+        "cumulative_spelling": "make the most",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "meɪk ðə moʊst ʌv",
+        "cumulative_spelling": "make the most of",
+        "audio_asset_id": "assets/audio_tts/make-the-most-best-of/make-the-most-best-of.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/make-the-most-best-of/make-the-most-best-of.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "학교 흰 담장 앞, 아이 손에 엄지만 한 주황 몽당 크레파스 하나 · 담장은 텅 빔 → 모두 멈추고 아이 말풍선 \"이거 하나로 끝까지!\" → 크레파스가 담장에 닿아 첫 줄 → 하늘 → 나무 → 집이 차례로 담장을 채움, 단계마다 크레파스가 짧아짐 → 담장 끝까지 그림이 꽉 참 · 손톱만 남은 크레파스 (화면이 다가감) → 아이 손 핑크 → 초록 화살표 + \"최대한 활용하다\" → 남은 크레파스와 담장 그림 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "wall"
+        ],
+        "description_ko": "흰 학교 담장",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "wall",
+          "kid"
+        ],
+        "description_ko": "몽당 크레파스를 든 아이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "wall",
+          "kid",
+          "mural_a",
+          "mural_b",
+          "mural_c",
+          "h3",
+          "tiny",
+          "link"
+        ],
+        "description_ko": "크레파스 하나로 담장 한 면을 가득 채운 그림과 손톱만 남은 크레파스",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 15500,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "작은 것 하나도 최대한 활용하다!!!",
+    "anchor_group_id": "mural_c"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "make the most of",
+    "spelling_chunks": [
+      "make",
+      "make the most",
+      "make the most of"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/make-the-most-best-of/make-the-most-best-of.master.svg",
+    "motionRecipePath": "motion_recipes/make-the-most-best-of.motion.json",
+    "audioSpecPath": "assets/audio_tts/make-the-most-best-of/make-the-most-best-of.full.mp3",
+    "assetStatus": "generated"
+  }
+}

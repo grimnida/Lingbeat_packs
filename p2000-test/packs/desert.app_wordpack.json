@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.desert.core.v1",
+  "word": "desert",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "사막",
+    "accepted_meanings_ko": [
+      "사막",
+      "사막 지대",
+      "황무지",
+      "모래 사막"
+    ],
+    "excluded_meanings_ko": [
+      "모래",
+      "해변",
+      "섬",
+      "마른",
+      "낙타"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈdezərt",
+    "full_audio_asset_id": "assets/audio_tts/desert/desert.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈde",
+        "cumulative_spelling": "de",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈdez",
+        "cumulative_spelling": "dez",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈdezərt",
+        "cumulative_spelling": "desert",
+        "audio_asset_id": "assets/audio_tts/desert/desert.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/desert/desert.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "끝없는 모래 언덕 · 탐험가가 물 가득한 양동이를 들고 섬 · 발치에 시든 풀 → 양동이 물을 모래에 콸콸 부음 → 모래가 스펀지처럼 꿀꺽 빨아들여 웅덩이 하나 안 남고 다시 바싹 마름 → 빈 양동이와 마른 모래 (흰 집중선) → 끝없는 모래 언덕 · 선인장만 꼿꼿 → 모래 언덕 땅 초록 윤곽 + \"사막\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "grass"
+        ],
+        "description_ko": "모래빛 하늘과 시든 풀",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "grass",
+          "ex_e"
+        ],
+        "description_ko": "빈 양동이를 든 탐험가",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "grass",
+          "ex_e",
+          "dunes",
+          "cactus",
+          "link"
+        ],
+        "description_ko": "물을 다 마셔 버린 모래 언덕과 선인장",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10450,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "물 한 방울 안 남는 사막!!!",
+    "anchor_group_id": "dunes"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "desert",
+    "spelling_chunks": [
+      "de",
+      "dez",
+      "desert"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/desert/desert.master.svg",
+    "motionRecipePath": "motion_recipes/desert.motion.json",
+    "audioSpecPath": "assets/audio_tts/desert/desert.full.mp3",
+    "assetStatus": "generated"
+  }
+}

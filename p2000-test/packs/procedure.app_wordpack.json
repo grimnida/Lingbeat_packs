@@ -1,0 +1,164 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.procedure.core.v1",
+  "word": "procedure",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "절차",
+    "accepted_meanings_ko": [
+      "절차",
+      "순서",
+      "수순",
+      "처리 방식",
+      "진행 방식"
+    ],
+    "excluded_meanings_ko": [
+      "단계",
+      "지시",
+      "명령",
+      "과정",
+      "방법"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "prəˈsiːdʒər",
+    "full_audio_asset_id": "assets/audio_tts/procedure/procedure.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "prə",
+        "cumulative_spelling": "pro",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "prəˈsiː",
+        "cumulative_spelling": "proce",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "prəˈsiːdʒər",
+        "cumulative_spelling": "procedure",
+        "audio_asset_id": "assets/audio_tts/procedure/procedure.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/procedure/procedure.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 · 내 방 책상 위에 주황 색종이와 네 칸 그림 설명서 (칸마다 점 1~4개 · 접는 그림) → 내 검지가 1번 칸을 짚자 테두리가 밝아지고 그대로 색종이를 반으로 접음 → 2번 칸 → 모서리 접기 · 3번 칸 → 세모 · 4번 칸 → 마지막 접기로 종이배 완성 → 네 칸이 왼쪽부터 차례로 다시 켜져 한 줄로 이어짐 (화면이 네 칸 줄로 다가감 · 흰 집중선) → 네 칸 줄 초록 윤곽 + 아래 \"절차\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "내 책상",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "pp4"
+        ],
+        "description_ko": "완성된 종이배",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "pp4",
+          "guide",
+          "lights",
+          "link"
+        ],
+        "description_ko": "1 → 4 차례로 켜진 네 칸 설명서 — 정해진 절차",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13450,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "차례대로 밟는 절차!!!",
+    "anchor_group_id": "guide"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "procedure",
+    "spelling_chunks": [
+      "pro",
+      "proce",
+      "procedure"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/procedure/procedure.master.svg",
+    "motionRecipePath": "motion_recipes/procedure.motion.json",
+    "audioSpecPath": "assets/audio_tts/procedure/procedure.full.mp3",
+    "assetStatus": "generated"
+  }
+}

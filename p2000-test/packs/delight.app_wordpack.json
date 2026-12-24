@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.delight.core.v1",
+  "word": "delight",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "아주 기뻐하는",
+    "accepted_meanings_ko": [
+      "아주 기뻐하는",
+      "기뻐하는",
+      "매우 기쁜",
+      "기쁜",
+      "아주 즐거운",
+      "기쁨"
+    ],
+    "excluded_meanings_ko": [
+      "놀란",
+      "안도하는",
+      "감사하는",
+      "신이 난",
+      "자랑스러운"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "dɪˈlaɪt",
+    "full_audio_asset_id": "assets/audio_tts/delight/delight.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "dɪ",
+        "cumulative_spelling": "de",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "dɪˈlaɪ",
+        "cumulative_spelling": "deli",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "dɪˈlaɪt",
+        "cumulative_spelling": "delight",
+        "audio_asset_id": "assets/audio_tts/delight/delight.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/delight/delight.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "학교 운동장: 주황 티셔츠 소년이 걱정스러운 얼굴로 빈 손목을 만지며 서 있음 (발은 땅에 · 그림자 진함) → 오른쪽에서 친구 손이 잃어버린 손목시계를 내밈 → 소년이 눈을 크게 뜨고 알아봄 → 시계를 쥔 두 손을 번쩍 들고 활짝 웃는 만큼 몸이 풍선처럼 가벼워져 발이 땅에서 한 뼘 · 두 뼘 떠오름 · 둘레에 노란 꽃잎이 퐁퐁 (떠오른 소년으로 화면이 다가감 · 나머지 회색) → 둥실 떠 있음 · 발아래 빈 그림자 → 소년 핑크 + 머리 옆에서 위로 초록 막대 + \"아주 기뻐하는\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "운동장",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "shadow"
+        ],
+        "description_ko": "땅 위 그림자",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "shadow",
+          "petal0",
+          "petal1",
+          "petal2",
+          "petal3",
+          "petal4",
+          "petal5",
+          "boy_j",
+          "link"
+        ],
+        "description_ko": "시계를 들고 활짝 웃으며 떠오른 소년 — 아주 기뻐함",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13000,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "시계를 찾아서 아주 기뻐!!!",
+    "anchor_group_id": "boy_j"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "delight",
+    "spelling_chunks": [
+      "de",
+      "deli",
+      "delight"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/delight/delight.master.svg",
+    "motionRecipePath": "motion_recipes/delight.motion.json",
+    "audioSpecPath": "assets/audio_tts/delight/delight.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.nutrient.core.v1",
+  "word": "nutrient",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "영양소",
+    "accepted_meanings_ko": [
+      "영양소",
+      "영양분",
+      "영양",
+      "양분"
+    ],
+    "excluded_meanings_ko": [
+      "비타민",
+      "재료",
+      "에너지",
+      "씨앗",
+      "약"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈnuːtriənt",
+    "full_audio_asset_id": "assets/audio_tts/nutrient/nutrient.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈnuː",
+        "cumulative_spelling": "nu",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈnuːtri",
+        "cumulative_spelling": "nutri",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈnuːtriənt",
+        "cumulative_spelling": "nutrient",
+        "audio_asset_id": "assets/audio_tts/nutrient/nutrient.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/nutrient/nutrient.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "저녁 식탁: 접시에 반 쪼갠 브로콜리 · 당근 · 반 자른 삶은 달걀 · 돋보기를 든 소년 → 소년이 브로콜리 쪽으로 몸을 숙임 → 돋보기 동그라미 안에 브로콜리 속 주황 · 노랑 · 파랑 · 보라 작은 구슬이 빽빽이 보임 (화면이 구슬 무리로 다가감) → 소년이 브로콜리를 한 입 먹자 작은 구슬이 목에서 팔로 흐름 → 구슬 무리 초록 윤곽 + \"영양소\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "plate"
+        ],
+        "description_ko": "식탁 위 채소 접시",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "plate",
+          "boy"
+        ],
+        "description_ko": "돋보기를 든 소년",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "plate",
+          "boy",
+          "beads",
+          "ring",
+          "link"
+        ],
+        "description_ko": "채소 속에 빽빽한 작은 색 구슬",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10450,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "채소 속 영양소!!!",
+    "anchor_group_id": "beads"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "nutrient",
+    "spelling_chunks": [
+      "nu",
+      "nutri",
+      "nutrient"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/nutrient/nutrient.master.svg",
+    "motionRecipePath": "motion_recipes/nutrient.motion.json",
+    "audioSpecPath": "assets/audio_tts/nutrient/nutrient.full.mp3",
+    "assetStatus": "generated"
+  }
+}

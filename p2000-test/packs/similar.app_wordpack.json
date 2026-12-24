@@ -1,0 +1,174 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.similar.core.v1",
+  "word": "similar",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "비슷한",
+    "accepted_meanings_ko": [
+      "비슷한",
+      "닮은",
+      "유사한",
+      "비슷하게 생긴"
+    ],
+    "excluded_meanings_ko": [
+      "똑같은",
+      "다른",
+      "동등한",
+      "익숙한",
+      "흔한"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈsɪmələr",
+    "full_audio_asset_id": "assets/audio_tts/similar/similar.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈsɪ",
+        "cumulative_spelling": "si",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈsɪmə",
+        "cumulative_spelling": "simi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈsɪmələr",
+        "cumulative_spelling": "similar",
+        "audio_asset_id": "assets/audio_tts/similar/similar.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/similar/similar.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "공원 산책길 옆모습, 곱슬 갈색 머리 · 동그란 안경 · 빨간 목도리 아저씨가 걸어 들어옴 → 손에 쥔 줄을 당기자 강아지가 따라 들어옴 → 곱슬 갈색 털 · 안경 무늬 털 · 빨간 목도리 강아지가 나란히 서서 같은 걸음 → 둘이 동시에 고개를 갸웃 → 두 얼굴이 나란히 멈춤 (흰 집중선) → 아저씨와 강아지 윤곽 → 둘 사이 막대 + \"비슷한\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "fence0",
+          "fence1",
+          "fence2",
+          "fence3"
+        ],
+        "description_ko": "공원 산책길",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "fence0",
+          "fence1",
+          "fence2",
+          "fence3"
+        ],
+        "description_ko": "걸어 들어온 아저씨",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "fence0",
+          "fence1",
+          "fence2",
+          "fence3",
+          "man",
+          "dog",
+          "leash",
+          "link"
+        ],
+        "description_ko": "아저씨를 똑 닮은 강아지",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12400,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "주인이랑 강아지가 참 비슷한!!!",
+    "anchor_group_id": "dog"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "similar",
+    "spelling_chunks": [
+      "si",
+      "simi",
+      "similar"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/similar/similar.master.svg",
+    "motionRecipePath": "motion_recipes/similar.motion.json",
+    "audioSpecPath": "assets/audio_tts/similar/similar.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.judgment.core.v1",
+  "word": "judgment",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "판단",
+    "accepted_meanings_ko": [
+      "판단",
+      "판단력",
+      "분별",
+      "판정",
+      "평가"
+    ],
+    "excluded_meanings_ko": [
+      "선택",
+      "결정",
+      "비교",
+      "맛",
+      "추측"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈdʒʌdʒmənt",
+    "full_audio_asset_id": "assets/audio_tts/judgment/judgment.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈdʒʌdʒ",
+        "cumulative_spelling": "judg",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈdʒʌdʒmə",
+        "cumulative_spelling": "judgme",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈdʒʌdʒmənt",
+        "cumulative_spelling": "judgment",
+        "audio_asset_id": "assets/audio_tts/judgment/judgment.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/judgment/judgment.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 장바구니 앞: 내 두 손에 겉모습이 똑같이 빨간 사과 두 알 → 두 사과를 눈앞으로 들어 들여다봄 (시선 점선 두 줄) → 껍질이 비쳐 속이 보임: 왼쪽은 갈색으로 파먹힌 길 · 오른쪽은 하얗고 꽉 참 (화면이 두 사과 속으로 다가감) → 왼손 사과를 내려놓고 오른손 사과를 장바구니에 넣음 → 오른손과 고른 사과 초록 윤곽 + \"판단\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "장바구니 앞",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "basket"
+        ],
+        "description_ko": "빈 장바구니",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "basket",
+          "hr",
+          "in_good",
+          "link"
+        ],
+        "description_ko": "속이 꽉 찬 사과를 골라 장바구니에 넣는 내 오른손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11450,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "속을 보고 내린 판단!!!",
+    "anchor_group_id": "in_good"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "judgment",
+    "spelling_chunks": [
+      "judg",
+      "judgme",
+      "judgment"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/judgment/judgment.master.svg",
+    "motionRecipePath": "motion_recipes/judgment.motion.json",
+    "audioSpecPath": "assets/audio_tts/judgment/judgment.full.mp3",
+    "assetStatus": "generated"
+  }
+}

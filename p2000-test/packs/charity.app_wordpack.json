@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.charity.core.v1",
+  "word": "charity",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "자선",
+    "accepted_meanings_ko": [
+      "자선",
+      "자선 단체",
+      "기부",
+      "나눔",
+      "모금"
+    ],
+    "excluded_meanings_ko": [
+      "기부하다",
+      "선물",
+      "자원봉사",
+      "나누다",
+      "돕다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈtʃærəti",
+    "full_audio_asset_id": "assets/audio_tts/charity/charity.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈtʃæ",
+        "cumulative_spelling": "cha",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈtʃærə",
+        "cumulative_spelling": "chari",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈtʃærəti",
+        "cumulative_spelling": "charity",
+        "audio_asset_id": "assets/audio_tts/charity/charity.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/charity/charity.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭: 내 두 손이 노랑 · 주황 줄무늬 목도리를 하트 그림 나눔 상자에 넣음 → 상자 안 옷이 위까지 수북해짐 → 상자가 트럭에 실려 눈 내린 마을 보육원 앞으로 → 상자에서 옷이 나와 얇은 옷의 아이들 앞에 놓이고 그 목도리가 가운데 아이 목에 감김 (화면이 다가감) → 따뜻하게 입은 아이 셋 → 빈 나눔 상자와 아이들 초록 윤곽 + \"자선\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "house"
+        ],
+        "description_ko": "눈 내린 마을 보육원",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "house",
+          "k1",
+          "k2",
+          "k3"
+        ],
+        "description_ko": "얇은 옷의 아이 셋",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "house",
+          "box",
+          "kidsw",
+          "link"
+        ],
+        "description_ko": "하트 나눔 상자의 옷을 입은 아이 셋",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "모은 옷이 아이들에게 간 자선!!!",
+    "anchor_group_id": "kidsw"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "charity",
+    "spelling_chunks": [
+      "cha",
+      "chari",
+      "charity"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/charity/charity.master.svg",
+    "motionRecipePath": "motion_recipes/charity.motion.json",
+    "audioSpecPath": "assets/audio_tts/charity/charity.full.mp3",
+    "assetStatus": "generated"
+  }
+}

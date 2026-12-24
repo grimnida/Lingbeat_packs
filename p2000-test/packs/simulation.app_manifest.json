@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.simulation.core.v1",
+  "word": "simulation",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "simulation.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/simulation.motion.json",
+    "fallback_svg_path": "assets/images/simulation/simulation.master.svg",
+    "artboard": "simulation",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/simulation/simulation.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/simulation/simulation.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/simulation/simulation.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/simulation/simulation.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "simulation.app_wordpack.json",
+      "bytes": 5023,
+      "sha256": "5a6a7e471862119147ddb94e16066cddb14a953e48f73c75624ea5e7b1ff9410"
+    }
+  ]
+}

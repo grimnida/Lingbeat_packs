@@ -1,0 +1,165 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.misuse.core.v1",
+  "word": "misuse",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "오용",
+    "accepted_meanings_ko": [
+      "오용",
+      "남용",
+      "잘못 씀",
+      "오용하다",
+      "남용하다",
+      "악용"
+    ],
+    "excluded_meanings_ko": [
+      "놀이",
+      "부수다",
+      "속임수",
+      "중독",
+      "대신하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˌmɪsˈjuːs",
+    "full_audio_asset_id": "assets/audio_tts/misuse/misuse.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˌmɪs",
+        "cumulative_spelling": "mis",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˌmɪsˈjuː",
+        "cumulative_spelling": "misu",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˌmɪsˈjuːs",
+        "cumulative_spelling": "misuse",
+        "audio_asset_id": "assets/audio_tts/misuse/misuse.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/misuse/misuse.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "부엌 나무 식탁: 호두 한 줌 · 옆에 은색 호두까기 · 스마트폰 → 노란 소매 손이 호두까기를 지나쳐 스마트폰을 집어 망치처럼 쥐고 치켜듦 → 폰 끝으로 호두를 쾅 · 쾅 내려침 → 호두엔 금만 가고 폰 화면이 쩍 깨짐 → 깨진 폰을 쥔 손 · 호두 · 쓰지 않은 호두까기에서 멈춤 (화면이 다가감 · 주황 톱니 · 나머지 회색) → 깨진 화면이 꺼진 채 → 폰 + 손 초록 윤곽 + \"오용\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "부엌 식탁 · 호두까기",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "cracker"
+        ],
+        "description_ko": "호두 한 줌",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "cracker",
+          "nuts",
+          "hand_c",
+          "link"
+        ],
+        "description_ko": "호두를 내려치다 깨진 폰을 쥔 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10250,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "폰을 망치로 쓰는 오용!!!",
+    "anchor_group_id": "hand_c"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "misuse",
+    "spelling_chunks": [
+      "mis",
+      "misu",
+      "misuse"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/misuse/misuse.master.svg",
+    "motionRecipePath": "motion_recipes/misuse.motion.json",
+    "audioSpecPath": "assets/audio_tts/misuse/misuse.full.mp3",
+    "assetStatus": "generated"
+  }
+}

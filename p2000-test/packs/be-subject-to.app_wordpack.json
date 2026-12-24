@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.be-subject-to.core.v1",
+  "word": "be subject to",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "영향을 받다",
+    "accepted_meanings_ko": [
+      "영향을 받다",
+      "영향을 받기 쉽다",
+      "지배를 받다",
+      "좌우되다",
+      "~하기 쉽다",
+      "휘둘리다"
+    ],
+    "excluded_meanings_ko": [
+      "불다",
+      "흔들다",
+      "녹다",
+      "의존하다",
+      "구부리다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "bi ˈsʌbdʒɪkt tuː",
+    "full_audio_asset_id": "assets/audio_tts/be-subject-to/be-subject-to.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "bi",
+        "cumulative_spelling": "be",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "bi ˈsʌbdʒɪkt",
+        "cumulative_spelling": "be subject",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "bi ˈsʌbdʒɪkt tuː",
+        "cumulative_spelling": "be subject to",
+        "audio_asset_id": "assets/audio_tts/be-subject-to/be-subject-to.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/be-subject-to/be-subject-to.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "밝은 나무 책상 위, 빨간 젤리 곰 인형이 똑바로 서 있고 옆에 꺼진 탁상 선풍기 → 선풍기가 약하게 돌자 곰이 살짝 뒤로 휘청 → 선풍기가 고개를 돌리자 곰 몸이 반대쪽으로 출렁 → 선풍기가 세게 돌자 곰 몸이 엿가락처럼 길게 늘어나 바람 방향으로 납작해지고 귀가 깃발처럼 펄럭 (화면이 다가감) → 선풍기가 꺼지자 곰이 출렁이며 제 모양으로 → 젤리 곰 핑크 → 곰과 선풍기 사이 초록 막대 + \"영향을 받다\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "책상",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "fan",
+          "blades"
+        ],
+        "description_ko": "탁상 선풍기",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "fan",
+          "blades",
+          "bear",
+          "link"
+        ],
+        "description_ko": "선풍기 바람대로 모양이 바뀌는 젤리 곰",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13000,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "젤리 곰이 바람에 영향을 받다!!!",
+    "anchor_group_id": "bear"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "be subject to",
+    "spelling_chunks": [
+      "be",
+      "be subject",
+      "be subject to"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/be-subject-to/be-subject-to.master.svg",
+    "motionRecipePath": "motion_recipes/be-subject-to.motion.json",
+    "audioSpecPath": "assets/audio_tts/be-subject-to/be-subject-to.full.mp3",
+    "assetStatus": "generated"
+  }
+}

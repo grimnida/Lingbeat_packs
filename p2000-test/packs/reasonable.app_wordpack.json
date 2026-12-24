@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.reasonable.core.v1",
+  "word": "reasonable",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "적정한",
+    "accepted_meanings_ko": [
+      "적정한",
+      "합리적인",
+      "적당한",
+      "알맞은",
+      "비싸지 않은",
+      "타당한"
+    ],
+    "excluded_meanings_ko": [
+      "비싼",
+      "싼",
+      "같은",
+      "너그러운",
+      "귀중한"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈriːzənəbəl",
+    "full_audio_asset_id": "assets/audio_tts/reasonable/reasonable.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈriː",
+        "cumulative_spelling": "rea",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈriːzən",
+        "cumulative_spelling": "reason",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈriːzənəbəl",
+        "cumulative_spelling": "reasonable",
+        "audio_asset_id": "assets/audio_tts/reasonable/reasonable.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/reasonable/reasonable.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 시장 옷 가판, 봉에 튼튼한 하늘색 티셔츠가 걸려 있고 가격표는 뒤집혀 있음 → 화면 아래에서 내 손이 올라와 가격표를 뒤집음 → 숫자가 크게 흔들림: 90,000 (손이 움찔 물러남) → 900 (티셔츠가 잠깐 해져 보임) → 흔들림이 작아지며 15,000 에 딸깍 멈춤 (화면이 가격표로 다가감) → 내 손이 티셔츠를 쥠 → 가격표 핑크 윤곽 → 가격표에서 티셔츠 가운데까지 초록 막대 + \"적정한\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "rail",
+          "shirt"
+        ],
+        "description_ko": "시장 옷 가판에 걸린 티셔츠",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "rail",
+          "shirt",
+          "hand"
+        ],
+        "description_ko": "가격표를 뒤집는 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "rail",
+          "shirt",
+          "hand",
+          "tag",
+          "link"
+        ],
+        "description_ko": "15,000 에 멈춘 가격표 — 물건에 맞는 값",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12400,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "물건에 딱 맞는 값, 적정한!!!",
+    "anchor_group_id": "tag"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "reasonable",
+    "spelling_chunks": [
+      "rea",
+      "reason",
+      "reasonable"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/reasonable/reasonable.master.svg",
+    "motionRecipePath": "motion_recipes/reasonable.motion.json",
+    "audioSpecPath": "assets/audio_tts/reasonable/reasonable.full.mp3",
+    "assetStatus": "generated"
+  }
+}

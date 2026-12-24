@@ -1,0 +1,180 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.nuclear.core.v1",
+  "word": "nuclear",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "원자력의",
+    "accepted_meanings_ko": [
+      "원자력의",
+      "핵의",
+      "원자의",
+      "원자력에 의한",
+      "핵에너지의"
+    ],
+    "excluded_meanings_ko": [
+      "전기의",
+      "재생 가능한",
+      "화학의",
+      "태양의",
+      "산업의"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈnuːkliər",
+    "full_audio_asset_id": "assets/audio_tts/nuclear/nuclear.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈnuː",
+        "cumulative_spelling": "nu",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈnuːkli",
+        "cumulative_spelling": "nucle",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈnuːkliər",
+        "cumulative_spelling": "nuclear",
+        "audio_asset_id": "assets/audio_tts/nuclear/nuclear.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/nuclear/nuclear.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "밤 바닷가: 흰 둥근 돔 건물과 회색 냉각탑 둘, 바다 건너 불 꺼진 도시와 전선탑 → 돔 속이 보이고 하늘색 물속 은색 막대 묶음 가운데 원자 그림이 돎 → 알 뭉치가 톡 둘로 갈라지고 냉각탑 위로 흰 김 → 전선을 타고 빛이 도시로 달려가 창문이 켜짐 (화면이 돔 속 원자와 켜진 도시로 다가감) → 발전소 핑크 윤곽 → 건물에서 돔 속 원자 그림까지 초록 막대 + \"원자력의\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "land",
+          "wire",
+          "pylon",
+          "cityd",
+          "city"
+        ],
+        "description_ko": "밤바다 건너 도시와 전선",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "land",
+          "wire",
+          "pylon",
+          "cityd",
+          "city",
+          "steam"
+        ],
+        "description_ko": "냉각탑 위 흰 김",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "land",
+          "wire",
+          "pylon",
+          "cityd",
+          "city",
+          "steam",
+          "plant",
+          "cut",
+          "atom",
+          "link"
+        ],
+        "description_ko": "바닷가 돔 건물 · 냉각탑과 돔 속 갈라진 원자",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12400,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "원자가 쪼개져 불을 켜는 원자력의!!!",
+    "anchor_group_id": "atom"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "nuclear",
+    "spelling_chunks": [
+      "nu",
+      "nucle",
+      "nuclear"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/nuclear/nuclear.master.svg",
+    "motionRecipePath": "motion_recipes/nuclear.motion.json",
+    "audioSpecPath": "assets/audio_tts/nuclear/nuclear.full.mp3",
+    "assetStatus": "generated"
+  }
+}

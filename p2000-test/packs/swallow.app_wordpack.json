@@ -1,0 +1,163 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.swallow.core.v1",
+  "word": "swallow",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "삼키다",
+    "accepted_meanings_ko": [
+      "삼키다",
+      "꿀꺽 삼키다",
+      "넘기다",
+      "들이켜다"
+    ],
+    "excluded_meanings_ko": [
+      "먹다",
+      "마시다",
+      "씹다",
+      "목이 막히다",
+      "물다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈswɑːloʊ",
+    "full_audio_asset_id": "assets/audio_tts/swallow/swallow.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈswɑː",
+        "cumulative_spelling": "swa",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈswɑːl",
+        "cumulative_spelling": "swal",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈswɑːloʊ",
+        "cumulative_spelling": "swallow",
+        "audio_asset_id": "assets/audio_tts/swallow/swallow.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/swallow/swallow.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "부엌 식탁, 소년 옆얼굴 · 펼친 손바닥 위 흰 알약 하나 · 물컵 → 알약을 입에 넣고 물을 한 모금 머금음 → 목이 반투명해져 목구멍 길이 보이고 목울대가 한 번 오르내리며 알약이 목구멍을 타고 천천히 아래로 → 입 · 목 · 내려가는 알약이 한 줄 (화면이 다가감) → 소년 목 핑크 → 입에서 목 안쪽 따라 초록 화살표 + \"삼키다\" → 알약 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "부엌 식탁과 물컵",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "cup"
+        ],
+        "description_ko": "목구멍 길이 보이는 소년",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "cup",
+          "boy",
+          "pill",
+          "link"
+        ],
+        "description_ko": "목구멍을 타고 내려간 알약",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12500,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "알약을 꿀꺽 삼키다!!!",
+    "anchor_group_id": "pill"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "swallow",
+    "spelling_chunks": [
+      "swa",
+      "swal",
+      "swallow"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/swallow/swallow.master.svg",
+    "motionRecipePath": "motion_recipes/swallow.motion.json",
+    "audioSpecPath": "assets/audio_tts/swallow/swallow.full.mp3",
+    "assetStatus": "generated"
+  }
+}

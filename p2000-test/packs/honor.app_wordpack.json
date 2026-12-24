@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.honor.core.v1",
+  "word": "honor",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "영광",
+    "accepted_meanings_ko": [
+      "영광",
+      "명예",
+      "영예",
+      "광영"
+    ],
+    "excluded_meanings_ko": [
+      "존경",
+      "명성",
+      "자부심",
+      "상",
+      "환영"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈɑːnər",
+    "full_audio_asset_id": "assets/audio_tts/honor/honor.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈɑː",
+        "cumulative_spelling": "ho",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈɑːn",
+        "cumulative_spelling": "hon",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈɑːnər",
+        "cumulative_spelling": "honor",
+        "audio_asset_id": "assets/audio_tts/honor/honor.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/honor/honor.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 공연장 맨 앞줄: 무대 위 은발 바이올리니스트가 연주를 마치고 인사 · 조명은 그 사람에게만 → 나를 가리키며 무대로 오라고 손짓 → 내 시점이 계단을 올라 무대 위로 → 거장이 손을 내밀고 내 손이 맞잡음 · 금빛 조명 원이 넓어져 거장과 나를 함께 감쌈 (화면이 다가감 · 노랑 집중선) → 거장이 고개를 살짝 숙이고 내 손이 꼭 잡음 → 조명 원 초록 윤곽 + \"영광\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "stairs"
+        ],
+        "description_ko": "공연장 무대와 계단",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "stairs",
+          "m_shake",
+          "cone",
+          "hand"
+        ],
+        "description_ko": "손을 내민 은발 바이올리니스트",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "stairs",
+          "m_shake",
+          "cone",
+          "hand",
+          "spot",
+          "link"
+        ],
+        "description_ko": "거장과 나를 함께 감싼 금빛 조명",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11250,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "거장과 함께 선 영광!!!",
+    "anchor_group_id": "spot"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "honor",
+    "spelling_chunks": [
+      "ho",
+      "hon",
+      "honor"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/honor/honor.master.svg",
+    "motionRecipePath": "motion_recipes/honor.motion.json",
+    "audioSpecPath": "assets/audio_tts/honor/honor.full.mp3",
+    "assetStatus": "generated"
+  }
+}

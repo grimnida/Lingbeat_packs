@@ -1,0 +1,164 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.aspect.core.v1",
+  "word": "aspect",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "측면",
+    "accepted_meanings_ko": [
+      "측면",
+      "면",
+      "양상",
+      "모습",
+      "관점"
+    ],
+    "excluded_meanings_ko": [
+      "옆면",
+      "표면",
+      "모양",
+      "부분",
+      "경치"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈæspekt",
+    "full_audio_asset_id": "assets/audio_tts/aspect/aspect.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈæs",
+        "cumulative_spelling": "as",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈæspe",
+        "cumulative_spelling": "aspe",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈæspekt",
+        "cumulative_spelling": "aspect",
+        "audio_asset_id": "assets/audio_tts/aspect/aspect.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/aspect/aspect.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 · 시장 과일 가게 진열대: 내 손이 새빨갛고 반짝이는 사과 한 알을 집어 듦 → 손가락으로 반 바퀴 천천히 돌림 → 빨간 쪽이 비켜나고 같은 사과의 연노랑에 갈색 점이 박힌 쪽이 앞으로 (화면이 노란 쪽으로 다가감) → 왼쪽 끝에 빨간 쪽이 살짝 · 앞은 노란 쪽 → 노란 쪽 초록 윤곽 + \"측면\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "stand"
+        ],
+        "description_ko": "과일 가게 진열대",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "stand"
+        ],
+        "description_ko": "과일 가게 진열대",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "stand",
+          "apple",
+          "link"
+        ],
+        "description_ko": "돌려 본 사과의 노란 쪽",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 9850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "같은 사과의 다른 측면!!!",
+    "anchor_group_id": "apple"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "aspect",
+    "spelling_chunks": [
+      "as",
+      "aspe",
+      "aspect"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/aspect/aspect.master.svg",
+    "motionRecipePath": "motion_recipes/aspect.motion.json",
+    "audioSpecPath": "assets/audio_tts/aspect/aspect.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.environment.core.v1",
+  "word": "environment",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "환경",
+    "accepted_meanings_ko": [
+      "환경",
+      "주위 환경",
+      "주변",
+      "서식지",
+      "생활 환경"
+    ],
+    "excluded_meanings_ko": [
+      "어항",
+      "기후",
+      "날씨",
+      "자연",
+      "장식"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ɪnˈvaɪrənmənt",
+    "full_audio_asset_id": "assets/audio_tts/environment/environment.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ɪn",
+        "cumulative_spelling": "en",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ɪnˈvaɪ",
+        "cumulative_spelling": "envi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ɪnˈvaɪrənmənt",
+        "cumulative_spelling": "environment",
+        "audio_asset_id": "assets/audio_tts/environment/environment.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/environment/environment.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈높이 · 책상 위 물만 담긴 빈 유리 어항 · 옆 물 봉지 속 주황 금붕어가 바닥에 힘없이 처짐 → 화면 아래 내 손이 어항 바닥에 모래와 돌을 깖 → 수초 세 포기를 심음 → 뚜껑 불을 켜자 어항 안이 따뜻하게 밝아지고 공기 방울이 오름 → 금붕어를 풀어 주자 수초 사이로 힘차게 헤엄침 → 어항 속 전체로 화면이 다가가 멈춤 (흰 집중선 · 어항 밖 회색) → 금붕어가 둘레를 한 바퀴 → 금붕어만 뺀 어항 속 둘레 도넛 모양 초록 윤곽 + \"환경\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "책상",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "fish"
+        ],
+        "description_ko": "헤엄치는 금붕어",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "fish",
+          "tank",
+          "glow",
+          "bubbles",
+          "link"
+        ],
+        "description_ko": "금붕어 둘레의 물 · 수초 · 돌 · 빛 · 방울 = 환경",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "금붕어를 둘러싼 환경!!!",
+    "anchor_group_id": "tank"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "environment",
+    "spelling_chunks": [
+      "en",
+      "envi",
+      "environment"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/environment/environment.master.svg",
+    "motionRecipePath": "motion_recipes/environment.motion.json",
+    "audioSpecPath": "assets/audio_tts/environment/environment.full.mp3",
+    "assetStatus": "generated"
+  }
+}

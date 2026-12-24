@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.proof.core.v1",
+  "word": "proof",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "proof.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/proof.motion.json",
+    "fallback_svg_path": "assets/images/proof/proof.master.svg",
+    "artboard": "proof",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/proof/proof.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/proof/proof.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/proof/proof.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/proof/proof.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "proof.app_wordpack.json",
+      "bytes": 4467,
+      "sha256": "1476c355e993519dbab13435e7c6468053fa3bc4bd6eec4131ff678c85f2e315"
+    }
+  ]
+}

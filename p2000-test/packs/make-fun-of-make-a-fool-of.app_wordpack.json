@@ -1,0 +1,165 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.make-fun-of-make-a-fool-of.core.v1",
+  "word": "make fun of",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "놀리다",
+    "accepted_meanings_ko": [
+      "놀리다",
+      "비웃다",
+      "조롱하다",
+      "웃음거리로 만들다",
+      "골리다",
+      "흉내 내며 놀리다"
+    ],
+    "excluded_meanings_ko": [
+      "칭찬하다",
+      "흉내 내다",
+      "장난치다",
+      "돌보다",
+      "사과하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "meɪk fʌn əv",
+    "full_audio_asset_id": "assets/audio_tts/make-fun-of-make-a-fool-of/make-fun-of-make-a-fool-of.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "meɪk",
+        "cumulative_spelling": "make",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "meɪk fʌn",
+        "cumulative_spelling": "make fun",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "meɪk fʌn əv",
+        "cumulative_spelling": "make fun of",
+        "audio_asset_id": "assets/audio_tts/make-fun-of-make-a-fool-of/make-fun-of-make-a-fool-of.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/make-fun-of-make-a-fool-of/make-fun-of-make-a-fool-of.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "옆에서 본 연못가, 10살 아이가 뜰채를 들고 연잎 위 개구리를 노려봄 → 뜰채를 휙 휘두르자 개구리는 옆 연잎으로 폴짝 · 아이는 헛손질로 진흙에 철퍼덕 엎어져 그물을 뒤집어씀 → 개구리가 앞발로 아이를 척 가리킴 → 개구리가 똑같이 철퍼덕 엎어지는 시늉을 한 뒤 배를 잡고 웃으며 혀를 메롱 → 아이가 진흙 묻은 얼굴을 들고 볼이 붉어짐 (주황 톱니) → 개구리 핑크 → 초록 화살표 + \"놀리다\" → 아이 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "연못가",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "pond"
+        ],
+        "description_ko": "진흙 묻은 얼굴이 붉어진 아이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "pond",
+          "kid",
+          "frog",
+          "link"
+        ],
+        "description_ko": "배를 잡고 웃으며 혀를 내민 개구리",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14400,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "넘어진 아이를 놀렸어!!!",
+    "anchor_group_id": "frog"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "make fun of",
+    "spelling_chunks": [
+      "make",
+      "make fun",
+      "make fun of"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/make-fun-of-make-a-fool-of/make-fun-of-make-a-fool-of.master.svg",
+    "motionRecipePath": "motion_recipes/make-fun-of-make-a-fool-of.motion.json",
+    "audioSpecPath": "assets/audio_tts/make-fun-of-make-a-fool-of/make-fun-of-make-a-fool-of.full.mp3",
+    "assetStatus": "generated"
+  }
+}

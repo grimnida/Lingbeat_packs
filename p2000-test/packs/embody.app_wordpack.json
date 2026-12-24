@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.embody.core.v1",
+  "word": "embody",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "구현하다",
+    "accepted_meanings_ko": [
+      "구현하다",
+      "구체화하다",
+      "형상화하다",
+      "담다",
+      "상징하다",
+      "체현하다"
+    ],
+    "excluded_meanings_ko": [
+      "짓다",
+      "베끼다",
+      "나타내다",
+      "설계하다",
+      "변형시키다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ɪmˈbɑːdi",
+    "full_audio_asset_id": "assets/audio_tts/embody/embody.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ɪm",
+        "cumulative_spelling": "em",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ɪmˈbɑː",
+        "cumulative_spelling": "embo",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ɪmˈbɑːdi",
+        "cumulative_spelling": "embody",
+        "audio_asset_id": "assets/audio_tts/embody/embody.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/embody/embody.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 방바닥: 벽에 파란 크레용 로봇 그림 · 바닥에 빈 골판지 상자 두 개 → 내 손이 그림을 떼어 상자 위로 기울임 → 그림 속 로봇 선이 떠올라 상자 안으로 흘러 들어가고 상자가 부풀며 집게 팔 · 둥근 눈이 돋음 → 가슴 별이 돋는 순간 (화면이 다가감) → 종이엔 흐린 선 자국 · 바닥엔 그림 그대로의 로봇 → 로봇 핑크 → 초록 화살표 + \"구현하다\" → 흐린 선 자국 종이 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "방바닥",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "paper",
+          "hand"
+        ],
+        "description_ko": "흐린 선 자국만 남은 종이를 든 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "paper",
+          "hand",
+          "robot",
+          "link"
+        ],
+        "description_ko": "그림 그대로 만들어진 골판지 로봇",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12500,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "생각을 몸으로 구현했어!!!",
+    "anchor_group_id": "robot"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "embody",
+    "spelling_chunks": [
+      "em",
+      "embo",
+      "embody"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/embody/embody.master.svg",
+    "motionRecipePath": "motion_recipes/embody.motion.json",
+    "audioSpecPath": "assets/audio_tts/embody/embody.full.mp3",
+    "assetStatus": "generated"
+  }
+}

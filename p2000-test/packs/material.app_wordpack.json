@@ -1,0 +1,171 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.material.core.v1",
+  "word": "material",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "재료",
+    "accepted_meanings_ko": [
+      "재료",
+      "원료",
+      "자료",
+      "소재",
+      "물질"
+    ],
+    "excluded_meanings_ko": [
+      "도구",
+      "제품",
+      "성분",
+      "흙",
+      "자원"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "məˈtɪriəl",
+    "full_audio_asset_id": "assets/audio_tts/material/material.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "mə",
+        "cumulative_spelling": "ma",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "məˈtɪ",
+        "cumulative_spelling": "mate",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "məˈtɪriəl",
+        "cumulative_spelling": "material",
+        "audio_asset_id": "assets/audio_tts/material/material.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/material/material.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 도자기 공방 작업대: 빈 물레 · 벽에 컵 그림 → 내 손이 흙 덩이 · 물 그릇 · 유약 병을 하나씩 툭 모음 → 흙을 떼어 물레 가운데 탁 올리고 물을 끼얹음 → 두 손 사이에서 흙이 컵 모양으로 쑥 솟음 (화면이 다가감) → 유약 바른 하늘색 컵 완성 → 남은 흙 · 물 · 유약 초록 윤곽 + \"재료\" (컵은 회색) → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "sketch",
+          "wheel"
+        ],
+        "description_ko": "공방 벽 컵 그림 · 물레",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "sketch",
+          "wheel",
+          "cup"
+        ],
+        "description_ko": "완성된 하늘색 컵",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "sketch",
+          "wheel",
+          "cup",
+          "lump",
+          "bowl",
+          "jar",
+          "link"
+        ],
+        "description_ko": "작업대 위 흙 · 물 · 유약 — 컵을 만든 재료",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12250,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "컵을 만든 재료!!!",
+    "anchor_group_id": "lump"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "material",
+    "spelling_chunks": [
+      "ma",
+      "mate",
+      "material"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/material/material.master.svg",
+    "motionRecipePath": "motion_recipes/material.motion.json",
+    "audioSpecPath": "assets/audio_tts/material/material.full.mp3",
+    "assetStatus": "generated"
+  }
+}

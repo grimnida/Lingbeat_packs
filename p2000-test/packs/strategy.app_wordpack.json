@@ -1,0 +1,183 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.strategy.core.v1",
+  "word": "strategy",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "전략",
+    "accepted_meanings_ko": [
+      "전략",
+      "작전",
+      "전술",
+      "방책",
+      "책략"
+    ],
+    "excluded_meanings_ko": [
+      "계획",
+      "속임수",
+      "협동",
+      "방법",
+      "목표"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈstrætədʒi",
+    "full_audio_asset_id": "assets/audio_tts/strategy/strategy.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈstræ",
+        "cumulative_spelling": "stra",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈstrætə",
+        "cumulative_spelling": "strate",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈstrætədʒi",
+        "cumulative_spelling": "strategy",
+        "audio_asset_id": "assets/audio_tts/strategy/strategy.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/strategy/strategy.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "소풍 돗자리 옆 풀밭 — 개미보다 훨씬 큰 세모 수박 조각 · 개미들이 그냥 밀어 보지만 꿈쩍 않음 → 빨간 군모 장군 개미가 잎 지도 (수박 그림) 위 앞 · 왼 · 오른 세 갈래 화살표를 지휘봉으로 하나씩 짚음 → 개미 무리가 세 줄로 갈라져 수박 세 귀퉁이로 → 앞 무리가 밑을 파고 모두 들어 올림 → 수박이 번쩍 떠올라 개미 길로 (화면이 잎 지도와 들린 수박으로 다가감) → 잎 지도 + 들린 수박 초록 윤곽 + 위에 \"전략\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "mat",
+          "gen"
+        ],
+        "description_ko": "소풍 돗자리 옆 풀밭 · 장군 개미",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "mat",
+          "gen",
+          "l0",
+          "l1",
+          "l2",
+          "l3",
+          "l4",
+          "l5"
+        ],
+        "description_ko": "세 무리에 들린 수박 조각",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "mat",
+          "gen",
+          "l0",
+          "l1",
+          "l2",
+          "l3",
+          "l4",
+          "l5",
+          "mel",
+          "leaf",
+          "ar0",
+          "ar1",
+          "ar2",
+          "link"
+        ],
+        "description_ko": "세 갈래 화살표를 그린 잎 지도",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11650,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "작전대로 해낸 전략!!!",
+    "anchor_group_id": "leaf"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "strategy",
+    "spelling_chunks": [
+      "stra",
+      "strate",
+      "strategy"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/strategy/strategy.master.svg",
+    "motionRecipePath": "motion_recipes/strategy.motion.json",
+    "audioSpecPath": "assets/audio_tts/strategy/strategy.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.casual.core.v1",
+  "word": "casual",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "격식 없는",
+    "accepted_meanings_ko": [
+      "격식 없는",
+      "평상시의",
+      "캐주얼한",
+      "격식을 차리지 않는",
+      "허물없는"
+    ],
+    "excluded_meanings_ko": [
+      "격식 있는",
+      "게으른",
+      "편안한",
+      "비싼",
+      "예의 바른"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈkæʒuəl",
+    "full_audio_asset_id": "assets/audio_tts/casual/casual.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈkæ",
+        "cumulative_spelling": "ca",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈkæʒu",
+        "cumulative_spelling": "casu",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈkæʒuəl",
+        "cumulative_spelling": "casual",
+        "audio_asset_id": "assets/audio_tts/casual/casual.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/casual/casual.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "궁전 큰 방, 빨간 망토와 왕관 차림의 왕이 높은 왕좌에 꼿꼿이 앉아 있고 신하들이 뻣뻣하게 줄지어 섬 → 왕이 왕관을 쿠션에 내려놓고 망토 끈을 풂 → 망토가 떨어짐 → 후드티 · 반바지 · 슬리퍼 차림의 왕이 왕좌 아래 계단에 털썩 앉고 신하들도 둥글게 바닥에 앉아 웃으며 이야기함 (화면이 다가감) → 후드티 왕 핑크 + 초록 막대 + \"격식 없는\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "throne",
+          "kingf",
+          "cstand"
+        ],
+        "description_ko": "왕좌의 망토 · 왕관 왕과 뻣뻣한 신하들",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "throne",
+          "kingu",
+          "crown",
+          "cstand"
+        ],
+        "description_ko": "왕관을 내려놓고 망토 끈을 푸는 왕",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "throne",
+          "crown",
+          "cloak",
+          "kingh",
+          "csit",
+          "link"
+        ],
+        "description_ko": "후드티 차림으로 계단에 앉은 왕과 둥글게 앉은 신하들",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "왕도 오늘은 격식 없는 차림!!!",
+    "anchor_group_id": "kingh"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "casual",
+    "spelling_chunks": [
+      "ca",
+      "casu",
+      "casual"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/casual/casual.master.svg",
+    "motionRecipePath": "motion_recipes/casual.motion.json",
+    "audioSpecPath": "assets/audio_tts/casual/casual.full.mp3",
+    "assetStatus": "generated"
+  }
+}

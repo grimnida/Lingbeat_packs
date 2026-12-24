@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.district.core.v1",
+  "word": "district",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "지역",
+    "accepted_meanings_ko": [
+      "지역",
+      "구역",
+      "지구",
+      "지방",
+      "동네"
+    ],
+    "excluded_meanings_ko": [
+      "마을",
+      "경계",
+      "지도",
+      "섬",
+      "도시"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈdɪstrɪkt",
+    "full_audio_asset_id": "assets/audio_tts/district/district.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈdɪs",
+        "cumulative_spelling": "dis",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈdɪstrɪ",
+        "cumulative_spelling": "distri",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈdɪstrɪkt",
+        "cumulative_spelling": "district",
+        "audio_asset_id": "assets/audio_tts/district/district.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/district/district.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "회색 콘크리트 빌딩 사이 큰길 · 차가 지나감 → 앞쪽 길 바닥에 벽돌색 띠와 낮은 차단 기둥 줄이 다가옴 → 띠를 넘는 순간 양쪽이 흰 칠 나무집 · 빨간 박공 지붕 · 돌길로 바뀜 (차 없음) → 뒤돌아보면 띠 밖은 여전히 회색 빌딩 → 화면이 솟아 내려다봄: 회색 빌딩들 한가운데 흰 나무집 구역이 벽돌색 띠로 한 바퀴 둘러싸임 (흰 집중선 · 둘레 회색) → 띠 안 구역 초록 윤곽 + \"지역\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "g_l",
+          "g_r",
+          "car"
+        ],
+        "description_ko": "회색 빌딩 거리",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "road",
+          "h0",
+          "h1",
+          "h2",
+          "h3"
+        ],
+        "description_ko": "띠 너머 흰 나무집 · 돌길",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "bird",
+          "link"
+        ],
+        "description_ko": "회색 도시 한가운데 띠로 둘러싸인 흰 집 구역",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10050,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "띠로 묶인 한 지역!!!",
+    "anchor_group_id": "bird"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "district",
+    "spelling_chunks": [
+      "dis",
+      "distri",
+      "district"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/district/district.master.svg",
+    "motionRecipePath": "motion_recipes/district.motion.json",
+    "audioSpecPath": "assets/audio_tts/district/district.full.mp3",
+    "assetStatus": "generated"
+  }
+}

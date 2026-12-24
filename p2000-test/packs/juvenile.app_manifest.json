@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.juvenile.core.v1",
+  "word": "juvenile",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "juvenile.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/juvenile.motion.json",
+    "fallback_svg_path": "assets/images/juvenile/juvenile.master.svg",
+    "artboard": "juvenile",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/juvenile/juvenile.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/juvenile/juvenile.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/juvenile/juvenile.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/juvenile/juvenile.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "juvenile.app_wordpack.json",
+      "bytes": 5134,
+      "sha256": "f9aebb1ae14d02af190dba54805c2ff15edb8e6122661131338eb8b0bd9c388b"
+    }
+  ]
+}

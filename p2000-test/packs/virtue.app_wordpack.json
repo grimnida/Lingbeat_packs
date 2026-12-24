@@ -1,0 +1,176 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.virtue.core.v1",
+  "word": "virtue",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "미덕",
+    "accepted_meanings_ko": [
+      "미덕",
+      "덕",
+      "선행",
+      "좋은 성품",
+      "선한 마음"
+    ],
+    "excluded_meanings_ko": [
+      "보상",
+      "재능",
+      "재산",
+      "예의",
+      "에너지"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈvɜːrtʃuː",
+    "full_audio_asset_id": "assets/audio_tts/virtue/virtue.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈvɜːr",
+        "cumulative_spelling": "vir",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈvɜːrtʃ",
+        "cumulative_spelling": "virt",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈvɜːrtʃuː",
+        "cumulative_spelling": "virtue",
+        "audio_asset_id": "assets/audio_tts/virtue/virtue.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/virtue/virtue.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "버스 안: 교복 학생이 앉아 있고 앞에 아저씨가 섬 → 아저씨 주머니에서 지갑이 떨어지자 학생이 주워 두 손으로 돌려줌 (가슴에 작은 노란 빛이 톡) → 지팡이 할머니가 타자 벌떡 일어나 자리를 내줌 (빛이 커짐) → 할머니의 주황 장바구니를 대신 들고 섬 (빛이 주먹만 하게) → 학생 상반신으로 화면이 다가감 (노란 집중선 · 반짝임) → 아저씨 · 할머니 · 학생이 한 화면 → 가슴의 빛 초록 윤곽 + \"미덕\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bus",
+          "floor",
+          "gma",
+          "man"
+        ],
+        "description_ko": "버스 안의 아저씨와 앉은 할머니",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bus",
+          "floor",
+          "gma",
+          "man",
+          "wallet"
+        ],
+        "description_ko": "아저씨 손의 지갑",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "bus",
+          "floor",
+          "gma",
+          "man",
+          "wallet",
+          "stu",
+          "glow",
+          "link"
+        ],
+        "description_ko": "장바구니를 든 학생과 가슴의 노란 빛",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "좋은 행동은 미덕!!!",
+    "anchor_group_id": "glow"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "virtue",
+    "spelling_chunks": [
+      "vir",
+      "virt",
+      "virtue"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/virtue/virtue.master.svg",
+    "motionRecipePath": "motion_recipes/virtue.motion.json",
+    "audioSpecPath": "assets/audio_tts/virtue/virtue.full.mp3",
+    "assetStatus": "generated"
+  }
+}

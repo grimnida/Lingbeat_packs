@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.scope.core.v1",
+  "word": "scope",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "범위",
+    "accepted_meanings_ko": [
+      "범위",
+      "폭",
+      "넓이",
+      "미치는 범위"
+    ],
+    "excluded_meanings_ko": [
+      "지역",
+      "한계",
+      "빛",
+      "경계",
+      "원"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "skoʊp",
+    "full_audio_asset_id": "assets/audio_tts/scope/scope.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "s",
+        "cumulative_spelling": "s",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "skoʊ",
+        "cumulative_spelling": "sco",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "skoʊp",
+        "cumulative_spelling": "scope",
+        "audio_asset_id": "assets/audio_tts/scope/scope.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/scope/scope.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "위에서 비스듬히 본 흑백 흙 운동장 가운데에 사람 열 배 크기의 나무 컴퍼스가 꽂혀 있음 → 다리를 좁게 벌린 채 한 바퀴 돌아 작은 동그라미 · 그 안의 벤치만 색이 들어옴 → 다리가 크게 벌어져 다시 천천히 한 바퀴 · 동그라미가 넓어져 벤치 · 그네 · 축구 골대까지 색 (선이 닫히는 순간 화면이 다가감) · 원 밖 농구대는 흑백 그대로 → 원 안 전체 초록 윤곽 + \"범위\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "hoop"
+        ],
+        "description_ko": "흑백 운동장과 원 밖 농구대",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "hoop",
+          "cmpw"
+        ],
+        "description_ko": "운동장 가운데 큰 나무 컴퍼스",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "hoop",
+          "cmpw",
+          "disc_s",
+          "disc_b",
+          "ring_b",
+          "bench",
+          "swing",
+          "goal",
+          "link"
+        ],
+        "description_ko": "컴퍼스가 그린 큰 원 — 안만 색이 든 벤치 · 그네 · 골대",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10450,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "원이 그린 범위!!!",
+    "anchor_group_id": "disc_b"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "scope",
+    "spelling_chunks": [
+      "s",
+      "sco",
+      "scope"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/scope/scope.master.svg",
+    "motionRecipePath": "motion_recipes/scope.motion.json",
+    "audioSpecPath": "assets/audio_tts/scope/scope.full.mp3",
+    "assetStatus": "generated"
+  }
+}

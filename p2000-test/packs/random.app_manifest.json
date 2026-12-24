@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.random.core.v1",
+  "word": "random",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "random.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/random.motion.json",
+    "fallback_svg_path": "assets/images/random/random.master.svg",
+    "artboard": "random",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/random/random.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/random/random.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/random/random.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/random/random.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "random.app_wordpack.json",
+      "bytes": 4825,
+      "sha256": "7f9ccad9d6fcfc17b9790401ef7b10bada0d6fc0cdd6503ea01ce5a2e02620ae"
+    }
+  ]
+}

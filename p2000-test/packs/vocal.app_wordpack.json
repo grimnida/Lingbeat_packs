@@ -1,0 +1,188 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.vocal.core.v1",
+  "word": "vocal",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "목소리의",
+    "accepted_meanings_ko": [
+      "목소리의",
+      "발성의",
+      "음성의",
+      "노래의",
+      "보컬의"
+    ],
+    "excluded_meanings_ko": [
+      "노래하다",
+      "시끄러운",
+      "음악의",
+      "조용한",
+      "악기의"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈvoʊkəl",
+    "full_audio_asset_id": "assets/audio_tts/vocal/vocal.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈvoʊ",
+        "cumulative_spelling": "vo",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈvoʊk",
+        "cumulative_spelling": "voc",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈvoʊkəl",
+        "cumulative_spelling": "vocal",
+        "audio_asset_id": "assets/audio_tts/vocal/vocal.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/vocal/vocal.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "작은 공연 무대, 기타 · 건반 · 드럼이 연주하며 회색 각진 음표가 나옴, 가운데 마이크 앞 가수는 입을 다묾 → 세 연주자가 동시에 손을 떼고 회색 음표가 끊김 → 가수가 숨을 들이쉬고 목에 손을 대고 입을 엶 → 목이 잘게 떨리는 보라 물결, 입 밖으로 보라 둥근 음표 줄이 길게 흘러나와 무대를 채움 · 악기는 가만히 → 떨리는 목 · 벌린 입 · 보라 음표 (흰 선) → 목에서 입 밖으로 이어진 보라 물결 핑크 윤곽 → 아래 초록 막대 + \"목소리의\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "floor",
+          "gt",
+          "kb",
+          "dr",
+          "mic"
+        ],
+        "description_ko": "무대와 멈춘 연주자들",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "floor",
+          "gt",
+          "kb",
+          "dr",
+          "mic",
+          "si"
+        ],
+        "description_ko": "마이크 앞 가수",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "floor",
+          "gt",
+          "kb",
+          "dr",
+          "mic",
+          "si",
+          "wave",
+          "np0",
+          "np1",
+          "np2",
+          "np3",
+          "np4",
+          "np5",
+          "np6",
+          "np7",
+          "np8",
+          "np9",
+          "link"
+        ],
+        "description_ko": "목에서 입으로 나오는 보라 소리 줄 — 목소리",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13700,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "목에서 나오는 소리, 목소리의!!!",
+    "anchor_group_id": "wave"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "vocal",
+    "spelling_chunks": [
+      "vo",
+      "voc",
+      "vocal"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/vocal/vocal.master.svg",
+    "motionRecipePath": "motion_recipes/vocal.motion.json",
+    "audioSpecPath": "assets/audio_tts/vocal/vocal.full.mp3",
+    "assetStatus": "generated"
+  }
+}

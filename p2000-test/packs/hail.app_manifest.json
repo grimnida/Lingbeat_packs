@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.hail.core.v1",
+  "word": "hail",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "hail.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/hail.motion.json",
+    "fallback_svg_path": "assets/images/hail/hail.master.svg",
+    "artboard": "hail",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/hail/hail.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/hail/hail.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/hail/hail.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/hail/hail.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "hail.app_wordpack.json",
+      "bytes": 4952,
+      "sha256": "85256b7fdd719967f343f8eebbbaa433d34061219918d9f5f4bd58d0b1b8b312"
+    }
+  ]
+}

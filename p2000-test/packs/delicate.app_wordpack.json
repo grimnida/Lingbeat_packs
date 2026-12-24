@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.delicate.core.v1",
+  "word": "delicate",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "연약한",
+    "accepted_meanings_ko": [
+      "연약한",
+      "여린",
+      "섬세한",
+      "약한",
+      "부서지기 쉬운"
+    ],
+    "excluded_meanings_ko": [
+      "작은",
+      "조심스러운",
+      "식물",
+      "아름다운",
+      "무거운"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈdelɪkət",
+    "full_audio_asset_id": "assets/audio_tts/delicate/delicate.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈde",
+        "cumulative_spelling": "de",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈdelɪ",
+        "cumulative_spelling": "deli",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈdelɪkət",
+        "cumulative_spelling": "delicate",
+        "audio_asset_id": "assets/audio_tts/delicate/delicate.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/delicate/delicate.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 베란다: 검은 모종 판에 실처럼 가는 새싹 한 포기 · 옆에 빈 토분 → 내 엄지와 검지가 줄기를 살짝 집음 → 줄기가 휘청 꺾일 듯 휨 → 떡잎 하나가 접힘 → 손가락이 화들짝 떨어짐 → 숟가락으로 흙째 살살 떠서 토분에 내려놓음 → 떡잎이 다시 펴짐 → 가는 줄기와 떡잎 둘이 크게 (흰 집중선 · 멈춤) → 새싹 핑크 → 옆에 흙에서 떡잎 높이로 초록 막대 + \"연약한\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "tray"
+        ],
+        "description_ko": "베란다의 모종 판",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "tray",
+          "pot"
+        ],
+        "description_ko": "빈 토분",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "tray",
+          "pot",
+          "sprout",
+          "link"
+        ],
+        "description_ko": "실처럼 가는 새싹",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "살짝만 닿아도 꺾일 듯 연약한 새싹!!!",
+    "anchor_group_id": "sprout"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "delicate",
+    "spelling_chunks": [
+      "de",
+      "deli",
+      "delicate"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/delicate/delicate.master.svg",
+    "motionRecipePath": "motion_recipes/delicate.motion.json",
+    "audioSpecPath": "assets/audio_tts/delicate/delicate.full.mp3",
+    "assetStatus": "generated"
+  }
+}

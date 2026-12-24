@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.pros-and-cons.core.v1",
+  "word": "pros and cons",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "장단점",
+    "accepted_meanings_ko": [
+      "장단점",
+      "찬반양론",
+      "좋은 점과 나쁜 점",
+      "장점과 단점",
+      "득실"
+    ],
+    "excluded_meanings_ko": [
+      "장점",
+      "선택",
+      "비교",
+      "균형",
+      "토론"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˌproʊz ən ˈkɑːnz",
+    "full_audio_asset_id": "assets/audio_tts/pros-and-cons/pros-and-cons.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "proʊz",
+        "cumulative_spelling": "pros",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "proʊz ən",
+        "cumulative_spelling": "pros and",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˌproʊz ən ˈkɑːnz",
+        "cumulative_spelling": "pros and cons",
+        "audio_asset_id": "assets/audio_tts/pros-and-cons/pros-and-cons.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/pros-and-cons/pros-and-cons.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 내 방 책상: 가운데 크림색 강아지 사진 카드 · 책상 한가운데 세로 연필 선 · 손 옆에 뒤집힌 그림 카드 6장 → 내 손이 한 장씩 뒤집어 나눔 — 산책 · 꼬리 흔들며 반김 · 함께 낮잠 (연노랑, 선 왼쪽) / 물어뜯긴 운동화 · 소파 위 털 뭉치 · 비에 젖은 산책 (남회색, 오른쪽) → 3 · 3 → 강아지 카드를 가운데 두고 밝은 줄과 어두운 줄이 한 화면 (흰 집중선 · 나머지 회색) → 두 손을 양쪽 줄 아래에 하나씩 (고르지 않음) → 두 줄 초록 윤곽 + \"장단점\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "내 책상 · 연필 선",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "dog"
+        ],
+        "description_ko": "강아지 사진 카드",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "dog",
+          "card_walk",
+          "card_wag",
+          "card_shoe",
+          "card_hair",
+          "card_nap",
+          "card_rain",
+          "link"
+        ],
+        "description_ko": "왼쪽 좋은 점 카드 셋 · 오른쪽 나쁜 점 카드 셋 — 장단점",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "강아지 키우기의 장단점!!!",
+    "anchor_group_id": "card_walk"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "pros and cons",
+    "spelling_chunks": [
+      "pros",
+      "pros and",
+      "pros and cons"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/pros-and-cons/pros-and-cons.master.svg",
+    "motionRecipePath": "motion_recipes/pros-and-cons.motion.json",
+    "audioSpecPath": "assets/audio_tts/pros-and-cons/pros-and-cons.full.mp3",
+    "assetStatus": "generated"
+  }
+}

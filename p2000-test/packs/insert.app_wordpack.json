@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.insert.core.v1",
+  "word": "insert",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "끼워 넣다",
+    "accepted_meanings_ko": [
+      "끼워 넣다",
+      "끼우다",
+      "넣다",
+      "삽입하다",
+      "꽂다",
+      "집어넣다"
+    ],
+    "excluded_meanings_ko": [
+      "밀다",
+      "충전하다",
+      "붙이다",
+      "열다",
+      "고치다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ɪnˈsɜːrt",
+    "full_audio_asset_id": "assets/audio_tts/insert/insert.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ɪn",
+        "cumulative_spelling": "in",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ɪnˈsɜːr",
+        "cumulative_spelling": "inser",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ɪnˈsɜːrt",
+        "cumulative_spelling": "insert",
+        "audio_asset_id": "assets/audio_tts/insert/insert.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/insert/insert.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 책상: 흰 TV 리모컨이 뒤집혀 있고 빈 건전지 칸 (홈 둘 · 끝에 스프링), 옆에 AA 건전지 둘 → 내 오른손 (연보라 소매) 이 하나를 집어 스프링에 비스듬히 댐 → 엄지로 눌러 홈 안으로 쏙 딸깍 → 둘째 건전지도 옆 홈 스프링에 대고 꾹 눌러 딸깍, 두 건전지가 칸에 딱 맞음 (화면이 다가감) → 손이 살짝 떨어짐 → 내 손 핑크 → 초록 화살표 + \"끼워 넣다\" → 칸 안 건전지 둘 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "remote"
+        ],
+        "description_ko": "책상 위 뒤집힌 리모컨의 빈 건전지 칸",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "remote",
+          "hand"
+        ],
+        "description_ko": "건전지를 누르는 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "remote",
+          "hand",
+          "bat1",
+          "bat2",
+          "link"
+        ],
+        "description_ko": "칸 안에 딱 맞게 들어간 건전지 두 개",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14300,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "건전지를 끼워 넣었어!!!",
+    "anchor_group_id": "bat2"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "insert",
+    "spelling_chunks": [
+      "in",
+      "inser",
+      "insert"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/insert/insert.master.svg",
+    "motionRecipePath": "motion_recipes/insert.motion.json",
+    "audioSpecPath": "assets/audio_tts/insert/insert.full.mp3",
+    "assetStatus": "generated"
+  }
+}

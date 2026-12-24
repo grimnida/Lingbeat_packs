@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.superficial.core.v1",
+  "word": "superficial",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "피상적인",
+    "accepted_meanings_ko": [
+      "피상적인",
+      "겉핥기의",
+      "표면적인",
+      "얄팍한",
+      "겉만 보는"
+    ],
+    "excluded_meanings_ko": [
+      "일시적인",
+      "부주의한",
+      "숨겨진",
+      "가짜의",
+      "깨끗한"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˌsuːpərˈfɪʃəl",
+    "full_audio_asset_id": "assets/audio_tts/superficial/superficial.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˌsuː",
+        "cumulative_spelling": "su",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˌsuːpər",
+        "cumulative_spelling": "super",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˌsuːpərˈfɪʃəl",
+        "cumulative_spelling": "superficial",
+        "audio_asset_id": "assets/audio_tts/superficial/superficial.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/superficial/superficial.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "바다: 수면 위 작은 흰 얼음 봉우리 위에서 노랑 앞치마 청소부가 걸레로 반짝반짝 닦고 빨간 리본까지 붙임 → 카메라가 물속으로 내려가니 봉우리의 수십 배 되는 시커먼 회청색 덩어리 (흙 · 돌 박힘) → 수면을 사이에 두고 꼭대기와 거대한 덩어리가 한 화면 (청소부는 여전히 꼭대기만 닦음) → 꼭대기 핑크 윤곽 → 꼭대기에서 물속 덩어리까지 초록 막대 + \"피상적인\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "surf"
+        ],
+        "description_ko": "바다 수면",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "surf",
+          "tip",
+          "ribbon",
+          "cleaner"
+        ],
+        "description_ko": "닦은 얼음 봉우리 · 리본 · 청소부",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "surf",
+          "tip",
+          "ribbon",
+          "cleaner",
+          "body",
+          "link"
+        ],
+        "description_ko": "물속의 거대한 얼음 덩어리",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11400,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "겉만 닦는 피상적인!!!",
+    "anchor_group_id": "body"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "superficial",
+    "spelling_chunks": [
+      "su",
+      "super",
+      "superficial"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/superficial/superficial.master.svg",
+    "motionRecipePath": "motion_recipes/superficial.motion.json",
+    "audioSpecPath": "assets/audio_tts/superficial/superficial.full.mp3",
+    "assetStatus": "generated"
+  }
+}

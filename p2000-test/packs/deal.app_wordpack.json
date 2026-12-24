@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.deal.core.v1",
+  "word": "deal",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "거래",
+    "accepted_meanings_ko": [
+      "거래",
+      "흥정",
+      "매매",
+      "협상",
+      "거래 성립"
+    ],
+    "excluded_meanings_ko": [
+      "사다",
+      "팔다",
+      "교환",
+      "합의",
+      "선물"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "diːl",
+    "full_audio_asset_id": "assets/audio_tts/deal/deal.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "d",
+        "cumulative_spelling": "d",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "diː",
+        "cumulative_spelling": "dea",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "diːl",
+        "cumulative_spelling": "deal",
+        "audio_asset_id": "assets/audio_tts/deal/deal.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/deal/deal.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 벼룩시장 나무 가판대, 갈색 조끼 아저씨 앞에 흰 · 파랑 운동화 한 켤레 · 내 왼손에 연보라 지폐 두 장 → 아저씨가 손가락 셋 · 내 오른손은 둘을 펴 보임 → 아저씨가 생각하다 끄덕이며 손을 내밂 → 두 손이 천천히 맞잡고 지폐는 아저씨 쪽 · 운동화는 내 쪽으로 건너옴 (화면이 다가감) → 손은 맞잡은 채 → 맞잡은 손 + 운동화 + 지폐 한 덩어리 초록 윤곽 + \"거래\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "sel2"
+        ],
+        "description_ko": "가판대의 아저씨",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "sel2",
+          "bills"
+        ],
+        "description_ko": "아저씨 앞으로 건너간 지폐",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "sel2",
+          "bills",
+          "shake",
+          "shoes",
+          "link"
+        ],
+        "description_ko": "맞잡은 두 손과 내 쪽으로 온 운동화",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11050,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "악수로 거래 성립!!!",
+    "anchor_group_id": "shake"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "deal",
+    "spelling_chunks": [
+      "d",
+      "dea",
+      "deal"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/deal/deal.master.svg",
+    "motionRecipePath": "motion_recipes/deal.motion.json",
+    "audioSpecPath": "assets/audio_tts/deal/deal.full.mp3",
+    "assetStatus": "generated"
+  }
+}

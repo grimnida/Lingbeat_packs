@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.vice.core.v1",
+  "word": "vice",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "악덕",
+    "accepted_meanings_ko": [
+      "악덕",
+      "악",
+      "나쁜 버릇",
+      "악습",
+      "결점",
+      "부도덕"
+    ],
+    "excluded_meanings_ko": [
+      "범죄",
+      "미덕",
+      "습관",
+      "유혹",
+      "실수"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "vaɪs",
+    "full_audio_asset_id": "assets/audio_tts/vice/vice.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "v",
+        "cumulative_spelling": "v",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "vaɪ",
+        "cumulative_spelling": "vi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "vaɪs",
+        "cumulative_spelling": "vice",
+        "audio_asset_id": "assets/audio_tts/vice/vice.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/vice/vice.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "놀이 매트 위 아이 넷이 장난감을 하나씩 들고 놂 · 가운데 장난감 바구니 → 빨간 옷 아이가 눈을 가늘게 뜨고 입꼬리를 올림 (작은 주황 톱니) → 그 아이가 바구니 장난감과 친구들 손의 장난감까지 쓸어 담아 품에 산더미로 끌어안음 · 친구 셋은 빈손 · 어깨 처짐 → 화면이 아이로 다가감 (주황 톱니) → 산더미를 끌어안은 아이 초록 윤곽 + \"악덕\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "basket_e"
+        ],
+        "description_ko": "빈 바구니와 매트",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "basket_e",
+          "fr_empty"
+        ],
+        "description_ko": "빈손으로 어깨가 처진 친구 셋",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "basket_e",
+          "fr_empty",
+          "hoard",
+          "link"
+        ],
+        "description_ko": "장난감을 혼자 다 끌어안은 아이 — 악덕",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10450,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "욕심이 바로 악덕!!!",
+    "anchor_group_id": "hoard"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "vice",
+    "spelling_chunks": [
+      "v",
+      "vi",
+      "vice"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/vice/vice.master.svg",
+    "motionRecipePath": "motion_recipes/vice.motion.json",
+    "audioSpecPath": "assets/audio_tts/vice/vice.full.mp3",
+    "assetStatus": "generated"
+  }
+}

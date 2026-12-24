@@ -1,0 +1,176 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.lifespan.core.v1",
+  "word": "lifespan",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "수명",
+    "accepted_meanings_ko": [
+      "수명",
+      "일생",
+      "평생",
+      "존속 기간",
+      "사용 수명",
+      "기대 수명"
+    ],
+    "excluded_meanings_ko": [
+      "나이",
+      "거리",
+      "속도",
+      "밝기",
+      "마감 기한"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈlaɪfspæn",
+    "full_audio_asset_id": "assets/audio_tts/lifespan/lifespan.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈlaɪf",
+        "cumulative_spelling": "life",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈlaɪfs",
+        "cumulative_spelling": "lifes",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈlaɪfspæn",
+        "cumulative_spelling": "lifespan",
+        "audio_asset_id": "assets/audio_tts/lifespan/lifespan.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/lifespan/lifespan.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "정면 선반: 위 줄 둥근 옛 전구 · 아래 줄 LED 전구 (둘 다 꺼짐) · 전구마다 오른쪽으로 12칸 빈 띠 · 왼쪽 끝에 작은 일력 → 손이 스위치를 눌러 둘 다 켜짐 → 일력이 한 장 넘어갈 때마다 두 띠가 한 칸씩 참 · 3칸째에 옛 전구가 꺼지고 유리가 그을림 → 아래 띠만 계속 자라 12칸까지 · LED 도 조용히 꺼짐 → 3칸 띠와 12칸 띠가 위아래로 (화면이 다가감) → 아래 12칸 띠 초록 윤곽 + \"수명\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "shelf",
+          "cal",
+          "hand"
+        ],
+        "description_ko": "선반 · 일력 · 스위치",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "shelf",
+          "cal",
+          "hand",
+          "oldoff",
+          "barU"
+        ],
+        "description_ko": "꺼진 옛 전구와 3칸 띠",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "shelf",
+          "cal",
+          "hand",
+          "oldoff",
+          "barU",
+          "ledoff",
+          "barL",
+          "link"
+        ],
+        "description_ko": "켜짐부터 꺼짐까지 12칸 띠 — LED 전구의 수명",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12150,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "켜져서 꺼질 때까지, 수명!!!",
+    "anchor_group_id": "barL"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "lifespan",
+    "spelling_chunks": [
+      "life",
+      "lifes",
+      "lifespan"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/lifespan/lifespan.master.svg",
+    "motionRecipePath": "motion_recipes/lifespan.motion.json",
+    "audioSpecPath": "assets/audio_tts/lifespan/lifespan.full.mp3",
+    "assetStatus": "generated"
+  }
+}

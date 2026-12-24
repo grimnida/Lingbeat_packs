@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.exact.core.v1",
+  "word": "exact",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "exact.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/exact.motion.json",
+    "fallback_svg_path": "assets/images/exact/exact.master.svg",
+    "artboard": "exact",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/exact/exact.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/exact/exact.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/exact/exact.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/exact/exact.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "exact.app_wordpack.json",
+      "bytes": 4618,
+      "sha256": "76bec9e5c8c52443a27fc5060262c53c7a625e6edf41012627ba5a8f0c1ae146"
+    }
+  ]
+}

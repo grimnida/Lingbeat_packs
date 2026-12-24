@@ -1,0 +1,164 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.mourn.core.v1",
+  "word": "mourn",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "애도하다",
+    "accepted_meanings_ko": [
+      "애도하다",
+      "슬퍼하다",
+      "추모하다",
+      "죽음을 슬퍼하다",
+      "애통해하다"
+    ],
+    "excluded_meanings_ko": [
+      "기도하다",
+      "울다",
+      "그리워하다",
+      "절하다",
+      "후회하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "mɔːrn",
+    "full_audio_asset_id": "assets/audio_tts/mourn/mourn.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "m",
+        "cumulative_spelling": "m",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "mɔːr",
+        "cumulative_spelling": "mour",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "mɔːrn",
+        "cumulative_spelling": "mourn",
+        "audio_asset_id": "assets/audio_tts/mourn/mourn.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/mourn/mourn.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "조용한 묘원, 회색 둥근 묘비 하나 (글자 없음) · 검은 옷 사람이 흰 국화 한 송이를 두 손에 들고 천천히 걸어옴 → 허리를 숙여 묘비 앞에 국화를 내려놓음 → 천천히 한 무릎을 꿇고 고개를 깊이 숙임, 어깨가 처짐 (화면이 조용히 다가감) → 그 자세로 머묾, 꽃잎만 살짝 흔들림 → 숙인 머리 핑크 → 초록 화살표 + \"애도하다\" → 묘비와 국화 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "조용한 묘원",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "grave"
+        ],
+        "description_ko": "회색 묘비",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "grave",
+          "mourner",
+          "flower",
+          "link"
+        ],
+        "description_ko": "국화를 놓고 무릎 꿇어 고개 숙인 사람과 묘비",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12700,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "떠난 이를 애도하다!!!",
+    "anchor_group_id": "grave"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "mourn",
+    "spelling_chunks": [
+      "m",
+      "mour",
+      "mourn"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/mourn/mourn.master.svg",
+    "motionRecipePath": "motion_recipes/mourn.motion.json",
+    "audioSpecPath": "assets/audio_tts/mourn/mourn.full.mp3",
+    "assetStatus": "generated"
+  }
+}

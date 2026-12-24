@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.assume.core.v1",
+  "word": "assume",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "assume.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/assume.motion.json",
+    "fallback_svg_path": "assets/images/assume/assume.master.svg",
+    "artboard": "assume",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/assume/assume.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/assume/assume.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/assume/assume.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/assume/assume.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "assume.app_wordpack.json",
+      "bytes": 4825,
+      "sha256": "487e7f83c20f1f4b1036a4ba655a9968dc68bd6fb1e243ad5efe198975685b03"
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.term-pl.core.v1",
+  "word": "in terms of",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "~의 면에서",
+    "accepted_meanings_ko": [
+      "~의 면에서",
+      "~에 관해서",
+      "~로 따지면",
+      "~의 관점에서",
+      "~의 측면에서"
+    ],
+    "excluded_meanings_ko": [
+      "비교하다",
+      "무게를 재다",
+      "능가하다",
+      "균형",
+      "측정하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ɪn ˈtɜːrmz əv",
+    "full_audio_asset_id": "assets/audio_tts/term-pl/term-pl.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ɪn",
+        "cumulative_spelling": "in",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ɪn ˈtɜːrmz",
+        "cumulative_spelling": "in terms",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ɪn ˈtɜːrmz əv",
+        "cumulative_spelling": "in terms of",
+        "audio_asset_id": "assets/audio_tts/term-pl/term-pl.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/term-pl/term-pl.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "놀이터 시소, 왼쪽 자리에 집채만 한 회색 코끼리 풍선이 줄로 묶여 둥실 떠 있고 오른쪽 자리는 비어 시소가 수평 → 화면 아래에서 내 손이 작은 진남색 볼링공 하나를 오른쪽 자리에 툭 올림 → 시소가 쿵 기울어 볼링공 쪽이 땅에 닿고 거대한 코끼리 풍선이 높이 들림 (화면이 다가감) → 그대로 머묾 → 시소 핑크 윤곽 → 받침에서 볼링공 쪽 초록 막대 + \"~의 면에서\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "ele"
+        ],
+        "description_ko": "놀이터 하늘에 줄로 묶인 거대한 코끼리 풍선",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "ele",
+          "ball"
+        ],
+        "description_ko": "오른쪽 자리에 놓인 작은 볼링공",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "ele",
+          "ball",
+          "base",
+          "plank",
+          "link"
+        ],
+        "description_ko": "무게로 따지면 볼링공 쪽으로 기운 시소",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11800,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "무게의 면에서는 볼링공!!!",
+    "anchor_group_id": "ball"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "in terms of",
+    "spelling_chunks": [
+      "in",
+      "in terms",
+      "in terms of"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/term-pl/term-pl.master.svg",
+    "motionRecipePath": "motion_recipes/term-pl.motion.json",
+    "audioSpecPath": "assets/audio_tts/term-pl/term-pl.full.mp3",
+    "assetStatus": "generated"
+  }
+}

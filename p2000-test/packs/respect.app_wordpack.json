@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.respect.core.v1",
+  "word": "respect",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "존중하다",
+    "accepted_meanings_ko": [
+      "존중하다",
+      "존경하다",
+      "받들다",
+      "소중히 여기다",
+      "인정하다"
+    ],
+    "excluded_meanings_ko": [
+      "허락하다",
+      "주다",
+      "피하다",
+      "감탄하다",
+      "보호하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "rɪˈspɛkt",
+    "full_audio_asset_id": "assets/audio_tts/respect/respect.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "rɪ",
+        "cumulative_spelling": "re",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "rɪˈspɛ",
+        "cumulative_spelling": "respe",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "rɪˈspɛkt",
+        "cumulative_spelling": "respect",
+        "audio_asset_id": "assets/audio_tts/respect/respect.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/respect/respect.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 아이스크림 가게 둥근 탁자, 맞은편 친구가 보라색 점박이 아이스크림 컵을 듦 · 내 앞에는 딸기 컵 → 내 오른손이 친구 컵을 바꿔 주려고 쭉 뻗음 → 컵 바로 앞에서 딱 멈추고 친구가 조금 놀람 → 내 손이 펴지며 물러나 손바닥을 위로 \"드세요\" · 친구가 미소 (화면이 다가감) → 친구가 자기 컵을 한 입 → 내 손 핑크 → 초록 화살표 + \"존중하다\" → 친구 컵 (친구 손째) 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "table",
+          "mycup"
+        ],
+        "description_ko": "아이스크림 가게 탁자와 내 딸기 컵",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "table",
+          "mycup",
+          "hand"
+        ],
+        "description_ko": "멈췄다가 펴진 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "table",
+          "mycup",
+          "hand",
+          "friend",
+          "link"
+        ],
+        "description_ko": "친구가 고른 자기 아이스크림 컵",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13100,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "친구의 선택을 존중하다!!!",
+    "anchor_group_id": "friend"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "respect",
+    "spelling_chunks": [
+      "re",
+      "respe",
+      "respect"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/respect/respect.master.svg",
+    "motionRecipePath": "motion_recipes/respect.motion.json",
+    "audioSpecPath": "assets/audio_tts/respect/respect.full.mp3",
+    "assetStatus": "generated"
+  }
+}

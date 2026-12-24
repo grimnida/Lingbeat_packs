@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.bitter.core.v1",
+  "word": "bitter",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "쓴",
+    "accepted_meanings_ko": [
+      "쓴",
+      "맛이 쓴",
+      "씁쓸한",
+      "쓴맛의",
+      "쓰디쓴"
+    ],
+    "excluded_meanings_ko": [
+      "단",
+      "신",
+      "매운",
+      "짠",
+      "썩은"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈbɪtər",
+    "full_audio_asset_id": "assets/audio_tts/bitter/bitter.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "bɪ",
+        "cumulative_spelling": "bi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈbɪt",
+        "cumulative_spelling": "bit",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈbɪtər",
+        "cumulative_spelling": "bitter",
+        "audio_asset_id": "assets/audio_tts/bitter/bitter.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/bitter/bitter.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "부엌 식탁: 아이 앞 검은 한약 사발, 엄마 손이 사발을 밀어 줌, 옆에 사탕 → 아이가 코를 찡긋, 눈을 질끈 감고 두 손으로 들어 한 모금 꿀꺽 → 얼굴이 와락 구겨지고 혀를 쭉 내밀며 부르르 (화면이 얼굴로 다가감 · 주황 톱니) → 사발을 멀리 밀어냄, 혀는 아직 밖에 → 사발 핑크 + 위로 막대 + \"쓴\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "table",
+          "candy"
+        ],
+        "description_ko": "부엌 식탁 · 사탕",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "table",
+          "candy",
+          "kid"
+        ],
+        "description_ko": "혀를 내밀고 찡그린 아이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "table",
+          "candy",
+          "kid",
+          "bowl",
+          "link"
+        ],
+        "description_ko": "검은 한약 사발",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12400,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "으, 혀가 쓴맛에 놀라!!!",
+    "anchor_group_id": "bowl"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "bitter",
+    "spelling_chunks": [
+      "bi",
+      "bit",
+      "bitter"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/bitter/bitter.master.svg",
+    "motionRecipePath": "motion_recipes/bitter.motion.json",
+    "audioSpecPath": "assets/audio_tts/bitter/bitter.full.mp3",
+    "assetStatus": "generated"
+  }
+}

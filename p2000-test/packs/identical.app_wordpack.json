@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.identical.core.v1",
+  "word": "identical",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "똑같은",
+    "accepted_meanings_ko": [
+      "똑같은",
+      "동일한",
+      "같은",
+      "꼭 같은",
+      "일란성의"
+    ],
+    "excluded_meanings_ko": [
+      "비슷한",
+      "다른",
+      "동등한",
+      "익숙한",
+      "쌍둥이"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "aɪˈdɛntɪkəl",
+    "full_audio_asset_id": "assets/audio_tts/identical/identical.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "aɪ",
+        "cumulative_spelling": "i",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "aɪˈdɛn",
+        "cumulative_spelling": "iden",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "aɪˈdɛntɪkəl",
+        "cumulative_spelling": "identical",
+        "audio_asset_id": "assets/audio_tts/identical/identical.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/identical/identical.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "학교 현관, 노란 모자 소년이 신발장 앞에 서 있고 선생님이 출석부를 들고 손을 듦 → 신발장 뒤에서 모자 · 줄무늬 티 · 키까지 같은 소년이 나와 옆에 섬 → 선생님 눈길이 둘 사이를 오감 → 얼굴과 운동화를 가까이 봄 → 오른쪽 소년의 반투명 윤곽이 왼쪽 소년 위로 미끄러져 딱 맞게 겹침 (화면이 겹친 윤곽으로 다가감) → 두 소년 핑크 → 두 머리 사이 초록 막대 + \"똑같은\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "rack",
+          "teacher"
+        ],
+        "description_ko": "학교 현관 · 신발장 · 선생님",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "rack",
+          "teacher",
+          "boy_a"
+        ],
+        "description_ko": "노란 모자 소년",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "rack",
+          "teacher",
+          "boy_a",
+          "boy_b",
+          "link"
+        ],
+        "description_ko": "똑같은 둘째 소년",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "겹쳐 보니 완전히 똑같은!!!",
+    "anchor_group_id": "boy_b"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "identical",
+    "spelling_chunks": [
+      "i",
+      "iden",
+      "identical"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/identical/identical.master.svg",
+    "motionRecipePath": "motion_recipes/identical.motion.json",
+    "audioSpecPath": "assets/audio_tts/identical/identical.full.mp3",
+    "assetStatus": "generated"
+  }
+}

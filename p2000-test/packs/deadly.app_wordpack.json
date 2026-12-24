@@ -1,0 +1,182 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.deadly.core.v1",
+  "word": "deadly",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "치명적인",
+    "accepted_meanings_ko": [
+      "치명적인",
+      "죽음을 부르는",
+      "목숨을 앗는",
+      "맹독의",
+      "독이 있는"
+    ],
+    "excluded_meanings_ko": [
+      "위험한",
+      "사나운",
+      "썩은",
+      "날카로운",
+      "해롭지 않은"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈdedli",
+    "full_audio_asset_id": "assets/audio_tts/deadly/deadly.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈded",
+        "cumulative_spelling": "dead",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈdedl",
+        "cumulative_spelling": "deadl",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈdedli",
+        "cumulative_spelling": "deadly",
+        "audio_asset_id": "assets/audio_tts/deadly/deadly.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/deadly/deadly.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "들판 한가운데 구름처럼 둥근 큰 초록 나무, 뿌리 옆에 손가락만 한 작은 초록 뱀 → 뱀이 입을 벌리고 송곳니 끝에 보라 방울이 맺힘 → 방울이 뿌리에 톡 → 나무 전체가 검갈색으로 마르며 잎이 우수수 떨어져 앙상해짐 → 마지막 잎이 떨어진 순간 작은 뱀과 앙상한 나무가 한 화면 → 독 방울과 뱀 머리 핑크 윤곽 → 방울에서 줄기까지 초록 막대 + \"치명적인\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "snake"
+        ],
+        "description_ko": "들판의 작은 뱀",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "snake",
+          "drop",
+          "leaf0",
+          "leaf1",
+          "leaf2",
+          "leaf3",
+          "leaf4",
+          "leaf5",
+          "leaf6",
+          "leaf7"
+        ],
+        "description_ko": "독 한 방울과 떨어진 마른 잎들",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "snake",
+          "drop",
+          "leaf0",
+          "leaf1",
+          "leaf2",
+          "leaf3",
+          "leaf4",
+          "leaf5",
+          "leaf6",
+          "leaf7",
+          "tree",
+          "link"
+        ],
+        "description_ko": "한 방울에 앙상해진 큰 나무",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12600,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "한 방울로 끝, 치명적인!!!",
+    "anchor_group_id": "drop"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "deadly",
+    "spelling_chunks": [
+      "dead",
+      "deadl",
+      "deadly"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/deadly/deadly.master.svg",
+    "motionRecipePath": "motion_recipes/deadly.motion.json",
+    "audioSpecPath": "assets/audio_tts/deadly/deadly.full.mp3",
+    "assetStatus": "generated"
+  }
+}

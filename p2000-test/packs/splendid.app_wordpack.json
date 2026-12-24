@@ -1,0 +1,165 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.splendid.core.v1",
+  "word": "splendid",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "화려한",
+    "accepted_meanings_ko": [
+      "화려한",
+      "눈부신",
+      "멋진",
+      "찬란한",
+      "웅장한",
+      "호화로운"
+    ],
+    "excluded_meanings_ko": [
+      "밝은",
+      "알록달록한",
+      "축제의",
+      "수수한",
+      "부유한"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈsplendɪd",
+    "full_audio_asset_id": "assets/audio_tts/splendid/splendid.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈsplen",
+        "cumulative_spelling": "splen",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈsplendɪ",
+        "cumulative_spelling": "splendi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈsplendɪd",
+        "cumulative_spelling": "splendid",
+        "audio_asset_id": "assets/audio_tts/splendid/splendid.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/splendid/splendid.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "시골 회색 골목, 나무 바퀴 낡은 손수레에 감자 자루 하나 · 할아버지가 손잡이를 잡음 → 할아버지가 손수레를 앞으로 한 번 밂 → 바퀴가 돌며 금빛 바퀴 · 꽃 넝쿨 · 깃털 리본 탑 꽃수레로 바뀌고 탑이 솟음 → 수레 뒤로 색종이 띠가 길게 펼쳐짐 · 할아버지는 그대로 걸음 → 회색 골목 가운데 눈부신 꽃수레 → 꽃수레 핑크 윤곽 → 아래 초록 막대 + \"화려한\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "회색 골목과 할아버지",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "gp"
+        ],
+        "description_ko": "뒤로 펼쳐진 색종이 띠",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "gp",
+          "cartf",
+          "trail",
+          "link"
+        ],
+        "description_ko": "금빛 바퀴 · 꽃 · 리본으로 눈부신 꽃수레",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "낡은 수레가 꽃수레로, 화려한!!!",
+    "anchor_group_id": "cartf"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "splendid",
+    "spelling_chunks": [
+      "splen",
+      "splendi",
+      "splendid"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/splendid/splendid.master.svg",
+    "motionRecipePath": "motion_recipes/splendid.motion.json",
+    "audioSpecPath": "assets/audio_tts/splendid/splendid.full.mp3",
+    "assetStatus": "generated"
+  }
+}

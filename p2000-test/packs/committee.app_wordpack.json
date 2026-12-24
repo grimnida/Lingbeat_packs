@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.committee.core.v1",
+  "word": "committee",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "위원회",
+    "accepted_meanings_ko": [
+      "위원회",
+      "심사위원단",
+      "위원단",
+      "심사단",
+      "이사회"
+    ],
+    "excluded_meanings_ko": [
+      "판사",
+      "회의",
+      "투표",
+      "청중",
+      "팀"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "kəˈmɪti",
+    "full_audio_asset_id": "assets/audio_tts/committee/committee.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "kə",
+        "cumulative_spelling": "com",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "kəˈmɪt",
+        "cumulative_spelling": "commit",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "kəˈmɪti",
+        "cumulative_spelling": "committee",
+        "audio_asset_id": "assets/audio_tts/committee/committee.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/committee/committee.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "강당: 천 덮인 긴 탁자 · 빈 의자 다섯 · 앞 이젤에 새 · 배 · 나무 그림 → 정장 어른 다섯이 한 줄로 들어와 나란히 앉음 → 서로 의논 → 다섯이 함께 배 그림 쪽으로 손을 듦 (흰 집중선) → 배 그림에 파란 리본 · 다섯은 그대로 앉음 → 탁자 + 다섯 한 무리 초록 윤곽 + \"위원회\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "e_bird",
+          "e_tree"
+        ],
+        "description_ko": "강당 앞 이젤 세 그림",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "e_bird",
+          "e_tree",
+          "e_ship"
+        ],
+        "description_ko": "배 그림에 붙은 리본",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "e_bird",
+          "e_tree",
+          "e_ship",
+          "ribbon",
+          "panel",
+          "link"
+        ],
+        "description_ko": "탁자에 함께 앉아 정하는 다섯 — 위원회",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "함께 정하는 위원회!!!",
+    "anchor_group_id": "panel"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "committee",
+    "spelling_chunks": [
+      "com",
+      "commit",
+      "committee"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/committee/committee.master.svg",
+    "motionRecipePath": "motion_recipes/committee.motion.json",
+    "audioSpecPath": "assets/audio_tts/committee/committee.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.seal.core.v1",
+  "word": "seal",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "밀봉하다",
+    "accepted_meanings_ko": [
+      "밀봉하다",
+      "봉하다",
+      "꽉 막다",
+      "단단히 닫다",
+      "밀폐하다"
+    ],
+    "excluded_meanings_ko": [
+      "잠그다",
+      "닫다",
+      "싸다",
+      "붓다",
+      "열다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "siːl",
+    "full_audio_asset_id": "assets/audio_tts/seal/seal.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "s",
+        "cumulative_spelling": "s",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "siː",
+        "cumulative_spelling": "sea",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "siːl",
+        "cumulative_spelling": "seal",
+        "audio_asset_id": "assets/audio_tts/seal/seal.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/seal/seal.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 식탁: 오렌지 주스가 가득 든 유리병, 뚜껑 없이 입구가 뚫려 있음 → 내 손바닥이 병 입구 위를 한 번 쓸고 지나감 → 유리 입구가 둥글게 오므라들며 매끈하게 닫힘 (이음매 없음) → 내 손이 병을 거꾸로 들어 두 번 흔듦, 한 방울도 안 나옴 (화면이 다가감) → 내 손 핑크 → 초록 화살표 + \"밀봉하다\" → 병 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "식탁",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "식탁",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "hu",
+          "link"
+        ],
+        "description_ko": "입구가 닫혀 거꾸로 들어도 새지 않는 병과 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14300,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "병 입구를 밀봉하다!!!",
+    "anchor_group_id": "hu"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "seal",
+    "spelling_chunks": [
+      "s",
+      "sea",
+      "seal"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/seal/seal.master.svg",
+    "motionRecipePath": "motion_recipes/seal.motion.json",
+    "audioSpecPath": "assets/audio_tts/seal/seal.full.mp3",
+    "assetStatus": "generated"
+  }
+}

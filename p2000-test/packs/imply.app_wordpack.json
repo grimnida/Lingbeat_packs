@@ -1,0 +1,174 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.imply.core.v1",
+  "word": "imply",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "암시하다",
+    "accepted_meanings_ko": [
+      "암시하다",
+      "넌지시 비추다",
+      "내비치다",
+      "의미하다",
+      "시사하다"
+    ],
+    "excluded_meanings_ko": [
+      "상기시키다",
+      "하품하다",
+      "가리키다",
+      "예측하다",
+      "말하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ɪmˈplaɪ",
+    "full_audio_asset_id": "assets/audio_tts/imply/imply.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ɪm",
+        "cumulative_spelling": "im",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ɪmˈpl",
+        "cumulative_spelling": "impl",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ɪmˈplaɪ",
+        "cumulative_spelling": "imply",
+        "audio_asset_id": "assets/audio_tts/imply/imply.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/imply/imply.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 밤늦은 친구 방: 친구와 바닥에 앉아 보드게임 · 벽시계 바늘이 거의 12 · 커튼 친 창 → 노란 후드 친구가 크게 하품 → 말없이 눈만 벽시계 쪽으로 힐끗 → 친구 머리 옆에 흐린 점선 말풍선이 차오름 (글자 없이 현관문과 신발 한 켤레) → 말풍선이 또렷해짐 (화면이 얼굴과 말풍선으로 다가감) → 내 손이 게임 말을 판에 살며시 내려놓음 → 친구 얼굴 핑크 → 초록 화살표 + \"암시하다\" → 점선 말풍선 속 현관문 · 신발 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "curtain",
+          "board"
+        ],
+        "description_ko": "밤늦은 친구 방과 게임판",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "curtain",
+          "board",
+          "clock",
+          "friend",
+          "hand"
+        ],
+        "description_ko": "하품하고 시계를 힐끗 본 친구",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "curtain",
+          "board",
+          "clock",
+          "friend",
+          "hand",
+          "bubble",
+          "door",
+          "link"
+        ],
+        "description_ko": "글자 없는 점선 말풍선 속 현관문과 신발",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "집에 갈 시간이라고 암시했어!!!",
+    "anchor_group_id": "door"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "imply",
+    "spelling_chunks": [
+      "im",
+      "impl",
+      "imply"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/imply/imply.master.svg",
+    "motionRecipePath": "motion_recipes/imply.motion.json",
+    "audioSpecPath": "assets/audio_tts/imply/imply.full.mp3",
+    "assetStatus": "generated"
+  }
+}

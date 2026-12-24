@@ -1,0 +1,163 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.complement.core.v1",
+  "word": "complement",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "보완하다",
+    "accepted_meanings_ko": [
+      "보완하다",
+      "보충하다",
+      "돋보이게 하다",
+      "어울리다",
+      "채워 주다"
+    ],
+    "excluded_meanings_ko": [
+      "결합하다",
+      "완성하다",
+      "대신하다",
+      "맞추다",
+      "짝을 맞추다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈkɑːmplɪment",
+    "full_audio_asset_id": "assets/audio_tts/complement/complement.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈkɑːm",
+        "cumulative_spelling": "com",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈkɑːmplɪ",
+        "cumulative_spelling": "comple",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈkɑːmplɪment",
+        "cumulative_spelling": "complement",
+        "audio_asset_id": "assets/audio_tts/complement/complement.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/complement/complement.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 책상 위 펼친 손그림 책, 오른쪽 쪽 위 절반은 텅 빈 네모 칸 · 아래 절반은 흐린 회색 가로 선 다섯 줄 · 옆에 나무와 주황 새 그림 카드 → 화면 아래 내 손이 카드를 집어 빈 칸에 딱 놓음 → 카드가 칸에 꼭 맞고 흐릿하던 글줄이 진해지며 쪽 전체가 또렷 (화면이 다가감) → 그대로 → 그림 카드 핑크 → 그림에서 글줄로 초록 화살표 + \"보완하다\" → 오른쪽 쪽 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "책상",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "card"
+        ],
+        "description_ko": "나무와 새 그림 카드",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "card",
+          "book",
+          "link"
+        ],
+        "description_ko": "그림과 글줄이 함께 또렷해진 오른쪽 쪽",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12300,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "그림이 글을 보완했어!!!",
+    "anchor_group_id": "book"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "complement",
+    "spelling_chunks": [
+      "com",
+      "comple",
+      "complement"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/complement/complement.master.svg",
+    "motionRecipePath": "motion_recipes/complement.motion.json",
+    "audioSpecPath": "assets/audio_tts/complement/complement.full.mp3",
+    "assetStatus": "generated"
+  }
+}

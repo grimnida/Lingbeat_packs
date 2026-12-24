@@ -1,0 +1,181 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.calculate.core.v1",
+  "word": "calculate",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "계산하다",
+    "accepted_meanings_ko": [
+      "계산하다",
+      "셈하다",
+      "산출하다",
+      "합계를 내다",
+      "더하다"
+    ],
+    "excluded_meanings_ko": [
+      "세다",
+      "재다",
+      "값을 치르다",
+      "어림하다",
+      "쓰다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈkælkjəleɪt",
+    "full_audio_asset_id": "assets/audio_tts/calculate/calculate.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈkæl",
+        "cumulative_spelling": "cal",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈkælkjə",
+        "cumulative_spelling": "calcu",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈkælkjəleɪt",
+        "cumulative_spelling": "calculate",
+        "audio_asset_id": "assets/audio_tts/calculate/calculate.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/calculate/calculate.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 가게 선반 앞, 빨간 바구니에 과자 세 봉지 (가격표 = 길이 다른 점 막대) · 내 왼손에 지폐 한 장 → 흰 쪽지에 막대 세 줄이 옮겨 적힘 → 오른손 (남색 소매) 연필이 밑줄을 긋고 세 줄을 차례로 짚음 → 연필 끝이 잠깐 멈춤 → 밑줄 아래에 세 줄을 합친 길이의 새 막대가 또박또박 써짐 → 지폐를 나란히 대니 길이가 딱 맞음 (화면이 다가감) → 내 손 핑크 → 초록 화살표 + \"계산하다\" → 새 막대 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "basket",
+          "tags",
+          "memo"
+        ],
+        "description_ko": "가게 선반 앞 바구니와 빈 쪽지",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "basket",
+          "tags",
+          "memo",
+          "bar0",
+          "bar1",
+          "bar2",
+          "ul",
+          "bill"
+        ],
+        "description_ko": "쪽지에 옮겨 적은 세 줄과 밑줄 · 지폐",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "basket",
+          "tags",
+          "memo",
+          "bar0",
+          "bar1",
+          "bar2",
+          "ul",
+          "bill",
+          "newbar",
+          "hand",
+          "link"
+        ],
+        "description_ko": "세 줄을 합친 새 막대와 연필을 쥔 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14100,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "모두 얼마인지 계산했어!!!",
+    "anchor_group_id": "newbar"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "calculate",
+    "spelling_chunks": [
+      "cal",
+      "calcu",
+      "calculate"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/calculate/calculate.master.svg",
+    "motionRecipePath": "motion_recipes/calculate.motion.json",
+    "audioSpecPath": "assets/audio_tts/calculate/calculate.full.mp3",
+    "assetStatus": "generated"
+  }
+}

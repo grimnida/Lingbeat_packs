@@ -1,0 +1,164 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.frustration.core.v1",
+  "word": "frustration",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "좌절감",
+    "accepted_meanings_ko": [
+      "좌절감",
+      "좌절",
+      "낙담",
+      "답답함",
+      "허탈감",
+      "실망감"
+    ],
+    "excluded_meanings_ko": [
+      "분노",
+      "피로",
+      "슬픔",
+      "스트레스",
+      "후회"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "frʌˈstreɪʃn",
+    "full_audio_asset_id": "assets/audio_tts/frustration/frustration.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "frʌ",
+        "cumulative_spelling": "frus",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "frʌˈstreɪ",
+        "cumulative_spelling": "frustra",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "frʌˈstreɪʃn",
+        "cumulative_spelling": "frustration",
+        "audio_asset_id": "assets/audio_tts/frustration/frustration.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/frustration/frustration.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "학교 복도 자판기: 회색 후드 학생이 동전을 넣고 버튼을 톡 → 캔이 굴러 나오다 유리 안 고리에 비스듬히 걸려 멈춤 → 버튼을 다시 톡톡 (갸웃) → 손바닥으로 유리를 탕 (작은 주황 톱니) → 두 손으로 자판기를 흔듦 (큰 주황 톱니) · 캔은 그대로 → 손이 툭 떨어지고 이마를 유리에 쿵 · 어깨가 처지고 한숨 김 (화면이 다가감) → 학생 몸 초록 윤곽 + \"좌절감\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "복도",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "can_s"
+        ],
+        "description_ko": "유리 안에 걸린 캔",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "can_s",
+          "s_slump",
+          "link"
+        ],
+        "description_ko": "이마를 유리에 대고 팔이 처진 학생",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11950,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "애써도 안 될 때의 좌절감!!!",
+    "anchor_group_id": "s_slump"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "frustration",
+    "spelling_chunks": [
+      "frus",
+      "frustra",
+      "frustration"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/frustration/frustration.master.svg",
+    "motionRecipePath": "motion_recipes/frustration.motion.json",
+    "audioSpecPath": "assets/audio_tts/frustration/frustration.full.mp3",
+    "assetStatus": "generated"
+  }
+}

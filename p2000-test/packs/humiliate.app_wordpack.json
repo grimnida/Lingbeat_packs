@@ -1,0 +1,164 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.humiliate.core.v1",
+  "word": "humiliate",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "창피를 주다",
+    "accepted_meanings_ko": [
+      "창피를 주다",
+      "굴욕감을 주다",
+      "망신을 주다",
+      "창피하게 하다",
+      "모욕하다"
+    ],
+    "excluded_meanings_ko": [
+      "비난하다",
+      "놀리다",
+      "무시하다",
+      "꾸짖다",
+      "칭찬하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "hjuːˈmɪlieɪt",
+    "full_audio_asset_id": "assets/audio_tts/humiliate/humiliate.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "hjuː",
+        "cumulative_spelling": "hu",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "hjuːˈmɪli",
+        "cumulative_spelling": "humili",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "hjuːˈmɪlieɪt",
+        "cumulative_spelling": "humiliate",
+        "audio_asset_id": "assets/audio_tts/humiliate/humiliate.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/humiliate/humiliate.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "체육관, 하늘색 체육복 학생이 줄넘기 줄에 발이 걸려 주저앉아 있고 옆에 노란 셔츠 친구 → 친구가 손가락으로 쿡 가리키며 깔깔 웃음 → 가리킬 때마다 학생 몸이 진짜로 쭉쭉 줄어듦 (3/4 · 1/2 · 1/3) · 얼굴이 빨개짐 → 손가락 끝 아래 손바닥만 해진 학생 (화면이 다가감 · 주황 톱니) → 친구 손가락과 팔 핑크 → 초록 화살표 + \"창피를 주다\" → 작아진 학생 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "체육관",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "gymline"
+        ],
+        "description_ko": "손가락질하며 웃는 친구",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "gymline",
+          "fr",
+          "stu",
+          "link"
+        ],
+        "description_ko": "손가락질에 손바닥만 해진 학생",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13100,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "손가락질로 창피를 주다!!!",
+    "anchor_group_id": "stu"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "humiliate",
+    "spelling_chunks": [
+      "hu",
+      "humili",
+      "humiliate"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/humiliate/humiliate.master.svg",
+    "motionRecipePath": "motion_recipes/humiliate.motion.json",
+    "audioSpecPath": "assets/audio_tts/humiliate/humiliate.full.mp3",
+    "assetStatus": "generated"
+  }
+}

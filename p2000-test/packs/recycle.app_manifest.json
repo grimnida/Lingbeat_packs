@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.recycle.core.v1",
+  "word": "recycle",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "recycle.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/recycle.motion.json",
+    "fallback_svg_path": "assets/images/recycle/recycle.master.svg",
+    "artboard": "recycle",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/recycle/recycle.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/recycle/recycle.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/recycle/recycle.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/recycle/recycle.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "recycle.app_wordpack.json",
+      "bytes": 4837,
+      "sha256": "33af94918dca0f30b9a55203ac9450d3cdb082f9c3584434cf34075674bbd99a"
+    }
+  ]
+}

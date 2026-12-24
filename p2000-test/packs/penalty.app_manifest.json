@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.penalty.core.v1",
+  "word": "penalty",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "penalty.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/penalty.motion.json",
+    "fallback_svg_path": "assets/images/penalty/penalty.master.svg",
+    "artboard": "penalty",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/penalty/penalty.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/penalty/penalty.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/penalty/penalty.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/penalty/penalty.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "penalty.app_wordpack.json",
+      "bytes": 4677,
+      "sha256": "56bf708b9eced027fb01b23aac2756a26ce0f49c94efe91b45e706938c26fbc0"
+    }
+  ]
+}

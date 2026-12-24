@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.sculpture.core.v1",
+  "word": "sculpture",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "sculpture.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/sculpture.motion.json",
+    "fallback_svg_path": "assets/images/sculpture/sculpture.master.svg",
+    "artboard": "sculpture",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/sculpture/sculpture.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/sculpture/sculpture.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/sculpture/sculpture.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/sculpture/sculpture.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "sculpture.app_wordpack.json",
+      "bytes": 4985,
+      "sha256": "11024acc92d3fb4bd1b6079e6b6144f550821a76d02c425e0a0b46ae73ce86c0"
+    }
+  ]
+}

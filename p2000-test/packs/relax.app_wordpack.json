@@ -1,0 +1,173 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.relax.core.v1",
+  "word": "relax",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "긴장을 풀다",
+    "accepted_meanings_ko": [
+      "긴장을 풀다",
+      "쉬다",
+      "편히 쉬다",
+      "마음을 놓다",
+      "느긋해지다"
+    ],
+    "excluded_meanings_ko": [
+      "앉다",
+      "자다",
+      "스트레칭하다",
+      "한숨 쉬다",
+      "놓아주다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "rɪˈlæks",
+    "full_audio_asset_id": "assets/audio_tts/relax/relax.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "rɪ",
+        "cumulative_spelling": "re",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "rɪˈlæ",
+        "cumulative_spelling": "rela",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "rɪˈlæks",
+        "cumulative_spelling": "relax",
+        "audio_asset_id": "assets/audio_tts/relax/relax.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/relax/relax.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "버스 안: 교복 학생이 손잡이를 잡고 서서 갈색 시험지 봉투를 꽉 안음 · 어깨가 귀까지 · 주먹 · 찌푸린 미간 → 빈자리에 털썩 앉음 → 크게 숨을 들이쉼 → 내쉬며 어깨가 툭 내려오고 손이 무릎 위에 · 얼굴이 펴짐 (화면이 다가감) → 봉투는 무릎 위에 느슨히 → 학생 핑크 → 옛 어깨 높이 점선에서 내려온 어깨까지 초록 막대 + \"긴장을 풀다\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "win",
+          "seat",
+          "strap"
+        ],
+        "description_ko": "버스 안 빈자리",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "win",
+          "seat",
+          "strap",
+          "env"
+        ],
+        "description_ko": "무릎 위 봉투",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "win",
+          "seat",
+          "strap",
+          "env",
+          "student",
+          "oldline",
+          "link"
+        ],
+        "description_ko": "어깨가 내려오고 손이 펴진 학생",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13600,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "어깨 힘을 빼고 긴장을 풀다!!!",
+    "anchor_group_id": "student"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "relax",
+    "spelling_chunks": [
+      "re",
+      "rela",
+      "relax"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/relax/relax.master.svg",
+    "motionRecipePath": "motion_recipes/relax.motion.json",
+    "audioSpecPath": "assets/audio_tts/relax/relax.full.mp3",
+    "assetStatus": "generated"
+  }
+}

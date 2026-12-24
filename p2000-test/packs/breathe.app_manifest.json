@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.breathe.core.v1",
+  "word": "breathe",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "breathe.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/breathe.motion.json",
+    "fallback_svg_path": "assets/images/breathe/breathe.master.svg",
+    "artboard": "breathe",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/breathe/breathe.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/breathe/breathe.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/breathe/breathe.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/breathe/breathe.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "breathe.app_wordpack.json",
+      "bytes": 4845,
+      "sha256": "ce8c7291d4730b292cbc6af41234fa6f7036585c02ba3cec4e30d657cbab9a6a"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.muscle.core.v1",
+  "word": "muscle",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "muscle.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/muscle.motion.json",
+    "fallback_svg_path": "assets/images/muscle/muscle.master.svg",
+    "artboard": "muscle",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/muscle/muscle.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/muscle/muscle.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/muscle/muscle.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/muscle/muscle.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "muscle.app_wordpack.json",
+      "bytes": 4537,
+      "sha256": "b77050b2175d3c8c7485fbfc70779a05db51129ae929821f7676f4d6d724fa50"
+    }
+  ]
+}

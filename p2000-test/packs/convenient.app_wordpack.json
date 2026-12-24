@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.convenient.core.v1",
+  "word": "convenient",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "편리한",
+    "accepted_meanings_ko": [
+      "편리한",
+      "간편한",
+      "편한",
+      "쓰기 쉬운",
+      "손쉬운"
+    ],
+    "excluded_meanings_ko": [
+      "자동의",
+      "게으른",
+      "유용한",
+      "깨끗한",
+      "빠른"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "kənˈviːniənt",
+    "full_audio_asset_id": "assets/audio_tts/convenient/convenient.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "kən",
+        "cumulative_spelling": "con",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "kənˈviː",
+        "cumulative_spelling": "conve",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "kənˈviːniənt",
+        "cumulative_spelling": "convenient",
+        "audio_asset_id": "assets/audio_tts/convenient/convenient.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/convenient/convenient.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 거실 소파, 무릎 위 담요와 옆 겨자색 팔걸이 → 내 오른손이 손바닥을 위로 팔걸이 옆에 내려옴 → 팔걸이 뚜껑이 열리며 리모컨이 솟아 손바닥에 딱 놓이고, 머그컵 · 과자 그릇이 차례로 솟아 손 닿는 곳에 놓임 (화면이 팔걸이와 손으로 다가감) → 팔걸이 핑크 윤곽 → 팔걸이에서 내 손까지 초록 막대 + \"편리한\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "blanket"
+        ],
+        "description_ko": "거실 소파 · 무릎 위 담요",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "blanket",
+          "hand"
+        ],
+        "description_ko": "손바닥을 위로 내민 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "blanket",
+          "hand",
+          "arm",
+          "remote",
+          "cup",
+          "bowl",
+          "link"
+        ],
+        "description_ko": "뚜껑이 열린 팔걸이와 손 닿는 곳에 놓인 리모컨 · 컵 · 과자 그릇",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12600,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "손만 내밀면 척척, 편리한!!!",
+    "anchor_group_id": "arm"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "convenient",
+    "spelling_chunks": [
+      "con",
+      "conve",
+      "convenient"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/convenient/convenient.master.svg",
+    "motionRecipePath": "motion_recipes/convenient.motion.json",
+    "audioSpecPath": "assets/audio_tts/convenient/convenient.full.mp3",
+    "assetStatus": "generated"
+  }
+}

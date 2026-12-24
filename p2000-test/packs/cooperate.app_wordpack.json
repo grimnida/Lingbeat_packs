@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.cooperate.core.v1",
+  "word": "cooperate",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "협력하다",
+    "accepted_meanings_ko": [
+      "협력하다",
+      "협조하다",
+      "함께 일하다",
+      "힘을 합치다",
+      "협동하다"
+    ],
+    "excluded_meanings_ko": [
+      "돕다",
+      "나르다",
+      "경쟁하다",
+      "들어 올리다",
+      "나누다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "koʊˈɑːpəreɪt",
+    "full_audio_asset_id": "assets/audio_tts/cooperate/cooperate.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "koʊ",
+        "cumulative_spelling": "co",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "koʊˈɑːpə",
+        "cumulative_spelling": "coope",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "koʊˈɑːpəreɪt",
+        "cumulative_spelling": "cooperate",
+        "audio_asset_id": "assets/audio_tts/cooperate/cooperate.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/cooperate/cooperate.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 체육관: 바닥에 큰 파란 두꺼운 매트 · 저쪽 벽에 매트 더미 → 내 두 손이 매트 한쪽 끝을 잡고 끌어 봄, 꿈쩍 않음 → 친구가 와서 맞은편 끝을 잡고 끄덕임 → 매트가 둘의 손으로 수평으로 들림 → 같은 걸음으로 옮김 → 벽 쪽 더미 위에 함께 얹음 → 얹는 순간 내 손 · 매트 · 친구 손이 한 줄 (화면이 다가감, 노랑 집중선) → 내 두 손 핑크 → 내 손에서 매트 위를 지나 친구 손까지 초록 막대 + \"협력하다\" → 친구 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "체육관과 매트 더미",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "stack"
+        ],
+        "description_ko": "들린 큰 매트",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "stack",
+          "mat",
+          "hands",
+          "friend",
+          "fring",
+          "link"
+        ],
+        "description_ko": "매트를 함께 든 내 두 손과 친구",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 15400,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "친구와 협력해서 옮겼어!!!",
+    "anchor_group_id": "hands"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "cooperate",
+    "spelling_chunks": [
+      "co",
+      "coope",
+      "cooperate"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/cooperate/cooperate.master.svg",
+    "motionRecipePath": "motion_recipes/cooperate.motion.json",
+    "audioSpecPath": "assets/audio_tts/cooperate/cooperate.full.mp3",
+    "assetStatus": "generated"
+  }
+}

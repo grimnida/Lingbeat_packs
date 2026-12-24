@@ -1,0 +1,177 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.unite.core.v1",
+  "word": "unite",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "결속시키다",
+    "accepted_meanings_ko": [
+      "결속시키다",
+      "하나로 묶다",
+      "단결시키다",
+      "통합하다",
+      "연합하다",
+      "뭉치게 하다"
+    ],
+    "excluded_meanings_ko": [
+      "모으다",
+      "끌어당기다",
+      "나누다",
+      "분리하다",
+      "초대하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "juˈnaɪt",
+    "full_audio_asset_id": "assets/audio_tts/unite/unite.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ju",
+        "cumulative_spelling": "u",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "juˈnaɪ",
+        "cumulative_spelling": "uni",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "juˈnaɪt",
+        "cumulative_spelling": "unite",
+        "audio_asset_id": "assets/audio_tts/unite/unite.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/unite/unite.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "교실: 파랑 티 셋과 주황 티 셋이 멀찍이 떨어져 서로 등을 돌림 → 가운데 책상 위 피자 상자가 열리며 김이 오름 → 여섯이 돌아앉아 팔을 뻗어 피자 한 조각씩 → 조각을 당기자 치즈가 길게 늘어나 여섯을 잇고 의자가 가운데로 미끄러져 모임 → 치즈 실이 여섯을 두른 노란 고리 · 의자가 탁 맞붙은 한 원 (화면이 다가감) → 피자 판 핑크 → 초록 화살표 + \"결속시키다\" → 여섯 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "pizza"
+        ],
+        "description_ko": "교실 가운데 피자",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "pizza",
+          "k0",
+          "k1",
+          "k2",
+          "k3",
+          "k4",
+          "k5"
+        ],
+        "description_ko": "등 돌렸다 돌아앉은 두 모둠 여섯",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "pizza",
+          "k0",
+          "k1",
+          "k2",
+          "k3",
+          "k4",
+          "k5",
+          "cheese",
+          "link"
+        ],
+        "description_ko": "치즈 고리로 묶인 한 원",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "피자가 친구들을 결속시켰어!!!",
+    "anchor_group_id": "pizza"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "unite",
+    "spelling_chunks": [
+      "u",
+      "uni",
+      "unite"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/unite/unite.master.svg",
+    "motionRecipePath": "motion_recipes/unite.motion.json",
+    "audioSpecPath": "assets/audio_tts/unite/unite.full.mp3",
+    "assetStatus": "generated"
+  }
+}

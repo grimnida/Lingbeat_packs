@@ -1,0 +1,163 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.organization.core.v1",
+  "word": "organization",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "조직",
+    "accepted_meanings_ko": [
+      "조직",
+      "단체",
+      "기관",
+      "협회",
+      "조직체",
+      "팀"
+    ],
+    "excluded_meanings_ko": [
+      "자원봉사자",
+      "그림",
+      "군중",
+      "가족",
+      "협력"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˌɔːrɡənəˈzeɪʃn",
+    "full_audio_asset_id": "assets/audio_tts/organization/organization.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˌɔːr",
+        "cumulative_spelling": "or",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˌɔːrɡənə",
+        "cumulative_spelling": "organi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˌɔːrɡənəˈzeɪʃn",
+        "cumulative_spelling": "organization",
+        "audio_asset_id": "assets/audio_tts/organization/organization.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/organization/organization.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "공원 흙길: 사람 키보다 큰 통나무가 길을 막음 · 같은 주황 조끼 열 사람이 흩어져 있음 → 리더가 손뼉을 치자 모두 모여듦 → 넷이 두 줄로 서서 다리 → 셋이 어깨 위에 올라 몸통 · 둘이 팔 → 리더가 맨 위 머리 — 사람으로 짜인 거인 한 몸 → 거인이 두 팔로 통나무를 번쩍 듦 (화면이 다가감) → 통나무를 길옆에 내려놓음 → 열 사람으로 짜인 거인 초록 윤곽 + \"조직\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "공원 흙길",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "길을 막은 통나무",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "log",
+          "giant",
+          "link"
+        ],
+        "description_ko": "열 사람으로 짜인 거인 한 몸",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11050,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "열 사람이 한 몸인 조직!!!",
+    "anchor_group_id": "giant"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "organization",
+    "spelling_chunks": [
+      "or",
+      "organi",
+      "organization"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/organization/organization.master.svg",
+    "motionRecipePath": "motion_recipes/organization.motion.json",
+    "audioSpecPath": "assets/audio_tts/organization/organization.full.mp3",
+    "assetStatus": "generated"
+  }
+}

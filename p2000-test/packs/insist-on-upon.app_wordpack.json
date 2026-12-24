@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.insist-on-upon.core.v1",
+  "word": "insist on[upon]",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "고집하다",
+    "accepted_meanings_ko": [
+      "고집하다",
+      "주장하다",
+      "우기다",
+      "끝까지 ~하려 하다",
+      "굽히지 않다"
+    ],
+    "excluded_meanings_ko": [
+      "거절하다",
+      "포기하다",
+      "의지하다",
+      "동의하다",
+      "부탁하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ɪnˈsɪst ɑːn",
+    "full_audio_asset_id": "assets/audio_tts/insist-on-upon/insist-on-upon.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ɪn",
+        "cumulative_spelling": "in",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ɪnˈsɪst",
+        "cumulative_spelling": "insist",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ɪnˈsɪst ɑːn",
+        "cumulative_spelling": "insist on",
+        "audio_asset_id": "assets/audio_tts/insist-on-upon/insist-on-upon.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/insist-on-upon/insist-on-upon.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "옆에서 본 욕실, 세면대 앞 발판 위 여섯 살 아이가 노란 칫솔로 서툴게 이를 닦음 → 오른쪽에서 어른 손 (하늘색 소매) 이 칫솔 쪽으로 다가옴 → 아이가 몸을 돌려 칫솔을 두 손으로 가슴에 꼭 쥐고 고개를 저음 → 말풍선 \"내가 할 거야!\" → 어른 손이 한 번 더 다가오고 아이는 한 발 물러서며 칫솔을 더 꼭 쥠 → 아이가 굳은 얼굴로 혼자 쓱쓱 닦음 · 어른 손은 허공에 멈춤 (화면이 다가감) → 아이 얼굴 핑크 → 초록 화살표 + \"고집하다\" → 쥔 칫솔 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "sink",
+          "step"
+        ],
+        "description_ko": "욕실 세면대와 발판",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "sink",
+          "step",
+          "hand"
+        ],
+        "description_ko": "도와주려고 다가온 어른 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "sink",
+          "step",
+          "hand",
+          "girl",
+          "link"
+        ],
+        "description_ko": "어른 손을 마다하고 칫솔을 쥔 채 혼자 닦는 아이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 16200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "내 방식대로 하겠다고 고집해!!!",
+    "anchor_group_id": "girl"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "insist on[upon]",
+    "spelling_chunks": [
+      "in",
+      "insist",
+      "insist on"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/insist-on-upon/insist-on-upon.master.svg",
+    "motionRecipePath": "motion_recipes/insist-on-upon.motion.json",
+    "audioSpecPath": "assets/audio_tts/insist-on-upon/insist-on-upon.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.component.core.v1",
+  "word": "component",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "구성 요소",
+    "accepted_meanings_ko": [
+      "구성 요소",
+      "부품",
+      "요소",
+      "성분",
+      "부분"
+    ],
+    "excluded_meanings_ko": [
+      "톱니",
+      "도구",
+      "기계",
+      "퍼즐",
+      "수리"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "kəmˈpoʊnənt",
+    "full_audio_asset_id": "assets/audio_tts/component/component.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "kəm",
+        "cumulative_spelling": "com",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "kəmˈpoʊ",
+        "cumulative_spelling": "compo",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "kəmˈpoʊnənt",
+        "cumulative_spelling": "component",
+        "audio_asset_id": "assets/audio_tts/component/component.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/component/component.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "박물관 전시실: 바닥에 진짜 같은 코끼리 → 코끼리가 공중에서 블록처럼 조각조각 풀려 떠오름 (코 · 두 귀 · 몸통 · 다리 넷, 사이에 틈) → 조각들이 딱딱 다시 맞춰지는데 앞다리 한 조각만 바닥에 남음 → 다리 하나 없는 코끼리가 기우뚱 (화면이 다가감) → 남은 다리 조각이 딱 끼워지고 똑바로 섬 → 조각들이 살짝 벌어진 펼친 모습 → 앞다리 조각 초록 윤곽 + \"구성 요소\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "전시실",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "body",
+          "leg_bf",
+          "leg_ff",
+          "leg_bn",
+          "ear_f",
+          "ear_n",
+          "trunk"
+        ],
+        "description_ko": "코끼리 몸통 · 귀 · 코 · 다리 셋",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "body",
+          "leg_bf",
+          "leg_ff",
+          "leg_bn",
+          "ear_f",
+          "ear_n",
+          "trunk",
+          "leg_fn",
+          "link"
+        ],
+        "description_ko": "전체를 이루는 앞다리 한 조각",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "전체를 이루는 구성 요소!!!",
+    "anchor_group_id": "leg_fn"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "component",
+    "spelling_chunks": [
+      "com",
+      "compo",
+      "component"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/component/component.master.svg",
+    "motionRecipePath": "motion_recipes/component.motion.json",
+    "audioSpecPath": "assets/audio_tts/component/component.full.mp3",
+    "assetStatus": "generated"
+  }
+}

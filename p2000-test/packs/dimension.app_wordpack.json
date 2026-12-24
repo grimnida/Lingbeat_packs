@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.dimension.core.v1",
+  "word": "dimension",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "면",
+    "accepted_meanings_ko": [
+      "면",
+      "측면",
+      "양상",
+      "차원",
+      "국면",
+      "한 쪽"
+    ],
+    "excluded_meanings_ko": [
+      "표면",
+      "모양",
+      "그림자",
+      "그림",
+      "성격"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "daɪˈmenʃn",
+    "full_audio_asset_id": "assets/audio_tts/dimension/dimension.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "daɪ",
+        "cumulative_spelling": "di",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "daɪˈmen",
+        "cumulative_spelling": "dimen",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "daɪˈmenʃn",
+        "cumulative_spelling": "dimension",
+        "audio_asset_id": "assets/audio_tts/dimension/dimension.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/dimension/dimension.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 장면 · 내 두 손이 큰 나무 주사위 블록을 잡고 있음 · 나를 향한 쪽은 민무늬 → 두 손이 블록을 천천히 옆으로 돌림 → 숨어 있던 옆쪽이 돌아오며 그 한 쪽에만 그려진 노란 해바라기가 드러남 → 화면이 그 한 쪽으로 다가감 (흰 집중선) → 블록이 비스듬히 놓여 민무늬 두 쪽 + 그림 한 쪽 → 해바라기 쪽 네모 초록 윤곽 + \"면\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "hand_l",
+          "hand_r"
+        ],
+        "description_ko": "블록을 잡은 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "hand_l",
+          "hand_r",
+          "b_turn"
+        ],
+        "description_ko": "비스듬히 놓인 나무 블록",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "hand_l",
+          "hand_r",
+          "b_turn",
+          "face_r",
+          "link"
+        ],
+        "description_ko": "해바라기가 그려진 한 쪽 — 면",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 9850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "숨어 있던 다른 면!!!",
+    "anchor_group_id": "face_r"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "dimension",
+    "spelling_chunks": [
+      "di",
+      "dimen",
+      "dimension"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/dimension/dimension.master.svg",
+    "motionRecipePath": "motion_recipes/dimension.motion.json",
+    "audioSpecPath": "assets/audio_tts/dimension/dimension.full.mp3",
+    "assetStatus": "generated"
+  }
+}

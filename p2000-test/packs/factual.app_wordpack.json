@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.factual.core.v1",
+  "word": "factual",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "사실에 입각한",
+    "accepted_meanings_ko": [
+      "사실에 입각한",
+      "사실의",
+      "사실적인",
+      "사실에 근거한",
+      "실제의"
+    ],
+    "excluded_meanings_ko": [
+      "정확한",
+      "정직한",
+      "똑같은",
+      "상상의",
+      "자세한"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈfæktʃuəl",
+    "full_audio_asset_id": "assets/audio_tts/factual/factual.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈfæk",
+        "cumulative_spelling": "fac",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈfæktʃu",
+        "cumulative_spelling": "factu",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈfæktʃuəl",
+        "cumulative_spelling": "factual",
+        "audio_asset_id": "assets/audio_tts/factual/factual.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/factual/factual.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 과학실 책상, 낮은 유리 상자 속 줄무늬 껍데기 달팽이와 빈 공책 · 자 → 내 손이 자를 달팽이 옆에 댐 → 내 손이 달팽이를 보고 한 줄씩 공책에 그리고 4cm 를 적음 → 공책을 들어 상자 옆에 세우니 그림과 진짜 달팽이가 줄무늬 · 크기 · 방향까지 같음, 핑크 점선 눈길이 오감 → 나란히 한 화면 (흰 선) → 공책 기록 핑크 윤곽 → 아래 초록 막대 + \"사실에 입각한\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "ruler"
+        ],
+        "description_ko": "과학실 책상과 자",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "ruler",
+          "box"
+        ],
+        "description_ko": "유리 상자 속 진짜 달팽이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "ruler",
+          "box",
+          "nb",
+          "link"
+        ],
+        "description_ko": "보고 그대로 적은 공책 — 사실과 똑같은 기록",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "본 그대로 적었어, 사실에 입각한!!!",
+    "anchor_group_id": "nb"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "factual",
+    "spelling_chunks": [
+      "fac",
+      "factu",
+      "factual"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/factual/factual.master.svg",
+    "motionRecipePath": "motion_recipes/factual.motion.json",
+    "audioSpecPath": "assets/audio_tts/factual/factual.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.mortal.core.v1",
+  "word": "mortal",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "mortal.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/mortal.motion.json",
+    "fallback_svg_path": "assets/images/mortal/mortal.master.svg",
+    "artboard": "mortal",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/mortal/mortal.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/mortal/mortal.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/mortal/mortal.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/mortal/mortal.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "mortal.app_wordpack.json",
+      "bytes": 4975,
+      "sha256": "63752634662b9946696753aefc9e4c33b4fb595d97bb6ef097b91c31d7156c97"
+    }
+  ]
+}

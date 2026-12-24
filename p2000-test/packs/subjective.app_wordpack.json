@@ -1,0 +1,174 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.subjective.core.v1",
+  "word": "subjective",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "주관적인",
+    "accepted_meanings_ko": [
+      "주관적인",
+      "개인적인",
+      "사람마다 다른",
+      "자기 기준의",
+      "개인 취향의",
+      "주관의"
+    ],
+    "excluded_meanings_ko": [
+      "객관적인",
+      "공정한",
+      "정확한",
+      "엄격한",
+      "맛있는"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "səbˈdʒektɪv",
+    "full_audio_asset_id": "assets/audio_tts/subjective/subjective.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "səb",
+        "cumulative_spelling": "sub",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "səbˈdʒek",
+        "cumulative_spelling": "subjec",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "səbˈdʒektɪv",
+        "cumulative_spelling": "subjective",
+        "audio_asset_id": "assets/audio_tts/subjective/subjective.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/subjective/subjective.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "요리 대회 무대 정면: 앞치마 소년이 볶음밥 한 접시를 심사 탁자 가운데에 놓음 → 세 사람이 같은 접시에서 차례로 한 숟갈씩 → 씹는 얼굴이 저마다 (눈 번쩍 · 갸웃 · 미간) → 점수판이 차례로 10, 6, 3 (화면이 점수판 셋과 접시로 다가감 · 흰 집중선) → 소년이 세 점수판을 차례로 봄 → 점수판 셋 핑크 + 접시 아래 막대 + \"주관적인\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "table",
+          "plate"
+        ],
+        "description_ko": "심사 탁자 위 볶음밥 한 접시",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "table",
+          "plate",
+          "judges",
+          "cook_l"
+        ],
+        "description_ko": "심사위원 셋 · 앞치마 소년",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "table",
+          "plate",
+          "judges",
+          "cook_l",
+          "card0",
+          "card1",
+          "card2",
+          "link"
+        ],
+        "description_ko": "점수판 10 · 6 · 3",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "같은 접시에 10, 6, 3 — 주관적인!!!",
+    "anchor_group_id": "card0"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "subjective",
+    "spelling_chunks": [
+      "sub",
+      "subjec",
+      "subjective"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/subjective/subjective.master.svg",
+    "motionRecipePath": "motion_recipes/subjective.motion.json",
+    "audioSpecPath": "assets/audio_tts/subjective/subjective.full.mp3",
+    "assetStatus": "generated"
+  }
+}

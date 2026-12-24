@@ -1,0 +1,171 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.habitat.core.v1",
+  "word": "habitat",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "서식지",
+    "accepted_meanings_ko": [
+      "서식지",
+      "사는 곳",
+      "살아가는 곳",
+      "보금자리",
+      "자연 서식지",
+      "생활 터전"
+    ],
+    "excluded_meanings_ko": [
+      "둥지",
+      "숲",
+      "생태계",
+      "영역",
+      "야생 동물"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈhæbɪtæt",
+    "full_audio_asset_id": "assets/audio_tts/habitat/habitat.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈhæ",
+        "cumulative_spelling": "ha",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈhæbɪ",
+        "cumulative_spelling": "habi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈhæbɪtæt",
+        "cumulative_spelling": "habitat",
+        "audio_asset_id": "assets/audio_tts/habitat/habitat.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/habitat/habitat.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "비스듬히 위에서 본 숲 한 구역: 구멍 난 큰 참나무 · 덤불 · 작은 개울 · 바닥의 도토리 → 붉은 다람쥐가 구멍에서 뛰어나옴 → 도토리를 주워 볼이 빵빵 · 매 그림자가 지나가자 덤불 아래로 쏙 숨음 · 개울에서 물을 마심 (지나간 길에 발자국 점선) → 구멍으로 돌아와 새끼 둘 곁에 웅크림 · 발자국 점선이 구역을 한 바퀴 · 흰 집중선 · 구역 바깥은 회색 땅과 아스팔트 길 → 숲 구역 전체 초록 윤곽 + 아래 \"서식지\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "구역 바깥 땅과 아스팔트 길",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "pr0",
+          "pr1",
+          "pr2",
+          "pr3"
+        ],
+        "description_ko": "구역을 한 바퀴 두른 다람쥐 발자국",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "pr0",
+          "pr1",
+          "pr2",
+          "pr3",
+          "forest",
+          "hole",
+          "link"
+        ],
+        "description_ko": "참나무 · 덤불 · 개울이 있는 숲 구역 — 서식지",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11650,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "다람쥐가 사는 서식지!!!",
+    "anchor_group_id": "forest"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "habitat",
+    "spelling_chunks": [
+      "ha",
+      "habi",
+      "habitat"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/habitat/habitat.master.svg",
+    "motionRecipePath": "motion_recipes/habitat.motion.json",
+    "audioSpecPath": "assets/audio_tts/habitat/habitat.full.mp3",
+    "assetStatus": "generated"
+  }
+}

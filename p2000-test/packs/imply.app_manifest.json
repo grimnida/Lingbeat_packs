@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.imply.core.v1",
+  "word": "imply",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "imply.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/imply.motion.json",
+    "fallback_svg_path": "assets/images/imply/imply.master.svg",
+    "artboard": "imply",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/imply/imply.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/imply/imply.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/imply/imply.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/imply/imply.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "imply.app_wordpack.json",
+      "bytes": 5035,
+      "sha256": "0e5cbf9ca843b444470a923acc4b4125afc3b413bf4d814d0edba984f30003a8"
+    }
+  ]
+}

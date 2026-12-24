@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.depict.core.v1",
+  "word": "depict",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "묘사하다",
+    "accepted_meanings_ko": [
+      "묘사하다",
+      "그리다",
+      "나타내다",
+      "표현하다",
+      "담아내다"
+    ],
+    "excluded_meanings_ko": [
+      "베끼다",
+      "칠하다",
+      "비추다",
+      "상상하다",
+      "전시하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "dɪˈpɪkt",
+    "full_audio_asset_id": "assets/audio_tts/depict/depict.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "dɪ",
+        "cumulative_spelling": "de",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "dɪˈpɪ",
+        "cumulative_spelling": "depi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "dɪˈpɪkt",
+        "cumulative_spelling": "depict",
+        "audio_asset_id": "assets/audio_tts/depict/depict.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/depict/depict.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "공원, 오른쪽 나무 벤치에 노랑 모자 · 줄무늬 티 친구가 웃으며 앉아 있고 왼쪽에 이젤과 빈 흰 캔버스 · 화면 아래 붓을 쥔 내 손 → 붓이 캔버스에 닿음 → 벤치에 앉은 사람 윤곽선 → 노랑 모자 · 줄무늬 티 색 → 얼굴 · 웃는 입까지 채워져 캔버스 속 모습이 벤치의 친구와 똑같아짐 (화면이 캔버스와 친구로 다가감) → 캔버스 핑크 → 캔버스에서 친구로 초록 화살표 + \"묘사하다\" → 친구 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bench"
+        ],
+        "description_ko": "공원 벤치",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bench",
+          "easel"
+        ],
+        "description_ko": "이젤과 벤치의 친구",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "bench",
+          "easel",
+          "cv",
+          "friend",
+          "link"
+        ],
+        "description_ko": "친구 모습이 그대로 그려진 캔버스",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14700,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "그림이 친구를 그대로 묘사했어!!!",
+    "anchor_group_id": "cv"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "depict",
+    "spelling_chunks": [
+      "de",
+      "depi",
+      "depict"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/depict/depict.master.svg",
+    "motionRecipePath": "motion_recipes/depict.motion.json",
+    "audioSpecPath": "assets/audio_tts/depict/depict.full.mp3",
+    "assetStatus": "generated"
+  }
+}

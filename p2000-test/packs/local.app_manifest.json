@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.local.core.v1",
+  "word": "local",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "local.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/local.motion.json",
+    "fallback_svg_path": "assets/images/local/local.master.svg",
+    "artboard": "local",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/local/local.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/local/local.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/local/local.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/local/local.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "local.app_wordpack.json",
+      "bytes": 4845,
+      "sha256": "4f1a9174776469dd5420b80fbf1c2b4013abdd10756c3167ea6bfd685216c52c"
+    }
+  ]
+}

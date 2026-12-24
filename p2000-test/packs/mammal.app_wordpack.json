@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.mammal.core.v1",
+  "word": "mammal",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "포유동물",
+    "accepted_meanings_ko": [
+      "포유동물",
+      "포유류",
+      "젖먹이 동물",
+      "젖먹이동물"
+    ],
+    "excluded_meanings_ko": [
+      "파충류",
+      "곤충",
+      "물고기",
+      "새",
+      "생물"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈmæməl",
+    "full_audio_asset_id": "assets/audio_tts/mammal/mammal.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈmæ",
+        "cumulative_spelling": "ma",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈmæm",
+        "cumulative_spelling": "mam",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈmæməl",
+        "cumulative_spelling": "mammal",
+        "audio_asset_id": "assets/audio_tts/mammal/mammal.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/mammal/mammal.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "바닷속, 은빛 작은 물고기 떼가 한 방향으로 지나가고 바위틈에 주황 물고기 알 → 물고기 떼 사이로 커다란 청회색 어미 고래가 새끼와 헤엄쳐 옴 → 새끼가 어미 배 아래로 파고들어 젖을 먹고 하얀 젖이 구름처럼 퍼짐 (화면이 다가감) → 물고기 모양 바다 동물 가운데 고래 둘만 색이 남음 → 어미와 새끼 고래 초록 윤곽 + \"포유동물\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "rock",
+          "fish"
+        ],
+        "description_ko": "물고기 떼와 물고기 알",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "rock",
+          "fish",
+          "mom"
+        ],
+        "description_ko": "어미 고래",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "rock",
+          "fish",
+          "mom",
+          "calf",
+          "milk",
+          "link"
+        ],
+        "description_ko": "어미 젖을 먹는 새끼 고래",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10650,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "젖을 먹이는 포유동물!!!",
+    "anchor_group_id": "calf"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "mammal",
+    "spelling_chunks": [
+      "ma",
+      "mam",
+      "mammal"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/mammal/mammal.master.svg",
+    "motionRecipePath": "motion_recipes/mammal.motion.json",
+    "audioSpecPath": "assets/audio_tts/mammal/mammal.full.mp3",
+    "assetStatus": "generated"
+  }
+}

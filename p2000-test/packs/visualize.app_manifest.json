@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.visualize.core.v1",
+  "word": "visualize",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "visualize.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/visualize.motion.json",
+    "fallback_svg_path": "assets/images/visualize/visualize.master.svg",
+    "artboard": "visualize",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/visualize/visualize.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/visualize/visualize.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/visualize/visualize.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/visualize/visualize.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "visualize.app_wordpack.json",
+      "bytes": 4957,
+      "sha256": "63f3f7b777727e376d08e1e818be0295a5ae6cdbd624ef5283ca11153ee44f3f"
+    }
+  ]
+}

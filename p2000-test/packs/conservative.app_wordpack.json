@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.conservative.core.v1",
+  "word": "conservative",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "보수적인",
+    "accepted_meanings_ko": [
+      "보수적인",
+      "전통을 지키는",
+      "늘 하던 대로의",
+      "변화를 싫어하는",
+      "보수의"
+    ],
+    "excluded_meanings_ko": [
+      "고집 센",
+      "창의적인",
+      "겸손한",
+      "유행을 따르는",
+      "게으른"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "kənˈsɜːrvətɪv",
+    "full_audio_asset_id": "assets/audio_tts/conservative/conservative.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "kən",
+        "cumulative_spelling": "con",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "kənˈsɜːr",
+        "cumulative_spelling": "conser",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "kənˈsɜːrvətɪv",
+        "cumulative_spelling": "conservative",
+        "audio_asset_id": "assets/audio_tts/conservative/conservative.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/conservative/conservative.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "복도 벽에 액자 다섯 (아기 · 어린이 · 학생 · 어른 · 할아버지) 모두 똑같은 회색 바지와 흰 셔츠, 줄 끝에 같은 옷차림의 할아버지 → 손녀가 선물 상자에서 무지개 스웨터를 꺼내 내밂 → 할아버지가 웃으며 손을 들어 고개를 젓음 → 할아버지가 액자 줄 옆에 똑바로 서고 화면이 액자 다섯을 지나 할아버지까지 → 여섯 모습이 한 줄로 같은 옷 → 할아버지 핑크 윤곽 → 할아버지에서 액자 줄까지 초록 막대 + \"보수적인\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "복도",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "girl"
+        ],
+        "description_ko": "무지개 스웨터를 내미는 손녀",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "girl",
+          "f0",
+          "f1",
+          "f2",
+          "f3",
+          "f4",
+          "gp",
+          "link"
+        ],
+        "description_ko": "평생 같은 옷의 액자 다섯과 할아버지",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12800,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "늘 입던 그대로, 보수적인!!!",
+    "anchor_group_id": "gp"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "conservative",
+    "spelling_chunks": [
+      "con",
+      "conser",
+      "conservative"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/conservative/conservative.master.svg",
+    "motionRecipePath": "motion_recipes/conservative.motion.json",
+    "audioSpecPath": "assets/audio_tts/conservative/conservative.full.mp3",
+    "assetStatus": "generated"
+  }
+}

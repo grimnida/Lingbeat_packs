@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.skeleton.core.v1",
+  "word": "skeleton",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "skeleton.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/skeleton.motion.json",
+    "fallback_svg_path": "assets/images/skeleton/skeleton.master.svg",
+    "artboard": "skeleton",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/skeleton/skeleton.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/skeleton/skeleton.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/skeleton/skeleton.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/skeleton/skeleton.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "skeleton.app_wordpack.json",
+      "bytes": 4820,
+      "sha256": "d98b8075873e7ec6ab9e49274c81eee1f26041f33cb17009dd7c214e6da12fe4"
+    }
+  ]
+}

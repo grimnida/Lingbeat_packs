@@ -1,0 +1,174 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.routine.core.v1",
+  "word": "routine",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "일상",
+    "accepted_meanings_ko": [
+      "일상",
+      "일과",
+      "판에 박힌 일",
+      "늘 하는 일",
+      "정해진 순서"
+    ],
+    "excluded_meanings_ko": [
+      "휴가",
+      "사고",
+      "축제",
+      "모험",
+      "깜짝 선물"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ruːˈtiːn",
+    "full_audio_asset_id": "assets/audio_tts/routine/routine.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ruː",
+        "cumulative_spelling": "rou",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ruːˈtiː",
+        "cumulative_spelling": "routi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ruːˈtiːn",
+        "cumulative_spelling": "routine",
+        "audio_asset_id": "assets/audio_tts/routine/routine.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/routine/routine.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 보는 아침, 위에 작은 달력 → 첫째 날: 내 손이 노란 알람시계를 눌러 끄고, 파란 칫솔로 이를 닦고, 흰 그릇의 시리얼을 뜨고, 빨간 운동화를 신고 문손잡이를 잡음 → 달력 둘째 칸, 셋째 칸: 같은 네 동작이 같은 차례로 점점 빨리 되풀이됨 → 네 동작이 네 칸에 나란히 놓이고 가운데 도는 고리 → 모두 멈춤 → 날마다 되풀이되는 네 동작에 초록 윤곽 + \"일상\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "cal"
+        ],
+        "description_ko": "작은 달력",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "cal",
+          "day0",
+          "day1",
+          "day2"
+        ],
+        "description_ko": "날마다 하나씩 늘어나는 달력 동그라미",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "cal",
+          "day0",
+          "day1",
+          "day2",
+          "act0",
+          "act1",
+          "act2",
+          "act3",
+          "loop",
+          "link"
+        ],
+        "description_ko": "날마다 똑같이 되풀이되는 네 가지 아침 동작",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14650,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "날마다 똑같이 하는 일상!!!",
+    "anchor_group_id": "act0"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "routine",
+    "spelling_chunks": [
+      "rou",
+      "routi",
+      "routine"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/routine/routine.master.svg",
+    "motionRecipePath": "motion_recipes/routine.motion.json",
+    "audioSpecPath": "assets/audio_tts/routine/routine.full.mp3",
+    "assetStatus": "generated"
+  }
+}

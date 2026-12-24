@@ -1,0 +1,179 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.additional.core.v1",
+  "word": "additional",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "추가의",
+    "accepted_meanings_ko": [
+      "추가의",
+      "추가적인",
+      "부가적인",
+      "더해진",
+      "덧붙은"
+    ],
+    "excluded_meanings_ko": [
+      "비싼",
+      "무거운",
+      "두 배의",
+      "빈",
+      "전체의"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "əˈdɪʃənl",
+    "full_audio_asset_id": "assets/audio_tts/additional/additional.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ə",
+        "cumulative_spelling": "a",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "əˈdɪ",
+        "cumulative_spelling": "addi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "əˈdɪʃənl",
+        "cumulative_spelling": "additional",
+        "audio_asset_id": "assets/audio_tts/additional/additional.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/additional/additional.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "식당 탁자, 다 먹은 접시와 탁자 끝 작은 기계에 짧은 영수증 (줄 3칸) → 손님이 냅킨을 뽑자 영수증 아래에 줄무늬 한 칸이 착 붙어 나옴 → 물 한 모금에 또 한 칸, 이쑤시개 하나에 또 한 칸, 영수증이 탁자 밖으로 늘어짐 (화면이 영수증으로 다가감) → 새로 붙은 칸들 핑크 윤곽 → 새 칸에서 처음 3칸까지 초록 막대 + \"추가의\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "plate",
+          "holder",
+          "picks",
+          "glass"
+        ],
+        "description_ko": "식당 탁자 · 다 먹은 접시 · 컵",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "plate",
+          "holder",
+          "picks",
+          "glass",
+          "d2",
+          "rbase"
+        ],
+        "description_ko": "어리둥절한 손님 · 처음 3칸 영수증",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "plate",
+          "holder",
+          "picks",
+          "glass",
+          "d2",
+          "rbase",
+          "seg0",
+          "seg1",
+          "seg2",
+          "link"
+        ],
+        "description_ko": "몸짓마다 아래에 새로 붙은 줄무늬 칸들",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13500,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "할 때마다 붙는 칸, 추가의!!!",
+    "anchor_group_id": "seg0"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "additional",
+    "spelling_chunks": [
+      "a",
+      "addi",
+      "additional"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/additional/additional.master.svg",
+    "motionRecipePath": "motion_recipes/additional.motion.json",
+    "audioSpecPath": "assets/audio_tts/additional/additional.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.virtual.core.v1",
+  "word": "virtual",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "virtual.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/virtual.motion.json",
+    "fallback_svg_path": "assets/images/virtual/virtual.master.svg",
+    "artboard": "virtual",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/virtual/virtual.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/virtual/virtual.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/virtual/virtual.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/virtual/virtual.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "virtual.app_wordpack.json",
+      "bytes": 4807,
+      "sha256": "69c01974b1a4d6b8a9d3c57e77833290bf882c411964ed3c4159abbb9f29b62b"
+    }
+  ]
+}

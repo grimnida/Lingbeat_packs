@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.situation.core.v1",
+  "word": "situation",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "상황",
+    "accepted_meanings_ko": [
+      "상황",
+      "처지",
+      "형편",
+      "사정",
+      "입장",
+      "상태"
+    ],
+    "excluded_meanings_ko": [
+      "문제",
+      "사고",
+      "날씨",
+      "슬픔",
+      "실수"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˌsɪtʃuˈeɪʃn",
+    "full_audio_asset_id": "assets/audio_tts/situation/situation.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˌsɪ",
+        "cumulative_spelling": "si",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˌsɪtʃuˈeɪ",
+        "cumulative_spelling": "situa",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˌsɪtʃuˈeɪʃn",
+        "cumulative_spelling": "situation",
+        "audio_asset_id": "assets/audio_tts/situation/situation.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/situation/situation.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "집 대문 앞: 교복 소녀가 어깨 가방 안을 뒤적임 → 열쇠가 안 나오고 문고리를 당겨 보지만 덜컥 잠김 → 위에서 빗줄기가 쏟아짐 → 휴대폰을 꺼내자 배터리 빈 칸이 뜨고 꺼짐, 길 건너 버스가 떠남 → 소녀가 멈칫하며 문 · 비 · 폰 · 버스를 차례로 둘러보고 (핑크 점선) 어깨가 처짐 → 화면이 물러나 소녀와 넷이 한 화면 → 소녀와 둘레 넷 한 덩이 초록 윤곽 + \"상황\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "door"
+        ],
+        "description_ko": "집 대문과 길",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "door",
+          "bus",
+          "phone"
+        ],
+        "description_ko": "꺼진 폰과 떠나는 버스",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "door",
+          "bus",
+          "phone",
+          "girl",
+          "rain",
+          "link"
+        ],
+        "description_ko": "비 맞으며 둘러보는 소녀",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13750,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "이러지도 저러지도 못하는 상황!!!",
+    "anchor_group_id": "girl"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "situation",
+    "spelling_chunks": [
+      "si",
+      "situa",
+      "situation"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/situation/situation.master.svg",
+    "motionRecipePath": "motion_recipes/situation.motion.json",
+    "audioSpecPath": "assets/audio_tts/situation/situation.full.mp3",
+    "assetStatus": "generated"
+  }
+}

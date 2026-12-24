@@ -1,0 +1,175 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.pretend.core.v1",
+  "word": "pretend",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "~인 척하다",
+    "accepted_meanings_ko": [
+      "~인 척하다",
+      "척하다",
+      "가장하다",
+      "~하는 체하다",
+      "자는 척하다"
+    ],
+    "excluded_meanings_ko": [
+      "자다",
+      "숨기다",
+      "속이다",
+      "흉내 내다",
+      "무시하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "prɪˈtend",
+    "full_audio_asset_id": "assets/audio_tts/pretend/pretend.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "prɪ",
+        "cumulative_spelling": "pre",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "prɪˈten",
+        "cumulative_spelling": "preten",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "prɪˈtend",
+        "cumulative_spelling": "pretend",
+        "audio_asset_id": "assets/audio_tts/pretend/pretend.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/pretend/pretend.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "밤 등잔 하나 켜진 여관 방: 침대에 수염 난 상인이 눈 뜨고 누워 있고 베개 옆에 돈주머니 → 방문이 삐걱 열림 → 상인이 눈을 꼭 감고 입을 벌림 · 머리 위 Z 셋이 하나씩 · 가슴이 크게 오르내림 → 살금살금 들어온 사람 (회색) 이 문가에서 멈춤 → 상인이 한쪽 눈을 살짝 떠 그 사람을 보고 다시 감음 · 손은 돈주머니 위 (화면이 다가감) → 잠 표시 · 가슴 오르내림 계속 → 상인 핑크 → 실눈에서 잠 표시까지 초록 막대 + \"~인 척하다\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "lamp",
+          "door",
+          "visitor"
+        ],
+        "description_ko": "밤 여관 방과 문가 사람",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "lamp",
+          "door",
+          "visitor",
+          "pouch"
+        ],
+        "description_ko": "베개 옆 돈주머니",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "lamp",
+          "door",
+          "visitor",
+          "pouch",
+          "merchant",
+          "z0",
+          "z1",
+          "z2",
+          "link"
+        ],
+        "description_ko": "자는 척하며 실눈 뜬 상인과 잠 표시",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13600,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "자는 척했어!!!",
+    "anchor_group_id": "merchant"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "pretend",
+    "spelling_chunks": [
+      "pre",
+      "preten",
+      "pretend"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/pretend/pretend.master.svg",
+    "motionRecipePath": "motion_recipes/pretend.motion.json",
+    "audioSpecPath": "assets/audio_tts/pretend/pretend.full.mp3",
+    "assetStatus": "generated"
+  }
+}

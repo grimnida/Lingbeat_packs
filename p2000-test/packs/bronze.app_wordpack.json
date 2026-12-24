@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.bronze.core.v1",
+  "word": "bronze",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "청동",
+    "accepted_meanings_ko": [
+      "청동",
+      "동메달",
+      "청동 메달",
+      "3등 메달",
+      "브론즈"
+    ],
+    "excluded_meanings_ko": [
+      "금",
+      "구리",
+      "메달",
+      "철",
+      "은"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "brɑnz",
+    "full_audio_asset_id": "assets/audio_tts/bronze/bronze.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "b",
+        "cumulative_spelling": "b",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "brɑ",
+        "cumulative_spelling": "bro",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "brɑnz",
+        "cumulative_spelling": "bronze",
+        "audio_asset_id": "assets/audio_tts/bronze/bronze.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/bronze/bronze.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "시상대: 가장 낮은 단의 선수 · 옆에 주황 불빛 나는 작은 쇠 도가니 (붉은 구리 덩이 + 은회색 주석 덩이) → 두꺼운 장갑 손이 도가니를 들어 기울임 → 두 금속이 녹아 하나로 섞인 갈색빛 쇳물이 둥근 메달 틀로 흘러듦 · 김 → 갈색 메달이 탁 튀어나와 가장 낮은 단 선수 목에 걸림 (화면이 메달로 다가감 · 흰 집중선) → 선수가 메달을 내려다봄 → 갈색 메달 초록 윤곽 + \"청동\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "podium",
+          "mold_f",
+          "cru_l"
+        ],
+        "description_ko": "시상대 · 도가니 · 메달 틀",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "podium",
+          "mold_f",
+          "cru_l",
+          "ath3"
+        ],
+        "description_ko": "가장 낮은 단의 선수",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "podium",
+          "mold_f",
+          "cru_l",
+          "ath3",
+          "medal",
+          "link"
+        ],
+        "description_ko": "구리와 주석이 녹아 된 갈색 메달 (청동)",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10650,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "구리와 주석, 청동!!!",
+    "anchor_group_id": "medal"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "bronze",
+    "spelling_chunks": [
+      "b",
+      "bro",
+      "bronze"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/bronze/bronze.master.svg",
+    "motionRecipePath": "motion_recipes/bronze.motion.json",
+    "audioSpecPath": "assets/audio_tts/bronze/bronze.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.sew.core.v1",
+  "word": "sew",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "꿰매다",
+    "accepted_meanings_ko": [
+      "꿰매다",
+      "바느질하다",
+      "깁다",
+      "꿰매어 붙이다",
+      "꿰매 잇다"
+    ],
+    "excluded_meanings_ko": [
+      "고치다",
+      "붙이다",
+      "뜨개질하다",
+      "묶다",
+      "짜다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "soʊ",
+    "full_audio_asset_id": "assets/audio_tts/sew/sew.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "s",
+        "cumulative_spelling": "s",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "soʊ",
+        "cumulative_spelling": "se",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "soʊ",
+        "cumulative_spelling": "sew",
+        "audio_asset_id": "assets/audio_tts/sew/sew.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/sew/sew.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 책상 위 갈색 곰인형, 오른팔이 떨어져 옆에 놓였고 어깨에 흰 솜 · 내 오른손에 하늘색 실 바늘 → 내 왼손이 팔을 어깨에 맞대어 잡음 → 바늘이 팔과 몸을 함께 꿰고 실을 당김, 첫 땀 → 둘째부터 다섯째 땀, 땀마다 틈이 닫힘 → 마지막 땀을 당겨 틈이 완전히 닫힘 (화면이 다가감 · 흰 집중선) → 곰인형을 들어 세움, 팔이 단단히 붙음 → 내 손 핑크 → 곧은 초록 화살표 + \"꿰매다\" → 곰인형 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "책상 위 팔이 떨어진 곰인형",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "arm"
+        ],
+        "description_ko": "하늘색 실 바늘을 쥔 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "arm",
+          "bear",
+          "needle",
+          "link"
+        ],
+        "description_ko": "팔이 다섯 땀으로 붙은 곰인형",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13900,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "떨어진 팔을 꿰매다!!!",
+    "anchor_group_id": "bear"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "sew",
+    "spelling_chunks": [
+      "s",
+      "se",
+      "sew"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/sew/sew.master.svg",
+    "motionRecipePath": "motion_recipes/sew.motion.json",
+    "audioSpecPath": "assets/audio_tts/sew/sew.full.mp3",
+    "assetStatus": "generated"
+  }
+}

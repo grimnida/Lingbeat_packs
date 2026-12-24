@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.resemble.core.v1",
+  "word": "resemble",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "resemble.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/resemble.motion.json",
+    "fallback_svg_path": "assets/images/resemble/resemble.master.svg",
+    "artboard": "resemble",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/resemble/resemble.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/resemble/resemble.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/resemble/resemble.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/resemble/resemble.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "resemble.app_wordpack.json",
+      "bytes": 4878,
+      "sha256": "4e755a118639534cc6e8d76e8b84333e1e1b0460917e6fc5ba789689272c2367"
+    }
+  ]
+}

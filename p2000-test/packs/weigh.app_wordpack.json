@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.weigh.core.v1",
+  "word": "weigh",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "무게가 ~이다",
+    "accepted_meanings_ko": [
+      "무게가 ~이다",
+      "무게가 나가다",
+      "무게를 달다",
+      "체중이 ~이다",
+      "무게가 ~나가다"
+    ],
+    "excluded_meanings_ko": [
+      "재다",
+      "무거운",
+      "균형을 잡다",
+      "누르다",
+      "세다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "weɪ",
+    "full_audio_asset_id": "assets/audio_tts/weigh/weigh.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "w",
+        "cumulative_spelling": "w",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "weɪ",
+        "cumulative_spelling": "wei",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "weɪ",
+        "cumulative_spelling": "weigh",
+        "audio_asset_id": "assets/audio_tts/weigh/weigh.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/weigh/weigh.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "집 욕실 하늘색 타일 바닥에 작은 흰 체중계 (0 kg) → 아기 코끼리가 조심스러운 얼굴로 다가와 앞발을 올리고 · 네 발을 차례로 올려 겨우 모음 → 체중계가 쑥 눌리며 숫자가 0 → 20 → 50 → 80 → 100 kg 에서 멈춤 · 타일이 살짝 출렁 (화면이 숫자 · 눌린 체중계 · 발로 다가감) → 코끼리는 가만히 서 있음 → 코끼리 핑크 → 코끼리에서 100 kg 까지 초록 막대 + \"무게가 ~이다\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "floor"
+        ],
+        "description_ko": "욕실 바닥",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "floor"
+        ],
+        "description_ko": "욕실 바닥",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "floor",
+          "scale",
+          "el",
+          "num",
+          "link"
+        ],
+        "description_ko": "체중계 위 아기 코끼리와 100 kg",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12600,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "코끼리가 무게가 100 kg 이다!!!",
+    "anchor_group_id": "el"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "weigh",
+    "spelling_chunks": [
+      "w",
+      "wei",
+      "weigh"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/weigh/weigh.master.svg",
+    "motionRecipePath": "motion_recipes/weigh.motion.json",
+    "audioSpecPath": "assets/audio_tts/weigh/weigh.full.mp3",
+    "assetStatus": "generated"
+  }
+}

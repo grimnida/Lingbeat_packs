@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.interpret.core.v1",
+  "word": "interpret",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "interpret.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/interpret.motion.json",
+    "fallback_svg_path": "assets/images/interpret/interpret.master.svg",
+    "artboard": "interpret",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/interpret/interpret.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/interpret/interpret.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/interpret/interpret.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/interpret/interpret.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "interpret.app_wordpack.json",
+      "bytes": 4947,
+      "sha256": "174ef2928838415d6a353bdef0b6c6a2bf9e668459add27451f25d523326fec4"
+    }
+  ]
+}

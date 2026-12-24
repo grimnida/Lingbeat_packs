@@ -1,0 +1,176 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.look-up-to.core.v1",
+  "word": "look up to",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "존경하다",
+    "accepted_meanings_ko": [
+      "존경하다",
+      "우러러보다",
+      "공경하다",
+      "높이 보다",
+      "본받고 싶어하다"
+    ],
+    "excluded_meanings_ko": [
+      "감탄하다",
+      "고마워하다",
+      "찾아보다",
+      "경례하다",
+      "따르다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "lʊk ʌp tuː",
+    "full_audio_asset_id": "assets/audio_tts/look-up-to/look-up-to.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "lʊk",
+        "cumulative_spelling": "look",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "lʊk ʌp",
+        "cumulative_spelling": "look up",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "lʊk ʌp tuː",
+        "cumulative_spelling": "look up to",
+        "audio_asset_id": "assets/audio_tts/look-up-to/look-up-to.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/look-up-to/look-up-to.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "소방서 앞마당, 호스를 내려놓은 소방관과 그 앞의 소년 → 소년이 올려다보고 핑크 점선 시선이 소방관에게 닿음 → 시선이 닿을 때마다 소방관 발밑 땅에서 네모난 돌 받침이 쿵 한 층씩 솟음 (1층, 2층, 마지막은 두 층) · 소방관 크기는 그대로 · 소년 고개가 점점 젖혀지고 마지막에 경례 → 높은 받침 위 소방관과 경례하는 소년에서 멈춤 (화면이 다가감) → 소년 얼굴 핑크 → 위쪽 소방관으로 초록 화살표 + \"존경하다\" → 받침 위 소방관 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "station",
+          "hose"
+        ],
+        "description_ko": "소방서 앞마당",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "station",
+          "hose",
+          "blk0",
+          "blk1",
+          "blk2",
+          "blk3"
+        ],
+        "description_ko": "솟아오른 돌 받침",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "station",
+          "hose",
+          "blk0",
+          "blk1",
+          "blk2",
+          "blk3",
+          "ff",
+          "boy",
+          "link"
+        ],
+        "description_ko": "받침 위 소방관과 경례하며 올려다보는 소년",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14000,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "소방관을 존경하다!!!",
+    "anchor_group_id": "ff"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "look up to",
+    "spelling_chunks": [
+      "look",
+      "look up",
+      "look up to"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/look-up-to/look-up-to.master.svg",
+    "motionRecipePath": "motion_recipes/look-up-to.motion.json",
+    "audioSpecPath": "assets/audio_tts/look-up-to/look-up-to.full.mp3",
+    "assetStatus": "generated"
+  }
+}

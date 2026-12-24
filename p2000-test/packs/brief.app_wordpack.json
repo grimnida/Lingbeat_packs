@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.brief.core.v1",
+  "word": "brief",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "짧은",
+    "accepted_meanings_ko": [
+      "짧은",
+      "잠깐의",
+      "간결한",
+      "짤막한",
+      "순간의"
+    ],
+    "excluded_meanings_ko": [
+      "갑작스러운",
+      "느린",
+      "아주 작은",
+      "끊임없는",
+      "빠른"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "briːf",
+    "full_audio_asset_id": "assets/audio_tts/brief/brief.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "b",
+        "cumulative_spelling": "b",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "briː",
+        "cumulative_spelling": "bri",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "briːf",
+        "cumulative_spelling": "brief",
+        "audio_asset_id": "assets/audio_tts/brief/brief.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/brief/brief.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 학교 복도: 맞은편에서 친구가 걸어오고 화면 아래 긴 회색 시간 띠가 왼쪽부터 천천히 채워짐 → 친구와 내 손이 함께 올라감 → 손바닥이 짝 닿고 곧바로 떨어짐, 닿은 그동안만 띠에 짧은 금색 한 칸이 칠해지고 친구는 지나감 → 띠는 다시 회색으로 길게 채워짐 → 화면이 띠로 내려감 — 긴 회색 띠 속 아주 짧은 한 칸 → 짧은 칸 핑크 윤곽 → 짧은 칸 위 그 길이만큼 초록 막대 + \"짧은\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "hall"
+        ],
+        "description_ko": "학교 복도",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "hall",
+          "track",
+          "fill"
+        ],
+        "description_ko": "길게 채워진 회색 시간 띠",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "hall",
+          "track",
+          "fill",
+          "seg",
+          "link"
+        ],
+        "description_ko": "닿은 동안만 칠해진 짧은 한 칸",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12000,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "닿은 건 아주 잠깐, 짧은!!!",
+    "anchor_group_id": "seg"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "brief",
+    "spelling_chunks": [
+      "b",
+      "bri",
+      "brief"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/brief/brief.master.svg",
+    "motionRecipePath": "motion_recipes/brief.motion.json",
+    "audioSpecPath": "assets/audio_tts/brief/brief.full.mp3",
+    "assetStatus": "generated"
+  }
+}

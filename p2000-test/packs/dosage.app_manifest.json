@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.dosage.core.v1",
+  "word": "dosage",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "dosage.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/dosage.motion.json",
+    "fallback_svg_path": "assets/images/dosage/dosage.master.svg",
+    "artboard": "dosage",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/dosage/dosage.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/dosage/dosage.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/dosage/dosage.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/dosage/dosage.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "dosage.app_wordpack.json",
+      "bytes": 4647,
+      "sha256": "0589f346415dfc29978dfb083fbc002c95026b8fb214c9afa5a0f7dbfb3d6590"
+    }
+  ]
+}

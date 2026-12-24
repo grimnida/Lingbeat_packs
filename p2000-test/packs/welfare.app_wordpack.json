@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.welfare.core.v1",
+  "word": "welfare",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "복지",
+    "accepted_meanings_ko": [
+      "복지",
+      "안녕",
+      "행복",
+      "복리",
+      "사회 복지",
+      "안녕과 행복"
+    ],
+    "excluded_meanings_ko": [
+      "구조",
+      "돌봄",
+      "보호소",
+      "자선",
+      "건강"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈwelfer",
+    "full_audio_asset_id": "assets/audio_tts/welfare/welfare.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈwel",
+        "cumulative_spelling": "wel",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈwelf",
+        "cumulative_spelling": "welf",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈwelfer",
+        "cumulative_spelling": "welfare",
+        "audio_asset_id": "assets/audio_tts/welfare/welfare.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/welfare/welfare.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "비 오는 길모퉁이 — 혼자인 할머니 · 떠는 강아지 · 맨발 아이가 처마 밑에 따로따로 웅크림 → 하늘에서 마을 집 창문 무늬 조각 이불이 천천히 내려옴 → 이불이 셋 위로 지붕처럼 펼쳐져 비를 막음 → 할머니는 국 그릇을 들고 · 아이는 신발을 신고 · 강아지는 약 상자 앞에 편히 엎드림 (화면이 다가감) → 이불 바깥은 비 · 안은 마름 → 이불 아래 셋 초록 윤곽 + 위에 \"복지\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "eave",
+          "rain"
+        ],
+        "description_ko": "비 오는 길모퉁이와 처마",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "eave",
+          "rain",
+          "quilt"
+        ],
+        "description_ko": "마을 창문 조각 이불",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "eave",
+          "rain",
+          "quilt",
+          "gs",
+          "ks",
+          "dr",
+          "link"
+        ],
+        "description_ko": "이불 아래 국 · 신발 · 약 상자를 받은 셋",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10250,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "모두가 함께 지켜 주는 복지!!!",
+    "anchor_group_id": "gs"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "welfare",
+    "spelling_chunks": [
+      "wel",
+      "welf",
+      "welfare"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/welfare/welfare.master.svg",
+    "motionRecipePath": "motion_recipes/welfare.motion.json",
+    "audioSpecPath": "assets/audio_tts/welfare/welfare.full.mp3",
+    "assetStatus": "generated"
+  }
+}

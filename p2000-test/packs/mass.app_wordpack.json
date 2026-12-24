@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.mass.core.v1",
+  "word": "mass",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "대량의",
+    "accepted_meanings_ko": [
+      "대량의",
+      "대량 생산의",
+      "대규모의",
+      "대중의",
+      "대중적인"
+    ],
+    "excluded_meanings_ko": [
+      "풍부한",
+      "복사한",
+      "더미",
+      "생산하다",
+      "군중"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "mæs",
+    "full_audio_asset_id": "assets/audio_tts/mass/mass.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "mæ",
+        "cumulative_spelling": "ma",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "mæs",
+        "cumulative_spelling": "mas",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "mæs",
+        "cumulative_spelling": "mass",
+        "audio_asset_id": "assets/audio_tts/mass/mass.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/mass/mass.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "공장 안, 회색 찍는 기계와 빈 컨베이어 벨트 → 장갑 낀 손이 기계의 붉은 단추를 탁 누름 → 잠깐 조용 → 출구에서 똑같은 하얀 머그컵이 하나, 둘 나오더니 점점 빨라져 줄줄이 쏟아져 벨트 끝 바닥에 수북이 쌓임 → 모두 멈춤 (화면이 컵 더미로 다가감, 흰 집중선) → 컵 더미에 핑크 윤곽 → 기계 출구에서 컵 더미로 초록 막대 + \"대량의\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "machine"
+        ],
+        "description_ko": "공장의 찍는 기계",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "machine",
+          "belt"
+        ],
+        "description_ko": "빈 컨베이어 벨트",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "machine",
+          "belt",
+          "pile11",
+          "cup10",
+          "link"
+        ],
+        "description_ko": "똑같은 머그컵이 수북이 쌓인 더미",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12700,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "똑같은 컵이 대량으로!!!",
+    "anchor_group_id": "pile11"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "mass",
+    "spelling_chunks": [
+      "ma",
+      "mas",
+      "mass"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/mass/mass.master.svg",
+    "motionRecipePath": "motion_recipes/mass.motion.json",
+    "audioSpecPath": "assets/audio_tts/mass/mass.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.tender.core.v1",
+  "word": "tender",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "상냥한",
+    "accepted_meanings_ko": [
+      "상냥한",
+      "다정한",
+      "부드러운",
+      "친절한",
+      "따뜻한",
+      "자상한"
+    ],
+    "excluded_meanings_ko": [
+      "조심스러운",
+      "용감한",
+      "힘센",
+      "슬픈",
+      "바쁜"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈtendər",
+    "full_audio_asset_id": "assets/audio_tts/tender/tender.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈten",
+        "cumulative_spelling": "ten",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈtend",
+        "cumulative_spelling": "tend",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈtendər",
+        "cumulative_spelling": "tender",
+        "audio_asset_id": "assets/audio_tts/tender/tender.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/tender/tender.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "놀이터 모래밭: 노랑 티 동생이 넘어져 무릎을 감싸고 움 → 하늘색 원피스 누나가 뛰어와 앞에 무릎 꿇음 → 손가락으로 무릎 모래를 살살 털고 · 입으로 호 불고 · 반창고를 천천히 붙임 → 누나 손바닥이 동생 머리를 쓰다듬는 순간 (멈춤 · 흰 집중선) · 울음 멈춤 → 누나 미소 · 동생 끄덕 → 누나 핑크 윤곽 + 아래 초록 막대 + \"상냥한\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "slide",
+          "bro"
+        ],
+        "description_ko": "놀이터에서 넘어진 동생",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "slide",
+          "bro",
+          "band"
+        ],
+        "description_ko": "무릎에 붙인 반창고",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "slide",
+          "bro",
+          "band",
+          "sis",
+          "link"
+        ],
+        "description_ko": "동생을 감싸 쓰다듬는 누나",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12600,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "다친 동생을 감싸는 상냥한 누나!!!",
+    "anchor_group_id": "sis"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "tender",
+    "spelling_chunks": [
+      "ten",
+      "tend",
+      "tender"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/tender/tender.master.svg",
+    "motionRecipePath": "motion_recipes/tender.motion.json",
+    "audioSpecPath": "assets/audio_tts/tender/tender.full.mp3",
+    "assetStatus": "generated"
+  }
+}

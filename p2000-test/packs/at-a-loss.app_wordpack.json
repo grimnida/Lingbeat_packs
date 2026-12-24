@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.at-a-loss.core.v1",
+  "word": "at a loss",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "어찌할 줄 몰라",
+    "accepted_meanings_ko": [
+      "어찌할 줄 몰라",
+      "당황하여",
+      "어쩔 줄 모르는",
+      "난감한",
+      "갈피를 못 잡는"
+    ],
+    "excluded_meanings_ko": [
+      "편안한",
+      "서두르는",
+      "위험에 처한",
+      "맡고 있는",
+      "일부러"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "æt ə lɔːs",
+    "full_audio_asset_id": "assets/audio_tts/at-a-loss/at-a-loss.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "æt",
+        "cumulative_spelling": "at",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "æt ə",
+        "cumulative_spelling": "at a",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "æt ə lɔːs",
+        "cumulative_spelling": "at a loss",
+        "audio_asset_id": "assets/audio_tts/at-a-loss/at-a-loss.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/at-a-loss/at-a-loss.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "낯선 지하철역 환승 통로, 학생이 휴대폰 지도를 보며 걸어옴 · 앞에 똑같이 생긴 통로 셋 → 휴대폰 화면이 픽 꺼짐 (빈 배터리) → 학생이 멈춰 왼쪽 · 오른쪽 통로를 번갈아 보고 다시 폰을 봄 → 눈이 커지고 입이 벌어진 채 두 팔이 어정쩡하게 들린 자세로 굳음 (화면이 학생과 세 통로로 다가감) → 발은 그대로 몸만 움찔 → 굳은 학생 핑크 → 학생에서 세 통로 쪽으로 초록 막대 + \"어찌할 줄 몰라\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "pass"
+        ],
+        "description_ko": "환승 통로를 지나가는 사람들",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "pass",
+          "tunnels"
+        ],
+        "description_ko": "똑같이 생긴 세 통로",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "pass",
+          "tunnels",
+          "kid",
+          "link"
+        ],
+        "description_ko": "두 팔이 들린 채 굳은 학생",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13000,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "어느 쪽인지 어찌할 줄 몰라!!!",
+    "anchor_group_id": "kid"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "at a loss",
+    "spelling_chunks": [
+      "at",
+      "at a",
+      "at a loss"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/at-a-loss/at-a-loss.master.svg",
+    "motionRecipePath": "motion_recipes/at-a-loss.motion.json",
+    "audioSpecPath": "assets/audio_tts/at-a-loss/at-a-loss.full.mp3",
+    "assetStatus": "generated"
+  }
+}

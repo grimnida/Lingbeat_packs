@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.ancient.core.v1",
+  "word": "ancient",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "고대의",
+    "accepted_meanings_ko": [
+      "고대의",
+      "아주 오래된",
+      "옛날의",
+      "먼 옛날의",
+      "선사 시대의"
+    ],
+    "excluded_meanings_ko": [
+      "낡은",
+      "외국의",
+      "역사적인",
+      "부서진",
+      "이상한"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈeɪnʃənt",
+    "full_audio_asset_id": "assets/audio_tts/ancient/ancient.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈeɪn",
+        "cumulative_spelling": "an",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈeɪnʃ",
+        "cumulative_spelling": "anci",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈeɪnʃənt",
+        "cumulative_spelling": "ancient",
+        "audio_asset_id": "assets/audio_tts/ancient/ancient.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/ancient/ancient.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 박물관 유리 진열장 안 금 가고 빛바랜 흙 항아리, 앞 작은 화면에 시간 막대 → 내 검지가 손잡이를 맨 왼쪽 끝까지 밂 → 박물관 벽이 녹듯 사라지고 강가 흙집 작업장이 되며 항아리가 새것이 되고 옆에 흰 천 옷 · 샌들 · 수염 도공이 항아리를 빚고 있음 (화면이 도공과 진열장으로 다가감) → 옆으로 돌아 유리에 손을 댄 후드티 나까지 보임 → 도공 핑크 윤곽 → 도공에서 나까지 초록 막대 + \"고대의\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "shop",
+          "case"
+        ],
+        "description_ko": "흙집 작업장과 유리 진열장",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "shop",
+          "case",
+          "jar",
+          "me"
+        ],
+        "description_ko": "새것이 된 항아리 · 유리 앞의 지금의 나",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "shop",
+          "case",
+          "jar",
+          "me",
+          "potter",
+          "link"
+        ],
+        "description_ko": "수천 년 전 항아리를 빚는 옛 도공",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12700,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "수천 년 전 사람, 고대의!!!",
+    "anchor_group_id": "potter"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "ancient",
+    "spelling_chunks": [
+      "an",
+      "anci",
+      "ancient"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/ancient/ancient.master.svg",
+    "motionRecipePath": "motion_recipes/ancient.motion.json",
+    "audioSpecPath": "assets/audio_tts/ancient/ancient.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.violence.core.v1",
+  "word": "violence",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "폭력",
+    "accepted_meanings_ko": [
+      "폭력",
+      "폭행",
+      "난폭함",
+      "폭력 행위",
+      "공격"
+    ],
+    "excluded_meanings_ko": [
+      "밀다",
+      "싸움",
+      "사고",
+      "분노",
+      "괴롭히다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈvaɪələns",
+    "full_audio_asset_id": "assets/audio_tts/violence/violence.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈvaɪ",
+        "cumulative_spelling": "vi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈvaɪəl",
+        "cumulative_spelling": "viol",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈvaɪələns",
+        "cumulative_spelling": "violence",
+        "audio_asset_id": "assets/audio_tts/violence/violence.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/violence/violence.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "거실: TV 속 격투 게임 캐릭터 둘이 마주 섬 · TV 앞 낮은 탁자에 블록 탑과 분홍 꽃 꽃병 → 한 캐릭터가 노란 장갑 주먹을 뒤로 당김 → 주먹이 화면 유리를 물결처럼 휘며 거실로 길게 뻗어 나옴 → 주먹이 블록 탑과 꽃병을 쳐 넘어뜨림 · 블록이 흩어지고 꽃병이 엎어짐 (멈춤 · 주황 톱니) → 쓰러진 탑 · 꽃병 · 걸친 주먹이 머묾 → 주먹 + 쓰러진 탑 · 꽃병 초록 윤곽 + \"폭력\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "tv",
+          "table"
+        ],
+        "description_ko": "거실 TV · 낮은 탁자",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "tv",
+          "table",
+          "rival",
+          "puller"
+        ],
+        "description_ko": "TV 속 마주 선 격투 캐릭터 둘",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "tv",
+          "table",
+          "rival",
+          "puller",
+          "fist",
+          "wreck",
+          "link"
+        ],
+        "description_ko": "화면 밖으로 뻗은 주먹과 쓰러진 탑 · 꽃병",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10150,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "부수고 해치는 폭력!!!",
+    "anchor_group_id": "fist"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "violence",
+    "spelling_chunks": [
+      "vi",
+      "viol",
+      "violence"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/violence/violence.master.svg",
+    "motionRecipePath": "motion_recipes/violence.motion.json",
+    "audioSpecPath": "assets/audio_tts/violence/violence.full.mp3",
+    "assetStatus": "generated"
+  }
+}

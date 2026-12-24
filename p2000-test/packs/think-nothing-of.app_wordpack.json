@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.think-nothing-of.core.v1",
+  "word": "think nothing of",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "아무렇지 않게 여기다",
+    "accepted_meanings_ko": [
+      "아무렇지 않게 여기다",
+      "대수롭지 않게 여기다",
+      "아무렇지도 않게 생각하다",
+      "개의치 않다",
+      "가볍게 여기다"
+    ],
+    "excluded_meanings_ko": [
+      "무시하다",
+      "용감하다",
+      "익숙하다",
+      "얕보다",
+      "차분하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "θɪŋk ˈnʌθɪŋ əv",
+    "full_audio_asset_id": "assets/audio_tts/think-nothing-of/think-nothing-of.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "θɪŋk",
+        "cumulative_spelling": "think",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "θɪŋk ˈnʌθɪŋ",
+        "cumulative_spelling": "think nothing",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "θɪŋk ˈnʌθɪŋ əv",
+        "cumulative_spelling": "think nothing of",
+        "audio_asset_id": "assets/audio_tts/think-nothing-of/think-nothing-of.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/think-nothing-of/think-nothing-of.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "꽁꽁 언 호수, 패딩과 목도리 차림 셋이 덜덜 떪 · 가운데 둥근 얼음 구멍 → 반바지 · 반소매 할아버지가 신문과 컵을 들고 걸어와 얼음 구멍을 보고 어깨를 으쓱 → 그대로 얼음물에 목까지 들어감 · 둘레에 얼음 조각 → 신문을 넘기고 김 나는 컵을 한 모금, 얼굴은 차분 (화면이 다가감 · 떠는 셋은 회색) → 할아버지 핑크 → 초록 화살표 + \"아무렇지 않게 여기다\" → 얼음물 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "people"
+        ],
+        "description_ko": "언 호수와 떠는 사람들",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "people",
+          "ice"
+        ],
+        "description_ko": "언 호수의 얼음 구멍",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "people",
+          "ice",
+          "water",
+          "grandpa",
+          "chunk0",
+          "chunk1",
+          "chunk2",
+          "link"
+        ],
+        "description_ko": "얼음물에 목까지 잠겨 차분히 신문을 보는 할아버지와 얼음 구멍",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13500,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "얼음물도 아무렇지 않게 여겨!!!",
+    "anchor_group_id": "grandpa"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "think nothing of",
+    "spelling_chunks": [
+      "think",
+      "think nothing",
+      "think nothing of"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/think-nothing-of/think-nothing-of.master.svg",
+    "motionRecipePath": "motion_recipes/think-nothing-of.motion.json",
+    "audioSpecPath": "assets/audio_tts/think-nothing-of/think-nothing-of.full.mp3",
+    "assetStatus": "generated"
+  }
+}

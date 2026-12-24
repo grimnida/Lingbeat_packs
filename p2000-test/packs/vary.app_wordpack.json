@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.vary.core.v1",
+  "word": "vary",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "저마다 다르다",
+    "accepted_meanings_ko": [
+      "저마다 다르다",
+      "다르다",
+      "다양하다",
+      "서로 다르다",
+      "가지각색이다"
+    ],
+    "excluded_meanings_ko": [
+      "변하다",
+      "비교하다",
+      "맞다",
+      "나누다",
+      "늘어나다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈveri",
+    "full_audio_asset_id": "assets/audio_tts/vary/vary.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "v",
+        "cumulative_spelling": "v",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈver",
+        "cumulative_spelling": "var",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈveri",
+        "cumulative_spelling": "vary",
+        "audio_asset_id": "assets/audio_tts/vary/vary.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/vary/vary.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 나무 쟁반: 한 그물망에서 나온 귤 넷 (겉 색 · 크기 똑같음) → 내 두 손이 첫째 귤을 반으로 가름 (속 주황) → 둘째 (새노랑) → 셋째 (분홍) → 넷째 (연보라) → 겉은 같고 속은 다른 가른 귤 넷이 나란히 (화면이 다가감) → 귤 넷 한 무리 핑크 → 밑에 초록 막대 + \"저마다 다르다\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "tray"
+        ],
+        "description_ko": "나무 쟁반",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "tray"
+        ],
+        "description_ko": "나무 쟁반",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "tray",
+          "h0",
+          "h1",
+          "h2",
+          "h3",
+          "link"
+        ],
+        "description_ko": "겉은 같고 속살은 저마다 다른 가른 귤 넷",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13400,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "귤 속이 저마다 달라!!!",
+    "anchor_group_id": "h1"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "vary",
+    "spelling_chunks": [
+      "v",
+      "var",
+      "vary"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/vary/vary.master.svg",
+    "motionRecipePath": "motion_recipes/vary.motion.json",
+    "audioSpecPath": "assets/audio_tts/vary/vary.full.mp3",
+    "assetStatus": "generated"
+  }
+}

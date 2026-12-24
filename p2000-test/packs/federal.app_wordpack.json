@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.federal.core.v1",
+  "word": "federal",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "연방의",
+    "accepted_meanings_ko": [
+      "연방의",
+      "연방 정부의",
+      "여러 주가 모인 나라의",
+      "중앙 정부의",
+      "연방제의"
+    ],
+    "excluded_meanings_ko": [
+      "지방의",
+      "외국의",
+      "왕의",
+      "개인의",
+      "오래된"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈfedərəl",
+    "full_audio_asset_id": "assets/audio_tts/federal/federal.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "fed",
+        "cumulative_spelling": "fed",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈfedə",
+        "cumulative_spelling": "fede",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈfedərəl",
+        "cumulative_spelling": "federal",
+        "audio_asset_id": "assets/audio_tts/federal/federal.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/federal/federal.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "카펫 위 나라 지도 퍼즐, 색이 다른 여덟 조각마다 작은 건물과 깃발이 하나씩 있고 가운데 한 칸만 비어 있음 → 내 손이 가운데 흰 조각을 딸깍 끼움 → 그 조각에서 흰 둥근 지붕 건물이 솟아오름, 건물에서 선 여덟 줄이 뻗어 여덟 조각에 하나씩 이어짐, 꼭대기에 여덟 색 띠가 모인 깃발 → 모두 멈춤 → 가운데 건물에 핑크 윤곽 → 퍼즐 아래 초록 막대 + \"연방의\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "rug"
+        ],
+        "description_ko": "카펫",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "rug",
+          "map",
+          "cpiece"
+        ],
+        "description_ko": "여덟 조각이 맞물린 나라 지도 퍼즐",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "rug",
+          "map",
+          "cpiece",
+          "lines",
+          "flag",
+          "cap",
+          "link"
+        ],
+        "description_ko": "가운데 둥근 지붕 건물과 여덟 조각으로 이어진 선, 여덟 색 깃발",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12600,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "여러 주를 하나로 묶는 가운데 정부의, 연방의!!!",
+    "anchor_group_id": "cap"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "federal",
+    "spelling_chunks": [
+      "fed",
+      "fede",
+      "federal"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/federal/federal.master.svg",
+    "motionRecipePath": "motion_recipes/federal.motion.json",
+    "audioSpecPath": "assets/audio_tts/federal/federal.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,181 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.technology.core.v1",
+  "word": "technology",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "기술",
+    "accepted_meanings_ko": [
+      "기술",
+      "과학 기술",
+      "테크놀로지",
+      "공학"
+    ],
+    "excluded_meanings_ko": [
+      "기계",
+      "발명",
+      "과학",
+      "도구",
+      "에너지"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "tekˈnɑːlədʒi",
+    "full_audio_asset_id": "assets/audio_tts/technology/technology.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "tek",
+        "cumulative_spelling": "tech",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "tekˈnɑːl",
+        "cumulative_spelling": "technol",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "tekˈnɑːlədʒi",
+        "cumulative_spelling": "technology",
+        "audio_asset_id": "assets/audio_tts/technology/technology.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/technology/technology.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "낮 채소밭: 밀짚모자 할아버지가 양손 물통으로 첫 이랑에 물을 조금씩 붓고 남은 이랑은 말라 있음 → 밭 가장자리 손녀가 리모컨을 누르자 하얀 드론이 떠오름 → 드론이 밭 위를 한 번 쭉 날며 물보라 · 마른 이랑이 차례로 젖어 짙은 흙색 (흰 집중선) → 밭 전체가 젖고 할아버지가 물통을 내려놓고 올려다봄 → 드론 초록 윤곽 + \"기술\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "dry",
+          "gp_l",
+          "girl"
+        ],
+        "description_ko": "마른 채소밭 · 할아버지 · 손녀",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "dry",
+          "gp_l",
+          "girl",
+          "wet0",
+          "wet1",
+          "wet2",
+          "wet3",
+          "wet4",
+          "wet5"
+        ],
+        "description_ko": "차례로 젖은 이랑",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "dry",
+          "gp_l",
+          "girl",
+          "wet0",
+          "wet1",
+          "wet2",
+          "wet3",
+          "wet4",
+          "wet5",
+          "drone",
+          "link"
+        ],
+        "description_ko": "밭 위의 물 뿌리는 드론 — 사람 손일을 한 번에 끝낸 기술",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10950,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "밭일을 바꾼 기술!!!",
+    "anchor_group_id": "drone"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "technology",
+    "spelling_chunks": [
+      "tech",
+      "technol",
+      "technology"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/technology/technology.master.svg",
+    "motionRecipePath": "motion_recipes/technology.motion.json",
+    "audioSpecPath": "assets/audio_tts/technology/technology.full.mp3",
+    "assetStatus": "generated"
+  }
+}

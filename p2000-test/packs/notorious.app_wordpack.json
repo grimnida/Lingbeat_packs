@@ -1,0 +1,185 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.notorious.core.v1",
+  "word": "notorious",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "악명 높은",
+    "accepted_meanings_ko": [
+      "악명 높은",
+      "나쁘기로 유명한",
+      "소문난",
+      "악명이 자자한",
+      "평판 나쁜"
+    ],
+    "excluded_meanings_ko": [
+      "유명한",
+      "위험한",
+      "인기 없는",
+      "수상한",
+      "외로운"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "noʊˈtɔriəs",
+    "full_audio_asset_id": "assets/audio_tts/notorious/notorious.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "noʊ",
+        "cumulative_spelling": "no",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "noʊˈtɔ",
+        "cumulative_spelling": "noto",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "noʊˈtɔriəs",
+        "cumulative_spelling": "notorious",
+        "audio_asset_id": "assets/audio_tts/notorious/notorious.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/notorious/notorious.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "기차역 대합실, 승객 여섯이 편히 앉아 있고 벽마다 같은 얼굴 전단 (콧수염 · 줄무늬 모자 · 빨간 X · 지갑 채 가는 손) → 문이 열리고 전단과 똑같은 사내가 들어섬 → 사내가 걸을 때마다 승객들이 가방을 끌어안고 지갑을 품고 아이를 안고 물러나며 매표 창이 탁 닫힘 → 가운데 사내 혼자, 둘레 모두 물러남 (화면이 다가감) → 사내가 머쓱하게 모자를 눌러씀 → 사내 핑크 윤곽 → 아래 초록 막대 + \"악명 높은\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "hall",
+          "po0",
+          "po1",
+          "po2",
+          "po3",
+          "po4"
+        ],
+        "description_ko": "같은 얼굴 전단이 붙은 대합실",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "hall",
+          "po0",
+          "po1",
+          "po2",
+          "po3",
+          "po4",
+          "pgl",
+          "pgr",
+          "shut"
+        ],
+        "description_ko": "가방을 끌어안고 물러난 승객들 · 닫힌 매표 창",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "hall",
+          "po0",
+          "po1",
+          "po2",
+          "po3",
+          "po4",
+          "pgl",
+          "pgr",
+          "shut",
+          "man",
+          "link"
+        ],
+        "description_ko": "전단 속 얼굴과 똑같은 사내",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13900,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "모두 아는 나쁜 얼굴, 악명 높은!!!",
+    "anchor_group_id": "man"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "notorious",
+    "spelling_chunks": [
+      "no",
+      "noto",
+      "notorious"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/notorious/notorious.master.svg",
+    "motionRecipePath": "motion_recipes/notorious.motion.json",
+    "audioSpecPath": "assets/audio_tts/notorious/notorious.full.mp3",
+    "assetStatus": "generated"
+  }
+}

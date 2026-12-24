@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.companion.core.v1",
+  "word": "companion",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "companion.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/companion.motion.json",
+    "fallback_svg_path": "assets/images/companion/companion.master.svg",
+    "artboard": "companion",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/companion/companion.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/companion/companion.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/companion/companion.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/companion/companion.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "companion.app_wordpack.json",
+      "bytes": 4723,
+      "sha256": "909fb4c2b987c8dbeb102f0d9a47321d8fae6c2302ef2fbc190ff89a7b15de7c"
+    }
+  ]
+}

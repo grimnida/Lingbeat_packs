@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.context.core.v1",
+  "word": "context",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "context.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/context.motion.json",
+    "fallback_svg_path": "assets/images/context/context.master.svg",
+    "artboard": "context",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/context/context.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/context/context.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/context/context.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/context/context.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "context.app_wordpack.json",
+      "bytes": 4789,
+      "sha256": "a8cb1033dbc6e867b67b92ea9113bcbc48d90b0a9e909e52d845b7f7997ba4a4"
+    }
+  ]
+}

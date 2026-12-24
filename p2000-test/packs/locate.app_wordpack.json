@@ -1,0 +1,163 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.locate.core.v1",
+  "word": "locate",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "위치하다",
+    "accepted_meanings_ko": [
+      "위치하다",
+      "있다",
+      "자리하다",
+      "자리 잡다",
+      "위치해 있다"
+    ],
+    "excluded_meanings_ko": [
+      "찾다",
+      "옮기다",
+      "짓다",
+      "놓다",
+      "머무르다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈloʊkeɪt",
+    "full_audio_asset_id": "assets/audio_tts/locate/locate.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈloʊ",
+        "cumulative_spelling": "lo",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈloʊkeɪ",
+        "cumulative_spelling": "loca",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈloʊkeɪt",
+        "cumulative_spelling": "locate",
+        "audio_asset_id": "assets/audio_tts/locate/locate.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/locate/locate.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 거리: 내 손의 폰 화면에 글자 없는 지도와 붉은 펼친 책 아이콘 → 흰 기둥 건물 핀이 톡 떨어져 책 아이콘 바로 옆에 꽂힘 → 폰을 내리자 길 건너 붉은 벽돌 도서관 바로 옆에 흰 기둥 박물관이 나란히 서 있음 (화면이 두 건물이 맞닿은 곳으로 다가감) → 두 건물 나란히 → 박물관 핑크 → 박물관에서 도서관까지 초록 막대 + \"위치하다\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "내 손의 폰 지도",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "library"
+        ],
+        "description_ko": "길 건너 붉은 벽돌 도서관",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "library",
+          "museum",
+          "link"
+        ],
+        "description_ko": "도서관 바로 옆에 선 흰 기둥 박물관",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11400,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "박물관이 도서관 옆에 위치해!!!",
+    "anchor_group_id": "museum"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "locate",
+    "spelling_chunks": [
+      "lo",
+      "loca",
+      "locate"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/locate/locate.master.svg",
+    "motionRecipePath": "motion_recipes/locate.motion.json",
+    "audioSpecPath": "assets/audio_tts/locate/locate.full.mp3",
+    "assetStatus": "generated"
+  }
+}

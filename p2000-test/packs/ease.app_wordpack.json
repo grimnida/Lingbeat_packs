@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.ease.core.v1",
+  "word": "ease",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "덜어 주다",
+    "accepted_meanings_ko": [
+      "덜어 주다",
+      "완화하다",
+      "덜다",
+      "누그러뜨리다",
+      "편하게 하다",
+      "풀어 주다"
+    ],
+    "excluded_meanings_ko": [
+      "긴장을 풀다",
+      "치료하다",
+      "줄이다",
+      "위로하다",
+      "없애다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "iːz",
+    "full_audio_asset_id": "assets/audio_tts/ease/ease.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "iː",
+        "cumulative_spelling": "ea",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "iːz",
+        "cumulative_spelling": "eas",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "iːz",
+        "cumulative_spelling": "ease",
+        "audio_asset_id": "assets/audio_tts/ease/ease.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/ease/ease.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "교실 책상: 머리 위 커다란 회색 바위에 눌려 고개가 푹 숙여진 학생 → 책상 위 코코아 잔을 두 손으로 들어 한 모금 · 흰 김이 피어올라 바위에 닿음 → 바위가 세 번에 걸쳐 쪼그라들어 조약돌만 해지고 그만큼 목 · 등이 펴짐 (화면이 다가감 · 노랑 집중선) → 고개를 듦 · 조약돌은 머리 위에 남음 → 코코아 잔 핑크 → 초록 화살표 + \"덜어 주다\" → 작아진 바위 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "desk"
+        ],
+        "description_ko": "교실 책상",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "desk",
+          "up",
+          "steam"
+        ],
+        "description_ko": "코코아 잔을 든 학생과 피어오르는 김",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "desk",
+          "up",
+          "steam",
+          "mug",
+          "peb",
+          "link"
+        ],
+        "description_ko": "김이 닿아 조약돌로 작아진 걱정 바위와 펴진 목",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12800,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "코코아가 걱정을 덜어 줬어!!!",
+    "anchor_group_id": "peb"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "ease",
+    "spelling_chunks": [
+      "ea",
+      "eas",
+      "ease"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/ease/ease.master.svg",
+    "motionRecipePath": "motion_recipes/ease.motion.json",
+    "audioSpecPath": "assets/audio_tts/ease/ease.full.mp3",
+    "assetStatus": "generated"
+  }
+}

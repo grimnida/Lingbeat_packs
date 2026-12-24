@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.invaluable.core.v1",
+  "word": "invaluable",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "매우 귀중한",
+    "accepted_meanings_ko": [
+      "매우 귀중한",
+      "아주 소중한",
+      "값을 매길 수 없는",
+      "매우 유용한",
+      "대단히 귀한",
+      "귀중한"
+    ],
+    "excluded_meanings_ko": [
+      "무거운",
+      "비싼",
+      "유용한",
+      "오래된",
+      "쓸모없는"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ɪnˈvæljuəbəl",
+    "full_audio_asset_id": "assets/audio_tts/invaluable/invaluable.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ɪn",
+        "cumulative_spelling": "in",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ɪnˈvæl",
+        "cumulative_spelling": "inval",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ɪnˈvæljuəbəl",
+        "cumulative_spelling": "invaluable",
+        "audio_asset_id": "assets/audio_tts/invaluable/invaluable.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/invaluable/invaluable.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 눈 덮인 산등성이, 사방이 흰 안개 · 장갑 낀 내 손이 손차양을 하고 두리번 → 주머니에서 긁힌 자국 많은 낡은 놋쇠 나침반을 꺼내 엶 → 바늘이 흔들리다 한쪽을 딱 가리키고 그쪽으로 걸음 → 안개가 걷히고 불 켜진 산장이 나타남 → 두 손으로 나침반을 조심스레 감싸 쥠 (화면이 다가감) → 가슴 주머니에 넣고 손바닥으로 덮음 → 다시 두 손에 감싸인 나침반 → 나침반 핑크 윤곽 → 아래 초록 막대 + \"매우 귀중한\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "cabin"
+        ],
+        "description_ko": "안개 걷힌 눈산과 산장",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "cabin",
+          "cup"
+        ],
+        "description_ko": "나침반을 감싸 쥔 두 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "cabin",
+          "cup",
+          "compass",
+          "needle",
+          "link"
+        ],
+        "description_ko": "길을 찾아 준 낡은 나침반",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 15400,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "길을 찾아 준 매우 귀중한 나침반!!!",
+    "anchor_group_id": "compass"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "invaluable",
+    "spelling_chunks": [
+      "in",
+      "inval",
+      "invaluable"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/invaluable/invaluable.master.svg",
+    "motionRecipePath": "motion_recipes/invaluable.motion.json",
+    "audioSpecPath": "assets/audio_tts/invaluable/invaluable.full.mp3",
+    "assetStatus": "generated"
+  }
+}

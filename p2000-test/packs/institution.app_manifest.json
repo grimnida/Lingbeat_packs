@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.institution.core.v1",
+  "word": "institution",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "institution.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/institution.motion.json",
+    "fallback_svg_path": "assets/images/institution/institution.master.svg",
+    "artboard": "institution",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/institution/institution.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/institution/institution.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/institution/institution.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/institution/institution.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "institution.app_wordpack.json",
+      "bytes": 4912,
+      "sha256": "e53b40148443e5db1335518fde5c48ebadf3ca15d4a37b64deab3ce5aab6c28e"
+    }
+  ]
+}

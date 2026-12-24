@@ -1,0 +1,204 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.generate.core.v1",
+  "word": "generate",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "만들어 내다",
+    "accepted_meanings_ko": [
+      "만들어 내다",
+      "생성하다",
+      "발생시키다",
+      "내다",
+      "낳다",
+      "떠올리다"
+    ],
+    "excluded_meanings_ko": [
+      "생각하다",
+      "발명하다",
+      "상상하다",
+      "빛나다",
+      "쓰다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈdʒenəreɪt",
+    "full_audio_asset_id": "assets/audio_tts/generate/generate.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈdʒen",
+        "cumulative_spelling": "gen",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈdʒenər",
+        "cumulative_spelling": "gener",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈdʒenəreɪt",
+        "cumulative_spelling": "generate",
+        "audio_asset_id": "assets/audio_tts/generate/generate.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/generate/generate.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "옆에서 본 작은 방: 주황 옷 소녀가 나무 책상에 턱을 괴고 앉음 · 머리 위 천장 아래가 텅 빔 → 소녀가 눈을 감고 검지로 관자놀이를 톡 → 정수리에서 켜진 전구가 퐁 · 또 퐁 · 퐁퐁퐁 계속 튀어나와 떠올라 천장 아래부터 방 절반까지 꽉 채움 → 마지막 전구가 막 나온 순간 멈춤 (흰 집중선) → 소녀 머리 핑크 → 초록 화살표 + \"만들어 내다\" → 전구 무리 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "desk"
+        ],
+        "description_ko": "작은 방과 책상",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "desk",
+          "girl"
+        ],
+        "description_ko": "눈을 감고 관자놀이를 짚은 소녀",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "desk",
+          "girl",
+          "bulbaa",
+          "bulbab",
+          "bulbac",
+          "bulbad",
+          "bulbae",
+          "bulbaf",
+          "bulbag",
+          "bulbah",
+          "bulbai",
+          "bulbaj",
+          "bulbba",
+          "bulbbb",
+          "bulbbc",
+          "bulbbd",
+          "bulbbe",
+          "bulbbf",
+          "bulbbg",
+          "bulbbh",
+          "bulbbi",
+          "bulbbj",
+          "bulbca",
+          "bulbcb",
+          "bulbcc",
+          "bulbcd",
+          "bulbce",
+          "bulbcf",
+          "bulbcg",
+          "bulbch",
+          "bulbci",
+          "bulbcj",
+          "bulbda",
+          "bulbdb",
+          "bulbdc",
+          "bulbdd",
+          "bulbde",
+          "bulbdf",
+          "bulbdg",
+          "bulbdh",
+          "link"
+        ],
+        "description_ko": "소녀 머리에서 나와 방 위쪽을 꽉 채운 전구들",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14100,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "아이디어를 만들어 내다!!!",
+    "anchor_group_id": "girl"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "generate",
+    "spelling_chunks": [
+      "gen",
+      "gener",
+      "generate"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/generate/generate.master.svg",
+    "motionRecipePath": "motion_recipes/generate.motion.json",
+    "audioSpecPath": "assets/audio_tts/generate/generate.full.mp3",
+    "assetStatus": "generated"
+  }
+}

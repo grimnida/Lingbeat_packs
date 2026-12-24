@@ -1,0 +1,173 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.reputation.core.v1",
+  "word": "reputation",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "평판",
+    "accepted_meanings_ko": [
+      "평판",
+      "명성",
+      "좋은 평판",
+      "세평",
+      "이름",
+      "신용"
+    ],
+    "excluded_meanings_ko": [
+      "인기",
+      "칭찬",
+      "명예",
+      "소문",
+      "신뢰"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˌrɛpjəˈteɪʃən",
+    "full_audio_asset_id": "assets/audio_tts/reputation/reputation.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˌrɛpjə",
+        "cumulative_spelling": "repu",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˌrɛpjəˈteɪ",
+        "cumulative_spelling": "reputa",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˌrɛpjəˈteɪʃən",
+        "cumulative_spelling": "reputation",
+        "audio_asset_id": "assets/audio_tts/reputation/reputation.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/reputation/reputation.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "골목 작은 자전거 수리점 · 앞치마 할아버지가 자전거를 고침 → 고친 자전거를 탄 아이가 엄지 말풍선을 뿅 → 말풍선이 벽돌로 바뀌어 가게 지붕 위에 탁 → 엄마 · 아저씨 · 젊은 손님이 차례로 엄지 말풍선 → 벽돌이 차곡차곡 가게 키만큼 탑 (화면이 탑으로 다가감 · 노랑 집중선) → 벽돌 탑에 초록 윤곽 + \"평판\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "shop",
+          "grandpa"
+        ],
+        "description_ko": "골목 자전거 수리점과 할아버지",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "shop",
+          "grandpa",
+          "c2"
+        ],
+        "description_ko": "엄지를 든 손님",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "shop",
+          "grandpa",
+          "c2",
+          "br0",
+          "br1",
+          "br2",
+          "br3",
+          "link"
+        ],
+        "description_ko": "손님들 칭찬이 쌓인 벽돌 탑 — 평판",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11050,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "칭찬이 쌓인 평판!!!",
+    "anchor_group_id": "br3"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "reputation",
+    "spelling_chunks": [
+      "repu",
+      "reputa",
+      "reputation"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/reputation/reputation.master.svg",
+    "motionRecipePath": "motion_recipes/reputation.motion.json",
+    "audioSpecPath": "assets/audio_tts/reputation/reputation.full.mp3",
+    "assetStatus": "generated"
+  }
+}

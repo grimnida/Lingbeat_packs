@@ -1,0 +1,165 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.sheer.core.v1",
+  "word": "sheer",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "순전한",
+    "accepted_meanings_ko": [
+      "순전한",
+      "순수한",
+      "완전한",
+      "그 자체의",
+      "단지 그것만의"
+    ],
+    "excluded_meanings_ko": [
+      "거대한",
+      "평범한",
+      "시끄러운",
+      "가파른"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ʃɪr",
+    "full_audio_asset_id": "assets/audio_tts/sheer/sheer.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ʃ",
+        "cumulative_spelling": "sh",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ʃɪ",
+        "cumulative_spelling": "shee",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ʃɪr",
+        "cumulative_spelling": "sheer",
+        "audio_asset_id": "assets/audio_tts/sheer/sheer.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/sheer/sheer.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 아파트 현관, 벽의 작은 회색 우편함 문 틈으로 종이 끝이 삐죽 → 내 손이 손잡이를 잡고 문을 살짝 열기만 하고 곧바로 빠짐 → 문이 안에서 밀려 활짝 열리고 흰 · 연파랑 전단지가 한 묶음 → 두 묶음 → 와르르 쏟아져 발목까지 쌓임 → 우편함과 종이 산이 한 화면에 (화면이 다가감, 벽 회색) → 맨 위 종이 한 장이 미끄러져 내려옴 → 종이 더미 핑크 윤곽 → 더미에서 열린 문 쪽으로 초록 막대 + \"순전한\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "mbo"
+        ],
+        "description_ko": "현관 벽의 열린 우편함",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "mbo",
+          "slide"
+        ],
+        "description_ko": "맨 위에서 미끄러진 종이 한 장",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "mbo",
+          "slide",
+          "pile",
+          "link"
+        ],
+        "description_ko": "양 하나만으로 문을 밀어낸 전단지 더미",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "다른 까닭 없이 양 그 자체만으로, 순전한!!!",
+    "anchor_group_id": "pile"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "sheer",
+    "spelling_chunks": [
+      "sh",
+      "shee",
+      "sheer"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/sheer/sheer.master.svg",
+    "motionRecipePath": "motion_recipes/sheer.motion.json",
+    "audioSpecPath": "assets/audio_tts/sheer/sheer.full.mp3",
+    "assetStatus": "generated"
+  }
+}

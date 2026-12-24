@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.update.core.v1",
+  "word": "update",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "update.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/update.motion.json",
+    "fallback_svg_path": "assets/images/update/update.master.svg",
+    "artboard": "update",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/update/update.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/update/update.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/update/update.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/update/update.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "update.app_wordpack.json",
+      "bytes": 5063,
+      "sha256": "af03fd0b01fb5a579b3336923bd3364794d3c9c4ca78e3e7d5e5a2068e9215f4"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.wipe.core.v1",
+  "word": "wipe",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "wipe.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/wipe.motion.json",
+    "fallback_svg_path": "assets/images/wipe/wipe.master.svg",
+    "artboard": "wipe",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/wipe/wipe.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/wipe/wipe.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/wipe/wipe.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/wipe/wipe.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "wipe.app_wordpack.json",
+      "bytes": 4681,
+      "sha256": "aebe1e9de09d8185dc138c5b712f2d2618ab1f5acdebbefd4431e010cf809bb8"
+    }
+  ]
+}

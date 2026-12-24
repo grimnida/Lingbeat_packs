@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.book.core.v1",
+  "word": "book",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "book.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/book.motion.json",
+    "fallback_svg_path": "assets/images/book/book.master.svg",
+    "artboard": "book",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/book/book.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/book/book.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/book/book.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/book/book.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "book.app_wordpack.json",
+      "bytes": 4988,
+      "sha256": "0ad6a9b31466079e4c8a436efaa3cd55a31671b59f5c635830ee1a6efb9157b5"
+    }
+  ]
+}

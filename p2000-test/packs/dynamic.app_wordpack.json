@@ -1,0 +1,180 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.dynamic.core.v1",
+  "word": "dynamic",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "역동적인",
+    "accepted_meanings_ko": [
+      "역동적인",
+      "활발한",
+      "활동적인",
+      "변화가 많은",
+      "생동감 있는",
+      "힘찬"
+    ],
+    "excluded_meanings_ko": [
+      "평화로운",
+      "바쁜",
+      "자라는",
+      "자연의",
+      "시끄러운"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "daɪˈnæmɪk",
+    "full_audio_asset_id": "assets/audio_tts/dynamic/dynamic.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "daɪ",
+        "cumulative_spelling": "dy",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "daɪˈnæ",
+        "cumulative_spelling": "dyna",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "daɪˈnæmɪk",
+        "cumulative_spelling": "dynamic",
+        "audio_asset_id": "assets/audio_tts/dynamic/dynamic.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/dynamic/dynamic.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "옆에서 자른 작은 연못 (물 위 연잎 · 물속 물풀) 잔잔 → 주황 물고기 떼가 왼 → 오로 지나감 → 올챙이가 개구리가 되어 연잎 위로 폴짝 → 물결이 퍼지고 봉오리가 꽃으로 피고 잠자리가 앉음 → 모든 곳이 한꺼번에: 물고기 떼가 방향을 꺾고 · 새 연잎이 솟고 · 개구리가 또 뛰고 · 물 위 것들이 오르내림 (화면이 연못 전체로 · 움직인 길마다 흰 자국선 · 흰 집중선) → 꽃 하나가 지고 옆 봉오리가 핌 → 연못 핑크 + 아래 막대 + \"역동적인\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "pond"
+        ],
+        "description_ko": "옆에서 자른 연못",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "pond",
+          "leaf1",
+          "leaf2",
+          "bloom2",
+          "dfly"
+        ],
+        "description_ko": "연잎 · 연꽃 · 잠자리",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "pond",
+          "leaf1",
+          "leaf2",
+          "bloom2",
+          "dfly",
+          "frog",
+          "trail",
+          "link",
+          "fb0",
+          "fb1",
+          "fb2",
+          "fb3",
+          "fb4",
+          "fb5"
+        ],
+        "description_ko": "물고기 떼 · 개구리 · 흰 자국선",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14000,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "곳곳이 쉬지 않고 바뀌어, 역동적인!!!",
+    "anchor_group_id": "pond"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "dynamic",
+    "spelling_chunks": [
+      "dy",
+      "dyna",
+      "dynamic"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/dynamic/dynamic.master.svg",
+    "motionRecipePath": "motion_recipes/dynamic.motion.json",
+    "audioSpecPath": "assets/audio_tts/dynamic/dynamic.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.bully.core.v1",
+  "word": "bully",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "괴롭히다",
+    "accepted_meanings_ko": [
+      "괴롭히다",
+      "못살게 굴다",
+      "위협하다",
+      "약자를 괴롭히다",
+      "들볶다"
+    ],
+    "excluded_meanings_ko": [
+      "놀리다",
+      "훔치다",
+      "싸우다",
+      "밀다",
+      "꾸짖다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈbʊli",
+    "full_audio_asset_id": "assets/audio_tts/bully/bully.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈbʊ",
+        "cumulative_spelling": "bu",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈbʊl",
+        "cumulative_spelling": "bul",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈbʊli",
+        "cumulative_spelling": "bully",
+        "audio_asset_id": "assets/audio_tts/bully/bully.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/bully/bully.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "빈 놀이터 노란 미끄럼틀 앞, 진회색 티셔츠의 덩치 큰 아이와 하늘색 티셔츠의 작은 아이가 마주 섬 → 큰 아이가 검지로 작은 아이 이마를 툭 → 작은 아이 키가 4/5 로 쑥 줄어듦 → 또 툭 → 작은 아이가 천천히 반 (큰 아이 무릎 높이) 으로 줄며 움츠리고 겁먹은 얼굴 → 큰 아이가 팔짱 끼고 차갑게 내려다봄 (화면 강조 · 주황 톱니) → 큰 아이 핑크 → 초록 화살표 + \"괴롭히다\" → 작아진 아이 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "slide"
+        ],
+        "description_ko": "빈 놀이터",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "slide",
+          "big"
+        ],
+        "description_ko": "팔짱 끼고 내려다보는 큰 아이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "slide",
+          "big",
+          "small",
+          "link"
+        ],
+        "description_ko": "밀릴 때마다 작아져 움츠린 아이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14100,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "큰 아이가 작은 아이를 괴롭히다!!!",
+    "anchor_group_id": "small"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "bully",
+    "spelling_chunks": [
+      "bu",
+      "bul",
+      "bully"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/bully/bully.master.svg",
+    "motionRecipePath": "motion_recipes/bully.motion.json",
+    "audioSpecPath": "assets/audio_tts/bully/bully.full.mp3",
+    "assetStatus": "generated"
+  }
+}

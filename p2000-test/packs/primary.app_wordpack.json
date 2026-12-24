@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.primary.core.v1",
+  "word": "primary",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "주된",
+    "accepted_meanings_ko": [
+      "주된",
+      "주요한",
+      "으뜸가는",
+      "첫째가는",
+      "가장 중요한"
+    ],
+    "excluded_meanings_ko": [
+      "첫 번째의",
+      "유일한",
+      "밝은",
+      "강한",
+      "전체의"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈpraɪmeri",
+    "full_audio_asset_id": "assets/audio_tts/primary/primary.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈpraɪ",
+        "cumulative_spelling": "pri",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈpraɪmə",
+        "cumulative_spelling": "prima",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈpraɪmeri",
+        "cumulative_spelling": "primary",
+        "audio_asset_id": "assets/audio_tts/primary/primary.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/primary/primary.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "멈춰 선 놀이공원 관람차, 아래에 생쥐 세 마리 · 개미 한 줄 · 코끼리 한 마리가 나란히 → 다 같이 관람차 바퀴 아래쪽을 밀기 시작 → 생쥐와 개미는 낑낑대고, 코끼리가 한 번 밀 때마다 관람차가 크게 한 칸씩 돎 → 코끼리가 잠깐 쉬자 관람차가 거의 멈춤 → 다시 밀자 쭉 돎 → 코끼리 앞 굵은 힘 화살, 생쥐 · 개미 앞 실 같은 화살 (화면이 다가감) → 코끼리 핑크 윤곽 (생쥐 · 개미 회색) → 코끼리에서 관람차 가운데까지 초록 막대 + \"주된\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "stand",
+          "mice",
+          "ants"
+        ],
+        "description_ko": "멈춘 관람차와 받침 · 생쥐 · 개미",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "stand",
+          "mice",
+          "ants",
+          "eleph"
+        ],
+        "description_ko": "바퀴를 미는 코끼리",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "stand",
+          "mice",
+          "ants",
+          "eleph",
+          "wheel",
+          "link"
+        ],
+        "description_ko": "코끼리가 밀어 크게 도는 관람차",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13000,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "관람차를 돌린 주된 힘!!!",
+    "anchor_group_id": "eleph"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "primary",
+    "spelling_chunks": [
+      "pri",
+      "prima",
+      "primary"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/primary/primary.master.svg",
+    "motionRecipePath": "motion_recipes/primary.motion.json",
+    "audioSpecPath": "assets/audio_tts/primary/primary.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.associate.core.v1",
+  "word": "associate",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "연관 짓다",
+    "accepted_meanings_ko": [
+      "연관 짓다",
+      "연관시키다",
+      "연상하다",
+      "관련짓다",
+      "결부시키다",
+      "연결하다"
+    ],
+    "excluded_meanings_ko": [
+      "기억하다",
+      "두려워하다",
+      "무시하다",
+      "분리하다",
+      "예측하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "əˈsoʊʃieɪt",
+    "full_audio_asset_id": "assets/audio_tts/associate/associate.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ə",
+        "cumulative_spelling": "as",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "əˈsoʊ",
+        "cumulative_spelling": "asso",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "əˈsoʊʃieɪt",
+        "cumulative_spelling": "associate",
+        "audio_asset_id": "assets/audio_tts/associate/associate.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/associate/associate.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "거실 둥근 어항 속 주황 금붕어: 위에서 내 손이 빨간 우산을 팡 펴고 먹이를 톡톡 → 금붕어가 수면으로 올라와 먹음 (세 번, 점점 빠르게) → 먹이통은 선반 위에 닫힌 채 · 금붕어는 바닥에서 쉼 → 내 손이 우산만 팡 펌 → 반 박자 뒤 금붕어가 바닥에서 솟아 수면 밖으로 첨벙 뛰어오름 (화면이 다가감) → 수면에서 우산 쪽을 보며 뻐끔 → 금붕어 핑크 → 초록 화살표 + \"연관 짓다\" → 우산 초록 (먹이통 회색) → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "jar",
+          "bowl"
+        ],
+        "description_ko": "거실 어항과 선반 위 닫힌 먹이통",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "jar",
+          "bowl"
+        ],
+        "description_ko": "내 손이 편 빨간 우산",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "jar",
+          "bowl",
+          "umbrella",
+          "fish",
+          "link"
+        ],
+        "description_ko": "우산을 보고 수면으로 올라온 금붕어",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13600,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "우산을 먹이와 연관 지었어!!!",
+    "anchor_group_id": "fish"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "associate",
+    "spelling_chunks": [
+      "as",
+      "asso",
+      "associate"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/associate/associate.master.svg",
+    "motionRecipePath": "motion_recipes/associate.motion.json",
+    "audioSpecPath": "assets/audio_tts/associate/associate.full.mp3",
+    "assetStatus": "generated"
+  }
+}

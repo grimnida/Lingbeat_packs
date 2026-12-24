@@ -1,0 +1,189 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.sow.core.v1",
+  "word": "sow",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "씨를 뿌리다",
+    "accepted_meanings_ko": [
+      "씨를 뿌리다",
+      "씨앗을 뿌리다",
+      "파종하다",
+      "뿌리다",
+      "씨 뿌리다"
+    ],
+    "excluded_meanings_ko": [
+      "심다",
+      "던지다",
+      "먹이를 주다",
+      "파다",
+      "붓다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "soʊ",
+    "full_audio_asset_id": "assets/audio_tts/sow/sow.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "s",
+        "cumulative_spelling": "s",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "soʊ",
+        "cumulative_spelling": "so",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "soʊ",
+        "cumulative_spelling": "sow",
+        "audio_asset_id": "assets/audio_tts/sow/sow.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/sow/sow.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭: 눈앞에 갈아 놓은 빈 갈색 밭 (이랑이 앞에서 뒤로) · 화면 아래 내 왼손에 작은 씨 주머니 · 오른손은 연갈색 씨를 한 줌 쥠 → 오른손이 옆으로 크게 휘두르며 손가락을 확 펼침 → 씨알들이 부채꼴로 넓게 흩어져 날아가 밭 위 여기저기에 고루 톡톡 떨어짐 (화면이 다가감) → 펼친 내 손 핑크 → 초록 화살표 + \"씨를 뿌리다\" → 씨가 퍼진 밭 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "field"
+        ],
+        "description_ko": "갈아 놓은 빈 밭",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "field",
+          "pouch"
+        ],
+        "description_ko": "씨 주머니를 든 내 왼손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "field",
+          "pouch",
+          "hand",
+          "sd0",
+          "sd1",
+          "sd2",
+          "sd3",
+          "sd4",
+          "sd5",
+          "sd6",
+          "sd7",
+          "sd8",
+          "sd9",
+          "sd10",
+          "sd11",
+          "sd12",
+          "sd13",
+          "sd14",
+          "sd15",
+          "sd16",
+          "sd17",
+          "sd18",
+          "sd19",
+          "sd20",
+          "sd21",
+          "sd22",
+          "link"
+        ],
+        "description_ko": "펼친 내 오른손과 밭 위에 고루 퍼진 씨",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13300,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "밭에 씨를 뿌렸어!!!",
+    "anchor_group_id": "sd11"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "sow",
+    "spelling_chunks": [
+      "s",
+      "so",
+      "sow"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/sow/sow.master.svg",
+    "motionRecipePath": "motion_recipes/sow.motion.json",
+    "audioSpecPath": "assets/audio_tts/sow/sow.full.mp3",
+    "assetStatus": "generated"
+  }
+}

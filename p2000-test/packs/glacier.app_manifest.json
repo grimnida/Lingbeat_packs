@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.glacier.core.v1",
+  "word": "glacier",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "glacier.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/glacier.motion.json",
+    "fallback_svg_path": "assets/images/glacier/glacier.master.svg",
+    "artboard": "glacier",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/glacier/glacier.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/glacier/glacier.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/glacier/glacier.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/glacier/glacier.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "glacier.app_wordpack.json",
+      "bytes": 4783,
+      "sha256": "83b20d7264a28a754a5ffb6f0d45b3b82c4d32fee989a34815836503cc9589c0"
+    }
+  ]
+}

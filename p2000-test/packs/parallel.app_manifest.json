@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.parallel.core.v1",
+  "word": "parallel",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "parallel.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/parallel.motion.json",
+    "fallback_svg_path": "assets/images/parallel/parallel.master.svg",
+    "artboard": "parallel",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/parallel/parallel.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/parallel/parallel.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/parallel/parallel.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/parallel/parallel.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "parallel.app_wordpack.json",
+      "bytes": 5057,
+      "sha256": "5d5e850a1e49c137f11bda16353411f278833a5a7f780e8aa62de5aedd9cddb2"
+    }
+  ]
+}

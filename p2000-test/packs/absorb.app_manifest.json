@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.absorb.core.v1",
+  "word": "absorb",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "absorb.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/absorb.motion.json",
+    "fallback_svg_path": "assets/images/absorb/absorb.master.svg",
+    "artboard": "absorb",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/absorb/absorb.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/absorb/absorb.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/absorb/absorb.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/absorb/absorb.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "absorb.app_wordpack.json",
+      "bytes": 4780,
+      "sha256": "d2d5c46cbf559a169d5ef068e420caedf9e995cbd979741a2ab2f1691db3d8c8"
+    }
+  ]
+}

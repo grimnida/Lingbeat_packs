@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.meditate.core.v1",
+  "word": "meditate",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "meditate.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/meditate.motion.json",
+    "fallback_svg_path": "assets/images/meditate/meditate.master.svg",
+    "artboard": "meditate",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/meditate/meditate.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/meditate/meditate.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/meditate/meditate.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/meditate/meditate.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "meditate.app_wordpack.json",
+      "bytes": 4793,
+      "sha256": "b6a86543926536137c1f4102e0e4a1eae83ebcec9cf5ff22a2daacc3f1de29b7"
+    }
+  ]
+}

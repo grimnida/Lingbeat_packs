@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.isolate.core.v1",
+  "word": "isolate",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "고립시키다",
+    "accepted_meanings_ko": [
+      "고립시키다",
+      "격리시키다",
+      "떼어 놓다",
+      "외따로 두다",
+      "고립하다"
+    ],
+    "excluded_meanings_ko": [
+      "분리하다",
+      "없애다",
+      "모으다",
+      "버리다",
+      "제외하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈaɪsəleɪt",
+    "full_audio_asset_id": "assets/audio_tts/isolate/isolate.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈaɪ",
+        "cumulative_spelling": "i",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈaɪsə",
+        "cumulative_spelling": "iso",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈaɪsəleɪt",
+        "cumulative_spelling": "isolate",
+        "audio_asset_id": "assets/audio_tts/isolate/isolate.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/isolate/isolate.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 바닷가 풀밭: 흰 양 무리 · 가장자리에 한 마리 · 화면 아래 내 손에 큰 빵칼 → 칼끝이 그 양 둘레의 땅을 케이크 자르듯 동그랗게 쓱 → 잘린 땅이 바다로 미끄러져 둥둥 떠나가고 사이 바다가 넓어짐 (화면이 물러나 전체) → 넓은 바다의 작은 섬 위 양 하나가 멀리 해안의 무리를 바라봄 (나머지 회색) → 칼 쥔 내 손 핑크 → 초록 화살표 + \"고립시키다\" → 섬 위 양 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "field",
+          "hole"
+        ],
+        "description_ko": "바닷가 풀밭과 바다",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "field",
+          "hole",
+          "flock",
+          "disc"
+        ],
+        "description_ko": "양 무리와 잘려 나간 땅",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "field",
+          "hole",
+          "flock",
+          "disc",
+          "sheep",
+          "hand",
+          "link"
+        ],
+        "description_ko": "바다 가운데 섬 위에 혼자 남은 양과 칼 쥔 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13500,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "양 한 마리를 고립시켰어!!!",
+    "anchor_group_id": "sheep"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "isolate",
+    "spelling_chunks": [
+      "i",
+      "iso",
+      "isolate"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/isolate/isolate.master.svg",
+    "motionRecipePath": "motion_recipes/isolate.motion.json",
+    "audioSpecPath": "assets/audio_tts/isolate/isolate.full.mp3",
+    "assetStatus": "generated"
+  }
+}

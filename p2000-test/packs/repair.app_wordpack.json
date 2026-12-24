@@ -1,0 +1,165 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.repair.core.v1",
+  "word": "repair",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "수리하다",
+    "accepted_meanings_ko": [
+      "수리하다",
+      "고치다",
+      "수선하다",
+      "손보다",
+      "정비하다"
+    ],
+    "excluded_meanings_ko": [
+      "조립하다",
+      "타다",
+      "교체하다",
+      "만들다",
+      "닦다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "rɪˈper",
+    "full_audio_asset_id": "assets/audio_tts/repair/repair.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "rɪ",
+        "cumulative_spelling": "re",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "rɪˈpe",
+        "cumulative_spelling": "repa",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "rɪˈper",
+        "cumulative_spelling": "repair",
+        "audio_asset_id": "assets/audio_tts/repair/repair.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/repair/repair.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 차고: 빨간 자전거가 거꾸로 서 있고 체인이 톱니에서 빠져 늘어짐 → 회색 장갑 낀 내 손이 페달을 돌려 보지만 헛돎 → 스패너로 뒷바퀴 볼트를 풂 → 체인을 톱니에 하나씩 걸어 끼움 (딸깍 넷) → 스패너로 다시 조임 → 페달을 한 바퀴 돌리자 체인이 톱니를 물고 뒷바퀴가 쌩 돎 (화면이 다가감) → 손은 떨어지고 바퀴는 계속 돎 → 내 손 핑크 → 초록 화살표 + \"수리하다\" → 자전거 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "차고",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bike"
+        ],
+        "description_ko": "거꾸로 세운 자전거",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "bike",
+          "chain",
+          "spin",
+          "hand",
+          "link"
+        ],
+        "description_ko": "체인이 걸려 뒷바퀴가 도는 자전거와 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14600,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "자전거를 수리했어!!!",
+    "anchor_group_id": "bike"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "repair",
+    "spelling_chunks": [
+      "re",
+      "repa",
+      "repair"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/repair/repair.master.svg",
+    "motionRecipePath": "motion_recipes/repair.motion.json",
+    "audioSpecPath": "assets/audio_tts/repair/repair.full.mp3",
+    "assetStatus": "generated"
+  }
+}

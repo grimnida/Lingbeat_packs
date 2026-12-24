@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.suffer.core.v1",
+  "word": "suffer",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "시달리다",
+    "accepted_meanings_ko": [
+      "시달리다",
+      "고통받다",
+      "(병을) 앓다",
+      "겪다",
+      "괴로워하다"
+    ],
+    "excluded_meanings_ko": [
+      "참다",
+      "기침하다",
+      "다치게 하다",
+      "회복하다",
+      "걱정하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈsʌfər",
+    "full_audio_asset_id": "assets/audio_tts/suffer/suffer.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈsʌf",
+        "cumulative_spelling": "suf",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈsʌfə",
+        "cumulative_spelling": "suffe",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈsʌfər",
+        "cumulative_spelling": "suffer",
+        "audio_asset_id": "assets/audio_tts/suffer/suffer.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/suffer/suffer.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "사무실 책상: 의자에 앉아 일하는 회사원 허리 뒤에 처음부터 주먹만 한 회색 가시 공이 붙어 있음 → 펜을 집으려 숙이자 공이 쿡, 움찔하며 허리를 짚음 → 일어나려 하자 공이 커지며 다시 쿡, 도로 주저앉음 → 기지개를 켜려 하자 공이 머리보다 크게 커져 등을 누르고 몸이 책상 쪽으로 접힘 · 펜이 굴러 떨어짐 (화면이 다가감) → 허리를 짚고 고개를 숙인 채 · 공은 붙어 있음 → 회사원 핑크 → 초록 화살표 + \"시달리다\" → 가시 공 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "desk",
+          "pen"
+        ],
+        "description_ko": "사무실 책상과 펜",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "desk",
+          "pen",
+          "worker"
+        ],
+        "description_ko": "허리를 짚고 몸을 접은 회사원",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "desk",
+          "pen",
+          "worker",
+          "ball",
+          "link"
+        ],
+        "description_ko": "등에 붙어 커진 가시 공 (통증)",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13700,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "허리 통증에 시달리다!!!",
+    "anchor_group_id": "ball"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "suffer",
+    "spelling_chunks": [
+      "suf",
+      "suffe",
+      "suffer"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/suffer/suffer.master.svg",
+    "motionRecipePath": "motion_recipes/suffer.motion.json",
+    "audioSpecPath": "assets/audio_tts/suffer/suffer.full.mp3",
+    "assetStatus": "generated"
+  }
+}

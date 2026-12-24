@@ -1,0 +1,165 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.in-vain.core.v1",
+  "word": "in vain",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adverb",
+    "core_meaning_ko": "헛되이",
+    "accepted_meanings_ko": [
+      "헛되이",
+      "허사가 되어",
+      "보람 없이",
+      "소용없이",
+      "헛수고로"
+    ],
+    "excluded_meanings_ko": [
+      "제시간에",
+      "서둘러",
+      "미리",
+      "마침내",
+      "일부러"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ɪn veɪn",
+    "full_audio_asset_id": "assets/audio_tts/in-vain/in-vain.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ɪn",
+        "cumulative_spelling": "in",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ɪn veɪ",
+        "cumulative_spelling": "in va",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ɪn veɪn",
+        "cumulative_spelling": "in vain",
+        "audio_asset_id": "assets/audio_tts/in-vain/in-vain.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/in-vain/in-vain.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "마당, 옆면이 잘려 속이 보이는 큰 옹기 독 (속 빔 · 밑에 큰 구멍) 과 수돗가 · 양동이 든 아이 → 아이가 물을 콸콸 붓지만 물은 독 속을 그대로 지나 밑 구멍으로 빠져 사라짐 → 더 세게 다시 부음 · 똑같이 다 빠짐 → 양동이 두 개를 한꺼번에 · 또 다 빠짐 → 아이가 발돋움해 독 속을 봄 · 텅 빔, 팔이 처지고 빈 양동이가 덜렁 (화면이 독과 아이로 다가감) → 아이가 털썩 주저앉음 → 아이 핑크 → 아이와 독 사이 초록 막대 + \"헛되이\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "faucet"
+        ],
+        "description_ko": "마당과 수돗가",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "faucet"
+        ],
+        "description_ko": "마당과 수돗가",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "faucet",
+          "jar",
+          "kid",
+          "link"
+        ],
+        "description_ko": "빈 양동이를 든 지친 아이와 여전히 텅 빈 독",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14900,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "아무리 부어도 헛되이!!!",
+    "anchor_group_id": "jar"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "in vain",
+    "spelling_chunks": [
+      "in",
+      "in va",
+      "in vain"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/in-vain/in-vain.master.svg",
+    "motionRecipePath": "motion_recipes/in-vain.motion.json",
+    "audioSpecPath": "assets/audio_tts/in-vain/in-vain.full.mp3",
+    "assetStatus": "generated"
+  }
+}

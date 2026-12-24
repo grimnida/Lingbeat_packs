@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.evident.core.v1",
+  "word": "evident",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "분명한",
+    "accepted_meanings_ko": [
+      "분명한",
+      "명백한",
+      "뚜렷한",
+      "확실한",
+      "눈에 띄는"
+    ],
+    "excluded_meanings_ko": [
+      "죄책감 있는",
+      "숨겨진",
+      "궁금한",
+      "지저분한",
+      "갑작스러운"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈevɪdənt",
+    "full_audio_asset_id": "assets/audio_tts/evident/evident.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈev",
+        "cumulative_spelling": "ev",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈevɪ",
+        "cumulative_spelling": "evi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈevɪdənt",
+        "cumulative_spelling": "evident",
+        "audio_asset_id": "assets/audio_tts/evident/evident.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/evident/evident.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 부엌, 식탁 위 접시에 딸기 케이크가 반쪽만 남았고 노란 옷 동생이 등을 돌리고 앉아 있음 → 화면 아래 내 손이 빈 접시를 들어 올리고 동생은 어깨만 으쓱 → 동생이 천천히 돌아보는데 입가에 흰 크림, 손가락에도 크림 (화면이 크림 묻은 입가로 다가감) → 입가 크림 핑크 윤곽 → 크림에서 내 빈 접시까지 초록 막대 + \"분명한\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "table",
+          "cake"
+        ],
+        "description_ko": "부엌 식탁 · 반쪽 남은 케이크",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "table",
+          "cake",
+          "hand"
+        ],
+        "description_ko": "빈 접시를 든 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "table",
+          "cake",
+          "hand",
+          "sib",
+          "link"
+        ],
+        "description_ko": "돌아본 동생 입가의 흰 크림 — 누가 봐도 드러난 흔적",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "입가에 크림, 누가 봐도 분명한!!!",
+    "anchor_group_id": "sib"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "evident",
+    "spelling_chunks": [
+      "ev",
+      "evi",
+      "evident"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/evident/evident.master.svg",
+    "motionRecipePath": "motion_recipes/evident.motion.json",
+    "audioSpecPath": "assets/audio_tts/evident/evident.full.mp3",
+    "assetStatus": "generated"
+  }
+}

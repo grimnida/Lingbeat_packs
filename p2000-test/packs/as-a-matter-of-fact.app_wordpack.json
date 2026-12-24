@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.as-a-matter-of-fact.core.v1",
+  "word": "as a matter of fact",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adverb",
+    "core_meaning_ko": "사실은",
+    "accepted_meanings_ko": [
+      "사실은",
+      "실제로는",
+      "사실",
+      "실은",
+      "알고 보니",
+      "사실상"
+    ],
+    "excluded_meanings_ko": [
+      "그 결과",
+      "예를 들어",
+      "반면에",
+      "다시 말해",
+      "그런데"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "æz ə ˈmætər əv fækt",
+    "full_audio_asset_id": "assets/audio_tts/as-a-matter-of-fact/as-a-matter-of-fact.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "æz ə",
+        "cumulative_spelling": "as a",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "æz ə ˈmætər",
+        "cumulative_spelling": "as a matter",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "æz ə ˈmætər əv fækt",
+        "cumulative_spelling": "as a matter of fact",
+        "audio_asset_id": "assets/audio_tts/as-a-matter-of-fact/as-a-matter-of-fact.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/as-a-matter-of-fact/as-a-matter-of-fact.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 밤 골목 모퉁이: 맞은편 담에 뾰족한 귀 · 크게 벌린 입의 어른 키 두 배 짐승 그림자가 흔들림 · 내 손이 가방끈을 꽉 쥠 → 한 걸음 내딛어 모퉁이를 돌자 → 가로등 바로 밑에 하품하느라 입을 크게 벌린 손바닥만 한 강아지 (그림자와 자세가 같음) · 꼬리 살랑 → 큰 그림자와 작은 강아지가 한 화면 (흰 선) → 강아지가 입을 닫자 그림자 입도 닫힘 · 손이 가방끈에서 풀림 → 그림자 핑크 → 그림자에서 강아지까지 초록 막대 + \"사실은\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "light",
+          "lamp"
+        ],
+        "description_ko": "밤 골목 가로등",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "light",
+          "lamp",
+          "shadow"
+        ],
+        "description_ko": "담의 커다란 짐승 그림자",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "light",
+          "lamp",
+          "shadow",
+          "puppy",
+          "link"
+        ],
+        "description_ko": "그림자의 참모습인 작은 강아지",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12900,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "무서운 그림자가 사실은 강아지!!!",
+    "anchor_group_id": "puppy"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "as a matter of fact",
+    "spelling_chunks": [
+      "as a",
+      "as a matter",
+      "as a matter of fact"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/as-a-matter-of-fact/as-a-matter-of-fact.master.svg",
+    "motionRecipePath": "motion_recipes/as-a-matter-of-fact.motion.json",
+    "audioSpecPath": "assets/audio_tts/as-a-matter-of-fact/as-a-matter-of-fact.full.mp3",
+    "assetStatus": "generated"
+  }
+}

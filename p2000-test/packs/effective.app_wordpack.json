@@ -1,0 +1,171 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.effective.core.v1",
+  "word": "effective",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "효과적인",
+    "accepted_meanings_ko": [
+      "효과적인",
+      "효과 있는",
+      "효력 있는",
+      "잘 듣는",
+      "유효한"
+    ],
+    "excluded_meanings_ko": [
+      "힘센",
+      "무거운",
+      "쓸모없는",
+      "달콤한",
+      "큰"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ɪˈfektɪv",
+    "full_audio_asset_id": "assets/audio_tts/effective/effective.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ɪ",
+        "cumulative_spelling": "e",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ɪˈfek",
+        "cumulative_spelling": "effec",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ɪˈfektɪv",
+        "cumulative_spelling": "effective",
+        "audio_asset_id": "assets/audio_tts/effective/effective.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/effective/effective.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "마당에 사람보다 큰 딸기잼 병, 뚜껑에 밧줄을 건 어른 넷이 영차 당기지만 뚜껑은 꿈쩍도 않음 → 한 번 더 당겨도 그대로, 넷이 털썩 주저앉음 → 받침대 위 아이가 작은 노란 고무 밴드를 뚜껑 가장자리에 끼움 → 아이가 밴드에 손가락 하나를 대고 밀자 큰 뚜껑이 스르륵 돌더니 퐁 하고 들림 → 모두 멈춤 (화면이 고무 밴드와 들린 뚜껑으로 다가감) → 고무 밴드와 아이에 핑크 윤곽 → 들린 뚜껑 쪽으로 초록 막대 + \"효과적인\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "jar",
+          "stool"
+        ],
+        "description_ko": "마당의 큰 딸기잼 병",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "jar",
+          "stool",
+          "adults"
+        ],
+        "description_ko": "당기다 주저앉은 어른 넷",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "jar",
+          "stool",
+          "adults",
+          "child",
+          "band",
+          "lid",
+          "link"
+        ],
+        "description_ko": "작은 고무 밴드 하나로 뚜껑을 연 아이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12900,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "적은 힘으로 해내는, 효과적인!!!",
+    "anchor_group_id": "band"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "effective",
+    "spelling_chunks": [
+      "e",
+      "effec",
+      "effective"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/effective/effective.master.svg",
+    "motionRecipePath": "motion_recipes/effective.motion.json",
+    "audioSpecPath": "assets/audio_tts/effective/effective.full.mp3",
+    "assetStatus": "generated"
+  }
+}

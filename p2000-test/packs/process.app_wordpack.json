@@ -1,0 +1,175 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.process.core.v1",
+  "word": "process",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "과정",
+    "accepted_meanings_ko": [
+      "과정",
+      "절차",
+      "처리 과정",
+      "공정",
+      "진행 과정"
+    ],
+    "excluded_meanings_ko": [
+      "단계",
+      "변화",
+      "재활용하다",
+      "결과",
+      "성장"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈprɑːses",
+    "full_audio_asset_id": "assets/audio_tts/process/process.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈprɑː",
+        "cumulative_spelling": "pro",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈprɑːse",
+        "cumulative_spelling": "proce",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈprɑːses",
+        "cumulative_spelling": "process",
+        "audio_asset_id": "assets/audio_tts/process/process.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/process/process.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "옆에서 본 재활용 공장 긴 컨베이어 벨트 위 기계 넷 (물 뿌림 · 톱니 · 녹이는 통 · 찍는 틀) · 왼쪽 끝에 빈 투명 병 → 첫 칸에서 물이 뿌려짐 → 둘째 칸 톱니 기계가 내려와 병이 조각 한 줌 → 셋째 칸 통에서 조각이 녹아 덩어리 → 넷째 칸 틀이 쿵, 빨간 장난감 블록이 나옴 → 화면이 뒤로 빠지며 네 칸 한 줄 (병 → 조각 → 덩어리 → 블록) 이 다 보임 → 네 칸 한 줄 초록 윤곽 + \"과정\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "belt"
+        ],
+        "description_ko": "컨베이어 벨트",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "belt",
+          "mc0",
+          "mc1",
+          "mc2",
+          "mc3"
+        ],
+        "description_ko": "벨트 위 기계 넷",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "belt",
+          "mc0",
+          "mc1",
+          "mc2",
+          "mc3",
+          "tr0",
+          "tr1",
+          "tr2",
+          "block",
+          "link"
+        ],
+        "description_ko": "칸마다 남은 병 · 조각 · 덩어리와 블록 — 네 칸 한 줄",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13350,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "병이 블록이 되는 과정!!!",
+    "anchor_group_id": "block"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "process",
+    "spelling_chunks": [
+      "pro",
+      "proce",
+      "process"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/process/process.master.svg",
+    "motionRecipePath": "motion_recipes/process.motion.json",
+    "audioSpecPath": "assets/audio_tts/process/process.full.mp3",
+    "assetStatus": "generated"
+  }
+}

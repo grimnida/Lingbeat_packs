@@ -1,0 +1,176 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.perform.core.v1",
+  "word": "perform",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "수행하다",
+    "accepted_meanings_ko": [
+      "수행하다",
+      "실행하다",
+      "해내다",
+      "하다",
+      "실시하다",
+      "공연하다"
+    ],
+    "excluded_meanings_ko": [
+      "실험하다",
+      "따르다",
+      "완료하다",
+      "섞다",
+      "연습하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "pərˈfɔːrm",
+    "full_audio_asset_id": "assets/audio_tts/perform/perform.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "pər",
+        "cumulative_spelling": "per",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "pərˈfɔːr",
+        "cumulative_spelling": "perfor",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "pərˈfɔːrm",
+        "cumulative_spelling": "perform",
+        "audio_asset_id": "assets/audio_tts/perform/perform.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/perform/perform.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 과학실 실험대: 왼쪽에 그림 세 칸 (물병 · 막대 · 불꽃) 절차 카드 · 빈 비커 · 파란 물병 · 알코올램프 → 내 오른손이 파란 물을 비커에 부음 → 첫 칸 체크 → 유리 막대로 세 번 저음 → 둘째 칸 체크 → 램프 뚜껑을 열고 불을 붙여 비커 아래로 → 셋째 칸 체크 → 비커 물이 아래부터 보라로 바뀜 (화면이 다가감) → 램프 뚜껑을 덮음 → 내 손 핑크 → 초록 화살표 + \"수행하다\" → 카드 · 비커 · 램프 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bottle"
+        ],
+        "description_ko": "실험대와 물병",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bottle",
+          "card",
+          "beaker",
+          "water"
+        ],
+        "description_ko": "절차 카드와 비커",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "bottle",
+          "card",
+          "beaker",
+          "water",
+          "ck0",
+          "ck1",
+          "ck2",
+          "purple",
+          "hl",
+          "cap",
+          "link"
+        ],
+        "description_ko": "체크 셋 · 보라로 바뀐 비커 · 램프를 쥔 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14500,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "실험을 차례대로 수행했어!!!",
+    "anchor_group_id": "beaker"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "perform",
+    "spelling_chunks": [
+      "per",
+      "perfor",
+      "perform"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/perform/perform.master.svg",
+    "motionRecipePath": "motion_recipes/perform.motion.json",
+    "audioSpecPath": "assets/audio_tts/perform/perform.full.mp3",
+    "assetStatus": "generated"
+  }
+}

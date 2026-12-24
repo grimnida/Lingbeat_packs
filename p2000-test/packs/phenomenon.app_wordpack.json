@@ -1,0 +1,165 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.phenomenon.core.v1",
+  "word": "phenomenon",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "현상",
+    "accepted_meanings_ko": [
+      "현상",
+      "자연 현상",
+      "일어나는 일",
+      "경이로운 것"
+    ],
+    "excluded_meanings_ko": [
+      "사건",
+      "착각",
+      "실험",
+      "관찰",
+      "사고"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "fəˈnɑːmənən",
+    "full_audio_asset_id": "assets/audio_tts/phenomenon/phenomenon.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "fə",
+        "cumulative_spelling": "phe",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "fəˈnɑːm",
+        "cumulative_spelling": "phenom",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "fəˈnɑːmənən",
+        "cumulative_spelling": "phenomenon",
+        "audio_asset_id": "assets/audio_tts/phenomenon/phenomenon.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/phenomenon/phenomenon.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 · 어두운 방 책상 위 작은 토분에 곧게 선 새싹 · 내 손에 손전등 → 손전등을 켜 왼쪽에서 비춤 → 새싹 줄기가 스르르 왼쪽 빛 쪽으로 휨 → 손전등을 위로 옮기면 위로 곧게 · 오른쪽으로 옮기면 오른쪽으로 휨 — 매번 빛을 따라 (화면이 휜 줄기로 다가감) → 손전등을 든 손과 휜 새싹 → 새싹 화분 초록 윤곽 + \"현상\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "pot_s"
+        ],
+        "description_ko": "어두운 방 책상 위 곧게 선 새싹",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "pot_s",
+          "hand"
+        ],
+        "description_ko": "손전등을 든 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "hand",
+          "beamR",
+          "pot_r",
+          "link"
+        ],
+        "description_ko": "빛 쪽으로 휜 새싹 — 빛을 옮길 때마다 되풀이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11450,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "빛 쪽으로 휘는 현상!!!",
+    "anchor_group_id": "pot_r"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "phenomenon",
+    "spelling_chunks": [
+      "phe",
+      "phenom",
+      "phenomenon"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/phenomenon/phenomenon.master.svg",
+    "motionRecipePath": "motion_recipes/phenomenon.motion.json",
+    "audioSpecPath": "assets/audio_tts/phenomenon/phenomenon.full.mp3",
+    "assetStatus": "generated"
+  }
+}

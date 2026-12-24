@@ -1,0 +1,173 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.be-familiar-with.core.v1",
+  "word": "be familiar with",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "~에 익숙하다",
+    "accepted_meanings_ko": [
+      "~에 익숙하다",
+      "~을 잘 알고 있다",
+      "~에 친숙하다",
+      "~을 훤히 알다",
+      "~에 정통하다"
+    ],
+    "excluded_meanings_ko": [
+      "~에 빠져 있다",
+      "~을 두려워하다",
+      "~에 늦다",
+      "~을 궁금해하다",
+      "~을 자랑스러워하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "bi fəˈmɪljər wɪð",
+    "full_audio_asset_id": "assets/audio_tts/be-familiar-with/be-familiar-with.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "bi",
+        "cumulative_spelling": "be",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "bi fəˈmɪljər",
+        "cumulative_spelling": "be familiar",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "bi fəˈmɪljər wɪð",
+        "cumulative_spelling": "be familiar with",
+        "audio_asset_id": "assets/audio_tts/be-familiar-with/be-familiar-with.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/be-familiar-with/be-familiar-with.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "지하철역 갈림길, 큰 배낭 여행객이 지도를 들고 표지판을 이리저리 올려다봄 → 교복 학생이 책에 눈을 박은 채 걸어 들어옴 → 고개를 들지 않고 망설임 없이 계단을 오르고 개찰구에 카드를 보지도 않고 삑 → 승강장 바닥의 닳은 두 발자국 자리에 딱 섬 (눈은 여전히 책 · 화면이 학생과 지나온 길로 다가감) → 멀리 여행객은 아직 지도를 돌려 봄 → 학생 핑크 → 학생 발에서 지나온 통로 바닥까지 초록 막대 + \"~에 익숙하다\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "junction",
+          "trav"
+        ],
+        "description_ko": "지하철역 갈림길과 지도를 든 여행객",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "junction",
+          "trav",
+          "plat",
+          "stairs",
+          "spot"
+        ],
+        "description_ko": "계단 · 개찰구 · 승강장의 닳은 발자국 자리",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "junction",
+          "trav",
+          "plat",
+          "stairs",
+          "spot",
+          "stud",
+          "link"
+        ],
+        "description_ko": "책을 보며 닳은 자리에 딱 선 학생",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13000,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "이 길에 익숙해!!!",
+    "anchor_group_id": "stud"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "be familiar with",
+    "spelling_chunks": [
+      "be",
+      "be familiar",
+      "be familiar with"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/be-familiar-with/be-familiar-with.master.svg",
+    "motionRecipePath": "motion_recipes/be-familiar-with.motion.json",
+    "audioSpecPath": "assets/audio_tts/be-familiar-with/be-familiar-with.full.mp3",
+    "assetStatus": "generated"
+  }
+}

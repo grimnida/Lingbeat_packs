@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.acid.core.v1",
+  "word": "acid",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "산",
+    "accepted_meanings_ko": [
+      "산",
+      "산성 물질",
+      "시트르산",
+      "구연산",
+      "신 물질"
+    ],
+    "excluded_meanings_ko": [
+      "신맛",
+      "주스",
+      "화학 약품",
+      "비타민",
+      "독"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈæsɪd",
+    "full_audio_asset_id": "assets/audio_tts/acid/acid.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "æ",
+        "cumulative_spelling": "a",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈæsɪ",
+        "cumulative_spelling": "aci",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈæsɪd",
+        "cumulative_spelling": "acid",
+        "audio_asset_id": "assets/audio_tts/acid/acid.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/acid/acid.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 부엌 식탁, 반으로 자른 레몬 · 긴 파란 종이 · 물 반 컵 → 내 손이 물을 종이 왼쪽에 한 방울, 종이는 그대로 파랑 → 레몬 반쪽을 꾹 짜 즙 한 방울을 종이 오른쪽에 → 닿은 자리부터 파랑이 빨강으로 번져 둥근 빨간 점 (화면이 다가감) → 물 자리는 파랑, 레몬즙 자리는 빨강 → 빨간 점 초록 윤곽 + \"산\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "paper",
+          "glass"
+        ],
+        "description_ko": "식탁 위 파란 종이와 물컵",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "paper",
+          "glass",
+          "wet"
+        ],
+        "description_ko": "물이 떨어진 자리 (그대로 파랑)",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "paper",
+          "glass",
+          "wet",
+          "lemon",
+          "red",
+          "link"
+        ],
+        "description_ko": "레몬즙이 떨어져 빨개진 자리와 레몬",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11050,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "레몬즙 속의 산!!!",
+    "anchor_group_id": "red"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "acid",
+    "spelling_chunks": [
+      "a",
+      "aci",
+      "acid"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/acid/acid.master.svg",
+    "motionRecipePath": "motion_recipes/acid.motion.json",
+    "audioSpecPath": "assets/audio_tts/acid/acid.full.mp3",
+    "assetStatus": "generated"
+  }
+}

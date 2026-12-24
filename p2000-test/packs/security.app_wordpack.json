@@ -1,0 +1,185 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.security.core.v1",
+  "word": "security",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "보안",
+    "accepted_meanings_ko": [
+      "보안",
+      "경비",
+      "안전",
+      "보호",
+      "방어",
+      "안보"
+    ],
+    "excluded_meanings_ko": [
+      "전화",
+      "비밀번호",
+      "위험",
+      "덫",
+      "사생활"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "sɪˈkjʊrəti",
+    "full_audio_asset_id": "assets/audio_tts/security/security.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "sɪ",
+        "cumulative_spelling": "se",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "sɪˈkjʊr",
+        "cumulative_spelling": "secur",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "sɪˈkjʊrəti",
+        "cumulative_spelling": "security",
+        "audio_asset_id": "assets/audio_tts/security/security.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/security/security.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "책상 위 돼지 저금통 하나 · 둘레에 장난감 크기 철문 셋 · 가는 빛줄 · 자물쇠 다섯 · 카메라 넷 → 생쥐가 종종걸음으로 다가옴 → 코끝이 빛줄에 닿기 직전 카메라 넷이 휙 생쥐 쪽으로 돌고 철문 셋이 척 척 척 닫힘 → 생쥐가 멈춰 선 채 겹겹 장치가 저금통을 감쌈 (화면이 다가감) → 생쥐가 뒷걸음질해 사라짐 → 장치 전체 초록 윤곽 + \"보안\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "pig"
+        ],
+        "description_ko": "책상 위 저금통",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "pig",
+          "beams",
+          "posts",
+          "lock0",
+          "lock1",
+          "lock2",
+          "lock3",
+          "lock4"
+        ],
+        "description_ko": "빛줄과 자물쇠",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "pig",
+          "beams",
+          "posts",
+          "lock0",
+          "lock1",
+          "lock2",
+          "lock3",
+          "lock4",
+          "gate0",
+          "gate1",
+          "gate2",
+          "cam0",
+          "cam1",
+          "cam2",
+          "cam3",
+          "link"
+        ],
+        "description_ko": "닫힌 철문과 돌아간 카메라 — 겹겹 장치",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 9850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "겹겹이 지키는 보안!!!",
+    "anchor_group_id": "gate1"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "security",
+    "spelling_chunks": [
+      "se",
+      "secur",
+      "security"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/security/security.master.svg",
+    "motionRecipePath": "motion_recipes/security.motion.json",
+    "audioSpecPath": "assets/audio_tts/security/security.full.mp3",
+    "assetStatus": "generated"
+  }
+}

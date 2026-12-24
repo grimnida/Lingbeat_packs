@@ -1,0 +1,174 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.margin.core.v1",
+  "word": "margin",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "여백",
+    "accepted_meanings_ko": [
+      "여백",
+      "가장자리",
+      "빈 곳",
+      "마진",
+      "난외"
+    ],
+    "excluded_meanings_ko": [
+      "경계",
+      "빈칸",
+      "선",
+      "쪽",
+      "한계"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈmɑːrdʒɪn",
+    "full_audio_asset_id": "assets/audio_tts/margin/margin.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈmɑːr",
+        "cumulative_spelling": "mar",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈmɑːrdʒɪ",
+        "cumulative_spelling": "margi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈmɑːrdʒɪn",
+        "cumulative_spelling": "margin",
+        "audio_asset_id": "assets/audio_tts/margin/margin.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/margin/margin.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 위에서 본 책상: 펼친 줄 공책 한 쪽 (왼 · 오 빨간 세로선, 선 바깥은 하얀 띠) · 화면 아래 내 손이 노란 연필을 쥠 → 왼쪽 빨간 선 안쪽에서 글을 써 나감 → 줄마다 오른쪽 빨간 선에 닿으면 탁 멈추고 다음 줄 · 다섯 줄 · 선 바깥 띠는 하얗게 남음 → 오른쪽 빨간 선과 바깥 빈 띠로 화면이 다가감 (글줄 회색) → 쪽 전체 · 손이 빠짐 → 빨간 선 바깥 빈 띠 (왼 · 오 · 아래) 에 초록 윤곽 + 옅은 초록 채움 + \"여백\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "note"
+        ],
+        "description_ko": "책상",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "note",
+          "ln0",
+          "ln1",
+          "ln2",
+          "ln3",
+          "ln4"
+        ],
+        "description_ko": "빨간 선 안쪽을 채운 글줄",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "note",
+          "ln0",
+          "ln1",
+          "ln2",
+          "ln3",
+          "ln4",
+          "band",
+          "link"
+        ],
+        "description_ko": "선 바깥의 빈 띠 — 여백",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10250,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "선 바깥 빈 곳이 여백!!!",
+    "anchor_group_id": "band"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "margin",
+    "spelling_chunks": [
+      "mar",
+      "margi",
+      "margin"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/margin/margin.master.svg",
+    "motionRecipePath": "motion_recipes/margin.motion.json",
+    "audioSpecPath": "assets/audio_tts/margin/margin.full.mp3",
+    "assetStatus": "generated"
+  }
+}

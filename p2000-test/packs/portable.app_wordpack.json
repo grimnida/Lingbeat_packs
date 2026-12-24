@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.portable.core.v1",
+  "word": "portable",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "휴대용의",
+    "accepted_meanings_ko": [
+      "휴대용의",
+      "휴대하기 쉬운",
+      "들고 다닐 수 있는",
+      "이동식의",
+      "휴대할 수 있는"
+    ],
+    "excluded_meanings_ko": [
+      "무선의",
+      "소형의",
+      "전기의",
+      "튼튼한",
+      "가벼운"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈpɔːrtəbəl",
+    "full_audio_asset_id": "assets/audio_tts/portable/portable.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈpɔːr",
+        "cumulative_spelling": "por",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈpɔːrtə",
+        "cumulative_spelling": "porta",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈpɔːrtəbəl",
+        "cumulative_spelling": "portable",
+        "audio_asset_id": "assets/audio_tts/portable/portable.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/portable/portable.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 거실: 큰 나무 장식장 오디오에서 음악이 나오고 내 손이 밀어 봐도 꿈쩍 안 함 → 옆 선반의 손잡이 달린 주황 스피커를 봄 → 손잡이를 쥐고 한 손으로 번쩍 들어 올림 → 들고 나감 → 공원 돗자리 위, 손에 들린 스피커에서 그대로 음악이 나옴 (화면이 손과 스피커로 다가감) → 스피커 핑크 윤곽 → 스피커에서 쥔 손까지 초록 막대 + \"휴대용의\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "park",
+          "house",
+          "cabfar",
+          "mat"
+        ],
+        "description_ko": "공원 잔디 · 돗자리 · 먼 집 창 너머 큰 장식장 오디오",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "park",
+          "house",
+          "cabfar",
+          "mat",
+          "hand"
+        ],
+        "description_ko": "손잡이를 쥔 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "park",
+          "house",
+          "cabfar",
+          "mat",
+          "hand",
+          "spk",
+          "link"
+        ],
+        "description_ko": "손에 들린 채 음악이 나오는 주황 스피커",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "어디서나 들고 쓰는 휴대용의!!!",
+    "anchor_group_id": "spk"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "portable",
+    "spelling_chunks": [
+      "por",
+      "porta",
+      "portable"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/portable/portable.master.svg",
+    "motionRecipePath": "motion_recipes/portable.motion.json",
+    "audioSpecPath": "assets/audio_tts/portable/portable.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.destructive.core.v1",
+  "word": "destructive",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "destructive.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/destructive.motion.json",
+    "fallback_svg_path": "assets/images/destructive/destructive.master.svg",
+    "artboard": "destructive",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/destructive/destructive.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/destructive/destructive.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/destructive/destructive.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/destructive/destructive.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "destructive.app_wordpack.json",
+      "bytes": 4882,
+      "sha256": "812de150316e9ebbf967df3ad99021b1dd5ada481865d6a1bfa09b76da86f269"
+    }
+  ]
+}

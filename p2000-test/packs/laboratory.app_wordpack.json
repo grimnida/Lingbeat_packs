@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.laboratory.core.v1",
+  "word": "laboratory",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "실험실",
+    "accepted_meanings_ko": [
+      "실험실",
+      "연구실",
+      "실험소",
+      "연구소",
+      "랩",
+      "과학실"
+    ],
+    "excluded_meanings_ko": [
+      "실험",
+      "과학자",
+      "병원",
+      "온실",
+      "교실"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈlæbrətɔːri",
+    "full_audio_asset_id": "assets/audio_tts/laboratory/laboratory.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈlæb",
+        "cumulative_spelling": "lab",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈlæbrə",
+        "cumulative_spelling": "labora",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈlæbrətɔːri",
+        "cumulative_spelling": "laboratory",
+        "audio_asset_id": "assets/audio_tts/laboratory/laboratory.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/laboratory/laboratory.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "닫힌 하얀 문 앞 → 문이 열리며 화면이 안으로 들어감: 긴 흰 작업대 · 뒤 선반의 유리 플라스크 줄 · 현미경 · 저울 · 온도계 · 흰 가운 · 보안경 · 파란 장갑 연구자 → 스포이트 한 방울에 투명 플라스크가 파랗게 바뀜 → 화면이 플라스크와 장갑 낀 손으로 다가감 (흰 집중선) → 방 전체가 보이며 머묾 → 방 전체 초록 윤곽 + 아래 \"실험실\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "shelves",
+          "counter"
+        ],
+        "description_ko": "작업대와 선반의 도구들",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "shelves",
+          "counter",
+          "researcher",
+          "flask_c"
+        ],
+        "description_ko": "연구자와 투명 플라스크",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "shelves",
+          "counter",
+          "researcher",
+          "flask_c",
+          "flask_b",
+          "link"
+        ],
+        "description_ko": "한 방울에 파래진 플라스크 — 실험이 이뤄지는 방, 실험실",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 9850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "연구하는 방, 실험실!!!",
+    "anchor_group_id": "flask_b"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "laboratory",
+    "spelling_chunks": [
+      "lab",
+      "labora",
+      "laboratory"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/laboratory/laboratory.master.svg",
+    "motionRecipePath": "motion_recipes/laboratory.motion.json",
+    "audioSpecPath": "assets/audio_tts/laboratory/laboratory.full.mp3",
+    "assetStatus": "generated"
+  }
+}

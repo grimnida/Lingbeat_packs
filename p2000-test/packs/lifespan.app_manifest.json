@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.lifespan.core.v1",
+  "word": "lifespan",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "lifespan.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/lifespan.motion.json",
+    "fallback_svg_path": "assets/images/lifespan/lifespan.master.svg",
+    "artboard": "lifespan",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/lifespan/lifespan.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/lifespan/lifespan.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/lifespan/lifespan.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/lifespan/lifespan.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "lifespan.app_wordpack.json",
+      "bytes": 4991,
+      "sha256": "df0dcf82fd4942137b8e9a4e4da7d0e1724b4bdfd2da70bec160f70fb1d7a458"
+    }
+  ]
+}

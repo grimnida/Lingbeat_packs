@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.ideal.core.v1",
+  "word": "ideal",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "이상적인",
+    "accepted_meanings_ko": [
+      "이상적인",
+      "완벽한",
+      "딱 맞는",
+      "가장 알맞은",
+      "최적의"
+    ],
+    "excluded_meanings_ko": [
+      "편안한",
+      "값싼",
+      "빈",
+      "좁은",
+      "익숙한"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "aɪˈdiːəl",
+    "full_audio_asset_id": "assets/audio_tts/ideal/ideal.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "aɪ",
+        "cumulative_spelling": "i",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "aɪˈdiː",
+        "cumulative_spelling": "ide",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "aɪˈdiːəl",
+        "cumulative_spelling": "ideal",
+        "audio_asset_id": "assets/audio_tts/ideal/ideal.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/ideal/ideal.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 숲 속: 두 팔에 접힌 주황 텐트 꾸러미 → 뾰족한 돌밭 (화면이 고개 젓듯 옆으로) → 진흙 웅덩이 (옆으로) → 가파른 비탈 (옆으로) → 넓고 평평한 잔디 · 큰 나무 그늘 · 맑은 개울에 꾸러미를 내려놓음 → 텐트가 펼쳐져 반듯이 섬 (화면이 다가감) → 물러나면 둘레에 앞의 세 곳이 작게 → 잔디 자리 핑크 윤곽 + 텐트 → 자리 초록 막대 + \"이상적인\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "rocks",
+          "puddle",
+          "slope"
+        ],
+        "description_ko": "돌밭 · 진흙 웅덩이 · 가파른 비탈",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "rocks",
+          "puddle",
+          "slope",
+          "grass"
+        ],
+        "description_ko": "반듯이 선 주황 텐트",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "rocks",
+          "puddle",
+          "slope",
+          "grass",
+          "tent",
+          "link"
+        ],
+        "description_ko": "평평한 잔디 · 그늘 · 개울 — 텐트를 친 자리",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14600,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "텐트 치기에 이상적인 자리!!!",
+    "anchor_group_id": "grass"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "ideal",
+    "spelling_chunks": [
+      "i",
+      "ide",
+      "ideal"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/ideal/ideal.master.svg",
+    "motionRecipePath": "motion_recipes/ideal.motion.json",
+    "audioSpecPath": "assets/audio_tts/ideal/ideal.full.mp3",
+    "assetStatus": "generated"
+  }
+}

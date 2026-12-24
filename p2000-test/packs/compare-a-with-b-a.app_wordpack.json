@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.compare-a-with-b-a.core.v1",
+  "word": "compare A with B",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "A와 B를 비교하다",
+    "accepted_meanings_ko": [
+      "A와 B를 비교하다",
+      "비교하다",
+      "견주어 보다",
+      "대조하다",
+      "비교해 보다"
+    ],
+    "excluded_meanings_ko": [
+      "B보다 A를 고르다",
+      "A와 B를 섞다",
+      "A를 B로 바꾸다",
+      "A에게 B를 주다",
+      "무게를 재다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "kəmˈpɛr eɪ wɪð biː",
+    "full_audio_asset_id": "assets/audio_tts/compare-a-with-b-a/compare-a-with-b-a.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "kəmˈpɛr",
+        "cumulative_spelling": "compare",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "kəmˈpɛr eɪ wɪð",
+        "cumulative_spelling": "compare A with",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "kəmˈpɛr eɪ wɪð biː",
+        "cumulative_spelling": "compare A with B",
+        "audio_asset_id": "assets/audio_tts/compare-a-with-b-a/compare-a-with-b-a.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/compare-a-with-b-a/compare-a-with-b-a.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 보는 과일 가게, 나무 상자에 빨간 사과가 가득 · 내 빈 두 손이 올라옴 → 왼손 · 오른손이 사과를 하나씩 집어 눈높이로 나란히 듦 → 멈춤 · 내 말풍선 \"어느 게 다르지?\" → 핑크 시선 점선이 왼쪽 사과 꼭지 → 오른쪽 사과 꼭지 → 두 손이 사과를 같은 쪽으로 돌림 → 왼쪽 옆면 → 오른쪽 같은 옆면 → 두 사과가 나란히 (화면이 다가감 · 흰 집중선) · 왼쪽 사과의 멍 자리와 오른쪽의 같은 자리에 흰 동그라미 → 내 두 손 핑크 → 손목 사이에서 두 사과 사이로 초록 화살표 + \"A와 B를 비교하다\" → 두 사과 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "stall"
+        ],
+        "description_ko": "과일 가게 진열대",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "stall",
+          "hl",
+          "hr"
+        ],
+        "description_ko": "사과를 하나씩 든 내 두 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "stall",
+          "hl",
+          "hr",
+          "appa",
+          "appb",
+          "cir",
+          "link"
+        ],
+        "description_ko": "나란히 맞대어 살핀 두 사과와 다른 자리 표시",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 16100,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "두 사과를 비교했어!!!",
+    "anchor_group_id": "appa"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "compare A with B",
+    "spelling_chunks": [
+      "compare",
+      "compare A with",
+      "compare A with B"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/compare-a-with-b-a/compare-a-with-b-a.master.svg",
+    "motionRecipePath": "motion_recipes/compare-a-with-b-a.motion.json",
+    "audioSpecPath": "assets/audio_tts/compare-a-with-b-a/compare-a-with-b-a.full.mp3",
+    "assetStatus": "generated"
+  }
+}

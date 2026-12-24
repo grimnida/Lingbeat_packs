@@ -1,0 +1,164 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.soothe.core.v1",
+  "word": "soothe",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "진정시키다",
+    "accepted_meanings_ko": [
+      "진정시키다",
+      "달래다",
+      "가라앉히다",
+      "안정시키다",
+      "어르다"
+    ],
+    "excluded_meanings_ko": [
+      "위로하다",
+      "안아 주다",
+      "억누르다",
+      "재우다",
+      "덜어 주다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "suːð",
+    "full_audio_asset_id": "assets/audio_tts/soothe/soothe.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "s",
+        "cumulative_spelling": "s",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "suː",
+        "cumulative_spelling": "soo",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "suːð",
+        "cumulative_spelling": "soothe",
+        "audio_asset_id": "assets/audio_tts/soothe/soothe.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/soothe/soothe.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "아기방, 하늘색 셔츠 아빠가 아기를 가슴에 안고 섬 · 아기는 얼굴이 빨갛고 입을 크게 벌려 울며 버둥거림 · 둘레에 주황 톱니 넷 → 아빠 오른손이 아기 등을 천천히 토닥토닥 → 토닥일 때마다 울음이 작아지고 버둥거림이 멈추고 얼굴이 살구빛으로, 톱니가 하나씩 사라짐 → 숨 고르고 눈 뜬 채 아빠를 올려다보는 아기와 등 위의 손 (화면이 다가감) → 아기가 옷깃을 살짝 쥠 → 아빠 손 핑크 → 짧은 초록 화살표 + \"진정시키다\" → 아기 전체 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "crib"
+        ],
+        "description_ko": "아기방",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "crib"
+        ],
+        "description_ko": "아기방",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "crib",
+          "dad",
+          "link"
+        ],
+        "description_ko": "토닥인 아빠 손과 울음을 그치고 올려다보는 아기",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13000,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "우는 아기를 진정시키다!!!",
+    "anchor_group_id": "dad"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "soothe",
+    "spelling_chunks": [
+      "s",
+      "soo",
+      "soothe"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/soothe/soothe.master.svg",
+    "motionRecipePath": "motion_recipes/soothe.motion.json",
+    "audioSpecPath": "assets/audio_tts/soothe/soothe.full.mp3",
+    "assetStatus": "generated"
+  }
+}

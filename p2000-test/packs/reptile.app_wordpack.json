@@ -1,0 +1,176 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.reptile.core.v1",
+  "word": "reptile",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "파충류",
+    "accepted_meanings_ko": [
+      "파충류",
+      "파충류 동물",
+      "비늘 동물"
+    ],
+    "excluded_meanings_ko": [
+      "양서류",
+      "포유류",
+      "곤충",
+      "공룡",
+      "뱀"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈreptaɪl",
+    "full_audio_asset_id": "assets/audio_tts/reptile/reptile.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈrep",
+        "cumulative_spelling": "rep",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈrept",
+        "cumulative_spelling": "rept",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈreptaɪl",
+        "cumulative_spelling": "reptile",
+        "audio_asset_id": "assets/audio_tts/reptile/reptile.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/reptile/reptile.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 · 어둑한 동물 전시관: 불 꺼진 유리 칸 넷 · 끝 칸에 개구리와 앵무새 (연하게) → 네 칸에 차례로 불 (뱀 → 거북 → 악어 → 도마뱀) → 네 동물 피부를 차례로 확대 (모두 겹친 비늘) → 비늘 확대 컷 넷이 한 줄로 (모양이 같음) → 다시 넓게 · 개구리 · 앵무새 칸은 연회색으로 물러남 → 비늘 몸 넷이 한 무리 (복도 회색) → 뱀 · 거북이 살짝 움직임 → 네 동물 한 묶음 초록 윤곽 + \"파충류\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "hall",
+          "case0",
+          "case1",
+          "case2",
+          "case3"
+        ],
+        "description_ko": "어둑한 전시관의 유리 칸 넷",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "hall",
+          "case0",
+          "case1",
+          "case2",
+          "case3",
+          "frog"
+        ],
+        "description_ko": "불이 켜진 뱀 · 거북",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "hall",
+          "case0",
+          "case1",
+          "case2",
+          "case3",
+          "frog",
+          "snake",
+          "tortoise",
+          "crocodile",
+          "lizard",
+          "link"
+        ],
+        "description_ko": "비늘 덮인 네 동물 한 무리",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13250,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "비늘 덮인 무리, 파충류!!!",
+    "anchor_group_id": "crocodile"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "reptile",
+    "spelling_chunks": [
+      "rep",
+      "rept",
+      "reptile"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/reptile/reptile.master.svg",
+    "motionRecipePath": "motion_recipes/reptile.motion.json",
+    "audioSpecPath": "assets/audio_tts/reptile/reptile.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.startle.core.v1",
+  "word": "startle",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "startle.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/startle.motion.json",
+    "fallback_svg_path": "assets/images/startle/startle.master.svg",
+    "artboard": "startle",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/startle/startle.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/startle/startle.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/startle/startle.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/startle/startle.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "startle.app_wordpack.json",
+      "bytes": 5071,
+      "sha256": "4ca20cd30d1b85d9d440c47ad91e1507375517fca104e063aed9fae1ba5f93e6"
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.host.core.v1",
+  "word": "host",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "주최하다",
+    "accepted_meanings_ko": [
+      "주최하다",
+      "열다",
+      "개최하다",
+      "행사를 열다",
+      "주관하다"
+    ],
+    "excluded_meanings_ko": [
+      "끌어모으다",
+      "짓다",
+      "초대하다",
+      "준비하다",
+      "구경하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "hoʊst",
+    "full_audio_asset_id": "assets/audio_tts/host/host.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "h",
+        "cumulative_spelling": "h",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "hoʊ",
+        "cumulative_spelling": "ho",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "hoʊst",
+        "cumulative_spelling": "host",
+        "audio_asset_id": "assets/audio_tts/host/host.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/host/host.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "왼쪽에 벽돌 2층 동네 도서관, 오른쪽은 빈 보도블록 앞마당 → 도서관 정문이 열리고 남색 조끼 직원 둘이 접힌 천막을 함께 들고 나옴 → 앞마당에 흰 · 하늘 줄무늬 천막이 펼쳐짐 → 천막 옆에 낮은 나무 무대와 긴 책상 → 노랑 · 주황 · 하늘 삼각 줄 깃발이 도서관 지붕 끝에서 천막까지 쭉 걸려 한 벌이 됨 → 손님 둘이 작게 걸어 들어옴 → 도서관 핑크 → 정문에서 천막 · 무대로 초록 화살표 + \"주최하다\" → 천막 · 무대 · 깃발 한 벌 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "도서관 앞 빈 앞마당",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "library",
+          "door"
+        ],
+        "description_ko": "동네 도서관",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "library",
+          "door",
+          "tent",
+          "stage",
+          "bunting",
+          "link"
+        ],
+        "description_ko": "도서관이 앞마당에 연 행사 (천막 · 무대 · 줄 깃발)",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14500,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "도서관이 행사를 주최했어!!!",
+    "anchor_group_id": "tent"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "host",
+    "spelling_chunks": [
+      "h",
+      "ho",
+      "host"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/host/host.master.svg",
+    "motionRecipePath": "motion_recipes/host.motion.json",
+    "audioSpecPath": "assets/audio_tts/host/host.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.evaporate.core.v1",
+  "word": "evaporate",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "증발하다",
+    "accepted_meanings_ko": [
+      "증발하다",
+      "기화하다",
+      "날아가다",
+      "말라 없어지다",
+      "수증기가 되다"
+    ],
+    "excluded_meanings_ko": [
+      "마르다",
+      "끓다",
+      "녹다",
+      "사라지다",
+      "쏟아지다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ɪˈvæpəreɪt",
+    "full_audio_asset_id": "assets/audio_tts/evaporate/evaporate.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ɪ",
+        "cumulative_spelling": "e",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ɪˈvæp",
+        "cumulative_spelling": "evap",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ɪˈvæpəreɪt",
+        "cumulative_spelling": "evaporate",
+        "audio_asset_id": "assets/audio_tts/evaporate/evaporate.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/evaporate/evaporate.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 운동장 옆 밝은 시멘트 바닥: 바닥 위 공기가 아지랑이처럼 일렁임 · 흰 분필 금 한 줄 · 내 손 (노랑 소매) 에 물병 → 물병을 기울여 물을 쏟아 넓은 웅덩이 → 웅덩이 위로 하얀 김이 가늘게 계속 올라가고 웅덩이가 테두리부터 한 겹씩 작아지며 짙은 젖은 얼룩이 남음 → 동전만 한 물 한 점 (화면이 다가감) · 마지막 김 한 줄기 → 물 한 점 핑크 → 위로 곧은 초록 막대 + \"증발하다\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "chalk"
+        ],
+        "description_ko": "분필 금이 있는 시멘트 바닥",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "chalk",
+          "stain"
+        ],
+        "description_ko": "젖은 얼룩",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "chalk",
+          "stain",
+          "dot",
+          "steam",
+          "link"
+        ],
+        "description_ko": "동전만 하게 줄어든 물과 위로 오르는 김",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13700,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "물이 김이 되어 증발하다!!!",
+    "anchor_group_id": "dot"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "evaporate",
+    "spelling_chunks": [
+      "e",
+      "evap",
+      "evaporate"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/evaporate/evaporate.master.svg",
+    "motionRecipePath": "motion_recipes/evaporate.motion.json",
+    "audioSpecPath": "assets/audio_tts/evaporate/evaporate.full.mp3",
+    "assetStatus": "generated"
+  }
+}

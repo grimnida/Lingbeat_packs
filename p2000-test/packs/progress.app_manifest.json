@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.progress.core.v1",
+  "word": "progress",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "progress.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/progress.motion.json",
+    "fallback_svg_path": "assets/images/progress/progress.master.svg",
+    "artboard": "progress",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/progress/progress.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/progress/progress.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/progress/progress.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/progress/progress.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "progress.app_wordpack.json",
+      "bytes": 4821,
+      "sha256": "44c4d60c5a945cc8acdca6b0b16fe8b32d74f1a36f3c00298b58aa7e405163dd"
+    }
+  ]
+}

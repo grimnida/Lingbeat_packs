@@ -1,0 +1,165 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.false.core.v1",
+  "word": "false",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "틀린",
+    "accepted_meanings_ko": [
+      "틀린",
+      "잘못된",
+      "사실이 아닌",
+      "거짓의",
+      "맞지 않는"
+    ],
+    "excluded_meanings_ko": [
+      "가짜의",
+      "텅 빈",
+      "숨겨진",
+      "이상한",
+      "쓸모없는"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "fɔːls",
+    "full_audio_asset_id": "assets/audio_tts/false/false.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "fɔː",
+        "cumulative_spelling": "fa",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "fɔːl",
+        "cumulative_spelling": "fal",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "fɔːls",
+        "cumulative_spelling": "false",
+        "audio_asset_id": "assets/audio_tts/false/false.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/false/false.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 현관 바닥, 옆면에 크고 빨간 사과 그림이 있는 테이프 붙은 상자 → 두 손이 테이프를 뜯고 날개를 양쪽으로 엶 → 안에 흙 묻은 감자만 가득 (사과 없음) · 카메라가 사과 그림에서 감자로 → 사과 그림과 감자가 한 화면에 멈춤 (흰 집중선) → 사과 그림 윤곽 → 사과 그림에서 감자로 막대 + \"틀린\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "현관 바닥",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "hl",
+          "hr"
+        ],
+        "description_ko": "날개를 잡은 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "hl",
+          "hr",
+          "box",
+          "link"
+        ],
+        "description_ko": "사과 그림 상자 안의 감자",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "사과 그림이 틀린 정보였어!!!",
+    "anchor_group_id": "box"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "false",
+    "spelling_chunks": [
+      "fa",
+      "fal",
+      "false"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/false/false.master.svg",
+    "motionRecipePath": "motion_recipes/false.motion.json",
+    "audioSpecPath": "assets/audio_tts/false/false.full.mp3",
+    "assetStatus": "generated"
+  }
+}

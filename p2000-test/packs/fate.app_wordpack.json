@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.fate.core.v1",
+  "word": "fate",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "운명",
+    "accepted_meanings_ko": [
+      "운명",
+      "숙명",
+      "정해진 길",
+      "팔자",
+      "정해진 앞날"
+    ],
+    "excluded_meanings_ko": [
+      "운",
+      "여행",
+      "길",
+      "기회",
+      "미래"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "feɪt",
+    "full_audio_asset_id": "assets/audio_tts/fate/fate.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "f",
+        "cumulative_spelling": "f",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "feɪ",
+        "cumulative_spelling": "fa",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "feɪt",
+        "cumulative_spelling": "fate",
+        "audio_asset_id": "assets/audio_tts/fate/fate.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/fate/fate.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "위에서 본 시냇가: 종이배 앞 물 위에 흰 점선이 이미 그어져 갈림길 오른쪽 갈래로 먼 호수 가운데까지 이어짐 → 내 손이 배를 띄우자 배가 점선을 따라 미끄러짐 → 화면 아래 내 두 손이 긴 나무 막대로 배를 왼쪽 갈래로 밀어 냄 → 배가 잠깐 비켜났다가 스르르 점선 위로 되돌아옴 · 한 번 더 밀어도 또 되돌아와 오른쪽 갈래로 들어가 호수 가운데에 멈춤 (점선 끝 호수의 배 · 빈 물을 휘젓는 막대 끝 한 화면 · 흰 집중선) → 점선 길 + 끝의 배 초록 윤곽 + \"운명\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "stream"
+        ],
+        "description_ko": "갈림길이 있는 시내",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "stream",
+          "stick"
+        ],
+        "description_ko": "배를 밀어 내는 막대",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "stream",
+          "stick",
+          "dots",
+          "boat",
+          "link"
+        ],
+        "description_ko": "밀어도 되돌아와 미리 그어진 길 끝에 닿은 배 — 운명",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "밀어도 되돌아오는 운명!!!",
+    "anchor_group_id": "dots"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "fate",
+    "spelling_chunks": [
+      "f",
+      "fa",
+      "fate"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/fate/fate.master.svg",
+    "motionRecipePath": "motion_recipes/fate.motion.json",
+    "audioSpecPath": "assets/audio_tts/fate/fate.full.mp3",
+    "assetStatus": "generated"
+  }
+}

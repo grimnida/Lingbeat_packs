@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.weaken.core.v1",
+  "word": "weaken",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "weaken.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/weaken.motion.json",
+    "fallback_svg_path": "assets/images/weaken/weaken.master.svg",
+    "artboard": "weaken",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/weaken/weaken.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/weaken/weaken.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/weaken/weaken.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/weaken/weaken.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "weaken.app_wordpack.json",
+      "bytes": 5020,
+      "sha256": "f05a1b84aff428e3da9b98b3242998ff181683a50dc953ec7a43882a6a7afd8c"
+    }
+  ]
+}

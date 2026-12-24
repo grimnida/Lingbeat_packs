@@ -1,0 +1,197 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.discern.core.v1",
+  "word": "discern",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "식별하다",
+    "accepted_meanings_ko": [
+      "식별하다",
+      "분간하다",
+      "구별하다",
+      "알아보다",
+      "가려내다",
+      "알아차리다"
+    ],
+    "excluded_meanings_ko": [
+      "찾다",
+      "인식하다",
+      "고르다",
+      "세다",
+      "비교하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "dɪˈsɜːrn",
+    "full_audio_asset_id": "assets/audio_tts/discern/discern.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "dɪs",
+        "cumulative_spelling": "dis",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "dɪˈsɜː",
+        "cumulative_spelling": "disce",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "dɪˈsɜːrn",
+        "cumulative_spelling": "discern",
+        "audio_asset_id": "assets/audio_tts/discern/discern.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/discern/discern.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "불 꺼져 어둑한 학교 현관 신발장, 아래 칸에 똑같이 생긴 검은 운동화 6켤레 → 소년이 걸어와 쪼그려 앉아 눈을 가늘게 뜨고 몸을 기울임 → 핑크 점선 시선이 첫째 · 둘째 · 셋째 켤레에 차례로 머묾 (모두 똑같음) → 소년 눈으로 본 넷째 켤레 뒤꿈치 → 어둠 속에서 넷째 켤레 뒤꿈치의 가는 흰 실밥 한 줄이 천천히 또렷해짐 (화면이 실밥과 옆 켤레 뒤꿈치로 다가감) → 소년 검지가 그 켤레를 작게 가리킴 → 소년 얼굴 핑크 → 초록 화살표 + \"식별하다\" → 넷째 켤레 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "rack",
+          "p0l",
+          "p0r",
+          "p1l",
+          "p1r",
+          "p2l",
+          "p2r",
+          "p4l",
+          "p4r",
+          "p5l",
+          "p5r"
+        ],
+        "description_ko": "어둑한 현관 신발장과 똑같은 운동화들",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "rack",
+          "p0l",
+          "p0r",
+          "p1l",
+          "p1r",
+          "p2l",
+          "p2r",
+          "p4l",
+          "p4r",
+          "p5l",
+          "p5r"
+        ],
+        "description_ko": "어둑한 현관 신발장과 똑같은 운동화들",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "rack",
+          "p0l",
+          "p0r",
+          "p1l",
+          "p1r",
+          "p2l",
+          "p2r",
+          "p4l",
+          "p4r",
+          "p5l",
+          "p5r",
+          "p3l",
+          "p3r",
+          "boy",
+          "link"
+        ],
+        "description_ko": "흰 실밥이 있는 넷째 켤레와 그것을 가리키는 소년",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 17100,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "똑같은 운동화 속에서 내 것을 식별했어!!!",
+    "anchor_group_id": "p3r"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "discern",
+    "spelling_chunks": [
+      "dis",
+      "disce",
+      "discern"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/discern/discern.master.svg",
+    "motionRecipePath": "motion_recipes/discern.motion.json",
+    "audioSpecPath": "assets/audio_tts/discern/discern.full.mp3",
+    "assetStatus": "generated"
+  }
+}

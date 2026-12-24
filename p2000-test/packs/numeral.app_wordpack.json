@@ -1,0 +1,180 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.numeral.core.v1",
+  "word": "numeral",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "숫자",
+    "accepted_meanings_ko": [
+      "숫자",
+      "수",
+      "숫자 기호",
+      "아라비아 숫자",
+      "숫자 5"
+    ],
+    "excluded_meanings_ko": [
+      "기호",
+      "글자",
+      "세다",
+      "양",
+      "표시"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈnuːmərəl",
+    "full_audio_asset_id": "assets/audio_tts/numeral/numeral.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈnuː",
+        "cumulative_spelling": "nu",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈnuːmə",
+        "cumulative_spelling": "nume",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈnuːmərəl",
+        "cumulative_spelling": "numeral",
+        "audio_asset_id": "assets/audio_tts/numeral/numeral.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/numeral/numeral.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 책상: 작은 둥근 어항에 주황 금붕어 다섯 · 앞에 빈 노란 메모지와 연필 → 내 검지가 금붕어를 하나씩 다섯 번 짚음 (짚을 때마다 흰 점 하나) → 연필을 들어 메모지에 \"5\" 를 한 획씩 씀 · 흰 점 다섯이 날아와 \"5\" 에 스며듦 → 메모지 위 \"5\" 로 화면이 다가감 (어항 회색) → 다시 어항과 메모지가 한 화면 → \"5\" 초록 윤곽 + \"숫자\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bowl",
+          "memo"
+        ],
+        "description_ko": "책상 위 어항 (금붕어 다섯) 과 빈 메모지",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bowl",
+          "memo",
+          "hand_w"
+        ],
+        "description_ko": "연필을 쥔 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "bowl",
+          "memo",
+          "hand_w",
+          "d5_0",
+          "d5_1",
+          "d5_2",
+          "d5_3",
+          "d5_4",
+          "d5_5",
+          "d5_6",
+          "d5_7",
+          "d5_8",
+          "d5_9",
+          "d5_10",
+          "d5_11",
+          "link"
+        ],
+        "description_ko": "메모지에 쓰인 숫자 5 한 글자",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11250,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "금붕어 다섯을 숫자 5 로!!!",
+    "anchor_group_id": "d5_0"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "numeral",
+    "spelling_chunks": [
+      "nu",
+      "nume",
+      "numeral"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/numeral/numeral.master.svg",
+    "motionRecipePath": "motion_recipes/numeral.motion.json",
+    "audioSpecPath": "assets/audio_tts/numeral/numeral.full.mp3",
+    "assetStatus": "generated"
+  }
+}

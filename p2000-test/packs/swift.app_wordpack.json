@@ -1,0 +1,179 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.swift.core.v1",
+  "word": "swift",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "신속한",
+    "accepted_meanings_ko": [
+      "신속한",
+      "재빠른",
+      "빠른",
+      "날랜",
+      "즉각적인",
+      "잽싼"
+    ],
+    "excluded_meanings_ko": [
+      "숙련된",
+      "바쁜",
+      "조심스러운",
+      "힘센",
+      "공손한"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "swɪft",
+    "full_audio_asset_id": "assets/audio_tts/swift/swift.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "sw",
+        "cumulative_spelling": "sw",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "swɪ",
+        "cumulative_spelling": "swi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "swɪft",
+        "cumulative_spelling": "swift",
+        "audio_asset_id": "assets/audio_tts/swift/swift.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/swift/swift.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "자동차 경주장 정비 구역, 주황 작업복 정비사 넷이 새 바퀴를 안고 네 자리에 쪼그려 기다림, 구석에 초시계 → 빨간 경주차가 들어와 끽 섬 → 넷이 동시에 헌 바퀴를 휙 빼고 새 바퀴를 착 끼움 (팔에 잔상 선), 초시계는 두 칸만 감 → 넷이 동시에 두 손을 번쩍 (화면이 정비사 넷과 차로 다가감, 흰 집중선) → 차가 부웅 떠나고 헌 바퀴가 굴러가 바닥에 눕는다 → 정비사 넷에 핑크 윤곽 → 헌 바퀴에서 새 바퀴 자리까지 초록 막대 + \"신속한\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "lines",
+          "watch"
+        ],
+        "description_ko": "정비 구역과 초시계",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "lines",
+          "watch",
+          "old0",
+          "old1",
+          "old2",
+          "old3"
+        ],
+        "description_ko": "빼낸 헌 바퀴들",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "lines",
+          "watch",
+          "old0",
+          "old1",
+          "old2",
+          "old3",
+          "crew0",
+          "crew1",
+          "crew2",
+          "crew3",
+          "link"
+        ],
+        "description_ko": "동시에 바퀴를 갈고 손을 번쩍 든 정비사 넷",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11400,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "눈 깜짝할 새, 신속한!!!",
+    "anchor_group_id": "crew1"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "swift",
+    "spelling_chunks": [
+      "sw",
+      "swi",
+      "swift"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/swift/swift.master.svg",
+    "motionRecipePath": "motion_recipes/swift.motion.json",
+    "audioSpecPath": "assets/audio_tts/swift/swift.full.mp3",
+    "assetStatus": "generated"
+  }
+}

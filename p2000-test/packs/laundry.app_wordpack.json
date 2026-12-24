@@ -1,0 +1,165 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.laundry.core.v1",
+  "word": "laundry",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "세탁물",
+    "accepted_meanings_ko": [
+      "세탁물",
+      "빨래",
+      "빨랫감",
+      "세탁",
+      "빨 옷"
+    ],
+    "excluded_meanings_ko": [
+      "옷",
+      "바구니",
+      "패션",
+      "엉망",
+      "수건"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈlɔːndri",
+    "full_audio_asset_id": "assets/audio_tts/laundry/laundry.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈlɔːn",
+        "cumulative_spelling": "laun",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈlɔːnd",
+        "cumulative_spelling": "laund",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈlɔːndri",
+        "cumulative_spelling": "laundry",
+        "audio_asset_id": "assets/audio_tts/laundry/laundry.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/laundry/laundry.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 베란다: 문 열린 빈 드럼 세탁기 · 바닥에 양말 한 짝 → 내 두 손이 옷이 넘치는 바구니를 들고 와 세탁기 앞에 쿵 내려놓음 → 손이 바닥 양말을 주워 더미 꼭대기에 얹자 더미가 출렁하고 얼룩 묻은 티셔츠 소매가 축 늘어짐 (화면이 옷 더미로 다가감) → 옷 더미 초록 윤곽 + \"세탁물\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "washer"
+        ],
+        "description_ko": "베란다의 문 열린 빈 세탁기",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "washer",
+          "bpile"
+        ],
+        "description_ko": "옷이 넘치는 빨래 바구니",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "washer",
+          "btop",
+          "link"
+        ],
+        "description_ko": "양말까지 얹고 얼룩 소매가 늘어진 빨 옷 더미 — 세탁물",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 9850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "바구니 가득 세탁물!!!",
+    "anchor_group_id": "btop"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "laundry",
+    "spelling_chunks": [
+      "laun",
+      "laund",
+      "laundry"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/laundry/laundry.master.svg",
+    "motionRecipePath": "motion_recipes/laundry.motion.json",
+    "audioSpecPath": "assets/audio_tts/laundry/laundry.full.mp3",
+    "assetStatus": "generated"
+  }
+}

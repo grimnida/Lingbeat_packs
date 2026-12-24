@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.assignment.core.v1",
+  "word": "assignment",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "과제",
+    "accepted_meanings_ko": [
+      "과제",
+      "숙제",
+      "할당된 일",
+      "학습 과제",
+      "임무"
+    ],
+    "excluded_meanings_ko": [
+      "시험",
+      "모형",
+      "수업",
+      "마감",
+      "성적"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "əˈsaɪnmənt",
+    "full_audio_asset_id": "assets/audio_tts/assignment/assignment.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ə",
+        "cumulative_spelling": "a",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "əˈsaɪn",
+        "cumulative_spelling": "assign",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "əˈsaɪnmənt",
+        "cumulative_spelling": "assignment",
+        "audio_asset_id": "assets/audio_tts/assignment/assignment.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/assignment/assignment.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 · 과학 교실 내 책상: 선생님 손이 화산 그림과 달력 (한 칸에 빨간 동그라미) 종이를 놓음 → 종이를 집어 듦 → 내 방 책상: 두 손이 찰흙을 빚어 화산 밑동 · 몸통 · 꼭대기 용암 → 다시 교실: 화산 모형과 종이를 교탁 위 나무 상자에 톡 넣음 · 다른 학생 모형도 보임 (화면이 다가감) → 상자 속 내 화산과 종이 초록 윤곽 + \"과제\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "box",
+          "boxf"
+        ],
+        "description_ko": "교탁 위 나무 제출 상자",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "box",
+          "boxf"
+        ],
+        "description_ko": "다른 학생들의 모형",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "box",
+          "boxf",
+          "paper",
+          "volcano",
+          "link"
+        ],
+        "description_ko": "상자 속 내 화산 모형과 과제 종이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11450,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "화산 만들기 과제!!!",
+    "anchor_group_id": "volcano"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "assignment",
+    "spelling_chunks": [
+      "a",
+      "assign",
+      "assignment"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/assignment/assignment.master.svg",
+    "motionRecipePath": "motion_recipes/assignment.motion.json",
+    "audioSpecPath": "assets/audio_tts/assignment/assignment.full.mp3",
+    "assetStatus": "generated"
+  }
+}

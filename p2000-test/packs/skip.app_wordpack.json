@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.skip.core.v1",
+  "word": "skip",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "거르다",
+    "accepted_meanings_ko": [
+      "거르다",
+      "건너뛰다",
+      "빼먹다",
+      "생략하다",
+      "넘어가다"
+    ],
+    "excluded_meanings_ko": [
+      "떠나다",
+      "무시하다",
+      "거절하다",
+      "잊다",
+      "미루다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "skɪp",
+    "full_audio_asset_id": "assets/audio_tts/skip/skip.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "s",
+        "cumulative_spelling": "s",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "skɪ",
+        "cumulative_spelling": "ski",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "skɪp",
+        "cumulative_spelling": "skip",
+        "audio_asset_id": "assets/audio_tts/skip/skip.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/skip/skip.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 내려다본 시냇물: 징검다리 돌 대신 큰 흰 접시 셋 (아침밥 · 김밥 점심 · 고기 저녁) · 내 운동화 두 발이 첫 접시 앞 물가에 섬 → 발이 힘껏 디뎌 뛰어오름 → 천천히 아침 접시 위를 높이 넘어 점심 접시에 내려섬 → 뒤에 아무도 손대지 않은 아침 접시가 그대로 (화면이 다가감) → 내 두 발 핑크 → 초록 화살표 + \"거르다\" → 아침 접시 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "dinner",
+          "lunch"
+        ],
+        "description_ko": "시냇물 위 점심 · 저녁 접시",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "dinner",
+          "lunch"
+        ],
+        "description_ko": "시냇물 위 점심 · 저녁 접시",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "dinner",
+          "lunch",
+          "breakfast",
+          "feet",
+          "link"
+        ],
+        "description_ko": "뛰어넘은 손대지 않은 아침 접시와 점심 접시에 내려선 내 두 발",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12800,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "아침을 거르다!!!",
+    "anchor_group_id": "breakfast"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "skip",
+    "spelling_chunks": [
+      "s",
+      "ski",
+      "skip"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/skip/skip.master.svg",
+    "motionRecipePath": "motion_recipes/skip.motion.json",
+    "audioSpecPath": "assets/audio_tts/skip/skip.full.mp3",
+    "assetStatus": "generated"
+  }
+}

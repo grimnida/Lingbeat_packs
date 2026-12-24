@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.venture.core.v1",
+  "word": "venture",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "모험적 사업",
+    "accepted_meanings_ko": [
+      "모험적 사업",
+      "벤처",
+      "벤처 사업",
+      "새 사업",
+      "모험 사업",
+      "사업"
+    ],
+    "excluded_meanings_ko": [
+      "가게",
+      "모험",
+      "투자",
+      "항해",
+      "저축"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈventʃər",
+    "full_audio_asset_id": "assets/audio_tts/venture/venture.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈven",
+        "cumulative_spelling": "ven",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈventʃ",
+        "cumulative_spelling": "ventu",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈventʃər",
+        "cumulative_spelling": "venture",
+        "audio_asset_id": "assets/audio_tts/venture/venture.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/venture/venture.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "주택 차고 앞, 은색 셔터가 내려져 있고 남색 셔츠 청년이 주황 저금통을 머리 위로 들고 섬 → 저금통을 털어 동전이 전부 나무 상자에 쏟아짐 · 빈 저금통을 내려놓음 → 셔터가 천천히 끝까지 올라가 작업대 · 손수 만든 나무 의자 셋 · 불 켜진 등이 보임 (화면이 막 열린 공방으로 다가감) → 청년은 문 옆에서 두 손을 모으고 긴장 · 손님은 아직 없음 → 공방 전체 초록 윤곽 + \"모험적 사업\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "box"
+        ],
+        "description_ko": "차고 앞 동전 상자",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "box",
+          "youth",
+          "piggy"
+        ],
+        "description_ko": "빈 저금통과 긴장한 청년",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "box",
+          "youth",
+          "piggy",
+          "garage",
+          "shutter",
+          "link"
+        ],
+        "description_ko": "돈을 다 걸고 막 문을 연 공방",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 9850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "돈을 다 건 모험적 사업!!!",
+    "anchor_group_id": "garage"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "venture",
+    "spelling_chunks": [
+      "ven",
+      "ventu",
+      "venture"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/venture/venture.master.svg",
+    "motionRecipePath": "motion_recipes/venture.motion.json",
+    "audioSpecPath": "assets/audio_tts/venture/venture.full.mp3",
+    "assetStatus": "generated"
+  }
+}

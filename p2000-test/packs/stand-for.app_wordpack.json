@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.stand-for.core.v1",
+  "word": "stand for",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "나타내다",
+    "accepted_meanings_ko": [
+      "나타내다",
+      "상징하다",
+      "뜻하다",
+      "의미하다",
+      "대표하다"
+    ],
+    "excluded_meanings_ko": [
+      "찾다",
+      "바뀌다",
+      "곁에 있다",
+      "가리키다",
+      "구성하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "stænd fɔːr",
+    "full_audio_asset_id": "assets/audio_tts/stand-for/stand-for.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "stæn",
+        "cumulative_spelling": "stan",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "stænd",
+        "cumulative_spelling": "stand",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "stænd fɔːr",
+        "cumulative_spelling": "stand for",
+        "audio_asset_id": "assets/audio_tts/stand-for/stand-for.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/stand-for/stand-for.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 책상 위 종이 관광 지도, 길 옆에 손톱만 한 검은 동그라미 기호 (흰 포크와 나이프) → 화면 아래에서 내 검지가 올라와 그 기호를 톡 짚고 빠짐 → 기호에서 흰 선 두 줄이 위로 부채꼴로 뻗고 그 사이에 빨강 · 흰 줄 차양의 진짜 식당이 또렷해짐 (기호는 제자리에 제 크기) → 화면이 다가감 → 작은 기호 핑크 → 초록 화살표 + \"나타내다\" → 식당 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "map"
+        ],
+        "description_ko": "책상 위 종이 지도",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "map",
+          "icon"
+        ],
+        "description_ko": "지도 위 작은 포크 · 나이프 기호",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "map",
+          "icon",
+          "rays",
+          "rest",
+          "link"
+        ],
+        "description_ko": "기호에서 펼쳐진 진짜 식당",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12500,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "이 기호는 식당을 나타내!!!",
+    "anchor_group_id": "rest"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "stand for",
+    "spelling_chunks": [
+      "stan",
+      "stand",
+      "stand for"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/stand-for/stand-for.master.svg",
+    "motionRecipePath": "motion_recipes/stand-for.motion.json",
+    "audioSpecPath": "assets/audio_tts/stand-for/stand-for.full.mp3",
+    "assetStatus": "generated"
+  }
+}

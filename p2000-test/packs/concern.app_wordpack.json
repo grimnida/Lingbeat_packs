@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.concern.core.v1",
+  "word": "concern",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "우려",
+    "accepted_meanings_ko": [
+      "우려",
+      "걱정",
+      "염려",
+      "근심",
+      "관심사"
+    ],
+    "excluded_meanings_ko": [
+      "두려움",
+      "위험",
+      "흥미",
+      "놀람",
+      "보살핌"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "kənˈsɜːrn",
+    "full_audio_asset_id": "assets/audio_tts/concern/concern.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "kən",
+        "cumulative_spelling": "con",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "kənˈs",
+        "cumulative_spelling": "conc",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "kənˈsɜːrn",
+        "cumulative_spelling": "concern",
+        "audio_asset_id": "assets/audio_tts/concern/concern.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/concern/concern.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "부엌 — 노란 앞치마 엄마가 개수대에서 그릇을 씻음 · 오른쪽 높은 찬장 위 유리 과자 단지 → 빨강 티 아이가 의자 위 작은 의자를 딛고 오르기 시작 → 엄마가 고개를 돌려 봄 (눈 커짐 · 손 멈춤) → 오를 때마다 의자가 달그락 → 엄마가 미간을 찌푸리고 두 손을 가슴 앞에 꼭 모음 → 아이가 발끝으로 서서 손을 뻗자 위 의자가 기우뚱 (화면이 엄마 얼굴 · 손과 아이로 다가감) → 아무도 떨어지지 않고 굳은 채 → 엄마 + 의자 탑 위 아이 초록 윤곽 + 위에 \"우려\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "sink"
+        ],
+        "description_ko": "부엌 개수대와 찬장 위 과자 단지",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "sink",
+          "jar"
+        ],
+        "description_ko": "의자 탑 위에서 손을 뻗는 아이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "sink",
+          "jar",
+          "kr",
+          "mo",
+          "link"
+        ],
+        "description_ko": "두 손을 모으고 미간을 찌푸린 엄마",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11450,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "아이가 다칠까 봐 우려!!!",
+    "anchor_group_id": "mo"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "concern",
+    "spelling_chunks": [
+      "con",
+      "conc",
+      "concern"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/concern/concern.master.svg",
+    "motionRecipePath": "motion_recipes/concern.motion.json",
+    "audioSpecPath": "assets/audio_tts/concern/concern.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.uphold.core.v1",
+  "word": "uphold",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "옹호하다",
+    "accepted_meanings_ko": [
+      "옹호하다",
+      "지지하다",
+      "유지시키다",
+      "지키다",
+      "떠받치다"
+    ],
+    "excluded_meanings_ko": [
+      "고치다",
+      "들어 올리다",
+      "따르다",
+      "균형을 잡다",
+      "항의하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ʌpˈhoʊld",
+    "full_audio_asset_id": "assets/audio_tts/uphold/uphold.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ʌp",
+        "cumulative_spelling": "up",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ʌpˈhoʊl",
+        "cumulative_spelling": "uphol",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ʌpˈhoʊld",
+        "cumulative_spelling": "uphold",
+        "audio_asset_id": "assets/audio_tts/uphold/uphold.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/uphold/uphold.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "넓은 광장, 건물만 한 금빛 양팔 저울이 수평 · 아래 빨간 옷의 작은 사람 → 한쪽 접시에 커다란 돌덩이가 쿵 떨어져 저울이 기울고 받침대가 삐걱 → 작은 사람이 기운 쪽 접시 아래로 달려가 두 손으로 받쳐 다리를 떨며 버팀 → 천천히 밀어 올려 저울을 다시 수평으로 (화면이 다가감) → 작은 사람 핑크 → 초록 화살표 + \"옹호하다\" → 저울 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "광장과 큰 저울",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "boulder"
+        ],
+        "description_ko": "돌덩이가 떨어진 저울",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "boulder",
+          "scale",
+          "person",
+          "link"
+        ],
+        "description_ko": "작은 사람이 떠받쳐 다시 수평이 된 저울",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13700,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "공정한 저울을 옹호하다!!!",
+    "anchor_group_id": "scale"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "uphold",
+    "spelling_chunks": [
+      "up",
+      "uphol",
+      "uphold"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/uphold/uphold.master.svg",
+    "motionRecipePath": "motion_recipes/uphold.motion.json",
+    "audioSpecPath": "assets/audio_tts/uphold/uphold.full.mp3",
+    "assetStatus": "generated"
+  }
+}

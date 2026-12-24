@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.transition.core.v1",
+  "word": "transition",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "transition.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/transition.motion.json",
+    "fallback_svg_path": "assets/images/transition/transition.master.svg",
+    "artboard": "transition",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/transition/transition.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/transition/transition.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/transition/transition.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/transition/transition.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "transition.app_wordpack.json",
+      "bytes": 4923,
+      "sha256": "66b13810d2370a603af384456819d5a3968b791f2cd0bc15a8eeaad103a90b3d"
+    }
+  ]
+}

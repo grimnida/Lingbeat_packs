@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.anthropology.core.v1",
+  "word": "anthropology",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "인류학",
+    "accepted_meanings_ko": [
+      "인류학",
+      "문화 인류학",
+      "인간 연구",
+      "민족지학",
+      "사회 인류학"
+    ],
+    "excluded_meanings_ko": [
+      "고고학",
+      "사회학",
+      "지리학",
+      "역사학",
+      "심리학"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˌænθrəˈpɑːlədʒi",
+    "full_audio_asset_id": "assets/audio_tts/anthropology/anthropology.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˌæn",
+        "cumulative_spelling": "an",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˌænθrə",
+        "cumulative_spelling": "anthro",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˌænθrəˈpɑːlədʒi",
+        "cumulative_spelling": "anthropology",
+        "audio_asset_id": "assets/audio_tts/anthropology/anthropology.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/anthropology/anthropology.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "낯선 산마을 마당: 주황 · 붉은 옷에 노란 띠를 두른 사람 다섯이 둥글게 앉아 큰 나무 그릇의 음식을 손으로 나눠 먹음 · 뒤 둥근 초가 · 마당 끝 배낭 연구자 → 연구자가 틈에 끼어 앉아 같이 손으로 집어 먹음 → 무릎 위 공책을 들자 그림이 한 장씩 (사람들 · 그릇 · 초가 · 띠 두른 옷) 두 쪽 가득 → 꽉 찬 공책과 그 뒤 실제 사람들이 한 화면 (흰 집중선 · 나머지 회색) → 연구자가 고개를 들어 다시 사람들을 봄 (핑크 점선) → 공책 + 사람들 무리 초록 윤곽 + \"인류학\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "hut"
+        ],
+        "description_ko": "산마을 마당 · 초가",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "hut",
+          "r_write"
+        ],
+        "description_ko": "공책에 적는 연구자",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "hut",
+          "r_write",
+          "vil",
+          "nb",
+          "link"
+        ],
+        "description_ko": "마을 사람들과 그들의 생활을 담은 공책 — 인류학",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10450,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "사람과 문화를 연구하는 인류학!!!",
+    "anchor_group_id": "nb"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "anthropology",
+    "spelling_chunks": [
+      "an",
+      "anthro",
+      "anthropology"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/anthropology/anthropology.master.svg",
+    "motionRecipePath": "motion_recipes/anthropology.motion.json",
+    "audioSpecPath": "assets/audio_tts/anthropology/anthropology.full.mp3",
+    "assetStatus": "generated"
+  }
+}

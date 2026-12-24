@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.random.core.v1",
+  "word": "random",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "무작위의",
+    "accepted_meanings_ko": [
+      "무작위의",
+      "닥치는 대로의",
+      "임의의",
+      "제멋대로의",
+      "마구잡이의"
+    ],
+    "excluded_meanings_ko": [
+      "정확한",
+      "계획된",
+      "위험한",
+      "눈먼",
+      "가지런한"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈrændəm",
+    "full_audio_asset_id": "assets/audio_tts/random/random.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ræn",
+        "cumulative_spelling": "ran",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈrændə",
+        "cumulative_spelling": "rando",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈrændəm",
+        "cumulative_spelling": "random",
+        "audio_asset_id": "assets/audio_tts/random/random.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/random/random.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "거실 벽에 큰 지도 한 장, 내 손에 다트 → 내 눈에 수건이 둘러져 화면이 어두워짐 → 내 손이 다트를 하나씩 던짐: 왼쪽 아래, 오른쪽 위, 바다, 가운데, 테두리 가장자리 — 매번 전혀 다른 곳에 꽂힘 → 수건을 벗어 밝아짐 → 모두 멈춤 → 지도 여기저기 흩어진 다트 다섯이 머묾 → 다트 다섯에 핑크 윤곽 → 지도 아래 초록 막대 + \"무작위의\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "map"
+        ],
+        "description_ko": "거실 벽에 건 큰 지도",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "map",
+          "open"
+        ],
+        "description_ko": "다트를 던지고 난 내 빈 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "map",
+          "open",
+          "d0",
+          "d1",
+          "d2",
+          "d3",
+          "d4",
+          "link"
+        ],
+        "description_ko": "지도 여기저기에 제멋대로 흩어져 꽂힌 다트 다섯",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12800,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "정한 곳 없이 아무 데나, 무작위의!!!",
+    "anchor_group_id": "d3"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "random",
+    "spelling_chunks": [
+      "ran",
+      "rando",
+      "random"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/random/random.master.svg",
+    "motionRecipePath": "motion_recipes/random.motion.json",
+    "audioSpecPath": "assets/audio_tts/random/random.full.mp3",
+    "assetStatus": "generated"
+  }
+}

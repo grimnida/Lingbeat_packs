@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.restrict.core.v1",
+  "word": "restrict",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "제한하다",
+    "accepted_meanings_ko": [
+      "제한하다",
+      "한정하다",
+      "제약하다",
+      "묶어 두다",
+      "억제하다"
+    ],
+    "excluded_meanings_ko": [
+      "막다",
+      "금지하다",
+      "보호하다",
+      "줄이다",
+      "가두다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "rɪˈstrɪkt",
+    "full_audio_asset_id": "assets/audio_tts/restrict/restrict.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "rɪ",
+        "cumulative_spelling": "re",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "rɪˈstr",
+        "cumulative_spelling": "restr",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "rɪˈstrɪkt",
+        "cumulative_spelling": "restrict",
+        "audio_asset_id": "assets/audio_tts/restrict/restrict.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/restrict/restrict.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 위에서 본 피아노 건반: 내 두 손이 건반 왼쪽 끝에서 오른쪽 끝까지 넓게 오가며 침 → 건반 양 끝에서 짙은 밤색 나무 덮개가 지퍼처럼 가운데로 미끄러져 옴 → 덮개가 다가올수록 건반이 덮여 줄어들고 가운데 세 건반만 남기고 탁 멈춤 · 손가락은 세 건반 안에서만 치고 옆으로 가려 하면 덮개에 막혀 튕겨 돌아옴 (화면이 다가감) → 양쪽 덮개 핑크 → 초록 화살표 + \"제한하다\" → 내 손 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "keys"
+        ],
+        "description_ko": "피아노 건반",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "keys",
+          "hand"
+        ],
+        "description_ko": "건반을 치는 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "keys",
+          "hand",
+          "cov_l",
+          "cov_r",
+          "link"
+        ],
+        "description_ko": "세 건반만 남긴 양쪽 덮개",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13500,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "덮개가 건반을 제한했어!!!",
+    "anchor_group_id": "cov_l"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "restrict",
+    "spelling_chunks": [
+      "re",
+      "restr",
+      "restrict"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/restrict/restrict.master.svg",
+    "motionRecipePath": "motion_recipes/restrict.motion.json",
+    "audioSpecPath": "assets/audio_tts/restrict/restrict.full.mp3",
+    "assetStatus": "generated"
+  }
+}

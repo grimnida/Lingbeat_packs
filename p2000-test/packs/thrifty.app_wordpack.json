@@ -1,0 +1,177 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.thrifty.core.v1",
+  "word": "thrifty",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "절약하는",
+    "accepted_meanings_ko": [
+      "절약하는",
+      "검소한",
+      "알뜰한",
+      "아끼는",
+      "절약적인",
+      "알뜰살뜰한"
+    ],
+    "excluded_meanings_ko": [
+      "인색한",
+      "가난한",
+      "재활용하다",
+      "깨끗한",
+      "조심스러운"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈθrɪfti",
+    "full_audio_asset_id": "assets/audio_tts/thrifty/thrifty.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈθrɪf",
+        "cumulative_spelling": "thrif",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈθrɪft",
+        "cumulative_spelling": "thrift",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈθrɪfti",
+        "cumulative_spelling": "thrifty",
+        "audio_asset_id": "assets/audio_tts/thrifty/thrifty.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/thrifty/thrifty.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "욕실 세면대 뒤에 칫솔을 든 할머니, 세면대 위에 반쯤 납작한 치약 튜브, 거울 위 선반에 포장도 안 뜯은 새 치약 상자 → 할머니가 칫솔 손잡이로 튜브를 끝에서부터 꾹꾹 밀어 올림 → 튜브가 종이처럼 돌돌 말리고 입구에서 마지막 치약 한 줄이 쭉 나옴 (화면이 튜브 끝으로 다가감, 흰 집중선) → 할머니가 선반의 새 상자를 안쪽으로 도로 밀어 둠 → 할머니에 핑크 윤곽 → 할머니에서 납작 튜브까지 초록 막대 + \"절약하는\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "mirror",
+          "shelf",
+          "box",
+          "basin"
+        ],
+        "description_ko": "욕실 세면대 · 거울 · 선반 위 새 치약 상자",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "mirror",
+          "shelf",
+          "box",
+          "basin",
+          "g_shelf"
+        ],
+        "description_ko": "차분한 얼굴의 할머니",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "mirror",
+          "shelf",
+          "box",
+          "basin",
+          "g_shelf",
+          "tube",
+          "paste",
+          "link"
+        ],
+        "description_ko": "끝까지 말려 마지막 한 줄을 짜낸 치약 튜브",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12400,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "끝까지 아껴 쓰는, 절약하는!!!",
+    "anchor_group_id": "tube"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "thrifty",
+    "spelling_chunks": [
+      "thrif",
+      "thrift",
+      "thrifty"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/thrifty/thrifty.master.svg",
+    "motionRecipePath": "motion_recipes/thrifty.motion.json",
+    "audioSpecPath": "assets/audio_tts/thrifty/thrifty.full.mp3",
+    "assetStatus": "generated"
+  }
+}

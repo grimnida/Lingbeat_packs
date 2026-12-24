@@ -1,0 +1,174 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.destroy.core.v1",
+  "word": "destroy",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "파괴하다",
+    "accepted_meanings_ko": [
+      "파괴하다",
+      "부수다",
+      "없애다",
+      "파괴시키다",
+      "망가뜨리다"
+    ],
+    "excluded_meanings_ko": [
+      "넘어뜨리다",
+      "망치다",
+      "해치다",
+      "베다",
+      "손상시키다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "dɪˈstrɔɪ",
+    "full_audio_asset_id": "assets/audio_tts/destroy/destroy.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "dɪ",
+        "cumulative_spelling": "de",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "dɪˈstr",
+        "cumulative_spelling": "destr",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "dɪˈstrɔɪ",
+        "cumulative_spelling": "destroy",
+        "audio_asset_id": "assets/audio_tts/destroy/destroy.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/destroy/destroy.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "맑은 낮 산기슭, 참나무 일곱 그루의 작은 숲 · 가장 큰 나무에 박새 한 쌍 · 왼쪽 흙길에 노란 불도저 → 삽날이 맨 앞 나무에 쿵 닿자 숲 바닥이 양탄자처럼 들려 말리고 나무가 뿌리째 뒤집힘 · 박새가 날아오름 → 가운데 다섯이 한꺼번에 뒤집힘 → 말린 통이 가장 큰 참나무에 닿아 뿌리째 넘어감 (화면이 다가감) → 숲이 있던 자리는 맨흙뿐, 말린 통과 뿌리가 드러난 나무 일곱, 박새가 앉을 곳 없이 맴돎 → 불도저 핑크 → 초록 화살표 + \"파괴하다\" → 숲이 있던 자리 전체 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "산기슭",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bf0",
+          "bf1"
+        ],
+        "description_ko": "산기슭과 앉을 곳을 잃은 박새 한 쌍",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "bf0",
+          "bf1",
+          "dozer",
+          "soil",
+          "roll",
+          "td0",
+          "td1",
+          "td2",
+          "td3",
+          "td4",
+          "td5",
+          "td6",
+          "link"
+        ],
+        "description_ko": "불도저가 밀어 맨흙만 남은 숲 자리와 뿌리째 뒤집힌 나무 일곱",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14700,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "숲을 남김없이 파괴하다!!!",
+    "anchor_group_id": "soil"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "destroy",
+    "spelling_chunks": [
+      "de",
+      "destr",
+      "destroy"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/destroy/destroy.master.svg",
+    "motionRecipePath": "motion_recipes/destroy.motion.json",
+    "audioSpecPath": "assets/audio_tts/destroy/destroy.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.creature.core.v1",
+  "word": "creature",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "생물",
+    "accepted_meanings_ko": [
+      "생물",
+      "생명체",
+      "동물",
+      "살아 있는 것",
+      "피조물"
+    ],
+    "excluded_meanings_ko": [
+      "곤충",
+      "바다",
+      "식물",
+      "조개껍데기",
+      "세균"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈkriːtʃər",
+    "full_audio_asset_id": "assets/audio_tts/creature/creature.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈkriː",
+        "cumulative_spelling": "crea",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈkriːtʃ",
+        "cumulative_spelling": "creat",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈkriːtʃər",
+        "cumulative_spelling": "creature",
+        "audio_asset_id": "assets/audio_tts/creature/creature.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/creature/creature.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 내려다본 썰물 갯바위의 맑은 웅덩이: 돌과 해초뿐 텅 빈 듯 → 내 손이 가운데 납작한 돌을 잡아 들어 올림 → 돌 밑에서 빨간 게가 옆걸음 · 새우가 톡 · 소라게가 껍데기를 끎 · 작은 물고기가 휙 · 불가사리가 팔을 꿈틀 → 다섯이 저마다 다른 쪽으로 움직인 웅덩이 전체 (화면이 다가감) → 모두 살랑살랑 → 생물 다섯 무리 초록 윤곽 + 아래 \"생물\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "pool"
+        ],
+        "description_ko": "갯바위 웅덩이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "pool",
+          "stone",
+          "hand"
+        ],
+        "description_ko": "들어 올린 돌과 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "pool",
+          "stone",
+          "hand",
+          "crab",
+          "shrimp",
+          "hermit",
+          "fish_small",
+          "starfish",
+          "link"
+        ],
+        "description_ko": "웅덩이 안 생물 다섯",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 9850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "돌 밑의 작은 생물!!!",
+    "anchor_group_id": "crab"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "creature",
+    "spelling_chunks": [
+      "crea",
+      "creat",
+      "creature"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/creature/creature.master.svg",
+    "motionRecipePath": "motion_recipes/creature.motion.json",
+    "audioSpecPath": "assets/audio_tts/creature/creature.full.mp3",
+    "assetStatus": "generated"
+  }
+}

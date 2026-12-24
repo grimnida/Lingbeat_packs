@@ -1,0 +1,175 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.skeptical.core.v1",
+  "word": "skeptical",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "의심 많은",
+    "accepted_meanings_ko": [
+      "의심 많은",
+      "회의적인",
+      "의심하는",
+      "못 미더워하는",
+      "믿지 않는"
+    ],
+    "excluded_meanings_ko": [
+      "신난",
+      "짜증 난",
+      "호기심 많은",
+      "고마워하는",
+      "겁먹은"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈskeptɪkl",
+    "full_audio_asset_id": "assets/audio_tts/skeptical/skeptical.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈskep",
+        "cumulative_spelling": "skep",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈskeptɪ",
+        "cumulative_spelling": "skepti",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈskeptɪkl",
+        "cumulative_spelling": "skeptical",
+        "audio_asset_id": "assets/audio_tts/skeptical/skeptical.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/skeptical/skeptical.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "장터 좌판, 금빛 조끼 장사꾼이 파란 물약 병을 높이 듦, 뒤 그림 판에 대머리 → 머리숱 · 굽은 허리 → 역기, 구경꾼들이 서 있음 → 장사꾼이 병을 안경 쓴 아주머니 코앞에 쑥 내밂, 다른 구경꾼은 손뼉 → 아주머니는 받지 않고 팔짱을 끼고 윗몸을 뒤로 빼며 한쪽 눈썹만 올림, 안경을 내리고 병과 그림 판을 번갈아 보고 갸웃 → 한쪽 눈썹 올린 얼굴과 코앞의 병 (화면이 다가감) → 장사꾼이 병을 더 흔들어도 그대로 → 모두 멈춤 → 아주머니 핑크 윤곽 → 발 아래 초록 막대 + \"의심 많은\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "stall",
+          "crowd_a",
+          "crowd_b",
+          "crowd_c"
+        ],
+        "description_ko": "장터 좌판과 손뼉 치는 구경꾼",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "stall",
+          "crowd_a",
+          "crowd_b",
+          "crowd_c",
+          "seller"
+        ],
+        "description_ko": "만능 물약 병을 내미는 장사꾼",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "stall",
+          "crowd_a",
+          "crowd_b",
+          "crowd_c",
+          "seller",
+          "woman",
+          "link"
+        ],
+        "description_ko": "팔짱 끼고 한쪽 눈썹을 올려 따져 보는 아주머니",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13000,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "쉽게 믿지 않는, 의심 많은!!!",
+    "anchor_group_id": "woman"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "skeptical",
+    "spelling_chunks": [
+      "skep",
+      "skepti",
+      "skeptical"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/skeptical/skeptical.master.svg",
+    "motionRecipePath": "motion_recipes/skeptical.motion.json",
+    "audioSpecPath": "assets/audio_tts/skeptical/skeptical.full.mp3",
+    "assetStatus": "generated"
+  }
+}

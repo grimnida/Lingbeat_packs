@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.tone.core.v1",
+  "word": "tone",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "어조",
+    "accepted_meanings_ko": [
+      "어조",
+      "말투",
+      "말씨",
+      "분위기",
+      "음색",
+      "논조"
+    ],
+    "excluded_meanings_ko": [
+      "음량",
+      "억양",
+      "소문",
+      "침묵",
+      "메아리"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "toʊn",
+    "full_audio_asset_id": "assets/audio_tts/tone/tone.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "t",
+        "cumulative_spelling": "t",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "toʊ",
+        "cumulative_spelling": "to",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "toʊn",
+        "cumulative_spelling": "tone",
+        "audio_asset_id": "assets/audio_tts/tone/tone.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/tone/tone.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "학교 복도: 친구가 깨진 필통을 미안한 얼굴로 내밂 → 왼쪽 친구 입에서 \"괜찮아\" 가 얹힌 폭신한 흰 솜 띠가 나와 목에 감김 · 볼 발그레 → 솜 띠가 옅어져 위로 → 같은 입에서 같은 \"괜찮아\" 가 뾰족한 하늘빛 얼음 띠로 나와 목에 닿음 · 어깨에 서리 · 오들 떪 (화면이 두 띠로 다가감) → 몸을 감싸고 한 발 물러남 → 얼음 띠 초록 윤곽 + \"어조\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "l_cold"
+        ],
+        "description_ko": "학교 복도 · 말하는 친구",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "l_cold",
+          "r_shiv",
+          "cotton"
+        ],
+        "description_ko": "오들 떠는 친구 · 위에 옅어진 솜 띠",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "l_cold",
+          "r_shiv",
+          "cotton",
+          "ice",
+          "frost",
+          "link"
+        ],
+        "description_ko": "같은 \"괜찮아\" 가 실린 뾰족한 얼음 띠 (입 → 목)",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13050,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "같은 말도 다른 어조!!!",
+    "anchor_group_id": "ice"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "tone",
+    "spelling_chunks": [
+      "t",
+      "to",
+      "tone"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/tone/tone.master.svg",
+    "motionRecipePath": "motion_recipes/tone.motion.json",
+    "audioSpecPath": "assets/audio_tts/tone/tone.full.mp3",
+    "assetStatus": "generated"
+  }
+}

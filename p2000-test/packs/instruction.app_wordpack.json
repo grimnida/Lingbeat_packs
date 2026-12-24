@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.instruction.core.v1",
+  "word": "instruction",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "지시",
+    "accepted_meanings_ko": [
+      "지시",
+      "설명",
+      "사용 설명",
+      "안내",
+      "지도"
+    ],
+    "excluded_meanings_ko": [
+      "조리법",
+      "조립",
+      "안내서",
+      "수업",
+      "의자"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ɪnˈstrʌkʃn",
+    "full_audio_asset_id": "assets/audio_tts/instruction/instruction.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ɪn",
+        "cumulative_spelling": "in",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ɪnˈstrʌk",
+        "cumulative_spelling": "instruc",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ɪnˈstrʌkʃn",
+        "cumulative_spelling": "instruction",
+        "audio_asset_id": "assets/audio_tts/instruction/instruction.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/instruction/instruction.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 방 바닥: 열린 상자 · 흩어진 의자 부품 → 내 손이 그림 종이 (칸 셋) 를 펼쳐 바닥에 놓음 → 첫 칸이 밝아지고 다리 끼운 앉판 → 둘째 칸 · 등판을 그림 각도로 댐 → 셋째 칸 · 나사를 돌림 → 종이 마지막 그림과 진짜 의자가 같은 모양 (흰 집중선) → 손가락이 칸을 차례로 짚음 → 그림 종이 초록 윤곽 + \"지시\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "box",
+          "back"
+        ],
+        "description_ko": "상자 · 등판",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "box",
+          "back",
+          "stool"
+        ],
+        "description_ko": "다리 끼운 앉판",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "box",
+          "back",
+          "stool",
+          "sheet",
+          "link"
+        ],
+        "description_ko": "그대로 따라 한 그림 종이 — 지시",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11450,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "그대로 따라 하는 지시!!!",
+    "anchor_group_id": "sheet"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "instruction",
+    "spelling_chunks": [
+      "in",
+      "instruc",
+      "instruction"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/instruction/instruction.master.svg",
+    "motionRecipePath": "motion_recipes/instruction.motion.json",
+    "audioSpecPath": "assets/audio_tts/instruction/instruction.full.mp3",
+    "assetStatus": "generated"
+  }
+}

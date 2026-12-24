@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.deficient.core.v1",
+  "word": "deficient",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "부족한",
+    "accepted_meanings_ko": [
+      "부족한",
+      "모자란",
+      "결핍된",
+      "불충분한",
+      "모자라는"
+    ],
+    "excluded_meanings_ko": [
+      "풍부한",
+      "텅 빈",
+      "깨지기 쉬운",
+      "다채로운",
+      "정확한"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "dɪˈfɪʃnt",
+    "full_audio_asset_id": "assets/audio_tts/deficient/deficient.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "dɪ",
+        "cumulative_spelling": "de",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "dɪˈfɪ",
+        "cumulative_spelling": "defi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "dɪˈfɪʃnt",
+        "cumulative_spelling": "deficient",
+        "audio_asset_id": "assets/audio_tts/deficient/deficient.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/deficient/deficient.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "부엌 조리대를 내 눈으로 봄, 옆면 위쪽에 굵은 빨간 선이 그어진 투명 계량컵 · 밀가루 그릇 · 달걀 · 요리책 → 내 손이 우유갑을 기울여 부음, 우유가 올라가기 시작 → 줄기가 끊기고 똑 · 똑, 갑을 거꾸로 흔들고 꾹 짜도 우유는 컵의 1/4 에서 멈춤, 빨간 선은 한참 위 → 빨간 선과 수면 사이 큰 빈 칸 (화면이 다가감 · 주황 톱니) → 손이 빈 갑을 내려놓고 갑이 쓰러짐 → 모두 멈춤 → 컵 속 우유 핑크 윤곽 → 컵 아래 초록 막대 + \"부족한\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "counter"
+        ],
+        "description_ko": "부엌 조리대",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "counter",
+          "carton"
+        ],
+        "description_ko": "바닥난 우유갑",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "counter",
+          "carton",
+          "cup",
+          "milk",
+          "link"
+        ],
+        "description_ko": "빨간 선 한참 아래에서 멈춘 계량컵 속 우유",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12600,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "선까지 한참 모자라, 부족한!!!",
+    "anchor_group_id": "milk"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "deficient",
+    "spelling_chunks": [
+      "de",
+      "defi",
+      "deficient"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/deficient/deficient.master.svg",
+    "motionRecipePath": "motion_recipes/deficient.motion.json",
+    "audioSpecPath": "assets/audio_tts/deficient/deficient.full.mp3",
+    "assetStatus": "generated"
+  }
+}

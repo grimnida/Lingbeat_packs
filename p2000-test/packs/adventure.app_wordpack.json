@@ -1,0 +1,165 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.adventure.core.v1",
+  "word": "adventure",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "모험",
+    "accepted_meanings_ko": [
+      "모험",
+      "탐험",
+      "모험심",
+      "흥미진진한 경험"
+    ],
+    "excluded_meanings_ko": [
+      "탐험하다",
+      "여행",
+      "발견",
+      "여정",
+      "캠프"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ədˈventʃər",
+    "full_audio_asset_id": "assets/audio_tts/adventure/adventure.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "əd",
+        "cumulative_spelling": "ad",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ədˈven",
+        "cumulative_spelling": "adven",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ədˈventʃər",
+        "cumulative_spelling": "adventure",
+        "audio_asset_id": "assets/audio_tts/adventure/adventure.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/adventure/adventure.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 (왼손 손전등) 내 방: 옷장에서 큰 덩굴 잎이 삐져나옴 → 오른손이 옷장 안을 열자 걸린 옷들 사이로 끝없이 깊은 정글 → 덩굴을 헤치며 안으로 걸어 들어감 → 큰 잎 두 장을 젖힘 → 넓은 정글 계곡과 출렁다리 (노랑 집중선 · 반짝임) → 뒤돌아보면 멀리 작은 옷장 → 계곡 초록 윤곽 + \"모험\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "jbg"
+        ],
+        "description_ko": "손전등 든 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "jbg",
+          "wsmall"
+        ],
+        "description_ko": "멀리 작은 옷장",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "jbg",
+          "wsmall",
+          "jung",
+          "link"
+        ],
+        "description_ko": "옷장 너머 열린 정글 계곡 — 모험",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "옷장 너머 모험!!!",
+    "anchor_group_id": "jung"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "adventure",
+    "spelling_chunks": [
+      "ad",
+      "adven",
+      "adventure"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/adventure/adventure.master.svg",
+    "motionRecipePath": "motion_recipes/adventure.motion.json",
+    "audioSpecPath": "assets/audio_tts/adventure/adventure.full.mp3",
+    "assetStatus": "generated"
+  }
+}

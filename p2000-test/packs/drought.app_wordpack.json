@@ -1,0 +1,176 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.drought.core.v1",
+  "word": "drought",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "가뭄",
+    "accepted_meanings_ko": [
+      "가뭄",
+      "한발",
+      "물 부족",
+      "건기",
+      "비가 오지 않음"
+    ],
+    "excluded_meanings_ko": [
+      "사막",
+      "더위",
+      "홍수",
+      "기근",
+      "수확"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "draʊt",
+    "full_audio_asset_id": "assets/audio_tts/drought/drought.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "dr",
+        "cumulative_spelling": "dr",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "draʊ",
+        "cumulative_spelling": "drou",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "draʊt",
+        "cumulative_spelling": "drought",
+        "audio_asset_id": "assets/audio_tts/drought/drought.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/drought/drought.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 옥수수 밭: 초록 옥수수 줄 · 젖은 짙은 흙 · 밭가에 나무 빗물 통 · 기둥에 작은 달력 → 회색 구름이 흘러와 번개만 번쩍 · 비는 한 방울도 없이 지나감 → 달력이 넘어갈 때마다 ① 흙이 연해지며 갈라짐 ② 잎이 처짐 ③ 흙이 큰 조각으로 쩍쩍 갈라지고 옥수수가 누렇게 꺾임 → 갈라진 땅으로 화면이 다가감 (주황 톱니 · 나머지 회색) → 내 두 손이 빗물 통을 기울이자 마른 흙먼지만 조금 떨어짐 → 갈라진 밭과 꺾인 옥수수에 초록 윤곽 + \"가뭄\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "post",
+          "cal",
+          "barrel"
+        ],
+        "description_ko": "하늘 · 달력 기둥 · 빗물 통",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "post",
+          "cal",
+          "barrel",
+          "dust",
+          "hand_l",
+          "hand_r"
+        ],
+        "description_ko": "빗물 통을 기울인 내 두 손 — 흙먼지만",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "post",
+          "cal",
+          "barrel",
+          "dust",
+          "hand_l",
+          "hand_r",
+          "field_d",
+          "link"
+        ],
+        "description_ko": "쩍쩍 갈라진 밭과 꺾인 옥수수 — 가뭄",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11650,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "비가 안 오는 가뭄!!!",
+    "anchor_group_id": "field_d"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "drought",
+    "spelling_chunks": [
+      "dr",
+      "drou",
+      "drought"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/drought/drought.master.svg",
+    "motionRecipePath": "motion_recipes/drought.motion.json",
+    "audioSpecPath": "assets/audio_tts/drought/drought.full.mp3",
+    "assetStatus": "generated"
+  }
+}

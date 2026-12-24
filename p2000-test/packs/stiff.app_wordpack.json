@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.stiff.core.v1",
+  "word": "stiff",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "뻣뻣한",
+    "accepted_meanings_ko": [
+      "뻣뻣한",
+      "굳은",
+      "뻐근한",
+      "경직된",
+      "뻑뻑한"
+    ],
+    "excluded_meanings_ko": [
+      "아픈",
+      "피곤한",
+      "얼어붙은",
+      "무거운",
+      "느린"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "stɪf",
+    "full_audio_asset_id": "assets/audio_tts/stiff/stiff.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "s",
+        "cumulative_spelling": "s",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "stɪ",
+        "cumulative_spelling": "sti",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "stɪf",
+        "cumulative_spelling": "stiff",
+        "audio_asset_id": "assets/audio_tts/stiff/stiff.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/stiff/stiff.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "부엌, 아저씨가 뒷목을 짚고 서 있고 냉장고 꼭대기에서 고양이가 욺 → 고개만 위로 젖히려 하자 목이 딱 멈춤 → 목이 곧은 채 몸 전체가 판처럼 발뒤꿈치를 축으로 뒤로 기울어 소파 등받이에 툭 기댐 (화면이 곧은 목 · 등 선으로 다가감) → 목 핑크 윤곽 → 뒷목에서 몸통 쪽 초록 막대 + \"뻣뻣한\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "fridge",
+          "sofa"
+        ],
+        "description_ko": "부엌 · 냉장고 · 소파",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "fridge",
+          "sofa",
+          "cat"
+        ],
+        "description_ko": "냉장고 위에서 우는 고양이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "fridge",
+          "sofa",
+          "cat",
+          "man_t",
+          "link"
+        ],
+        "description_ko": "목이 곧은 채 몸째 뒤로 기운 아저씨",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "목이 안 꺾일 만큼 뻣뻣한!!!",
+    "anchor_group_id": "man_t"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "stiff",
+    "spelling_chunks": [
+      "s",
+      "sti",
+      "stiff"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/stiff/stiff.master.svg",
+    "motionRecipePath": "motion_recipes/stiff.motion.json",
+    "audioSpecPath": "assets/audio_tts/stiff/stiff.full.mp3",
+    "assetStatus": "generated"
+  }
+}

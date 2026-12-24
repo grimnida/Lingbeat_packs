@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.helpless.core.v1",
+  "word": "helpless",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "무력한",
+    "accepted_meanings_ko": [
+      "무력한",
+      "속수무책인",
+      "어찌할 수 없는",
+      "스스로 못 하는",
+      "힘없는"
+    ],
+    "excluded_meanings_ko": [
+      "약한",
+      "갇힌",
+      "게으른",
+      "외로운",
+      "서투른"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈhelpləs",
+    "full_audio_asset_id": "assets/audio_tts/helpless/helpless.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈhel",
+        "cumulative_spelling": "hel",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈhelp",
+        "cumulative_spelling": "help",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈhelpləs",
+        "cumulative_spelling": "helpless",
+        "audio_asset_id": "assets/audio_tts/helpless/helpless.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/helpless/helpless.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "위에서 본 아기 침대, 하늘색 옷의 아기가 누워 있고 우유병이 난간 밖 바닥으로 굴러 떨어져 멈춤 → 아기가 우유병을 보고 팔을 뻗음 → 팔다리를 버둥대며 몸을 돌려 보려다 다시 벌러덩 → 손끝이 난간에 막혀 멈춤 (화면이 손끝과 우유병 사이로 다가감) → 팔다리가 축 처지고 입이 삐죽, 우유병은 그대로 → 아기 전신 핑크 윤곽 → 가슴에서 우유병 앞까지 초록 막대 + \"무력한\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "crib"
+        ],
+        "description_ko": "아기 침대",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "crib",
+          "bottle"
+        ],
+        "description_ko": "난간 밖 바닥에 떨어진 우유병",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "crib",
+          "bottle",
+          "baby",
+          "cside",
+          "link"
+        ],
+        "description_ko": "닿지 못하고 축 처진 아기",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "혼자서는 어쩔 수 없어, 무력한!!!",
+    "anchor_group_id": "baby"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "helpless",
+    "spelling_chunks": [
+      "hel",
+      "help",
+      "helpless"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/helpless/helpless.master.svg",
+    "motionRecipePath": "motion_recipes/helpless.motion.json",
+    "audioSpecPath": "assets/audio_tts/helpless/helpless.full.mp3",
+    "assetStatus": "generated"
+  }
+}

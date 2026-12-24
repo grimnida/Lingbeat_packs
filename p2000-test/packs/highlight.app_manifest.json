@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.highlight.core.v1",
+  "word": "highlight",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "highlight.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/highlight.motion.json",
+    "fallback_svg_path": "assets/images/highlight/highlight.master.svg",
+    "artboard": "highlight",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/highlight/highlight.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/highlight/highlight.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/highlight/highlight.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/highlight/highlight.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "highlight.app_wordpack.json",
+      "bytes": 4750,
+      "sha256": "4d47512ae3b742369a9e36158910cc10c4390d26a414e8c6a3c0fd8257ccbb3f"
+    }
+  ]
+}

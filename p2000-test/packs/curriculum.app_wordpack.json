@@ -1,0 +1,178 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.curriculum.core.v1",
+  "word": "curriculum",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "교과 과정",
+    "accepted_meanings_ko": [
+      "교과 과정",
+      "교육 과정",
+      "커리큘럼",
+      "교과목",
+      "학습 과정",
+      "수업 과정"
+    ],
+    "excluded_meanings_ko": [
+      "시간표",
+      "과목",
+      "교과서",
+      "학사 일정",
+      "계단"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "kəˈrɪkjələm",
+    "full_audio_asset_id": "assets/audio_tts/curriculum/curriculum.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "kə",
+        "cumulative_spelling": "cur",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "kəˈrɪ",
+        "cumulative_spelling": "curri",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "kəˈrɪkjələm",
+        "cumulative_spelling": "curriculum",
+        "audio_asset_id": "assets/audio_tts/curriculum/curriculum.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/curriculum/curriculum.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "학교 도서관 안: 색이 다른 두꺼운 과목 책들이 위로 이어진 계단 → 가방 멘 신입생이 첫 칸 (각도기 책) 에 발을 올리자 책이 펼쳐짐 → 한 칸씩 오를 때마다 그 책이 펼쳐지고 가방에 단원 배지가 하나씩 붙음 → 화면이 물러나 첫 칸부터 꼭대기까지 책 계단 전체 → 학생이 중간 칸에서 다음 칸 책을 내려다봄 → 책 계단 전체 초록 윤곽 + \"교과 과정\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "도서관 벽",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "kidl",
+          "bd0",
+          "bd1",
+          "bd2",
+          "bd3"
+        ],
+        "description_ko": "가방에 단원 배지를 단 신입생",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "kidl",
+          "bd0",
+          "bd1",
+          "bd2",
+          "bd3",
+          "stairs",
+          "ob0",
+          "ob1",
+          "ob2",
+          "ob3",
+          "ob4",
+          "ob5",
+          "link"
+        ],
+        "description_ko": "차례대로 이어진 과목 책 계단",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11650,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "차례대로 짜인 교과 과정!!!",
+    "anchor_group_id": "stairs"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "curriculum",
+    "spelling_chunks": [
+      "cur",
+      "curri",
+      "curriculum"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/curriculum/curriculum.master.svg",
+    "motionRecipePath": "motion_recipes/curriculum.motion.json",
+    "audioSpecPath": "assets/audio_tts/curriculum/curriculum.full.mp3",
+    "assetStatus": "generated"
+  }
+}

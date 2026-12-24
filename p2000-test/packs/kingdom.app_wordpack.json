@@ -1,0 +1,184 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.kingdom.core.v1",
+  "word": "kingdom",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "왕국",
+    "accepted_meanings_ko": [
+      "왕국",
+      "왕의 나라",
+      "군주국"
+    ],
+    "excluded_meanings_ko": [
+      "성",
+      "나라",
+      "제국",
+      "영역",
+      "궁전"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈkɪŋdəm",
+    "full_audio_asset_id": "assets/audio_tts/kingdom/kingdom.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈkɪŋ",
+        "cumulative_spelling": "king",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈkɪŋdə",
+        "cumulative_spelling": "kingdo",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈkɪŋdəm",
+        "cumulative_spelling": "kingdom",
+        "audio_asset_id": "assets/audio_tts/kingdom/kingdom.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/kingdom/kingdom.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "가까이 — 성 발코니에 금 왕관 · 빨간 망토의 왕 상반신 → 왕이 두 팔을 양옆으로 넓게 펼침 → 화면이 뒤 · 위로 천천히 물러나며 성 아래가 펼쳐짐 (마을 지붕 · 황금 밭 · 강 · 그 전체를 빙 두른 돌 성벽과 왕관 무늬 깃발 · 성벽 밖은 빈 들) → 성벽 고리 전체가 화면에 딱 들어옴 (흰 집중선) → 성벽 위 깃발들이 펄럭 → 성벽 안 땅 전체 초록 윤곽 + 위에 \"왕국\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "k_open"
+        ],
+        "description_ko": "두 팔을 펼친 왕",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "k_open",
+          "fl0",
+          "fl1",
+          "fl2",
+          "fl3",
+          "fl4",
+          "fl5",
+          "fl6",
+          "fl7",
+          "fl8",
+          "fl9",
+          "fl10"
+        ],
+        "description_ko": "성벽 위 왕관 무늬 깃발들",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "k_open",
+          "fl0",
+          "fl1",
+          "fl2",
+          "fl3",
+          "fl4",
+          "fl5",
+          "fl6",
+          "fl7",
+          "fl8",
+          "fl9",
+          "fl10",
+          "realm",
+          "link"
+        ],
+        "description_ko": "성벽이 빙 두른 성 · 마을 · 밭 · 강",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "왕이 다스리는 왕국!!!",
+    "anchor_group_id": "realm"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "kingdom",
+    "spelling_chunks": [
+      "king",
+      "kingdo",
+      "kingdom"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/kingdom/kingdom.master.svg",
+    "motionRecipePath": "motion_recipes/kingdom.motion.json",
+    "audioSpecPath": "assets/audio_tts/kingdom/kingdom.full.mp3",
+    "assetStatus": "generated"
+  }
+}

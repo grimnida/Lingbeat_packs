@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.adjust.core.v1",
+  "word": "adjust",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "조정하다",
+    "accepted_meanings_ko": [
+      "조정하다",
+      "조절하다",
+      "맞추다",
+      "알맞게 맞추다",
+      "적응하다"
+    ],
+    "excluded_meanings_ko": [
+      "낮추다",
+      "어울리다",
+      "고치다",
+      "돌리다",
+      "옮기다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "əˈdʒʌst",
+    "full_audio_asset_id": "assets/audio_tts/adjust/adjust.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ə",
+        "cumulative_spelling": "a",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "əˈdʒ",
+        "cumulative_spelling": "adj",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "əˈdʒʌst",
+        "cumulative_spelling": "adjust",
+        "audio_asset_id": "assets/audio_tts/adjust/adjust.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/adjust/adjust.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "강당 무대 (옆에서 봄 · 객석은 흐린 점들): 앞 사람이 쓰던 마이크가 내 머리보다 한참 위 → 내 손이 스탠드 조임쇠를 돌려 풂 → 마이크를 아래로 내림 → 너무 내려가 가슴 높이 → 살짝 다시 올려 내 입 바로 앞 → 조임쇠를 다시 조이고 손이 떨어짐 → 내 입과 마이크 머리가 회색 가로 점선 위에 나란히 (화면이 다가감) → 내 손 핑크 → 마이크가 움직인 꺾인 길 초록 화살표 + \"조정하다\" → 마이크 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "base"
+        ],
+        "description_ko": "강당 무대 마이크 스탠드",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "base",
+          "me",
+          "ht"
+        ],
+        "description_ko": "나와 조임쇠를 돌리는 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "base",
+          "me",
+          "ht",
+          "mic",
+          "level",
+          "link"
+        ],
+        "description_ko": "입 높이에 딱 맞춘 마이크와 점선",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13300,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "마이크를 입 높이에 맞게 조정했어!!!",
+    "anchor_group_id": "mic"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "adjust",
+    "spelling_chunks": [
+      "a",
+      "adj",
+      "adjust"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/adjust/adjust.master.svg",
+    "motionRecipePath": "motion_recipes/adjust.motion.json",
+    "audioSpecPath": "assets/audio_tts/adjust/adjust.full.mp3",
+    "assetStatus": "generated"
+  }
+}

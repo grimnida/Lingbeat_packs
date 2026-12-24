@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.survive.core.v1",
+  "word": "survive",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "살아남다",
+    "accepted_meanings_ko": [
+      "살아남다",
+      "생존하다",
+      "살아 있다",
+      "견디고 살아남다"
+    ],
+    "excluded_meanings_ko": [
+      "도망치다",
+      "견디다",
+      "숨다",
+      "사라지다",
+      "사냥하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "sərˈvaɪv",
+    "full_audio_asset_id": "assets/audio_tts/survive/survive.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "sər",
+        "cumulative_spelling": "sur",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "sərˈvaɪ",
+        "cumulative_spelling": "survi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "sərˈvaɪv",
+        "cumulative_spelling": "survive",
+        "audio_asset_id": "assets/audio_tts/survive/survive.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/survive/survive.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "비스듬히 내려다본 모래밭: 새끼 거북 다섯이 흩어져 오른쪽 물가로 기어가며 발자국 줄이 생김 → 갈매기 넷이 차례로 내려와 하나씩 물고 날아가고 그때마다 발자국 줄이 그 자리에서 끊김 → 끊긴 발자국 줄 넷 사이에서 한 마리만 네 발을 저으며 기어감 (화면이 다가감) → 그 한 마리가 물에 들어가 헤엄침 → 그 거북 핑크 윤곽 → 끊긴 발자국 끝에서 거북 밑까지 초록 막대 + \"살아남다\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "sea"
+        ],
+        "description_ko": "모래밭과 물가",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "sea",
+          "pit"
+        ],
+        "description_ko": "거북들이 나온 모래 구덩이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "sea",
+          "pit",
+          "trs",
+          "trh",
+          "hero",
+          "link"
+        ],
+        "description_ko": "도중에 끊긴 발자국 줄 넷과 끝까지 남아 물에 들어간 새끼 거북 한 마리",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12800,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "한 마리만 살아남았어!!!",
+    "anchor_group_id": "hero"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "survive",
+    "spelling_chunks": [
+      "sur",
+      "survi",
+      "survive"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/survive/survive.master.svg",
+    "motionRecipePath": "motion_recipes/survive.motion.json",
+    "audioSpecPath": "assets/audio_tts/survive/survive.full.mp3",
+    "assetStatus": "generated"
+  }
+}

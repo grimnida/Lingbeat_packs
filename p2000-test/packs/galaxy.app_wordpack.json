@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.galaxy.core.v1",
+  "word": "galaxy",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "은하계",
+    "accepted_meanings_ko": [
+      "은하계",
+      "은하",
+      "별 무리",
+      "은하수"
+    ],
+    "excluded_meanings_ko": [
+      "별",
+      "행성",
+      "우주",
+      "혜성",
+      "위성"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈɡæləksi",
+    "full_audio_asset_id": "assets/audio_tts/galaxy/galaxy.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈɡæ",
+        "cumulative_spelling": "ga",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈɡæləks",
+        "cumulative_spelling": "galax",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈɡæləksi",
+        "cumulative_spelling": "galaxy",
+        "audio_asset_id": "assets/audio_tts/galaxy/galaxy.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/galaxy/galaxy.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 · 과학관 벽의 큰 밤하늘 사진 (남색 바탕 · 흰 낱별 점 · 가운데 뿌연 작은 점) · 화면 아래 내 손에 둥근 돋보기 → 손이 돋보기를 뿌연 점 위로 → 렌즈 안에서 점이 커지며 흐린 타원 → 셀 수 없는 별 알갱이가 팔 두 개로 감긴 소용돌이 원반 (가운데 밝은 핵) → 원반이 화면을 꽉 (다른 낱별 회색) → 원반이 천천히 돎 → 원반 초록 윤곽 + \"은하계\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "wall",
+          "photo"
+        ],
+        "description_ko": "과학관 벽의 밤하늘 사진",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "wall",
+          "photo",
+          "lensbg",
+          "mag"
+        ],
+        "description_ko": "뿌연 점 위의 내 돋보기",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "wall",
+          "photo",
+          "lensbg",
+          "mag",
+          "arms",
+          "link"
+        ],
+        "description_ko": "수많은 별이 소용돌이로 모인 원반",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11050,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "수많은 별의 소용돌이, 은하계!!!",
+    "anchor_group_id": "arms"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "galaxy",
+    "spelling_chunks": [
+      "ga",
+      "galax",
+      "galaxy"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/galaxy/galaxy.master.svg",
+    "motionRecipePath": "motion_recipes/galaxy.motion.json",
+    "audioSpecPath": "assets/audio_tts/galaxy/galaxy.full.mp3",
+    "assetStatus": "generated"
+  }
+}

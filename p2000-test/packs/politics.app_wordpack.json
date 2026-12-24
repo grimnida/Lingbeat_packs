@@ -1,0 +1,176 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.politics.core.v1",
+  "word": "politics",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "정치",
+    "accepted_meanings_ko": [
+      "정치",
+      "정치학",
+      "정치 활동",
+      "정계"
+    ],
+    "excluded_meanings_ko": [
+      "선거",
+      "토론",
+      "정부",
+      "법",
+      "경제"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈpɑːlətɪks",
+    "full_audio_asset_id": "assets/audio_tts/politics/politics.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈpɑː",
+        "cumulative_spelling": "po",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈpɑːlə",
+        "cumulative_spelling": "poli",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈpɑːlətɪks",
+        "cumulative_spelling": "politics",
+        "audio_asset_id": "assets/audio_tts/politics/politics.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/politics/politics.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "둥근 지붕 건물 바깥 → 화면이 안으로: 반원 의석에 정장 사람들이 파랑 넥타이 · 주황 넥타이 두 쪽으로 앉음 · 가운데 연설대 · 맨 앞 높은 자리에 망치를 든 의장 → 파랑 넥타이가 연설대에서 손을 내저으며 말함 → 주황 넥타이가 일어나 고개를 저으며 맞받음 → 의장 손짓에 손이 차례로 올라감 (파랑 많고 주황 몇) → 의장이 망치를 탕 (의석 전체에 흰 집중선) → 손이 내려가고 모두 앉음 → 반원 의석 전체 초록 윤곽 + \"정치\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "chamber"
+        ],
+        "description_ko": "반원 의석",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "chamber",
+          "chair",
+          "b_pod"
+        ],
+        "description_ko": "연설대와 의장 자리",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "chamber",
+          "chair",
+          "b_pod",
+          "b0",
+          "b1",
+          "b2",
+          "b3",
+          "b4",
+          "b5",
+          "o0",
+          "o1",
+          "o2",
+          "o3",
+          "link"
+        ],
+        "description_ko": "두 쪽으로 나뉘어 앉은 의원들 — 말하고 맞받고 손들어 정함",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11250,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "말하고 손들어 정하는 정치!!!",
+    "anchor_group_id": "chamber"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "politics",
+    "spelling_chunks": [
+      "po",
+      "poli",
+      "politics"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/politics/politics.master.svg",
+    "motionRecipePath": "motion_recipes/politics.motion.json",
+    "audioSpecPath": "assets/audio_tts/politics/politics.full.mp3",
+    "assetStatus": "generated"
+  }
+}

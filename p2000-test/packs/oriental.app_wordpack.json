@@ -1,0 +1,162 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.oriental.core.v1",
+  "word": "oriental",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "동양의",
+    "accepted_meanings_ko": [
+      "동양의",
+      "동양인의",
+      "동쪽의",
+      "아시아의"
+    ],
+    "excluded_meanings_ko": [
+      "서양의",
+      "전통적인",
+      "고대의",
+      "외국의",
+      "열대의"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˌɔːriˈentl",
+    "full_audio_asset_id": "assets/audio_tts/oriental/oriental.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ɔː",
+        "cumulative_spelling": "o",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˌɔːriˈen",
+        "cumulative_spelling": "orien",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˌɔːriˈentl",
+        "cumulative_spelling": "oriental",
+        "audio_asset_id": "assets/audio_tts/oriental/oriental.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/oriental/oriental.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭, 책상 위 큰 지구본과 내 손 → 손이 지구본을 돌림 (유럽 쪽에서 성 · 액자 모형이 회색으로 살짝 솟았다 들어감) → 검지가 아시아 쪽을 톡 누름 → 그 자리에서 수묵 산봉우리 · 소나무 · 기와 정자 · 빨간 등불이 입체로 솟음 (화면이 솟은 풍경으로 다가감) → 풍경 핑크 → 풍경 아래 초록 막대 + \"동양의\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "책상",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "globe"
+        ],
+        "description_ko": "큰 지구본",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "globe",
+          "ink",
+          "link"
+        ],
+        "description_ko": "아시아 위로 솟은 수묵 풍경",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13400,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "아시아에서 솟은 풍경, 동양의!!!",
+    "anchor_group_id": "ink"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "oriental",
+    "spelling_chunks": [
+      "o",
+      "orien",
+      "oriental"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/oriental/oriental.master.svg",
+    "motionRecipePath": "motion_recipes/oriental.motion.json",
+    "audioSpecPath": "assets/audio_tts/oriental/oriental.full.mp3",
+    "assetStatus": "generated"
+  }
+}

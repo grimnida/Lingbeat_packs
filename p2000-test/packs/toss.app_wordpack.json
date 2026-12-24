@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.toss.core.v1",
+  "word": "toss",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "가볍게 던지다",
+    "accepted_meanings_ko": [
+      "가볍게 던지다",
+      "던지다",
+      "툭 던지다",
+      "휙 던지다",
+      "살짝 던지다"
+    ],
+    "excluded_meanings_ko": [
+      "세게 던지다",
+      "떨어뜨리다",
+      "건네다",
+      "겨누다",
+      "띄우다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "tɔːs",
+    "full_audio_asset_id": "assets/audio_tts/toss/toss.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "t",
+        "cumulative_spelling": "t",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "tɔː",
+        "cumulative_spelling": "to",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "tɔːs",
+        "cumulative_spelling": "toss",
+        "audio_asset_id": "assets/audio_tts/toss/toss.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/toss/toss.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 체육관 나무 바닥, 3미터 앞 바닥에 빨간 고리 · 화면 아래 내 손바닥 위에 주황 콩주머니 → 팔은 그대로 손목만 아래에서 위로 톡 튕겨 콩주머니를 놓음 → 콩주머니가 낮고 부드러운 곡선으로 천천히 날아가며 옅은 자취 → 고리 안 바닥에 폭 내려앉음 (손부터 고리까지 한 화면) → 손바닥은 위로 펴진 채 → 내 손 핑크 → 낮은 곡선 초록 화살표 + \"가볍게 던지다\" → 콩주머니 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "floor"
+        ],
+        "description_ko": "체육관 바닥과 고리",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "floor",
+          "hand"
+        ],
+        "description_ko": "손목을 튕긴 뒤 위로 펴진 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "floor",
+          "hand",
+          "bag",
+          "trail",
+          "link"
+        ],
+        "description_ko": "고리 안에 내려앉은 콩주머니와 옅은 자취",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11900,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "콩주머니를 가볍게 던지다!!!",
+    "anchor_group_id": "bag"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "toss",
+    "spelling_chunks": [
+      "t",
+      "to",
+      "toss"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/toss/toss.master.svg",
+    "motionRecipePath": "motion_recipes/toss.motion.json",
+    "audioSpecPath": "assets/audio_tts/toss/toss.full.mp3",
+    "assetStatus": "generated"
+  }
+}

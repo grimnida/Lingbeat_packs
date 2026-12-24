@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.biography.core.v1",
+  "word": "biography",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "전기",
+    "accepted_meanings_ko": [
+      "전기",
+      "일대기",
+      "위인전",
+      "생애 이야기",
+      "평전"
+    ],
+    "excluded_meanings_ko": [
+      "자서전",
+      "앨범",
+      "일기",
+      "역사",
+      "소설"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "baɪˈɑːɡrəfi",
+    "full_audio_asset_id": "assets/audio_tts/biography/biography.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "baɪ",
+        "cumulative_spelling": "bi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "baɪˈɑːɡrə",
+        "cumulative_spelling": "biogra",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "baɪˈɑːɡrəfi",
+        "cumulative_spelling": "biography",
+        "audio_asset_id": "assets/audio_tts/biography/biography.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/biography/biography.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 도서관 책장: 색색의 책등 줄 · 화면 아래 내 손 → 내 손이 빈 틈에서 책 한 권을 빼냄 (앞면 둥근 틀에 콧수염 과학자 초상 · 글자 없음) → 책을 펼침 → 펼친 두 쪽에 같은 얼굴의 네 컷이 차례로 (요람 속 아기 · 책 읽는 소년 · 현미경 앞 흰 가운 어른 (가장 큼) · 흰머리 노인) → 화면이 펼친 책으로 다가감 → 머묾 → 네 컷이 든 펼친 책 초록 윤곽 + 위에 \"전기\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "shelf"
+        ],
+        "description_ko": "도서관 책장",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "shelf",
+          "book"
+        ],
+        "description_ko": "펼친 책",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "shelf",
+          "book",
+          "p_life_baby",
+          "p_life_boy",
+          "p_life_adult",
+          "p_life_old",
+          "link"
+        ],
+        "description_ko": "같은 얼굴의 일생 네 컷 — 아기 · 소년 · 과학자 · 노인",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11450,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "한 사람의 일생, 전기!!!",
+    "anchor_group_id": "p_life_adult"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "biography",
+    "spelling_chunks": [
+      "bi",
+      "biogra",
+      "biography"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/biography/biography.master.svg",
+    "motionRecipePath": "motion_recipes/biography.motion.json",
+    "audioSpecPath": "assets/audio_tts/biography/biography.full.mp3",
+    "assetStatus": "generated"
+  }
+}

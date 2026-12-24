@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.decade.core.v1",
+  "word": "decade",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "10년",
+    "accepted_meanings_ko": [
+      "10년",
+      "십 년",
+      "십년간",
+      "10년간"
+    ],
+    "excluded_meanings_ko": [
+      "해",
+      "세기",
+      "성장",
+      "키",
+      "달력"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈdɛkeɪd",
+    "full_audio_asset_id": "assets/audio_tts/decade/decade.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈdɛ",
+        "cumulative_spelling": "de",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈdɛkeɪ",
+        "cumulative_spelling": "deca",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈdɛkeɪd",
+        "cumulative_spelling": "decade",
+        "audio_asset_id": "assets/audio_tts/decade/decade.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/decade/decade.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "집 복도 흰 문틀: 꼬마가 문틀 옆에 서고 아빠 손이 머리 위에 연필 줄 하나 → 달력이 한 장 넘어갈 때마다 아이가 조금 크고 줄이 하나 더 (아래에서 위로 열 줄) → 열 번째 줄 순간 열 줄 묶음과 아이로 다가감 (흰 집중선) → 첫 줄과 열 번째 줄이 함께 머묾 → 열 줄 묶음 초록 윤곽 + \"10년\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "frame",
+          "cal"
+        ],
+        "description_ko": "복도 문틀과 탁상 달력",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "frame",
+          "cal",
+          "kid"
+        ],
+        "description_ko": "다 큰 아이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "frame",
+          "cal",
+          "kid",
+          "marks",
+          "link"
+        ],
+        "description_ko": "문틀의 키 눈금 열 줄 — 열 해",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12450,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "키가 큰 10년!!!",
+    "anchor_group_id": "marks"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "decade",
+    "spelling_chunks": [
+      "de",
+      "deca",
+      "decade"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/decade/decade.master.svg",
+    "motionRecipePath": "motion_recipes/decade.motion.json",
+    "audioSpecPath": "assets/audio_tts/decade/decade.full.mp3",
+    "assetStatus": "generated"
+  }
+}

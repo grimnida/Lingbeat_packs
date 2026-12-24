@@ -1,0 +1,196 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.describe.core.v1",
+  "word": "describe",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "묘사하다",
+    "accepted_meanings_ko": [
+      "묘사하다",
+      "설명하다",
+      "서술하다",
+      "그려 내다",
+      "말로 나타내다"
+    ],
+    "excluded_meanings_ko": [
+      "찾다",
+      "칠하다",
+      "언급하다",
+      "보여 주다",
+      "제시하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "dɪˈskraɪb",
+    "full_audio_asset_id": "assets/audio_tts/describe/describe.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "dɪ",
+        "cumulative_spelling": "de",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "dɪˈskraɪ",
+        "cumulative_spelling": "descri",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "dɪˈskraɪb",
+        "cumulative_spelling": "describe",
+        "audio_asset_id": "assets/audio_tts/describe/describe.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/describe/describe.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "버스 회사 분실물 창구: 직원이 온통 흰 견본 우산을 펼쳐 놓고 \"어떻게 생겼어요?\" → 소녀가 \"노란색이요\" — 말풍선이 노란 물감이 되어 날아가 덮개가 노랗게 → \"손잡이는 나무예요\" — 갈색 물감이 닿아 나무 손잡이로 → \"큰 흰 꽃 그림이요\" — 흰 물감이 닿아 꽃잎 다섯이 하나씩 핌 → 말한 그대로의 우산 (화면이 다가감) → 소녀 얼굴 핑크 → 초록 화살표 + \"묘사하다\" → 우산 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "sign",
+          "cu0",
+          "cu1",
+          "cu2",
+          "bin"
+        ],
+        "description_ko": "분실물 창구 안쪽",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "sign",
+          "cu0",
+          "cu1",
+          "cu2",
+          "bin",
+          "clerk",
+          "desk"
+        ],
+        "description_ko": "창구의 직원",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "sign",
+          "cu0",
+          "cu1",
+          "cu2",
+          "bin",
+          "clerk",
+          "desk",
+          "umb",
+          "y0",
+          "y1",
+          "y2",
+          "y3",
+          "y4",
+          "y5",
+          "h0",
+          "h1",
+          "h2",
+          "h3",
+          "p0",
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "girl",
+          "link"
+        ],
+        "description_ko": "생김새를 말하는 소녀와 말한 그대로 칠해진 우산",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 23900,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "생김새를 말로 묘사하다!!!",
+    "anchor_group_id": "umb"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "describe",
+    "spelling_chunks": [
+      "de",
+      "descri",
+      "describe"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/describe/describe.master.svg",
+    "motionRecipePath": "motion_recipes/describe.motion.json",
+    "audioSpecPath": "assets/audio_tts/describe/describe.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.shame.core.v1",
+  "word": "shame",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "shame.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/shame.motion.json",
+    "fallback_svg_path": "assets/images/shame/shame.master.svg",
+    "artboard": "shame",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/shame/shame.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/shame/shame.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/shame/shame.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/shame/shame.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "shame.app_wordpack.json",
+      "bytes": 4765,
+      "sha256": "1366760285632de7fec0df8bc1810d5e44b67e1864e665d909a6c44e185f188b"
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.what-is-called.core.v1",
+  "word": "what is called",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adverb",
+    "core_meaning_ko": "이른바",
+    "accepted_meanings_ko": [
+      "이른바",
+      "소위",
+      "흔히 말하는",
+      "이른바 ~라고 불리는",
+      "~라고 불리는"
+    ],
+    "excluded_meanings_ko": [
+      "~와 같은",
+      "사실은",
+      "~에 따르면",
+      "~대신에",
+      "예를 들면"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "wʌt ɪz kɔːld",
+    "full_audio_asset_id": "assets/audio_tts/what-is-called/what-is-called.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "wʌt",
+        "cumulative_spelling": "what",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "wʌt ɪz",
+        "cumulative_spelling": "what is",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "wʌt ɪz kɔːld",
+        "cumulative_spelling": "what is called",
+        "audio_asset_id": "assets/audio_tts/what-is-called/what-is-called.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/what-is-called/what-is-called.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "수족관: 낮은 유리 수조 바위 위 주황 불가사리 · 옆에 해설사 · 수조 앞 빈 이름표 꽂이 → 해설사가 손바닥으로 불가사리를 가리킴 → 두 손으로 따옴표 손짓 (손 위에 큰 따옴표) → 말풍선: 따옴표 사이에 별 · 물고기 그림 → 말풍선 테두리가 사라지고 따옴표 달린 그림이 내려와 이름표 꽂이에 착 (화면이 이름표와 불가사리로 다가감) → 해설사 두 손 핑크 → 손에서 이름표까지 초록 막대 + \"이른바\" → 이름표 · 불가사리 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "tank"
+        ],
+        "description_ko": "수조 속 불가사리",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "tank",
+          "gq"
+        ],
+        "description_ko": "따옴표 손짓을 하는 해설사",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "tank",
+          "gq",
+          "lqo1",
+          "lqo2",
+          "licon",
+          "lqc1",
+          "lqc2",
+          "omk",
+          "link"
+        ],
+        "description_ko": "따옴표 달린 이름표 — \"별 물고기\"",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14900,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "이른바 \"별 물고기\"!!!",
+    "anchor_group_id": "licon"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "what is called",
+    "spelling_chunks": [
+      "what",
+      "what is",
+      "what is called"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/what-is-called/what-is-called.master.svg",
+    "motionRecipePath": "motion_recipes/what-is-called.motion.json",
+    "audioSpecPath": "assets/audio_tts/what-is-called/what-is-called.full.mp3",
+    "assetStatus": "generated"
+  }
+}

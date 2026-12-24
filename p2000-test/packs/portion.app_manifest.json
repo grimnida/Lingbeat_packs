@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.portion.core.v1",
+  "word": "portion",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "portion.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/portion.motion.json",
+    "fallback_svg_path": "assets/images/portion/portion.master.svg",
+    "artboard": "portion",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/portion/portion.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/portion/portion.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/portion/portion.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/portion/portion.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "portion.app_wordpack.json",
+      "bytes": 4742,
+      "sha256": "7ce353035373bead8429b6d67961f541719eee043508a5c88e7ee96604d39a4b"
+    }
+  ]
+}

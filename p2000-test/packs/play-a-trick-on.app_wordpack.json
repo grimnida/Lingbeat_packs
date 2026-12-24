@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.play-a-trick-on.core.v1",
+  "word": "play a trick on",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "에게 장난치다",
+    "accepted_meanings_ko": [
+      "에게 장난치다",
+      "에게 장난을 하다",
+      "속이다",
+      "골탕 먹이다",
+      "놀래 주다",
+      "장난치다"
+    ],
+    "excluded_meanings_ko": [
+      "쫓아내다",
+      "놀리다",
+      "선물하다",
+      "돌보다",
+      "도망치다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "pleɪ ə trɪk ɑːn",
+    "full_audio_asset_id": "assets/audio_tts/play-a-trick-on/play-a-trick-on.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "pleɪ",
+        "cumulative_spelling": "play",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "pleɪ ə trɪk",
+        "cumulative_spelling": "play a trick",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "pleɪ ə trɪk ɑːn",
+        "cumulative_spelling": "play a trick on",
+        "audio_asset_id": "assets/audio_tts/play-a-trick-on/play-a-trick-on.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/play-a-trick-on/play-a-trick-on.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "옆에서 본 거실, 9살 동생이 빨간 과자통에 천 스프링 뱀을 꾹 눌러 넣는 '쉿' 표정 → 동생이 소파 뒤로 쏙 숨음 (눈만) → 13살 형이 들어와 통을 집어 듦 → 형이 뚜껑을 돌려 엶 → 알록달록한 천 뱀이 펑 튀어나오고 형이 눈을 동그랗게 뜨고 뒤로 젖힘 · 소파 위로 동생 웃는 얼굴 (흰 집중선) → 동생이 나와 웃으며 형을 가리킴 → 동생 핑크 → 초록 화살표 + \"에게 장난치다\" → 형 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "sofa"
+        ],
+        "description_ko": "거실 소파와 탁자",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "sofa",
+          "table"
+        ],
+        "description_ko": "웃으며 가리키는 동생",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "sofa",
+          "table",
+          "sib",
+          "bro",
+          "snake",
+          "link"
+        ],
+        "description_ko": "튀어나온 천 뱀과 놀라 젖혀진 형",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13900,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "형에게 장난쳤어!!!",
+    "anchor_group_id": "bro"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "play a trick on",
+    "spelling_chunks": [
+      "play",
+      "play a trick",
+      "play a trick on"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/play-a-trick-on/play-a-trick-on.master.svg",
+    "motionRecipePath": "motion_recipes/play-a-trick-on.motion.json",
+    "audioSpecPath": "assets/audio_tts/play-a-trick-on/play-a-trick-on.full.mp3",
+    "assetStatus": "generated"
+  }
+}

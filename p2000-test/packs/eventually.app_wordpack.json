@@ -1,0 +1,175 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.eventually.core.v1",
+  "word": "eventually",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adverb",
+    "core_meaning_ko": "결국",
+    "accepted_meanings_ko": [
+      "결국",
+      "마침내",
+      "드디어",
+      "끝내",
+      "종국에는",
+      "최후에는"
+    ],
+    "excluded_meanings_ko": [
+      "갑자기",
+      "점차",
+      "즉시",
+      "드물게",
+      "처음에는"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ɪˈventʃuəli",
+    "full_audio_asset_id": "assets/audio_tts/eventually/eventually.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ɪ",
+        "cumulative_spelling": "e",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ɪˈven",
+        "cumulative_spelling": "even",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ɪˈventʃuəli",
+        "cumulative_spelling": "eventually",
+        "audio_asset_id": "assets/audio_tts/eventually/eventually.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/eventually/eventually.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "옆에서 본 육상 트랙 출발선: 사람 선수 셋과 번호표 단 달팽이 → 출발 신호에 선수들은 휙 화면 밖으로, 달팽이는 스윽 (뒤에 반짝이는 줄) → 스윽 · 스윽 · 스윽 (화면이 따라감) → 관중석이 텅 비고 청소부가 빗자루질 → 결승 테이프 앞에서 더듬이가 테이프를 툭 끊음 (화면이 다가감) → 화면이 물러나 출발선에서 결승선까지 긴 줄 → 달팽이 핑크 → 출발선에서 결승선까지 초록 화살표 + \"결국\" → 끊긴 테이프 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "lanes",
+          "st_empty",
+          "sweeper"
+        ],
+        "description_ko": "텅 빈 관중석과 트랙",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "lanes",
+          "st_empty",
+          "sweeper",
+          "trail"
+        ],
+        "description_ko": "긴 반짝이 줄 끝의 달팽이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "lanes",
+          "st_empty",
+          "sweeper",
+          "trail",
+          "snail_p",
+          "cut_l",
+          "cut_r",
+          "link"
+        ],
+        "description_ko": "끊긴 결승 테이프",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 16300,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "느려도 결국 해냈어!!!",
+    "anchor_group_id": "cut_r"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "eventually",
+    "spelling_chunks": [
+      "e",
+      "even",
+      "eventually"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/eventually/eventually.master.svg",
+    "motionRecipePath": "motion_recipes/eventually.motion.json",
+    "audioSpecPath": "assets/audio_tts/eventually/eventually.full.mp3",
+    "assetStatus": "generated"
+  }
+}

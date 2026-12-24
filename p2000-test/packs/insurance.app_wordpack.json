@@ -1,0 +1,177 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.insurance.core.v1",
+  "word": "insurance",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "보험",
+    "accepted_meanings_ko": [
+      "보험",
+      "보험 증서",
+      "여행 보험",
+      "보장",
+      "보험 상품"
+    ],
+    "excluded_meanings_ko": [
+      "환불",
+      "품질 보증서",
+      "영수증",
+      "보증금",
+      "대출"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ɪnˈʃʊrəns",
+    "full_audio_asset_id": "assets/audio_tts/insurance/insurance.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ɪn",
+        "cumulative_spelling": "in",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ɪnˈʃʊr",
+        "cumulative_spelling": "insur",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ɪnˈʃʊrəns",
+        "cumulative_spelling": "insurance",
+        "audio_asset_id": "assets/audio_tts/insurance/insurance.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/insurance/insurance.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 공항 대기석: 내 손이 방패 그림 파란 봉투를 노란 가방 앞주머니에 넣어 둠 → 오른손 휴대폰이 미끄러져 바닥에 떨어지며 금이 감 → 깨진 폰을 집어 듦 → 봉투를 꺼내 안내 창구 위에 올림 → 직원 손이 봉투 위에 새 휴대폰을 얹어 내 쪽으로 밀어 줌 (화면이 다가감 · 흰 집중선) → 깨진 폰과 봉투 위 새 폰이 나란히 → 봉투 + 새 폰 초록 윤곽 + \"보험\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "desk",
+          "bag",
+          "hand_l"
+        ],
+        "description_ko": "공항 대기석 · 창구 · 무릎 위 가방",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "desk",
+          "bag",
+          "hand_l",
+          "phone_c",
+          "hand_r",
+          "clerk"
+        ],
+        "description_ko": "깨진 휴대폰을 든 내 손 · 창구 직원 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "desk",
+          "bag",
+          "hand_l",
+          "phone_c",
+          "hand_r",
+          "clerk",
+          "env",
+          "phone_n",
+          "link"
+        ],
+        "description_ko": "봉투 위에 얹힌 새 휴대폰",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11450,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "보험 덕에 새 휴대폰!!!",
+    "anchor_group_id": "env"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "insurance",
+    "spelling_chunks": [
+      "in",
+      "insur",
+      "insurance"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/insurance/insurance.master.svg",
+    "motionRecipePath": "motion_recipes/insurance.motion.json",
+    "audioSpecPath": "assets/audio_tts/insurance/insurance.full.mp3",
+    "assetStatus": "generated"
+  }
+}

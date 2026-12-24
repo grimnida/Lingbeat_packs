@@ -1,0 +1,164 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.fatal.core.v1",
+  "word": "fatal",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "치명적인",
+    "accepted_meanings_ko": [
+      "치명적인",
+      "목숨을 앗는",
+      "죽음을 부르는",
+      "죽을 만큼 위험한",
+      "돌이킬 수 없는"
+    ],
+    "excluded_meanings_ko": [
+      "독이 있는",
+      "해롭지 않은",
+      "피곤한",
+      "무서운",
+      "아픈"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈfeɪtl",
+    "full_audio_asset_id": "assets/audio_tts/fatal/fatal.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈfeɪ",
+        "cumulative_spelling": "fa",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈfeɪt",
+        "cumulative_spelling": "fat",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈfeɪtl",
+        "cumulative_spelling": "fatal",
+        "audio_asset_id": "assets/audio_tts/fatal/fatal.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/fatal/fatal.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "강가 진흙, 커다란 하마 코앞 마른 잎 위에 엄지만 한 샛노란 개구리 (검은 무늬) → 하마가 입을 크게 벌려 혀로 개구리를 날름 → 거대한 하마가 비틀, 무릎이 꺾이고 쿵 옆으로 쓰러짐 → 쓰러진 하마와 잎 위에 그대로 앉은 작은 개구리 (화면이 다가감) · 하마는 일어나지 않음 (X 눈) → 작은 개구리 핑크 윤곽 → 아래 초록 막대 + \"치명적인\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "강가 진흙",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "hippo"
+        ],
+        "description_ko": "쓰러진 하마",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "hippo",
+          "leaf",
+          "frog",
+          "link"
+        ],
+        "description_ko": "혀로 핥은 하마를 쓰러뜨린 작은 독개구리",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11800,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "작은 개구리 독이 치명적인!!!",
+    "anchor_group_id": "frog"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "fatal",
+    "spelling_chunks": [
+      "fa",
+      "fat",
+      "fatal"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/fatal/fatal.master.svg",
+    "motionRecipePath": "motion_recipes/fatal.motion.json",
+    "audioSpecPath": "assets/audio_tts/fatal/fatal.full.mp3",
+    "assetStatus": "generated"
+  }
+}

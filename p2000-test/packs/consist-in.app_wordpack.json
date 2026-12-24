@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.consist-in.core.v1",
+  "word": "consist in",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "~에 있다",
+    "accepted_meanings_ko": [
+      "~에 있다",
+      "놓여 있다",
+      "달려 있다",
+      "존재하다",
+      "있다"
+    ],
+    "excluded_meanings_ko": [
+      "포함하다",
+      "구성되다",
+      "의존하다",
+      "조사하다",
+      "채우다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "kənˈsɪst ɪn",
+    "full_audio_asset_id": "assets/audio_tts/consist-in/consist-in.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "kən",
+        "cumulative_spelling": "con",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "kənˈsɪst",
+        "cumulative_spelling": "consist",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "kənˈsɪst ɪn",
+        "cumulative_spelling": "consist in",
+        "audio_asset_id": "assets/audio_tts/consist-in/consist-in.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/consist-in/consist-in.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "들판에 집채만 한 줄무늬 수박 한 통 · 옆에 회색 옷의 작은 사람 → 사람이 수박 옆 꼭지 손잡이를 당기자 수박에 세로 금이 감 → 수박 앞쪽 반이 문처럼 천천히 열림, 속은 온통 하얗고 텅 빔 · 한가운데 빨간 과육 한 덩이만 있음 → 빨간 한 덩이로 화면이 다가감 (나머지 회색) → 화면이 물러나 열린 수박과 가운데 빨간 덩이 → 수박 핑크 → 수박 겉에서 빨간 덩이까지 초록 막대 + \"~에 있다\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "person"
+        ],
+        "description_ko": "들판과 작은 사람",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "person",
+          "melon"
+        ],
+        "description_ko": "앞쪽 반이 열려 하얗게 빈 집채만 한 수박",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "person",
+          "melon",
+          "flesh",
+          "link"
+        ],
+        "description_ko": "빈 속 한가운데 빨간 과육 한 덩이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "알맹이는 이 한 곳에 있다!!!",
+    "anchor_group_id": "flesh"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "consist in",
+    "spelling_chunks": [
+      "con",
+      "consist",
+      "consist in"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/consist-in/consist-in.master.svg",
+    "motionRecipePath": "motion_recipes/consist-in.motion.json",
+    "audioSpecPath": "assets/audio_tts/consist-in/consist-in.full.mp3",
+    "assetStatus": "generated"
+  }
+}

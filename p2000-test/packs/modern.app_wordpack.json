@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.modern.core.v1",
+  "word": "modern",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "현대의",
+    "accepted_meanings_ko": [
+      "현대의",
+      "지금의",
+      "오늘날의",
+      "현대적인",
+      "최신의"
+    ],
+    "excluded_meanings_ko": [
+      "고대의",
+      "앞선",
+      "신선한",
+      "미래의",
+      "전통적인"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈmɑdərn",
+    "full_audio_asset_id": "assets/audio_tts/modern/modern.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈmɑ",
+        "cumulative_spelling": "mo",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈmɑd",
+        "cumulative_spelling": "mod",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈmɑdərn",
+        "cumulative_spelling": "modern",
+        "audio_asset_id": "assets/audio_tts/modern/modern.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/modern/modern.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 돌담 골목, 기와 얹은 낡은 나무 대문, 내 손이 쇠고리로 → 쇠고리를 당기자 삐걱 → 문이 활짝 열리고 안쪽에 유리 벽 · 흰 조리대 · 줄 조명 · 인덕션의 지금 부엌 → 문틀 안으로 다가감, 바깥 기와 · 나무는 회색 (흰 집중선) → 문지방을 사이에 둔 옛 대문과 지금 부엌 → 부엌 핑크 윤곽 → 문지방에서 부엌 쪽 초록 막대 + \"현대의\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "wallL",
+          "wallR"
+        ],
+        "description_ko": "돌담 골목",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "wallL",
+          "wallR",
+          "gate"
+        ],
+        "description_ko": "기와 얹은 낡은 나무 대문",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "wallL",
+          "wallR",
+          "gate",
+          "kitchen",
+          "link"
+        ],
+        "description_ko": "문틀 안의 지금 부엌",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11400,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "옛 대문 안에 현대의 부엌!!!",
+    "anchor_group_id": "kitchen"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "modern",
+    "spelling_chunks": [
+      "mo",
+      "mod",
+      "modern"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/modern/modern.master.svg",
+    "motionRecipePath": "motion_recipes/modern.motion.json",
+    "audioSpecPath": "assets/audio_tts/modern/modern.full.mp3",
+    "assetStatus": "generated"
+  }
+}

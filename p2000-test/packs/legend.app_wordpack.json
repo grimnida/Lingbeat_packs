@@ -1,0 +1,173 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.legend.core.v1",
+  "word": "legend",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "전설",
+    "accepted_meanings_ko": [
+      "전설",
+      "옛이야기",
+      "설화",
+      "전해 오는 이야기",
+      "민간 설화"
+    ],
+    "excluded_meanings_ko": [
+      "이야기",
+      "신화",
+      "역사",
+      "기억",
+      "소문"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈlɛdʒənd",
+    "full_audio_asset_id": "assets/audio_tts/legend/legend.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈlɛ",
+        "cumulative_spelling": "le",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈlɛdʒən",
+        "cumulative_spelling": "legen",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈlɛdʒənd",
+        "cumulative_spelling": "legend",
+        "audio_asset_id": "assets/audio_tts/legend/legend.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/legend/legend.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "밤 모닥불 앞 통나무: 흰 수염 할아버지와 어린 손자가 앉아 있음 → 할아버지가 검지를 들고 입을 열자 입에서 빈 말풍선이 부풂 → 말풍선 안이 빛바랜 세피아 옛 그림 (옛 옷의 산비탈 · 빨간 열매 덤불 · 깡충 뛰는 염소 셋 · 놀란 염소치기) 으로 천천히 차오름 → 화면이 그림 말풍선으로 다가감 → 그림 속 염소가 한 번 더 깡충 · 손자가 올려다봄 → 말풍선 속 옛 장면 초록 윤곽 + 아래 \"전설\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "fire",
+          "grandpa",
+          "grandson"
+        ],
+        "description_ko": "밤 모닥불 앞 할아버지와 손자",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "fire",
+          "grandpa",
+          "grandson",
+          "bubble"
+        ],
+        "description_ko": "할아버지 입에서 부푼 말풍선",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "fire",
+          "grandpa",
+          "grandson",
+          "bubble",
+          "scene",
+          "goat",
+          "link"
+        ],
+        "description_ko": "말풍선 속 빛바랜 옛 장면 — 열매 먹고 뛰는 염소와 놀란 염소치기",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10450,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "옛날부터 전해 온 전설!!!",
+    "anchor_group_id": "scene"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "legend",
+    "spelling_chunks": [
+      "le",
+      "legen",
+      "legend"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/legend/legend.master.svg",
+    "motionRecipePath": "motion_recipes/legend.motion.json",
+    "audioSpecPath": "assets/audio_tts/legend/legend.full.mp3",
+    "assetStatus": "generated"
+  }
+}

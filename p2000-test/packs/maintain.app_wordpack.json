@@ -1,0 +1,192 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.maintain.core.v1",
+  "word": "maintain",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "유지하다",
+    "accepted_meanings_ko": [
+      "유지하다",
+      "지키다",
+      "지속하다",
+      "일정하게 하다",
+      "그대로 두다"
+    ],
+    "excluded_meanings_ko": [
+      "닫다",
+      "막다",
+      "보호하다",
+      "남아 있다",
+      "보존하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "meɪnˈteɪn",
+    "full_audio_asset_id": "assets/audio_tts/maintain/maintain.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "meɪn",
+        "cumulative_spelling": "main",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "meɪnˈt",
+        "cumulative_spelling": "maint",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "meɪnˈteɪn",
+        "cumulative_spelling": "maintain",
+        "audio_asset_id": "assets/audio_tts/maintain/maintain.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/maintain/maintain.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "겨울밤 시골 비닐 온실 안: 문틀 기둥의 둥근 온도계 바늘이 15 를 가리키고 비닐 너머 바깥 막대 온도계는 0 → 찬바람에 비닐 자락이 들려 바늘이 기울 때마다 농부가 두 손으로 자락을 끌어내려 집음 — 밖은 0, -8, -15 로 떨어지는데 안 바늘은 세 번 다 15 로 돌아옴 → 세 번째로 바늘이 천천히 크게 돌아와 15 에 섬 (화면이 온도계로 다가감) → 안 15 와 밖 -15 가 나란히 → 농부 핑크 → 초록 화살표 + \"유지하다\" → 온도계 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "out",
+          "snow",
+          "wall",
+          "frame",
+          "seed0",
+          "seed1",
+          "seed2"
+        ],
+        "description_ko": "겨울밤 비닐 온실과 구석의 모종",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "out",
+          "snow",
+          "wall",
+          "frame",
+          "seed0",
+          "seed1",
+          "seed2",
+          "rod",
+          "merc",
+          "num",
+          "fr2",
+          "flap"
+        ],
+        "description_ko": "바깥 막대 온도계 -15 와 비닐 자락",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "out",
+          "snow",
+          "wall",
+          "frame",
+          "seed0",
+          "seed1",
+          "seed2",
+          "rod",
+          "merc",
+          "num",
+          "fr2",
+          "flap",
+          "farmer",
+          "dial",
+          "n15",
+          "needle",
+          "link"
+        ],
+        "description_ko": "자락에 손을 얹은 농부와 15 를 가리키는 안 온도계",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 17100,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "온도를 15도로 유지하다!!!",
+    "anchor_group_id": "dial"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "maintain",
+    "spelling_chunks": [
+      "main",
+      "maint",
+      "maintain"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/maintain/maintain.master.svg",
+    "motionRecipePath": "motion_recipes/maintain.motion.json",
+    "audioSpecPath": "assets/audio_tts/maintain/maintain.full.mp3",
+    "assetStatus": "generated"
+  }
+}

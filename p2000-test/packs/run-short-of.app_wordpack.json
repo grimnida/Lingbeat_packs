@@ -1,0 +1,188 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.run-short-of.core.v1",
+  "word": "run short of",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "부족하다",
+    "accepted_meanings_ko": [
+      "부족하다",
+      "모자라다",
+      "떨어져 가다",
+      "바닥나다",
+      "모자라게 되다"
+    ],
+    "excluded_meanings_ko": [
+      "나누다",
+      "먹어 치우다",
+      "낭비하다",
+      "채우다",
+      "아끼다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "rʌn ʃɔːrt əv",
+    "full_audio_asset_id": "assets/audio_tts/run-short-of/run-short-of.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "rʌn",
+        "cumulative_spelling": "run",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "rʌn ʃɔːrt",
+        "cumulative_spelling": "run short",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "rʌn ʃɔːrt əv",
+        "cumulative_spelling": "run short of",
+        "audio_asset_id": "assets/audio_tts/run-short-of/run-short-of.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/run-short-of/run-short-of.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 생일상, 긴 나무 식탁에 빈 흰 접시 여섯 개 · 내 왼손에 컵케이크 네 개가 든 하늘색 상자 → 오른손이 컵케이크를 하나씩 첫째 ~ 넷째 접시에 놓고 상자 칸이 하나씩 빔 → 다섯째 접시로 가려다 상자 안을 더듬으니 바닥뿐 (화면이 빈 상자와 빈 접시 둘로 다가감 · 손이 처짐) → 상자를 든 내 손 핑크 → 초록 화살표 + \"부족하다\" → 빈 상자 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "pl0",
+          "pl1",
+          "pl2",
+          "pl3",
+          "pl4",
+          "pl5"
+        ],
+        "description_ko": "빈 접시 여섯 개가 놓인 식탁",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "pl0",
+          "pl1",
+          "pl2",
+          "pl3",
+          "pl4",
+          "pl5",
+          "ck0",
+          "ck1",
+          "ck2",
+          "ck3"
+        ],
+        "description_ko": "접시 넷에 놓인 컵케이크",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "pl0",
+          "pl1",
+          "pl2",
+          "pl3",
+          "pl4",
+          "pl5",
+          "ck0",
+          "ck1",
+          "ck2",
+          "ck3",
+          "lbox",
+          "rhand",
+          "link"
+        ],
+        "description_ko": "텅 빈 상자를 든 내 손과 남은 빈 접시 둘",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14600,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "컵케이크가 부족하다!!!",
+    "anchor_group_id": "lbox"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "run short of",
+    "spelling_chunks": [
+      "run",
+      "run short",
+      "run short of"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/run-short-of/run-short-of.master.svg",
+    "motionRecipePath": "motion_recipes/run-short-of.motion.json",
+    "audioSpecPath": "assets/audio_tts/run-short-of/run-short-of.full.mp3",
+    "assetStatus": "generated"
+  }
+}

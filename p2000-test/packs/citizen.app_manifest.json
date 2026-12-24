@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.citizen.core.v1",
+  "word": "citizen",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "citizen.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/citizen.motion.json",
+    "fallback_svg_path": "assets/images/citizen/citizen.master.svg",
+    "artboard": "citizen",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/citizen/citizen.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/citizen/citizen.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/citizen/citizen.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/citizen/citizen.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "citizen.app_wordpack.json",
+      "bytes": 4775,
+      "sha256": "334913f4b869a04a854234ec35d38e3becba8200b287f0a1b70a25fc7cdea8c0"
+    }
+  ]
+}

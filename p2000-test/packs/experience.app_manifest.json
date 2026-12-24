@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.experience.core.v1",
+  "word": "experience",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "experience.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/experience.motion.json",
+    "fallback_svg_path": "assets/images/experience/experience.master.svg",
+    "artboard": "experience",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/experience/experience.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/experience/experience.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/experience/experience.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/experience/experience.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "experience.app_wordpack.json",
+      "bytes": 5021,
+      "sha256": "d5a3e153822ccbfcc2554786fd937da4efc2fd97e6d34d22f4a0d087d3bb990f"
+    }
+  ]
+}

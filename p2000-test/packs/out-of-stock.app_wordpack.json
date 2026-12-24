@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.out-of-stock.core.v1",
+  "word": "out of stock",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "품절된",
+    "accepted_meanings_ko": [
+      "품절된",
+      "다 팔린",
+      "재고가 없는",
+      "매진된",
+      "품절이 된"
+    ],
+    "excluded_meanings_ko": [
+      "비어 있는",
+      "할인 중인",
+      "고장 난",
+      "재고가 있는",
+      "유효 기간이 지난"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "aʊt əv stɑːk",
+    "full_audio_asset_id": "assets/audio_tts/out-of-stock/out-of-stock.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "aʊt",
+        "cumulative_spelling": "out",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "aʊt əv",
+        "cumulative_spelling": "out of",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "aʊt əv stɑːk",
+        "cumulative_spelling": "out of stock",
+        "audio_asset_id": "assets/audio_tts/out-of-stock/out-of-stock.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/out-of-stock/out-of-stock.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 서점 서가 여섯 칸: 다섯 칸은 한 색 책이 빽빽 · 아래 가운데 칸만 텅 비고 어두움 · 그 칸 아래 틀에 빨간 고래 견본 카드 · 내 왼손 휴대폰에 같은 표지 → 내 오른손이 그 칸에 뻗어 허공만 짚음 → 앞치마 점원이 상자를 들고 들어와 뚜껑을 열어 나에게 기울임 — 텅 빔 → 뒤집어 털어도 아무것도 안 나옴 → 모두 멈춤 (빈 칸과 빈 상자 속) → 점원이 미안한 눈썹으로 두 손바닥을 폄 · 내 손이 내려감 → 견본 카드 핑크 → 카드에서 빈 칸 안쪽으로 초록 막대 + \"품절된\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "shelf"
+        ],
+        "description_ko": "서점 서가",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "shelf",
+          "phone",
+          "clerk"
+        ],
+        "description_ko": "휴대폰을 든 내 손과 점원",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "shelf",
+          "phone",
+          "clerk",
+          "card",
+          "link"
+        ],
+        "description_ko": "빈 칸 아래의 빨간 고래 견본 카드",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13000,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "찾던 책이 품절된 상태야!!!",
+    "anchor_group_id": "card"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "out of stock",
+    "spelling_chunks": [
+      "out",
+      "out of",
+      "out of stock"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/out-of-stock/out-of-stock.master.svg",
+    "motionRecipePath": "motion_recipes/out-of-stock.motion.json",
+    "audioSpecPath": "assets/audio_tts/out-of-stock/out-of-stock.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.faint.core.v1",
+  "word": "faint",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "희미한",
+    "accepted_meanings_ko": [
+      "희미한",
+      "어렴풋한",
+      "약한",
+      "흐릿한",
+      "아련한"
+    ],
+    "excluded_meanings_ko": [
+      "어두운",
+      "먼",
+      "깜박이는",
+      "밝은",
+      "기절한"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "feɪnt",
+    "full_audio_asset_id": "assets/audio_tts/faint/faint.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "f",
+        "cumulative_spelling": "f",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "feɪn",
+        "cumulative_spelling": "fain",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "feɪnt",
+        "cumulative_spelling": "faint",
+        "audio_asset_id": "assets/audio_tts/faint/faint.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/faint/faint.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 밤 숲길, 짙은 남색 나무 윤곽만 보이고 앞이 거의 안 보임, 오른쪽에 빈 10칸 세로 막대 → 내 오른손이 잎 없는 나뭇가지를 옆으로 젖힘 → 저 멀리 나무 틈 사이에 연노랑 점빛 하나가 두 번 깜박, 더 밝아지지 않음, 막대는 맨 아래 1칸에서 떨림 → 화면이 점빛과 나무 틈으로 다가가도 빛은 점만 하고 가장자리가 번져 있음 → 점빛 핑크 + 초록 막대 + \"희미한\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "treesb",
+          "treesa"
+        ],
+        "description_ko": "밤 숲의 나무 윤곽",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "treesb",
+          "treesa",
+          "hand"
+        ],
+        "description_ko": "가지를 젖힌 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "treesb",
+          "treesa",
+          "light",
+          "gauge",
+          "link"
+        ],
+        "description_ko": "나무 틈의 작은 점빛과 1칸 밝기 막대",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11800,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "아주 희미한 불빛!!!",
+    "anchor_group_id": "light"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "faint",
+    "spelling_chunks": [
+      "f",
+      "fain",
+      "faint"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/faint/faint.master.svg",
+    "motionRecipePath": "motion_recipes/faint.motion.json",
+    "audioSpecPath": "assets/audio_tts/faint/faint.full.mp3",
+    "assetStatus": "generated"
+  }
+}

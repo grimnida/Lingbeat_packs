@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.be-worth-ing.core.v1",
+  "word": "be worth ⓝ/ⓥ-ing",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "phrase",
+    "core_meaning_ko": "~할 가치가 있다",
+    "accepted_meanings_ko": [
+      "~할 가치가 있다",
+      "~할 만하다",
+      "그만한 가치가 있다",
+      "~의 가치가 있다"
+    ],
+    "excluded_meanings_ko": [
+      "도달하다",
+      "~을 받을 만하다",
+      "자라다",
+      "~할 여유가 있다",
+      "포기하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "bi wɜrθ",
+    "full_audio_asset_id": "assets/audio_tts/be-worth-ing/be-worth-ing.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "bi",
+        "cumulative_spelling": "be",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "bi wɜr",
+        "cumulative_spelling": "be wor",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "bi wɜrθ",
+        "cumulative_spelling": "be worth",
+        "audio_asset_id": "assets/audio_tts/be-worth-ing/be-worth-ing.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/be-worth-ing/be-worth-ing.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "뒤에서 본 숲속 가파른 돌계단, 큰 주황 배낭을 멘 등산객이 지팡이를 짚고 헉헉 오름 → 무릎을 짚고 한 번 쉬고 다시 오름 (화면이 따라 올라감) → 꼭대기에 서자 구름바다와 겹겹 산줄기가 탁 트임 → 배낭을 내려놓고 두 팔을 번쩍 (화면이 다가감) → 뒤돌아 지나온 계단을 내려다보며 끄덕이고 다시 풍경을 봄 → 구름바다 풍경 핑크 → 초록 길 + \"~할 가치가 있다\" → 지나온 돌계단 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "steps"
+        ],
+        "description_ko": "숲속 돌계단",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "steps",
+          "hiker",
+          "pack"
+        ],
+        "description_ko": "꼭대기에 선 등산객과 내려놓은 배낭",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "steps",
+          "hiker",
+          "pack",
+          "cloud",
+          "link"
+        ],
+        "description_ko": "오른 수고만큼 값진 구름바다 풍경",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13800,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "힘들게 올라올 가치가 있어!!!",
+    "anchor_group_id": "cloud"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "be worth ⓝ/ⓥ-ing",
+    "spelling_chunks": [
+      "be",
+      "be wor",
+      "be worth"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/be-worth-ing/be-worth-ing.master.svg",
+    "motionRecipePath": "motion_recipes/be-worth-ing.motion.json",
+    "audioSpecPath": "assets/audio_tts/be-worth-ing/be-worth-ing.full.mp3",
+    "assetStatus": "generated"
+  }
+}

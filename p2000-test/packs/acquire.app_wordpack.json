@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.acquire.core.v1",
+  "word": "acquire",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "습득하다",
+    "accepted_meanings_ko": [
+      "습득하다",
+      "익히다",
+      "배우다",
+      "얻다",
+      "몸에 익히다",
+      "터득하다"
+    ],
+    "excluded_meanings_ko": [
+      "잡다",
+      "연습하다",
+      "빌리다",
+      "던지다",
+      "반복하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "əˈkwaɪər",
+    "full_audio_asset_id": "assets/audio_tts/acquire/acquire.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ə",
+        "cumulative_spelling": "ac",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "əˈkwaɪ",
+        "cumulative_spelling": "acqui",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "əˈkwaɪər",
+        "cumulative_spelling": "acquire",
+        "audio_asset_id": "assets/audio_tts/acquire/acquire.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/acquire/acquire.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 장면: 화면 아래 내 두 손에 공 세 개 · 오른쪽에서 코치의 두 손이 공 세 개를 매끄럽게 원으로 돌림 → 내가 코치 손 옆에 손을 나란히 내밂 → 코치 손에서 보라 그림자가 떨어져 나와 건너와 내 손 위에 겹쳐 쏙 스며듦 → 내 손이 저절로 같은 원을 그리며 공 세 개를 돌리고 코치 손은 내려가 사라짐 (화면이 다가감) → 내 두 손 핑크 → 초록 화살표 + \"습득하다\" → 공 세 개 원 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "빈 벽 앞",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "hl",
+          "hr"
+        ],
+        "description_ko": "화면 아래 내 두 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "hl",
+          "hr",
+          "b_r",
+          "b_y",
+          "b_b",
+          "link"
+        ],
+        "description_ko": "내 손 위에서 도는 공 세 개 원",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14700,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "저글링 기술을 습득했어!!!",
+    "anchor_group_id": "b_r"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "acquire",
+    "spelling_chunks": [
+      "ac",
+      "acqui",
+      "acquire"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/acquire/acquire.master.svg",
+    "motionRecipePath": "motion_recipes/acquire.motion.json",
+    "audioSpecPath": "assets/audio_tts/acquire/acquire.full.mp3",
+    "assetStatus": "generated"
+  }
+}

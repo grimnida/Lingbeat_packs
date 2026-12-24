@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.delay.core.v1",
+  "word": "delay",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "연기하다",
+    "accepted_meanings_ko": [
+      "연기하다",
+      "미루다",
+      "늦추다",
+      "뒤로 미루다",
+      "지연시키다"
+    ],
+    "excluded_meanings_ko": [
+      "취소하다",
+      "멈추다",
+      "늘이다",
+      "상기시키다",
+      "서두르다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "dɪˈleɪ",
+    "full_audio_asset_id": "assets/audio_tts/delay/delay.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "dɪ",
+        "cumulative_spelling": "de",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "dɪˈleɪ",
+        "cumulative_spelling": "dela",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "dɪˈleɪ",
+        "cumulative_spelling": "delay",
+        "audio_asset_id": "assets/audio_tts/delay/delay.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/delay/delay.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 책상 위 탁상 달력 한 달: 한 칸에 기타 그림 스티커 (공연 날) · 오늘 칸에 작은 동그라미 → 화면 아래 내 손가락이 기타 스티커 귀퉁이를 잡고 떼어 냄 · 그 칸에 흐린 빈 자국 → 스티커가 칸을 하나 · 둘 · 셋 건너뛰며 뒤쪽 날로 가 다음 줄 칸에 꾹 붙음 → 원래 칸의 빈 자국과 세 칸 뒤 스티커가 함께 보이고 사이 칸들이 밝음 (화면이 다가감 · 흰 집중선) → 내 손 핑크 → 초록 화살표 + \"연기하다\" → 뒤 칸에 붙은 스티커 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "cal"
+        ],
+        "description_ko": "탁상 달력",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "cal",
+          "hand"
+        ],
+        "description_ko": "원래 칸에 남은 흐린 빈 자국",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "cal",
+          "hand",
+          "mark",
+          "sticker",
+          "link"
+        ],
+        "description_ko": "세 칸 뒤로 옮겨 붙인 공연 스티커와 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13000,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "공연을 연기했어!!!",
+    "anchor_group_id": "sticker"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "delay",
+    "spelling_chunks": [
+      "de",
+      "dela",
+      "delay"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/delay/delay.master.svg",
+    "motionRecipePath": "motion_recipes/delay.motion.json",
+    "audioSpecPath": "assets/audio_tts/delay/delay.full.mp3",
+    "assetStatus": "generated"
+  }
+}

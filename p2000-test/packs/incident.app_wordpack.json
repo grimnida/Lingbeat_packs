@@ -1,0 +1,176 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.incident.core.v1",
+  "word": "incident",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "사건",
+    "accepted_meanings_ko": [
+      "사건",
+      "일",
+      "일어난 일",
+      "해프닝",
+      "일화"
+    ],
+    "excluded_meanings_ko": [
+      "사고",
+      "쏟음",
+      "실수",
+      "비상사태",
+      "재난",
+      "재해"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈɪnsɪdənt",
+    "full_audio_asset_id": "assets/audio_tts/incident/incident.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈɪn",
+        "cumulative_spelling": "in",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈɪnsɪ",
+        "cumulative_spelling": "inci",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈɪnsɪdənt",
+        "cumulative_spelling": "incident",
+        "audio_asset_id": "assets/audio_tts/incident/incident.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/incident/incident.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "공원 산책길: 사람 · 강아지가 같은 빠르기로 왼쪽에서 오른쪽으로 흘러감 · 노란 옷 아이가 분홍 콘 아이스크림을 들고 걸음 → 뒤에서 온 파란 자전거 핸들이 아이 팔꿈치를 툭 → 분홍 덩이가 콘에서 튕겨 뜨는 순간 투명한 둥근 거품이 퐁 생겨 그 안만 멈추고 두 배로 부풂 · 바깥 사람들은 계속 지나감 → 거품 안으로 화면이 다가감 (공중의 덩이 · 빈 콘 · 굳은 아이 · 주황 톱니) → 바깥 흐름만 지나감 → 거품 안 한 장면 초록 윤곽 + \"사건\" · 바깥 회색 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "wa",
+          "dog",
+          "wb"
+        ],
+        "description_ko": "평소처럼 흘러가는 산책길 사람들",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "wa",
+          "dog",
+          "wb",
+          "bfill",
+          "brim"
+        ],
+        "description_ko": "산책길 가운데 생긴 투명한 거품",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "wa",
+          "dog",
+          "wb",
+          "bfill",
+          "brim",
+          "kid_s",
+          "scoop",
+          "link"
+        ],
+        "description_ko": "거품 안에 멈춘 한 장면 — 튕긴 아이스크림과 굳은 아이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10450,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "산책길에 일어난 사건!!!",
+    "anchor_group_id": "scoop"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "incident",
+    "spelling_chunks": [
+      "in",
+      "inci",
+      "incident"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/incident/incident.master.svg",
+    "motionRecipePath": "motion_recipes/incident.motion.json",
+    "audioSpecPath": "assets/audio_tts/incident/incident.full.mp3",
+    "assetStatus": "generated"
+  }
+}

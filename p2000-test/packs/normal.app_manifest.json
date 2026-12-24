@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.normal.core.v1",
+  "word": "normal",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "normal.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/normal.motion.json",
+    "fallback_svg_path": "assets/images/normal/normal.master.svg",
+    "artboard": "normal",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/normal/normal.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/normal/normal.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/normal/normal.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/normal/normal.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "normal.app_wordpack.json",
+      "bytes": 4695,
+      "sha256": "52b8fc5f9824985ebd5fdb758a6c5d6cc03fc2c4a829093bab8244f0ec55a804"
+    }
+  ]
+}

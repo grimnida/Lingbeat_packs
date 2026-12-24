@@ -1,0 +1,161 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.soil.core.v1",
+  "word": "soil",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "흙",
+    "accepted_meanings_ko": [
+      "흙",
+      "토양",
+      "땅",
+      "토질"
+    ],
+    "excluded_meanings_ko": [
+      "뿌리",
+      "진흙",
+      "지면",
+      "모래",
+      "바위"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "sɔɪl",
+    "full_audio_asset_id": "assets/audio_tts/soil/soil.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "s",
+        "cumulative_spelling": "s",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "sɔɪ",
+        "cumulative_spelling": "soi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "sɔɪl",
+        "cumulative_spelling": "soil",
+        "audio_asset_id": "assets/audio_tts/soil/soil.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/soil/soil.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 창가: 테라코타 화분 가운데 작은 새싹 · 화면 아래 내 손 → 내 검지가 짙은 갈색 흙 표면을 꾹 찔러 첫 마디까지 들어감 → 화분 옆면이 유리처럼 투명해지며 속 흙이 드러남 (부슬부슬한 갈색 알갱이 · 가는 뿌리 실 · 물기 · 지렁이) → 화면이 흙 단면으로 다가감 → 뿌리 끝으로 물방울이 스며 올라감 · 손가락 끝에 흙 알갱이가 묻은 채 빠짐 → 화분 속 흙 덩어리 초록 윤곽 + 옆에 \"흙\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "창가의 테라코타 화분과 새싹",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "pot_c"
+        ],
+        "description_ko": "옆면이 투명해진 화분",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "pot_i",
+          "link"
+        ],
+        "description_ko": "뿌리 · 물기 · 지렁이를 품은 화분 속 흙",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10050,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "식물이 뿌리내린 흙!!!",
+    "anchor_group_id": "pot_i"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "soil",
+    "spelling_chunks": [
+      "s",
+      "soi",
+      "soil"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/soil/soil.master.svg",
+    "motionRecipePath": "motion_recipes/soil.motion.json",
+    "audioSpecPath": "assets/audio_tts/soil/soil.full.mp3",
+    "assetStatus": "generated"
+  }
+}

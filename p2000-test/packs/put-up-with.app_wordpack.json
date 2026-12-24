@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.put-up-with.core.v1",
+  "word": "put up with",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "참다",
+    "accepted_meanings_ko": [
+      "참다",
+      "견디다",
+      "참아 내다",
+      "감수하다",
+      "버티다"
+    ],
+    "excluded_meanings_ko": [
+      "무시하다",
+      "굴복하다",
+      "불평하다",
+      "잘 지내다",
+      "도망치다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "pʊt ʌp wɪð",
+    "full_audio_asset_id": "assets/audio_tts/put-up-with/put-up-with.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "pʊt",
+        "cumulative_spelling": "put",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "pʊt ʌp",
+        "cumulative_spelling": "put up",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "pʊt ʌp wɪð",
+        "cumulative_spelling": "put up with",
+        "audio_asset_id": "assets/audio_tts/put-up-with/put-up-with.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/put-up-with/put-up-with.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "버스 2인 좌석: 창가에 교복 학생이 책을 읽고 통로 쪽 아저씨는 팔짱을 끼고 꾸벅꾸벅 졺 → 아저씨 머리가 학생 어깨에 툭 기대 입을 벌리고 코를 곪 (작은 주황 숨 물결이 학생 귀 쪽으로) → 학생 눈이 옆으로 가고 미간을 찌푸림 → 학생 손이 올라가 아저씨 머리를 밀어내려다 머리 앞에서 멈춤 → 말풍선 \"…참자.\" → 손이 내려와 무릎 위에서 주먹 · 입 꾹 · 눈 감음 · 진땀 → 모두 멈춤 (주먹 · 다문 입 · 어깨 위 머리) → 아저씨는 계속 코를 곪 → 학생 핑크 → 초록 화살표 + \"참다\" → 아저씨 머리 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "seat"
+        ],
+        "description_ko": "버스 2인 좌석",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "seat",
+          "man"
+        ],
+        "description_ko": "어깨에 기대 코 고는 아저씨",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "seat",
+          "man",
+          "student",
+          "link"
+        ],
+        "description_ko": "주먹을 쥐고 입을 꾹 다문 학생",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 16500,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "코 고는 아저씨를 꾹 참았어!!!",
+    "anchor_group_id": "man"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "put up with",
+    "spelling_chunks": [
+      "put",
+      "put up",
+      "put up with"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/put-up-with/put-up-with.master.svg",
+    "motionRecipePath": "motion_recipes/put-up-with.motion.json",
+    "audioSpecPath": "assets/audio_tts/put-up-with/put-up-with.full.mp3",
+    "assetStatus": "generated"
+  }
+}

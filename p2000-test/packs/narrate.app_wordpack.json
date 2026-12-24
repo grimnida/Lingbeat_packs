@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.narrate.core.v1",
+  "word": "narrate",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "이야기하다",
+    "accepted_meanings_ko": [
+      "이야기하다",
+      "이야기를 들려주다",
+      "들려주다",
+      "서술하다",
+      "말해 주다"
+    ],
+    "excluded_meanings_ko": [
+      "묘사하다",
+      "읽다",
+      "발표하다",
+      "설명하다",
+      "공연하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈnæreɪt",
+    "full_audio_asset_id": "assets/audio_tts/narrate/narrate.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈnær",
+        "cumulative_spelling": "nar",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈnæreɪ",
+        "cumulative_spelling": "narra",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈnæreɪt",
+        "cumulative_spelling": "narrate",
+        "audio_asset_id": "assets/audio_tts/narrate/narrate.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/narrate/narrate.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "밤 캠핑장 모닥불 앞, 주황 겉옷 소년이 통나무에 앉음 · 친구 셋 뒤통수 → 소년이 입을 엶 → 입에서 필름 같은 종이 띠가 풀려 나와 모닥불 위 허공으로 이어지며 칸마다 그림: 배를 띄우는 어부 → 큰 파도 위 작은 배 → 섬에 닿은 어부 (화면이 다가감) → 친구들이 띠 쪽으로 고개를 돌림 → 소년 핑크 → 초록 화살표 + \"이야기하다\" → 그림 띠 세 칸 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "fire",
+          "friends"
+        ],
+        "description_ko": "모닥불 앞 친구들",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "fire",
+          "friends",
+          "paper"
+        ],
+        "description_ko": "말하는 소년",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "fire",
+          "friends",
+          "paper",
+          "boy",
+          "c1",
+          "c2",
+          "c3",
+          "link"
+        ],
+        "description_ko": "입에서 풀려 나온 그림 띠 세 칸",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13700,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "있었던 일을 차례로 이야기하다!!!",
+    "anchor_group_id": "c3"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "narrate",
+    "spelling_chunks": [
+      "nar",
+      "narra",
+      "narrate"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/narrate/narrate.master.svg",
+    "motionRecipePath": "motion_recipes/narrate.motion.json",
+    "audioSpecPath": "assets/audio_tts/narrate/narrate.full.mp3",
+    "assetStatus": "generated"
+  }
+}

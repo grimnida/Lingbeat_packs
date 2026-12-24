@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.solar.core.v1",
+  "word": "solar",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "solar.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/solar.motion.json",
+    "fallback_svg_path": "assets/images/solar/solar.master.svg",
+    "artboard": "solar",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/solar/solar.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/solar/solar.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/solar/solar.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/solar/solar.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "solar.app_wordpack.json",
+      "bytes": 5171,
+      "sha256": "05c025dc030e9775b14ff48055ba37a235a7879d886557be15e79c3c8e47180d"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.toxic.core.v1",
+  "word": "toxic",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "toxic.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/toxic.motion.json",
+    "fallback_svg_path": "assets/images/toxic/toxic.master.svg",
+    "artboard": "toxic",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/toxic/toxic.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/toxic/toxic.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/toxic/toxic.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/toxic/toxic.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "toxic.app_wordpack.json",
+      "bytes": 5247,
+      "sha256": "06f3b4bb2e16e0af812cecac01397ae80c393622c2911ebfaec09378f6d2e5ff"
+    }
+  ]
+}

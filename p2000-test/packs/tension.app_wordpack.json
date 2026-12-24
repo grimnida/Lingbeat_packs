@@ -1,0 +1,171 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.tension.core.v1",
+  "word": "tension",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "긴장",
+    "accepted_meanings_ko": [
+      "긴장",
+      "긴장감",
+      "팽팽함",
+      "긴장 상태",
+      "초조함"
+    ],
+    "excluded_meanings_ko": [
+      "휴식",
+      "졸음",
+      "기쁨",
+      "운동",
+      "느슨함"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈtenʃn",
+    "full_audio_asset_id": "assets/audio_tts/tension/tension.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ten",
+        "cumulative_spelling": "ten",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈtenʃ",
+        "cumulative_spelling": "tensi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈtenʃn",
+        "cumulative_spelling": "tension",
+        "audio_asset_id": "assets/audio_tts/tension/tension.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/tension/tension.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "무대 뒤, 나무 의자에 학생이 앉아 있고 두 어깨에 굵은 줄이 한 가닥씩 매여 천장 도르래까지 느슨하게 늘어져 있음 → 진행 요원의 손이 학생을 가리킴 → 도르래가 감기며 두 줄이 팽팽해지고 어깨가 귀 쪽으로 끌려 올라감, 엉덩이는 의자에 붙은 채 두 손이 의자 끝을 꽉 쥠 → 두 줄이 악기 줄처럼 떨림 → 모두 멈춤 (화면이 팽팽한 두 줄과 솟은 어깨로 다가감) → 솟은 어깨의 학생과 팽팽한 두 줄에 초록 윤곽 + \"긴장\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "pul0",
+          "pul1"
+        ],
+        "description_ko": "무대 뒤 천장의 도르래 둘",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "pul0",
+          "pul1",
+          "hand"
+        ],
+        "description_ko": "학생을 가리키는 진행 요원의 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "pul0",
+          "pul1",
+          "hand",
+          "student",
+          "rope0",
+          "rope1",
+          "link"
+        ],
+        "description_ko": "팽팽하게 당겨진 두 줄과 솟아오른 어깨",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10550,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "팽팽하게 당겨진 긴장!!!",
+    "anchor_group_id": "student"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "tension",
+    "spelling_chunks": [
+      "ten",
+      "tensi",
+      "tension"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/tension/tension.master.svg",
+    "motionRecipePath": "motion_recipes/tension.motion.json",
+    "audioSpecPath": "assets/audio_tts/tension/tension.full.mp3",
+    "assetStatus": "generated"
+  }
+}

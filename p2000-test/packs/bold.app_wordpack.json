@@ -1,0 +1,173 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.bold.core.v1",
+  "word": "bold",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "대담한",
+    "accepted_meanings_ko": [
+      "대담한",
+      "용감한",
+      "과감한",
+      "겁 없는",
+      "담대한"
+    ],
+    "excluded_meanings_ko": [
+      "겁 많은",
+      "빠른",
+      "조심스러운",
+      "무모한",
+      "높은"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "boʊld",
+    "full_audio_asset_id": "assets/audio_tts/bold/bold.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "b",
+        "cumulative_spelling": "b",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "boʊ",
+        "cumulative_spelling": "bo",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "boʊld",
+        "cumulative_spelling": "bold",
+        "audio_asset_id": "assets/audio_tts/bold/bold.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/bold/bold.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "실내 수영장의 아주 높은 다이빙대, 발판 위에 수영모 색이 다른 아이 넷, 물은 저 아래 멀리 → 아이 셋은 몸을 감싸고 입을 가리며 벌벌 떪 → 노란 수영모 소녀가 셋 사이를 지나 가슴을 펴고 성큼성큼 발판 끝으로 걸어감, 멈추지 않음 → 소녀가 발판 끝을 차고 두 팔을 활짝 벌려 허공으로 뛰어오름, 뒤의 셋은 움찔 물러남 → 모두 멈춤 (화면이 소녀로 다가감) → 공중의 소녀에 핑크 윤곽 → 위쪽 빈 곳 초록 막대 + \"대담한\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "pool",
+          "tower"
+        ],
+        "description_ko": "실내 수영장의 높은 다이빙대와 저 아래 물",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "pool",
+          "tower",
+          "k1",
+          "k2",
+          "k3"
+        ],
+        "description_ko": "발판 위에서 벌벌 떠는 아이 셋",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "pool",
+          "tower",
+          "k1",
+          "k2",
+          "k3",
+          "girl",
+          "link"
+        ],
+        "description_ko": "두 팔을 벌리고 허공으로 뛰어오른 노란 수영모 소녀",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11500,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "남들이 물러설 때 성큼 뛰어드는, 대담한!!!",
+    "anchor_group_id": "girl"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "bold",
+    "spelling_chunks": [
+      "b",
+      "bo",
+      "bold"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/bold/bold.master.svg",
+    "motionRecipePath": "motion_recipes/bold.motion.json",
+    "audioSpecPath": "assets/audio_tts/bold/bold.full.mp3",
+    "assetStatus": "generated"
+  }
+}

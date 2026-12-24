@@ -1,0 +1,178 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.souvenir.core.v1",
+  "word": "souvenir",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "기념품",
+    "accepted_meanings_ko": [
+      "기념품",
+      "기념 선물",
+      "기념물",
+      "여행 기념품",
+      "추억거리"
+    ],
+    "excluded_meanings_ko": [
+      "선물",
+      "상품",
+      "열쇠고리",
+      "장난감",
+      "입장권"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˌsuːvəˈnɪr",
+    "full_audio_asset_id": "assets/audio_tts/souvenir/souvenir.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˌsuː",
+        "cumulative_spelling": "sou",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˌsuːvə",
+        "cumulative_spelling": "souve",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˌsuːvəˈnɪr",
+        "cumulative_spelling": "souvenir",
+        "audio_asset_id": "assets/audio_tts/souvenir/souvenir.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/souvenir/souvenir.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 우주 박물관 홀: 가운데 빨간 띠 하얀 큰 로켓 모형 · 출구 쪽으로 걸어감 → 출구 탁자 직원이 작은 하늘색 상자에서 하나를 꺼내 내 손바닥에 올려 줌 (앞사람도 하나 받고 나감) → 손바닥 위 손가락만 한 하얀 로켓 (빨간 띠 · 은색 고리) 이 또렷 — 뒤 큰 로켓과 같은 모양 (노랑 집중선) → 문 밖, 내 가방 지퍼 고리에 작은 로켓이 걸려 흔들림 → 작은 로켓 초록 윤곽 + \"기념품\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "door",
+          "staff",
+          "desk",
+          "visitor"
+        ],
+        "description_ko": "우주 박물관 홀 · 출구 탁자 직원 · 나가는 앞사람",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "door",
+          "staff",
+          "desk",
+          "visitor",
+          "palm",
+          "bag"
+        ],
+        "description_ko": "내 손바닥",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "door",
+          "staff",
+          "desk",
+          "visitor",
+          "palm",
+          "bag",
+          "big",
+          "mini",
+          "link"
+        ],
+        "description_ko": "큰 로켓과 같은 모양의 작은 로켓 열쇠고리 — 기념품",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10050,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "박물관 기념품!!!",
+    "anchor_group_id": "mini"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "souvenir",
+    "spelling_chunks": [
+      "sou",
+      "souve",
+      "souvenir"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/souvenir/souvenir.master.svg",
+    "motionRecipePath": "motion_recipes/souvenir.motion.json",
+    "audioSpecPath": "assets/audio_tts/souvenir/souvenir.full.mp3",
+    "assetStatus": "generated"
+  }
+}

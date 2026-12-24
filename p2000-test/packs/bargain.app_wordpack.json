@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.bargain.core.v1",
+  "word": "bargain",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "싸게 산 물건",
+    "accepted_meanings_ko": [
+      "싸게 산 물건",
+      "싸게 사는 물건",
+      "횡재",
+      "헐값",
+      "좋은 거래",
+      "싼 물건"
+    ],
+    "excluded_meanings_ko": [
+      "할인",
+      "세일",
+      "상품",
+      "기념품",
+      "구매"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈbɑːrɡən",
+    "full_audio_asset_id": "assets/audio_tts/bargain/bargain.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈbɑːr",
+        "cumulative_spelling": "bar",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈbɑːrɡə",
+        "cumulative_spelling": "barga",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈbɑːrɡən",
+        "cumulative_spelling": "bargain",
+        "audio_asset_id": "assets/audio_tts/bargain/bargain.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/bargain/bargain.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 야외 벼룩시장 옷걸이 · 내 손 (노란 소매) 이 흐린 옷들을 넘김 → 새것처럼 윤기 나는 갈색 가죽 재킷을 꺼내 듦 → 가격표를 뒤집으니 $80 에 빨간 줄 · 아래 큰 $5 (재킷과 가격표로 화면이 다가감 · 노랑 집중선) → 5달러 지폐를 상인 손에 건넴 → 재킷을 품으로 끌어안음 → 재킷과 가격표에 초록 윤곽 + \"싸게 산 물건\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "rack"
+        ],
+        "description_ko": "벼룩시장 옷걸이와 상인",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "rack",
+          "price"
+        ],
+        "description_ko": "가격표 $80 → $5",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "rack",
+          "price",
+          "jacket",
+          "tag",
+          "link"
+        ],
+        "description_ko": "5달러에 산 가죽 재킷 — 싸게 산 물건",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10450,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "5달러에 산 싸게 산 물건!!!",
+    "anchor_group_id": "jacket"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "bargain",
+    "spelling_chunks": [
+      "bar",
+      "barga",
+      "bargain"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/bargain/bargain.master.svg",
+    "motionRecipePath": "motion_recipes/bargain.motion.json",
+    "audioSpecPath": "assets/audio_tts/bargain/bargain.full.mp3",
+    "assetStatus": "generated"
+  }
+}

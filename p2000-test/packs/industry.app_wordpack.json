@@ -1,0 +1,179 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.industry.core.v1",
+  "word": "industry",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "산업",
+    "accepted_meanings_ko": [
+      "산업",
+      "업계",
+      "공업",
+      "업종"
+    ],
+    "excluded_meanings_ko": [
+      "공장",
+      "패션",
+      "회사",
+      "무역",
+      "제품"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈɪndəstri",
+    "full_audio_asset_id": "assets/audio_tts/industry/industry.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈɪn",
+        "cumulative_spelling": "in",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈɪndəs",
+        "cumulative_spelling": "indus",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈɪndəstri",
+        "cumulative_spelling": "industry",
+        "audio_asset_id": "assets/audio_tts/industry/industry.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/industry/industry.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "위에서 내려다본 마을: 흩어진 목화밭 · 실 공장 · 옷 공장 · 트럭 · 옷가게 위에 큰 흰 재봉틀 → 바늘이 탁 내려올 때마다 주황 실이 한 곳씩 꿰어 이어짐 (다섯 번) → 마지막 땀에 실이 팽 당겨져 다섯 곳이 한 줄로 이어지고 실 끝에 주황 티셔츠 한 장 (흰 집중선) → 사람들이 일함 · 재봉틀 회색 → 이어진 다섯 곳 초록 윤곽 + \"산업\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "mach",
+          "pl0",
+          "pl1",
+          "pl2",
+          "pl3",
+          "pl4"
+        ],
+        "description_ko": "마을의 흩어진 다섯 곳과 재봉틀",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "mach",
+          "pl0",
+          "pl1",
+          "pl2",
+          "pl3",
+          "pl4"
+        ],
+        "description_ko": "주황 실로 한 줄로 이어진 다섯 곳",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "mach",
+          "pl0",
+          "pl1",
+          "pl2",
+          "pl3",
+          "pl4",
+          "taut",
+          "tshirt",
+          "link"
+        ],
+        "description_ko": "실 끝에 생긴 티셔츠 — 이어진 일 전체",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10650,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "이어진 일 전체가 산업!!!",
+    "anchor_group_id": "tshirt"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "industry",
+    "spelling_chunks": [
+      "in",
+      "indus",
+      "industry"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/industry/industry.master.svg",
+    "motionRecipePath": "motion_recipes/industry.motion.json",
+    "audioSpecPath": "assets/audio_tts/industry/industry.full.mp3",
+    "assetStatus": "generated"
+  }
+}

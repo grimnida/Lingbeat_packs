@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.acquire.core.v1",
+  "word": "acquire",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "acquire.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/acquire.motion.json",
+    "fallback_svg_path": "assets/images/acquire/acquire.master.svg",
+    "artboard": "acquire",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/acquire/acquire.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/acquire/acquire.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/acquire/acquire.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/acquire/acquire.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "acquire.app_wordpack.json",
+      "bytes": 4798,
+      "sha256": "c10f0295a5f68be9e8eded5941edd3e3002fc3564e158623e36e13795fd176af"
+    }
+  ]
+}

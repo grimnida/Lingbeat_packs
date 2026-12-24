@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.site.core.v1",
+  "word": "site",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "장소",
+    "accepted_meanings_ko": [
+      "장소",
+      "현장",
+      "부지",
+      "위치",
+      "터",
+      "공사장"
+    ],
+    "excluded_meanings_ko": [
+      "짓다",
+      "지도",
+      "크레인",
+      "축제",
+      "울타리"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "saɪt",
+    "full_audio_asset_id": "assets/audio_tts/site/site.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "s",
+        "cumulative_spelling": "s",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "saɪ",
+        "cumulative_spelling": "si",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "saɪt",
+        "cumulative_spelling": "site",
+        "audio_asset_id": "assets/audio_tts/site/site.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/site/site.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 동네 길: 높은 흰 가림막이 길게 이어지고 너머에서 쿵쿵 소리 물결 → 내 손이 가림막 관람 창의 먼지를 쓱 닦음 → 화면이 창 안으로 들어가 울타리로 둘러싼 넓은 네모 땅 · 크레인이 철골을 들고 굴착기가 흙을 파고 인부들이 오감 → 울타리 네 변과 그 안의 일이 한눈에 (멈춤) → 덤프트럭이 울타리 문으로 들어옴 → 울타리 안 땅 초록 윤곽 + \"장소\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "하늘 · 땅",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "workers"
+        ],
+        "description_ko": "크레인 · 굴착기 · 인부",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "workers",
+          "lot",
+          "crane",
+          "exc",
+          "link"
+        ],
+        "description_ko": "울타리로 둘러싼 공사 현장 땅",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10450,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "울타리 안 공사 장소!!!",
+    "anchor_group_id": "lot"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "site",
+    "spelling_chunks": [
+      "s",
+      "si",
+      "site"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/site/site.master.svg",
+    "motionRecipePath": "motion_recipes/site.motion.json",
+    "audioSpecPath": "assets/audio_tts/site/site.full.mp3",
+    "assetStatus": "generated"
+  }
+}

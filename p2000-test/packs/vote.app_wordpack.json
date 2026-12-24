@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.vote.core.v1",
+  "word": "vote",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "투표하다",
+    "accepted_meanings_ko": [
+      "투표하다",
+      "표를 던지다",
+      "투표로 뽑다",
+      "한 표를 넣다"
+    ],
+    "excluded_meanings_ko": [
+      "고르다",
+      "선출하다",
+      "부치다",
+      "결정하다",
+      "세다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "voʊt",
+    "full_audio_asset_id": "assets/audio_tts/vote/vote.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "v",
+        "cumulative_spelling": "v",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "voʊ",
+        "cumulative_spelling": "vo",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "voʊt",
+        "cumulative_spelling": "vote",
+        "audio_asset_id": "assets/audio_tts/vote/vote.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/vote/vote.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 교실 뒤 칸막이 안: 벽에 휴게실 이름 후보 그림 셋 (나무 · 별 · 파도) · 앞에 반쯤 찬 투명 상자 → 내 시선 점선이 나무 → 별 → 파도를 보고 파도에서 멈춤 → 내 손이 종이 파도 칸에 도장 꾹 → 종이를 접어 상자 구멍으로 → 종이가 쏙 들어가 다른 종이들 위에 내려앉음 (화면이 상자로 다가감) → 내 손 핑크 → 손에서 구멍까지 초록 막대 + \"투표하다\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "booth",
+          "cards"
+        ],
+        "description_ko": "칸막이와 후보 그림 셋",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "booth",
+          "cards",
+          "box"
+        ],
+        "description_ko": "투명 투표함",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "booth",
+          "cards",
+          "box",
+          "myvote",
+          "hand",
+          "link"
+        ],
+        "description_ko": "투표함 맨 위에 떨어진 내 표와 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14400,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "파도에 투표했어!!!",
+    "anchor_group_id": "myvote"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "vote",
+    "spelling_chunks": [
+      "v",
+      "vo",
+      "vote"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/vote/vote.master.svg",
+    "motionRecipePath": "motion_recipes/vote.motion.json",
+    "audioSpecPath": "assets/audio_tts/vote/vote.full.mp3",
+    "assetStatus": "generated"
+  }
+}

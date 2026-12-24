@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.medical.core.v1",
+  "word": "medical",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "medical.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/medical.motion.json",
+    "fallback_svg_path": "assets/images/medical/medical.master.svg",
+    "artboard": "medical",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/medical/medical.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/medical/medical.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/medical/medical.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/medical/medical.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "medical.app_wordpack.json",
+      "bytes": 4788,
+      "sha256": "3680d6f24c9defbe7daee4ac7903b37b6f8212196cf216376c4ec19b0d35d12a"
+    }
+  ]
+}

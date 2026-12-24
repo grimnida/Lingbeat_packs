@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.sweep.core.v1",
+  "word": "sweep",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "sweep.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/sweep.motion.json",
+    "fallback_svg_path": "assets/images/sweep/sweep.master.svg",
+    "artboard": "sweep",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/sweep/sweep.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/sweep/sweep.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/sweep/sweep.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/sweep/sweep.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "sweep.app_wordpack.json",
+      "bytes": 5040,
+      "sha256": "9444b5c8e2cd6167835a314fe56d1b20275c46f4af710872765e6d969bd8fdfb"
+    }
+  ]
+}

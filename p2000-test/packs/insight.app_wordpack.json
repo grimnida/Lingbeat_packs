@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.insight.core.v1",
+  "word": "insight",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "통찰력",
+    "accepted_meanings_ko": [
+      "통찰력",
+      "통찰",
+      "간파",
+      "이해",
+      "꿰뚫어 봄",
+      "식견"
+    ],
+    "excluded_meanings_ko": [
+      "생각",
+      "발견",
+      "해결책",
+      "상상",
+      "지식"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈɪnsaɪt",
+    "full_audio_asset_id": "assets/audio_tts/insight/insight.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈɪn",
+        "cumulative_spelling": "in",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈɪnsaɪ",
+        "cumulative_spelling": "insi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈɪnsaɪt",
+        "cumulative_spelling": "insight",
+        "audio_asset_id": "assets/audio_tts/insight/insight.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/insight/insight.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "집 책상 · 주황 옷 학생이 연필을 든 채 삼각형 셋이 겹친 종이를 내려다보며 갸웃 → 연필을 내려놓고 몸을 젖혀 떨어져 봄 (핑크 시선 점선이 도형 한가운데) → 잠깐 그대로 → 겹친 겉선이 천천히 연해지고 속에 숨어 있던 굵은 남색 선과 같은 모양 두 개가 또렷이 떠오름 → 화면이 종이로 다가감 (작은 노란 집중선 · 나머지 회색) → 남색 짜임이 그대로 남음 · 학생은 아무것도 적지 않음 → 남색 짜임 초록 윤곽 + 아래 \"통찰력\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "stu_k",
+          "desk"
+        ],
+        "description_ko": "책상 앞 학생",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "stu_k",
+          "desk",
+          "paper",
+          "plines"
+        ],
+        "description_ko": "겹친 삼각형 종이 — 막힘",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "stu_k",
+          "desk",
+          "paper",
+          "plines",
+          "hidden",
+          "link"
+        ],
+        "description_ko": "겉선 속에서 드러난 남색 짜임 — 꿰뚫어 봄",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10750,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "숨은 짜임을 꿰뚫어 보는 통찰력!!!",
+    "anchor_group_id": "hidden"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "insight",
+    "spelling_chunks": [
+      "in",
+      "insi",
+      "insight"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/insight/insight.master.svg",
+    "motionRecipePath": "motion_recipes/insight.motion.json",
+    "audioSpecPath": "assets/audio_tts/insight/insight.full.mp3",
+    "assetStatus": "generated"
+  }
+}

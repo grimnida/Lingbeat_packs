@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.hostility.core.v1",
+  "word": "hostility",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "적개심",
+    "accepted_meanings_ko": [
+      "적개심",
+      "적의",
+      "적대감",
+      "반감",
+      "적대"
+    ],
+    "excluded_meanings_ko": [
+      "분노",
+      "질투",
+      "갈등",
+      "이웃",
+      "담장"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "hɑːˈstɪləti",
+    "full_audio_asset_id": "assets/audio_tts/hostility/hostility.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "hɑːs",
+        "cumulative_spelling": "hos",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "hɑːˈstɪl",
+        "cumulative_spelling": "hostil",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "hɑːˈstɪləti",
+        "cumulative_spelling": "hostility",
+        "audio_asset_id": "assets/audio_tts/hostility/hostility.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/hostility/hostility.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "나무 담장을 사이에 둔 두 집 마당: 담장 위에 부드러운 잎 덩굴 · 팔짱 낀 두 이웃 → 왼쪽 마당의 낙엽 더미가 담장 너머 오른쪽으로 넘어감 → 두 사람이 서로 노려볼 때마다 덩굴에 검붉은 가시가 돋고 위로 옆으로 자람 → 담장이 가시 덩굴 벽이 되어 두 얼굴 사이를 가름 (화면이 다가감) → 둘 다 팔짱을 낀 채 가시 벽 너머로 노려봄 → 가시 덩굴 벽과 두 사람 초록 윤곽 + \"적개심\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "fence"
+        ],
+        "description_ko": "두 집 마당 사이 나무 담장",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "fence",
+          "leaves"
+        ],
+        "description_ko": "담장을 넘어온 낙엽 더미",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "man_l",
+          "man_r",
+          "fence",
+          "leaves",
+          "thorn",
+          "link"
+        ],
+        "description_ko": "노려보는 두 이웃과 그 사이에 자란 가시 덩굴 벽",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11750,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "노려볼수록 자라는 적개심!!!",
+    "anchor_group_id": "thorn"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "hostility",
+    "spelling_chunks": [
+      "hos",
+      "hostil",
+      "hostility"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/hostility/hostility.master.svg",
+    "motionRecipePath": "motion_recipes/hostility.motion.json",
+    "audioSpecPath": "assets/audio_tts/hostility/hostility.full.mp3",
+    "assetStatus": "generated"
+  }
+}

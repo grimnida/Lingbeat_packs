@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.promote.core.v1",
+  "word": "promote",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "촉진하다",
+    "accepted_meanings_ko": [
+      "촉진하다",
+      "증진하다",
+      "돕다",
+      "북돋우다",
+      "키우다",
+      "활성화하다"
+    ],
+    "excluded_meanings_ko": [
+      "자라다",
+      "물을 주다",
+      "심다",
+      "늘리다",
+      "광고하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "prəˈmoʊt",
+    "full_audio_asset_id": "assets/audio_tts/promote/promote.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "prə",
+        "cumulative_spelling": "pro",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "prəˈmoʊ",
+        "cumulative_spelling": "promo",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "prəˈmoʊt",
+        "cumulative_spelling": "promote",
+        "audio_asset_id": "assets/audio_tts/promote/promote.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/promote/promote.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 창가: 같은 크기 화분 둘에 같은 높이 작은 싹 둘이 조금씩 자람 → 내 손이 작은 갈색 영양제 병을 오른쪽 화분 위에서 기울여 방울 하나를 떨어뜨림 → 흙에 스며듦 → 오른쪽 싹만 세 번 쑥 (잎 넷 → 잎 여섯 → 봉오리) · 왼쪽 싹은 조금만 (화면이 두 싹으로 다가감) → 영양제 병 핑크 → 초록 화살표 + \"촉진하다\" → 오른쪽 싹 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "lpot",
+          "rpot",
+          "lsp"
+        ],
+        "description_ko": "창가의 화분 둘과 작은 싹",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "lpot",
+          "rpot",
+          "lsp"
+        ],
+        "description_ko": "영양제 병",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "lpot",
+          "rpot",
+          "lsp",
+          "bottle",
+          "rsp",
+          "link"
+        ],
+        "description_ko": "방울이 닿아 봉오리까지 빨리 자란 오른쪽 싹",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13800,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "자람을 촉진했어!!!",
+    "anchor_group_id": "rsp"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "promote",
+    "spelling_chunks": [
+      "pro",
+      "promo",
+      "promote"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/promote/promote.master.svg",
+    "motionRecipePath": "motion_recipes/promote.motion.json",
+    "audioSpecPath": "assets/audio_tts/promote/promote.full.mp3",
+    "assetStatus": "generated"
+  }
+}

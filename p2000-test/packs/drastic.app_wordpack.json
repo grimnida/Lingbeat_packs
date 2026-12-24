@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.drastic.core.v1",
+  "word": "drastic",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "급격한",
+    "accepted_meanings_ko": [
+      "급격한",
+      "갑작스러운",
+      "과감한",
+      "극단적인",
+      "급변하는"
+    ],
+    "excluded_meanings_ko": [
+      "점진적인",
+      "얼어붙은",
+      "약간의",
+      "쌀쌀한",
+      "꾸준한"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈdræstɪk",
+    "full_audio_asset_id": "assets/audio_tts/drastic/drastic.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈdræs",
+        "cumulative_spelling": "dras",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈdræst",
+        "cumulative_spelling": "drast",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈdræstɪk",
+        "cumulative_spelling": "drastic",
+        "audio_asset_id": "assets/audio_tts/drastic/drastic.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/drastic/drastic.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 장면: 오른손에 든 큰 막대 온도계 (빨간 기둥이 위쪽 눈금 근처), 앞에 은색 냉동 창고 문 → 왼손이 손잡이를 당겨 문을 열자 하얀 찬 기운이 쏟아지고 한 걸음 들어섬 → 빨간 기둥이 멈춤 없이 한 번에 맨 아래 눈금까지 떨어지고 손등에 소름 → 기둥이 바닥에 닿은 순간 화면이 온도계 전체로 다가감, 떨어지기 전 높이에 옅은 잔상 → 입김 → 온도계 핑크 윤곽 → 잔상 높이에서 지금 높이까지 세로 초록 막대 + \"급격한\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "inside",
+          "door"
+        ],
+        "description_ko": "냉동 창고 문",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "inside",
+          "door",
+          "hand"
+        ],
+        "description_ko": "내 손에 든 온도계",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "inside",
+          "door",
+          "hand",
+          "ghost",
+          "col",
+          "link"
+        ],
+        "description_ko": "한 번에 뚝 떨어진 빨간 기둥과 잔상",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11400,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "한 번에 뚝, 급격한 변화!!!",
+    "anchor_group_id": "col"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "drastic",
+    "spelling_chunks": [
+      "dras",
+      "drast",
+      "drastic"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/drastic/drastic.master.svg",
+    "motionRecipePath": "motion_recipes/drastic.motion.json",
+    "audioSpecPath": "assets/audio_tts/drastic/drastic.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.encounter.core.v1",
+  "word": "encounter",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "맞닥뜨리다",
+    "accepted_meanings_ko": [
+      "맞닥뜨리다",
+      "마주치다",
+      "우연히 만나다",
+      "부딪히다",
+      "만나다",
+      "만남"
+    ],
+    "excluded_meanings_ko": [
+      "발견하다",
+      "놀라게 하다",
+      "따라가다",
+      "피하다",
+      "다가가다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ɪnˈkaʊntər",
+    "full_audio_asset_id": "assets/audio_tts/encounter/encounter.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ɪn",
+        "cumulative_spelling": "en",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ɪnˈkaʊn",
+        "cumulative_spelling": "encoun",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ɪnˈkaʊntər",
+        "cumulative_spelling": "encounter",
+        "audio_asset_id": "assets/audio_tts/encounter/encounter.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/encounter/encounter.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 숲속 흙길: 내 손 (남색 소매) 이 나무 지팡이를 짚으며 걸음, 앞에 큰 바위 모퉁이 → 모퉁이를 돌자 (화면이 옆으로 휙) 바로 코앞 한 걸음 거리에 사슴이 정면으로 서 있음 → 내 걸음이 뚝 멈추고 사슴도 귀를 세우고 굳음 (화면이 손과 사슴 얼굴로 다가감 · 흰 집중선) → 내 손 핑크 → 초록 화살표 + \"맞닥뜨리다\" → 사슴 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "숲속 흙길",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "hand"
+        ],
+        "description_ko": "지팡이를 짚은 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "hand",
+          "deer",
+          "link"
+        ],
+        "description_ko": "모퉁이 돌자 코앞에 선 사슴",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13500,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "코앞에서 사슴과 맞닥뜨렸어!!!",
+    "anchor_group_id": "deer"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "encounter",
+    "spelling_chunks": [
+      "en",
+      "encoun",
+      "encounter"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/encounter/encounter.master.svg",
+    "motionRecipePath": "motion_recipes/encounter.motion.json",
+    "audioSpecPath": "assets/audio_tts/encounter/encounter.full.mp3",
+    "assetStatus": "generated"
+  }
+}

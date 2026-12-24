@@ -1,0 +1,188 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.hardship.core.v1",
+  "word": "hardship",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "고난",
+    "accepted_meanings_ko": [
+      "고난",
+      "어려움",
+      "역경",
+      "고생",
+      "시련",
+      "곤란"
+    ],
+    "excluded_meanings_ko": [
+      "부담",
+      "노력",
+      "폭풍",
+      "여행",
+      "운"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈhɑːrdʃɪp",
+    "full_audio_asset_id": "assets/audio_tts/hardship/hardship.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈhɑːrd",
+        "cumulative_spelling": "hard",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈhɑːrdʃ",
+        "cumulative_spelling": "hards",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈhɑːrdʃɪp",
+        "cumulative_spelling": "hardship",
+        "audio_asset_id": "assets/audio_tts/hardship/hardship.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/hardship/hardship.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "옆에서 본 평평한 흙길 · 장대비: 젖은 청년이 짐이 높이 쌓인 손수레를 앞에서 끎 → 바퀴가 진창에 푹 빠져 몸이 뒤로 젖혀지고 신발 한 짝이 진흙에 박혀 벗겨짐 → 이를 악물고 몸을 깊이 기울여 한 걸음 · 미끄러짐 · 또 한 걸음 → 몸이 가장 크게 기운 순간 멈춤 (주황 톱니) → 수레는 겨우 한 뼘 · 비는 그대로 → 빗줄기 · 진창 수레 · 신발 초록 윤곽 + \"고난\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "man_l"
+        ],
+        "description_ko": "비 오는 흙길의 젖은 청년",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "man_l",
+          "rain0",
+          "rain1",
+          "rain2",
+          "rain3",
+          "rain4",
+          "rain5",
+          "rain6",
+          "rain7",
+          "rain8",
+          "rain9",
+          "rain10"
+        ],
+        "description_ko": "쏟아지는 빗줄기",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "man_l",
+          "rain0",
+          "rain1",
+          "rain2",
+          "rain3",
+          "rain4",
+          "rain5",
+          "rain6",
+          "rain7",
+          "rain8",
+          "rain9",
+          "rain10",
+          "cart",
+          "shoe",
+          "link"
+        ],
+        "description_ko": "진창에 바퀴 빠진 짐수레 · 벗겨진 신발",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10650,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "비 · 진창 · 짐 — 고난!!!",
+    "anchor_group_id": "cart"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "hardship",
+    "spelling_chunks": [
+      "hard",
+      "hards",
+      "hardship"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/hardship/hardship.master.svg",
+    "motionRecipePath": "motion_recipes/hardship.motion.json",
+    "audioSpecPath": "assets/audio_tts/hardship/hardship.full.mp3",
+    "assetStatus": "generated"
+  }
+}

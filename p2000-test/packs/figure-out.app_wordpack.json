@@ -1,0 +1,165 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.figure-out.core.v1",
+  "word": "figure out",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "알아내다",
+    "accepted_meanings_ko": [
+      "알아내다",
+      "파악하다",
+      "이해하다",
+      "찾아내다",
+      "풀다",
+      "계산하다"
+    ],
+    "excluded_meanings_ko": [
+      "고치다",
+      "찾다",
+      "살펴보다",
+      "바꾸다",
+      "포기하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈfɪɡjər aʊt",
+    "full_audio_asset_id": "assets/audio_tts/figure-out/figure-out.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈfɪɡ",
+        "cumulative_spelling": "fig",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈfɪɡjər",
+        "cumulative_spelling": "figure",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈfɪɡjər aʊt",
+        "cumulative_spelling": "figure out",
+        "audio_asset_id": "assets/audio_tts/figure-out/figure-out.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/figure-out/figure-out.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 거실 바닥: 빨간 장난감 차 스위치를 켜도 바퀴가 안 돎 → 모두 멈추고 내 말풍선 \"왜 안 되지?\" → 두 손이 차를 뒤집고 건전지 뚜껑을 엶 → 핑크 점선 시선이 건전지 둘을 훑다 위 건전지에 머묾 → 그 건전지 볼록 끝이 칸 표시와 반대 · 흰 테 두 번 깜빡 → 내 검지가 그 건전지를 톡 짚음 (화면이 다가감 · 흰 집중선) → 바로 끼우자 차가 떨며 움직임 → 검지 손 핑크 → 곧은 초록 화살표 + \"알아내다\" → 그 건전지 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "거실 바닥",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "car"
+        ],
+        "description_ko": "뒤집어 연 장난감 차의 건전지 칸",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "car",
+          "batt",
+          "finger",
+          "link"
+        ],
+        "description_ko": "거꾸로 낀 건전지를 짚은 내 검지",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 16400,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "안 되는 까닭을 알아냈어!!!",
+    "anchor_group_id": "batt"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "figure out",
+    "spelling_chunks": [
+      "fig",
+      "figure",
+      "figure out"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/figure-out/figure-out.master.svg",
+    "motionRecipePath": "motion_recipes/figure-out.motion.json",
+    "audioSpecPath": "assets/audio_tts/figure-out/figure-out.full.mp3",
+    "assetStatus": "generated"
+  }
+}

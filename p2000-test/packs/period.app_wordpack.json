@@ -1,0 +1,177 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.period.core.v1",
+  "word": "period",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "기간",
+    "accepted_meanings_ko": [
+      "기간",
+      "시기",
+      "동안",
+      "기한",
+      "한동안"
+    ],
+    "excluded_meanings_ko": [
+      "달력",
+      "주",
+      "끝",
+      "일정",
+      "순간"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈpɪriəd",
+    "full_audio_asset_id": "assets/audio_tts/period/period.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈpɪ",
+        "cumulative_spelling": "pe",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈpɪri",
+        "cumulative_spelling": "peri",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈpɪriəd",
+        "cumulative_spelling": "period",
+        "audio_asset_id": "assets/audio_tts/period/period.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/period/period.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 크림색 벽의 흰 달력 (숫자 없는 7칸 × 5줄), 화면 아래 내 오른손에 주황 형광펜 → 셋째 줄 둘째 칸에 주황 동그라미 → 오른쪽으로 쭉 그어 다섯 칸을 주황 띠로 칠하고 끝 칸에 또 동그라미 → 띠 한 토막이 다 칠해짐 (화면이 그 줄로 다가감) → 내 손이 띠 아래 책상에 파란 책을 톡 내려놓음 → 시작 동그라미부터 끝 동그라미까지 주황 띠 초록 윤곽 + \"기간\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "cal"
+        ],
+        "description_ko": "벽에 걸린 빈 달력",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "cal",
+          "book"
+        ],
+        "description_ko": "띠 아래 책상에 놓인 파란 책",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "cal",
+          "book",
+          "b0",
+          "b1",
+          "b2",
+          "b3",
+          "b4",
+          "b5",
+          "b6",
+          "b7",
+          "b8",
+          "b9",
+          "b10",
+          "b11",
+          "link"
+        ],
+        "description_ko": "시작 동그라미부터 끝 동그라미까지 칠한 주황 띠 한 토막",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 9850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "시작부터 끝까지, 이 기간!!!",
+    "anchor_group_id": "b6"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "period",
+    "spelling_chunks": [
+      "pe",
+      "peri",
+      "period"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/period/period.master.svg",
+    "motionRecipePath": "motion_recipes/period.motion.json",
+    "audioSpecPath": "assets/audio_tts/period/period.full.mp3",
+    "assetStatus": "generated"
+  }
+}

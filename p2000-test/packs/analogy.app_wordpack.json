@@ -1,0 +1,173 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.analogy.core.v1",
+  "word": "analogy",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "비유",
+    "accepted_meanings_ko": [
+      "비유",
+      "유추",
+      "빗대어 설명함",
+      "유사점",
+      "닮은 점"
+    ],
+    "excluded_meanings_ko": [
+      "요리",
+      "실험 사고",
+      "지도",
+      "반대",
+      "수수께끼"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "əˈnælədʒi",
+    "full_audio_asset_id": "assets/audio_tts/analogy/analogy.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ə",
+        "cumulative_spelling": "a",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "əˈnæl",
+        "cumulative_spelling": "anal",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "əˈnælədʒi",
+        "cumulative_spelling": "analogy",
+        "audio_asset_id": "assets/audio_tts/analogy/analogy.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/analogy/analogy.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "과학관 강연 무대, 왼쪽 큰 화면에 지구 단면 (가운데 노란 핵, 둘레 흰 층, 바깥 갈색 껍질), 탁자 위에 큰 흰 달걀 → 강연자가 긴 칼로 달걀을 반 가름, 가운데 동그란 노른자가 보임 → 달걀 반쪽이 지구 단면 옆으로 와 같은 크기로 나란히 섬, 노른자와 핵 · 흰자와 흰 층 · 껍데기와 껍질이 층마다 점선으로 맞음 → 모두 멈춤 (화면이 나란한 두 단면으로 다가감) → 지구 단면과 달걀 반쪽 한 쌍에 초록 윤곽 + \"비유\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "screen",
+          "table"
+        ],
+        "description_ko": "강연 무대의 큰 화면과 탁자",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "screen",
+          "table",
+          "lect"
+        ],
+        "description_ko": "긴 칼을 든 강연자",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "screen",
+          "table",
+          "lect",
+          "earth",
+          "egg",
+          "tick0",
+          "tick1",
+          "tick2",
+          "link"
+        ],
+        "description_ko": "층마다 서로 닮은 지구 단면과 달걀 반쪽",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10950,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "닮은 것에 빗대는 비유!!!",
+    "anchor_group_id": "egg"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "analogy",
+    "spelling_chunks": [
+      "a",
+      "anal",
+      "analogy"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/analogy/analogy.master.svg",
+    "motionRecipePath": "motion_recipes/analogy.motion.json",
+    "audioSpecPath": "assets/audio_tts/analogy/analogy.full.mp3",
+    "assetStatus": "generated"
+  }
+}

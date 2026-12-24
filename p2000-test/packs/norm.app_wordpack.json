@@ -1,0 +1,175 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.norm.core.v1",
+  "word": "norm",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "규범",
+    "accepted_meanings_ko": [
+      "규범",
+      "사회 규범",
+      "관습",
+      "관례",
+      "표준",
+      "기준",
+      "통념"
+    ],
+    "excluded_meanings_ko": [
+      "규칙",
+      "따르다",
+      "줄",
+      "법",
+      "습관"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "nɔːrm",
+    "full_audio_asset_id": "assets/audio_tts/norm/norm.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "n",
+        "cumulative_spelling": "n",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "nɔːr",
+        "cumulative_spelling": "nor",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "nɔːrm",
+        "cumulative_spelling": "norm",
+        "audio_asset_id": "assets/audio_tts/norm/norm.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/norm/norm.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 지하철 에스컬레이터 앞, 올라가는 8명이 모두 오른쪽에 한 줄로 서서 손잡이를 잡음 · 왼쪽 칸은 텅 빔 → 내 두 발이 첫 계단 가운데에 올라섬 → 멈칫, 흰 점선 시선이 줄을 훑음 → 내 발이 오른쪽으로 한 걸음 옮겨 줄 끝에 서고 오른손이 손잡이를 잡음 → 아홉 명 한 줄 (화면이 줄 전체를 보여 줌) → 줄이 그대로 올라감, 왼쪽은 끝까지 빔 → 오른쪽 줄 전체 초록 윤곽 + \"규범\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "지하철 에스컬레이터",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "esc"
+        ],
+        "description_ko": "오른쪽에 한 줄로 선 사람들 · 빈 왼쪽 칸",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "esc",
+          "r0",
+          "r1",
+          "r2",
+          "r3",
+          "r4",
+          "r5",
+          "r6",
+          "r7",
+          "footL",
+          "footR",
+          "hand",
+          "link"
+        ],
+        "description_ko": "나까지 오른쪽 줄에 맞춰 섬",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11050,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "모두가 따르는 규범!!!",
+    "anchor_group_id": "r0"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "norm",
+    "spelling_chunks": [
+      "n",
+      "nor",
+      "norm"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/norm/norm.master.svg",
+    "motionRecipePath": "motion_recipes/norm.motion.json",
+    "audioSpecPath": "assets/audio_tts/norm/norm.full.mp3",
+    "assetStatus": "generated"
+  }
+}

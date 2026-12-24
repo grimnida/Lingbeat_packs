@@ -1,0 +1,174 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.access.core.v1",
+  "word": "access",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "접근",
+    "accepted_meanings_ko": [
+      "접근",
+      "이용",
+      "출입",
+      "접근권",
+      "접속",
+      "입장"
+    ],
+    "excluded_meanings_ko": [
+      "입구",
+      "열다",
+      "연결하다",
+      "허가",
+      "빌리다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈæksɛs",
+    "full_audio_asset_id": "assets/audio_tts/access/access.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈæk",
+        "cumulative_spelling": "ac",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈæksɛ",
+        "cumulative_spelling": "acce",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈæksɛs",
+        "cumulative_spelling": "access",
+        "audio_asset_id": "assets/audio_tts/access/access.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/access/access.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 복도 끝 자료실: 유리문은 닫혀 있고 단말기 등은 빨강 · 내 손이 손잡이를 당기지만 덜컥 안 열림 → 학생증을 단말기에 댐 → 등이 초록으로 → 유리문이 열리고 문턱부터 책장까지 바닥 길이 펼쳐짐 · 화면이 길을 따라 책장 앞까지 들어감 → 내 손끝이 책 등에 닿음 (멈춤) → 책 한 권을 뽑아 펼침 → 바닥 길 초록 윤곽 + \"접근\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "room",
+          "term",
+          "lamp"
+        ],
+        "description_ko": "복도 끝 자료실 · 빨간 등 단말기",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "room",
+          "term",
+          "lamp",
+          "door_o"
+        ],
+        "description_ko": "열린 유리문 너머 책장",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "room",
+          "term",
+          "lamp",
+          "door_o",
+          "runner",
+          "shelf",
+          "link"
+        ],
+        "description_ko": "문턱에서 책장까지 이어진 바닥 길",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11150,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "책장까지 열린 접근!!!",
+    "anchor_group_id": "runner"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "access",
+    "spelling_chunks": [
+      "ac",
+      "acce",
+      "access"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/access/access.master.svg",
+    "motionRecipePath": "motion_recipes/access.motion.json",
+    "audioSpecPath": "assets/audio_tts/access/access.full.mp3",
+    "assetStatus": "generated"
+  }
+}

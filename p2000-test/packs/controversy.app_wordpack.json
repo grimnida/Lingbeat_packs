@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.controversy.core.v1",
+  "word": "controversy",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "논란",
+    "accepted_meanings_ko": [
+      "논란",
+      "논쟁",
+      "물의",
+      "분쟁",
+      "의견 대립",
+      "반론"
+    ],
+    "excluded_meanings_ko": [
+      "토론",
+      "시위",
+      "소문",
+      "갈등",
+      "쟁점"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈkɑːntrəvɜːrsi",
+    "full_audio_asset_id": "assets/audio_tts/controversy/controversy.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈkɑːn",
+        "cumulative_spelling": "con",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈkɑːntrə",
+        "cumulative_spelling": "contro",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈkɑːntrəvɜːrsi",
+        "cumulative_spelling": "controversy",
+        "audio_asset_id": "assets/audio_tts/controversy/controversy.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/controversy/controversy.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "동네 광장 · 큰 게시판 · 사람 8명이 흩어져 오감 → 조끼 입은 관리인이 게시판에 \"광장 나무 X\" 공지를 붙임 → 잠깐 멈춤 → 사람들이 공지 앞으로 몰려 왼쪽 4명 (가리키며 끄덕) · 오른쪽 4명 (팔을 내저음) 으로 갈라지고 뾰족 소음선이 겹쳐 뜸 → 화면이 공지와 두 무리로 다가감 (흰 집중선) → 맞선 채 소음선만 깜빡 → 공지 + 두 무리 초록 윤곽 + 아래 \"논란\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "board"
+        ],
+        "description_ko": "광장 게시판",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "board",
+          "notice"
+        ],
+        "description_ko": "붙은 공지 한 장",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "board",
+          "notice",
+          "crowd_l",
+          "crowd_r",
+          "link"
+        ],
+        "description_ko": "공지를 두고 두 편으로 맞선 사람들 — 논란",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10950,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "공지 하나로 논란!!!",
+    "anchor_group_id": "notice"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "controversy",
+    "spelling_chunks": [
+      "con",
+      "contro",
+      "controversy"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/controversy/controversy.master.svg",
+    "motionRecipePath": "motion_recipes/controversy.motion.json",
+    "audioSpecPath": "assets/audio_tts/controversy/controversy.full.mp3",
+    "assetStatus": "generated"
+  }
+}

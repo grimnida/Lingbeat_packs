@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.credit.core.v1",
+  "word": "credit",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "credit.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/credit.motion.json",
+    "fallback_svg_path": "assets/images/credit/credit.master.svg",
+    "artboard": "credit",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/credit/credit.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/credit/credit.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/credit/credit.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/credit/credit.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "credit.app_wordpack.json",
+      "bytes": 5009,
+      "sha256": "ca35d2c720ae96c039a854aeeaea573d0f544656cb465f250026cf9fb44a85bc"
+    }
+  ]
+}

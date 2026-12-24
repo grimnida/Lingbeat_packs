@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.accuse.core.v1",
+  "word": "accuse",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "accuse.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/accuse.motion.json",
+    "fallback_svg_path": "assets/images/accuse/accuse.master.svg",
+    "artboard": "accuse",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/accuse/accuse.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/accuse/accuse.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/accuse/accuse.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/accuse/accuse.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "accuse.app_wordpack.json",
+      "bytes": 4730,
+      "sha256": "4e693b5b1f0d0fc69fd549870cdbd007fa6e16a7ef2b98a84b3f8cf26474ebe3"
+    }
+  ]
+}

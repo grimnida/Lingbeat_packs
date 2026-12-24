@@ -1,0 +1,163 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.muscle.core.v1",
+  "word": "muscle",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "근육",
+    "accepted_meanings_ko": [
+      "근육",
+      "알통",
+      "이두근",
+      "근육 조직"
+    ],
+    "excluded_meanings_ko": [
+      "운동",
+      "뼈",
+      "힘",
+      "팔",
+      "체력"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈmʌsəl",
+    "full_audio_asset_id": "assets/audio_tts/muscle/muscle.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "m",
+        "cumulative_spelling": "m",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈmʌs",
+        "cumulative_spelling": "mus",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈmʌsəl",
+        "cumulative_spelling": "muscle",
+        "audio_asset_id": "assets/audio_tts/muscle/muscle.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/muscle/muscle.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 · 내 방 나무 바닥 · 파란 매트: 하늘색 반소매 내 팔이 작은 아령을 쥠 · 위팔은 밋밋함 → 팔꿈치를 굽혀 아령을 들어 올림 → 위팔 앞쪽 살이 짧고 굵게 동그랗게 솟고 핏줄 한 줄 → 솟은 덩어리로 다가감 (흰 집중선) → 아령을 내리자 풀리고 다시 들자 또 솟음 → 솟은 덩어리 초록 윤곽 + \"근육\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "mat"
+        ],
+        "description_ko": "내 방 바닥 · 매트",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "mat"
+        ],
+        "description_ko": "내 방 바닥 · 매트",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "mat",
+          "curl",
+          "link"
+        ],
+        "description_ko": "아령을 들어 동그랗게 솟은 위팔 덩어리",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10250,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "아령을 들면 솟는 근육!!!",
+    "anchor_group_id": "curl"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "muscle",
+    "spelling_chunks": [
+      "m",
+      "mus",
+      "muscle"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/muscle/muscle.master.svg",
+    "motionRecipePath": "motion_recipes/muscle.motion.json",
+    "audioSpecPath": "assets/audio_tts/muscle/muscle.full.mp3",
+    "assetStatus": "generated"
+  }
+}

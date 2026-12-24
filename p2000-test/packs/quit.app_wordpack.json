@@ -1,0 +1,175 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.quit.core.v1",
+  "word": "quit",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "그만두다",
+    "accepted_meanings_ko": [
+      "그만두다",
+      "그만둠",
+      "포기하다",
+      "관두다",
+      "중단하다",
+      "탈퇴하다"
+    ],
+    "excluded_meanings_ko": [
+      "떠나다",
+      "쉬다",
+      "지다",
+      "가입하다",
+      "걸다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "kwɪt",
+    "full_audio_asset_id": "assets/audio_tts/quit/quit.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "k",
+        "cumulative_spelling": "k",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "kwɪ",
+        "cumulative_spelling": "kwi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "kwɪt",
+        "cumulative_spelling": "quit",
+        "audio_asset_id": "assets/audio_tts/quit/quit.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/quit/quit.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈높이 체육관 배드민턴 코트: 내 오른손 라켓이 팀원이 보낸 셔틀콕을 두 번 받아 침 → 셋째 셔틀콕에 라켓이 내려가고 셔틀콕이 바닥에 떨어짐 → 몸을 돌려 벽 라켓 걸이로 감 (라켓 넷 · 빈 고리 하나) → 왼손이 조끼를 빈 고리에 걸고 오른손이 라켓을 그 고리에 걺 → 라켓에서 손가락이 떨어지는 순간 (화면이 다가감) → 빈 손이 내려가고 뒤 코트에서 팀원 둘은 계속 침 → 내 손 핑크 → 초록 화살표 + \"그만두다\" → 걸린 라켓 · 조끼 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "rack",
+          "tm_a",
+          "tm_b"
+        ],
+        "description_ko": "체육관 벽 라켓 걸이와 코트의 팀원 둘",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "rack",
+          "tm_a",
+          "tm_b",
+          "sh2"
+        ],
+        "description_ko": "팀원 둘이 계속 주고받는 셔틀콕",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "rack",
+          "tm_a",
+          "tm_b",
+          "sh2",
+          "vest",
+          "racket",
+          "hand",
+          "link"
+        ],
+        "description_ko": "걸이에 걸어 둔 내 라켓 · 조끼와 빈 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13700,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "하던 운동을 그만뒀어!!!",
+    "anchor_group_id": "racket"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "quit",
+    "spelling_chunks": [
+      "k",
+      "kwi",
+      "quit"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/quit/quit.master.svg",
+    "motionRecipePath": "motion_recipes/quit.motion.json",
+    "audioSpecPath": "assets/audio_tts/quit/quit.full.mp3",
+    "assetStatus": "generated"
+  }
+}

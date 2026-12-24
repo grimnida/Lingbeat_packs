@@ -1,0 +1,183 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.status.core.v1",
+  "word": "status",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "지위",
+    "accepted_meanings_ko": [
+      "지위",
+      "신분",
+      "위치",
+      "사회적 지위",
+      "높은 자리"
+    ],
+    "excluded_meanings_ko": [
+      "사장",
+      "계급",
+      "권력",
+      "승진",
+      "존경"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈsteɪtəs",
+    "full_audio_asset_id": "assets/audio_tts/status/status.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈsteɪ",
+        "cumulative_spelling": "sta",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈsteɪt",
+        "cumulative_spelling": "stat",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈsteɪtəs",
+        "cumulative_spelling": "status",
+        "audio_asset_id": "assets/audio_tts/status/status.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/status/status.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "정면에서 본 넓은 사무실, 책상마다 높이가 다름 — 맨 위 높은 흰 기둥 위 책상에 남색 정장 사장 · 중간 기둥 위 책상에 한 사람 · 바닥에 직원 책상들 · 노란 넥타이 신입의 책상은 바닥보다 한 칸 낮은 홈 속 → 사장이 서류에 빨간 도장을 쾅 → 신입 책상 아래에서 흰 기둥이 솟아 책상째 천천히 올라가 직원들 머리 위를 지나 중간 기둥 책상과 나란한 높이에서 멈춤 (화면이 다가감) → 신입이 넥타이를 고쳐 매고 아래 직원 하나가 서류를 위로 들어 건넴 → 솟아오른 기둥 위 책상과 신입 초록 윤곽 + 위에 \"지위\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "pc",
+          "pm",
+          "ceo",
+          "mid",
+          "floor"
+        ],
+        "description_ko": "높이가 다른 책상들 (사장 · 중간 자리)",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "pc",
+          "pm",
+          "ceo",
+          "mid",
+          "floor",
+          "s0",
+          "s1",
+          "s2"
+        ],
+        "description_ko": "바닥에서 올려다보는 직원들",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "pc",
+          "pm",
+          "ceo",
+          "mid",
+          "floor",
+          "s0",
+          "s1",
+          "s2",
+          "pr",
+          "rookie",
+          "link"
+        ],
+        "description_ko": "흰 기둥이 솟아 높은 자리에 오른 신입의 책상",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11650,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "높이 올라간 지위!!!",
+    "anchor_group_id": "rookie"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "status",
+    "spelling_chunks": [
+      "sta",
+      "stat",
+      "status"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/status/status.master.svg",
+    "motionRecipePath": "motion_recipes/status.motion.json",
+    "audioSpecPath": "assets/audio_tts/status/status.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.engagement.core.v1",
+  "word": "engagement",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "engagement.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/engagement.motion.json",
+    "fallback_svg_path": "assets/images/engagement/engagement.master.svg",
+    "artboard": "engagement",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/engagement/engagement.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/engagement/engagement.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/engagement/engagement.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/engagement/engagement.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "engagement.app_wordpack.json",
+      "bytes": 5191,
+      "sha256": "e02d95429082447b882283c95844bc09d357dc4901bd55b0b4e13bf487c6eb5a"
+    }
+  ]
+}

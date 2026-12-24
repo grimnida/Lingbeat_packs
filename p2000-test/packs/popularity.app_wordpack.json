@@ -1,0 +1,223 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.popularity.core.v1",
+  "word": "popularity",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "인기",
+    "accepted_meanings_ko": [
+      "인기",
+      "대인기",
+      "유행",
+      "인기 있음",
+      "선풍"
+    ],
+    "excluded_meanings_ko": [
+      "줄",
+      "군중",
+      "수요",
+      "판매",
+      "축제"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˌpɑːpjəˈlærəti",
+    "full_audio_asset_id": "assets/audio_tts/popularity/popularity.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˌpɑːp",
+        "cumulative_spelling": "pop",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˌpɑːpjəˈlær",
+        "cumulative_spelling": "popular",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˌpɑːpjəˈlærəti",
+        "cumulative_spelling": "popularity",
+        "audio_asset_id": "assets/audio_tts/popularity/popularity.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/popularity/popularity.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "겨울 골목: 빨간 천막 붕어빵 노점과 파란 천막 군고구마 노점 · 손님 없음 → 학생이 붕어빵을 한 입 물고 고개를 끄덕임 → 붕어빵 노점 앞 줄이 길어지며 카메라가 점점 위로 물러남 → 하늘에서 내려다본 작은 도시 전체를 사람 줄이 한 바퀴 감고 줄 머리는 작은 붕어빵 노점 · 군고구마 노점 앞은 빔 (노랑 집중선) → 노점과 줄 초록 윤곽 + \"인기\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "city",
+          "potato"
+        ],
+        "description_ko": "겨울 골목 두 노점과 작은 도시",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "city",
+          "potato",
+          "student"
+        ],
+        "description_ko": "붕어빵을 문 학생",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "city",
+          "potato",
+          "student",
+          "stall",
+          "p0",
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p6",
+          "p7",
+          "p8",
+          "p9",
+          "p10",
+          "p11",
+          "p12",
+          "p13",
+          "p14",
+          "p15",
+          "p16",
+          "p17",
+          "p18",
+          "p19",
+          "p20",
+          "p21",
+          "p22",
+          "p23",
+          "p24",
+          "p25",
+          "p26",
+          "p27",
+          "p28",
+          "p29",
+          "p30",
+          "p31",
+          "p32",
+          "p33",
+          "p34",
+          "p35",
+          "p36",
+          "p37",
+          "p38",
+          "p39",
+          "p40",
+          "p41",
+          "p42",
+          "p43",
+          "p44",
+          "p45",
+          "p46",
+          "p47",
+          "p48",
+          "p49",
+          "p50",
+          "p51",
+          "p52",
+          "p53",
+          "link"
+        ],
+        "description_ko": "붕어빵 노점에서 시작해 도시를 한 바퀴 감은 줄",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "도시를 감은 인기!!!",
+    "anchor_group_id": "stall"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "popularity",
+    "spelling_chunks": [
+      "pop",
+      "popular",
+      "popularity"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/popularity/popularity.master.svg",
+    "motionRecipePath": "motion_recipes/popularity.motion.json",
+    "audioSpecPath": "assets/audio_tts/popularity/popularity.full.mp3",
+    "assetStatus": "generated"
+  }
+}

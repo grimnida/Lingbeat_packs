@@ -1,0 +1,164 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.trick.core.v1",
+  "word": "trick",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "속이다",
+    "accepted_meanings_ko": [
+      "속이다",
+      "속여 넘기다",
+      "골탕 먹이다",
+      "감쪽같이 속이다",
+      "기만하다"
+    ],
+    "excluded_meanings_ko": [
+      "놀리다",
+      "숨기다",
+      "던지다",
+      "쫓다",
+      "헷갈리게 하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "trɪk",
+    "full_audio_asset_id": "assets/audio_tts/trick/trick.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "t",
+        "cumulative_spelling": "t",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "trɪ",
+        "cumulative_spelling": "tri",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "trɪk",
+        "cumulative_spelling": "trick",
+        "audio_asset_id": "assets/audio_tts/trick/trick.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/trick/trick.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 마당 시멘트 바닥, 내 손에 흰 분필 · 갈색 강아지가 지켜봄 → 내 손이 바닥에 빨간 원반을 그림자까지 진짜처럼 빠르게 그림 → 강아지 귀가 쫑긋 → 강아지가 그림 원반으로 덥석 달려들어 앞발로 긁고 코를 바닥에 박음 (화면이 다가감) → 한 번 더 긁음, 원반은 그대로 바닥 그림 → 내 손 핑크 → 초록 화살표 + \"속이다\" → 강아지 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "마당 바닥의 원반 그림",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "hand"
+        ],
+        "description_ko": "분필을 쥔 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "hand",
+          "disc",
+          "dog",
+          "link"
+        ],
+        "description_ko": "그림 원반에 코를 박은 강아지",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12800,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "진짜 같은 그림으로 속였어!!!",
+    "anchor_group_id": "dog"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "trick",
+    "spelling_chunks": [
+      "t",
+      "tri",
+      "trick"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/trick/trick.master.svg",
+    "motionRecipePath": "motion_recipes/trick.motion.json",
+    "audioSpecPath": "assets/audio_tts/trick/trick.full.mp3",
+    "assetStatus": "generated"
+  }
+}

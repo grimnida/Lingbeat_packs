@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.doom.core.v1",
+  "word": "doom",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "doom.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/doom.motion.json",
+    "fallback_svg_path": "assets/images/doom/doom.master.svg",
+    "artboard": "doom",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/doom/doom.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/doom/doom.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/doom/doom.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/doom/doom.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "doom.app_wordpack.json",
+      "bytes": 4766,
+      "sha256": "a09fd583fdf16814d3383edd94ba6b1cbc225fe451fdbb093e73f0b882f3ba2b"
+    }
+  ]
+}

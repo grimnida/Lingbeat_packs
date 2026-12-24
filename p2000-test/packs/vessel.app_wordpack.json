@@ -1,0 +1,174 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.vessel.core.v1",
+  "word": "vessel",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "혈관",
+    "accepted_meanings_ko": [
+      "혈관",
+      "핏줄",
+      "혈관 벽",
+      "피가 흐르는 관",
+      "맥관"
+    ],
+    "excluded_meanings_ko": [
+      "심장",
+      "동굴",
+      "뼈",
+      "근육",
+      "터널"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈvesl",
+    "full_audio_asset_id": "assets/audio_tts/vessel/vessel.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈve",
+        "cumulative_spelling": "ve",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈves",
+        "cumulative_spelling": "ves",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈvesl",
+        "cumulative_spelling": "vessel",
+        "audio_asset_id": "assets/audio_tts/vessel/vessel.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/vessel/vessel.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 내려다본 내 손목, 살갗 아래로 파르스름한 줄 하나가 비침 → 화면이 그 줄 속으로 쑥 빨려 들어감 → 붉고 둥근 터널 안, 가운데가 오목한 붉은 원반들이 강물처럼 흘러가고 벽이 두근 부풀었다 가라앉음 → 앞쪽에서 터널이 넷으로 갈라짐, 화면이 그쪽으로 나아감 → 갈라지는 터널 벽에 초록 윤곽 + \"혈관\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "wrist",
+          "dark"
+        ],
+        "description_ko": "내 손목",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "wrist",
+          "dark"
+        ],
+        "description_ko": "터널 안을 흐르는 붉은 원반들",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "wrist",
+          "dark",
+          "tunnel",
+          "cell0",
+          "cell1",
+          "cell2",
+          "cell3",
+          "cell4",
+          "cell5",
+          "cell6",
+          "link"
+        ],
+        "description_ko": "피가 흐르며 가지처럼 갈라지는 붉은 터널 벽",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11750,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "피가 흐르는 관, 혈관!!!",
+    "anchor_group_id": "tunnel"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "vessel",
+    "spelling_chunks": [
+      "ve",
+      "ves",
+      "vessel"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/vessel/vessel.master.svg",
+    "motionRecipePath": "motion_recipes/vessel.motion.json",
+    "audioSpecPath": "assets/audio_tts/vessel/vessel.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.persist.core.v1",
+  "word": "persist",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "지속되다",
+    "accepted_meanings_ko": [
+      "지속되다",
+      "계속되다",
+      "끈질기게 계속하다",
+      "버티다",
+      "고집하다"
+    ],
+    "excluded_meanings_ko": [
+      "남다",
+      "계속하다",
+      "살아남다",
+      "새다",
+      "다시 불붙다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "pərˈsɪst",
+    "full_audio_asset_id": "assets/audio_tts/persist/persist.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "pər",
+        "cumulative_spelling": "per",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "pərˈsɪ",
+        "cumulative_spelling": "persi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "pərˈsɪst",
+        "cumulative_spelling": "persist",
+        "audio_asset_id": "assets/audio_tts/persist/persist.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/persist/persist.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "욕실의 흰 세면대, 연하늘 타일 벽 은색 수도꼭지 끝에서 파란 물방울이 똑똑 일정하게 떨어짐 · 주황 셔츠 사람 → 손잡이를 꽉 잠가도 → 렌치로 손잡이를 빼도 → 수도꼭지를 통째로 뽑아 옆에 눕혀도 → 벽의 빈 구멍에서 같은 박자로 계속 똑똑 · 사람 어깨가 축 (화면이 다가감) → 빈 구멍과 물방울 핑크 → 구멍에서 세면대 바닥까지 초록 막대 + \"지속되다\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "basin"
+        ],
+        "description_ko": "욕실 세면대",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "basin",
+          "person"
+        ],
+        "description_ko": "손잡이와 수도꼭지를 뺀 사람",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "basin",
+          "person",
+          "drop",
+          "link"
+        ],
+        "description_ko": "빈 구멍에서 계속 떨어지는 물방울",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 15200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "막아도 물방울이 계속 지속되다!!!",
+    "anchor_group_id": "drop"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "persist",
+    "spelling_chunks": [
+      "per",
+      "persi",
+      "persist"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/persist/persist.master.svg",
+    "motionRecipePath": "motion_recipes/persist.motion.json",
+    "audioSpecPath": "assets/audio_tts/persist/persist.full.mp3",
+    "assetStatus": "generated"
+  }
+}

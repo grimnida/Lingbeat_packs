@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.realistic.core.v1",
+  "word": "realistic",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "사실적인",
+    "accepted_meanings_ko": [
+      "사실적인",
+      "진짜 같은",
+      "실물 같은",
+      "생생한",
+      "현실적인"
+    ],
+    "excluded_meanings_ko": [
+      "가짜의",
+      "비슷한",
+      "알록달록한",
+      "평평한",
+      "이상한"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˌriːəˈlɪstɪk",
+    "full_audio_asset_id": "assets/audio_tts/realistic/realistic.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˌriː",
+        "cumulative_spelling": "re",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˌriːəˈlɪs",
+        "cumulative_spelling": "realis",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˌriːəˈlɪstɪk",
+        "cumulative_spelling": "realistic",
+        "audio_asset_id": "assets/audio_tts/realistic/realistic.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/realistic/realistic.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "골목의 흰 벽, 오른쪽에 진짜 나무 문, 왼쪽 벽엔 문 윤곽선만 → 붓 든 내 손이 갈색 · 그림자 · 금색 손잡이 · 반쯤 열린 안쪽 어두운 복도까지 칠함 → 지나가던 주황 고양이가 진짜 문은 두고 그린 문으로 달려들다 벽에 코를 쿵 (화면이 그린 문과 고양이로 다가감) → 그린 문 핑크 윤곽 → 그린 문에서 진짜 문까지 초록 막대 + \"사실적인\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "cat"
+        ],
+        "description_ko": "골목 흰 벽 · 지나가는 고양이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "cat",
+          "real"
+        ],
+        "description_ko": "진짜 나무 문",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "cat",
+          "real",
+          "pdoor",
+          "link"
+        ],
+        "description_ko": "진짜처럼 깊어 보이게 그린 문",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12600,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "진짜인 줄 알았어, 사실적인!!!",
+    "anchor_group_id": "pdoor"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "realistic",
+    "spelling_chunks": [
+      "re",
+      "realis",
+      "realistic"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/realistic/realistic.master.svg",
+    "motionRecipePath": "motion_recipes/realistic.motion.json",
+    "audioSpecPath": "assets/audio_tts/realistic/realistic.full.mp3",
+    "assetStatus": "generated"
+  }
+}

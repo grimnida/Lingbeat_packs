@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.so-to-speak-as-it-were.core.v1",
+  "word": "so to speak",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adverb",
+    "core_meaning_ko": "말하자면",
+    "accepted_meanings_ko": [
+      "말하자면",
+      "이를테면",
+      "말하자면 ~인 셈",
+      "비유하자면",
+      "소위",
+      "일종의"
+    ],
+    "excluded_meanings_ko": [
+      "비교하다",
+      "예를 들면",
+      "다시 말해",
+      "상상하다",
+      "사실은"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "soʊ tə ˈspiːk",
+    "full_audio_asset_id": "assets/audio_tts/so-to-speak-as-it-were/so-to-speak-as-it-were.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "soʊ",
+        "cumulative_spelling": "so",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "soʊ tə",
+        "cumulative_spelling": "so to",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "soʊ tə ˈspiːk",
+        "cumulative_spelling": "so to speak",
+        "audio_asset_id": "assets/audio_tts/so-to-speak-as-it-were/so-to-speak-as-it-were.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/so-to-speak-as-it-were/so-to-speak-as-it-were.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "교실 큰 화면 속 씨앗을 문 개미 · 옆에 지시봉을 든 선생님 → 선생님이 지시봉으로 개미를 톡 → 모두 멈춘 채 선생님 입에서 말풍선, 안에 밀짚모자 정원사가 물뿌리개로 씨앗을 심는 그림 (글자 없음) → 말풍선이 사라지며 밀짚모자와 물뿌리개가 화면 속으로 날아가 개미에게 씌워지고 개미 (몸은 그대로 개미) 가 씨앗에 물을 줌 (화면이 개미로 다가감) → 말풍선 자리에 정원사 그림이 흐리게 남음 → 개미 핑크 → 개미에서 흐린 정원사 그림까지 초록 막대 + \"말하자면\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "teacher"
+        ],
+        "description_ko": "교실과 지시봉을 든 선생님",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "teacher",
+          "scr_b",
+          "gard"
+        ],
+        "description_ko": "빈 화면과 흐리게 남은 정원사 그림",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "teacher",
+          "scr_b",
+          "gard",
+          "ant",
+          "link"
+        ],
+        "description_ko": "밀짚모자를 쓰고 씨앗에 물을 주는 화면 속 개미",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "개미는 말하자면 정원사!!!",
+    "anchor_group_id": "ant"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "so to speak",
+    "spelling_chunks": [
+      "so",
+      "so to",
+      "so to speak"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/so-to-speak-as-it-were/so-to-speak-as-it-were.master.svg",
+    "motionRecipePath": "motion_recipes/so-to-speak-as-it-were.motion.json",
+    "audioSpecPath": "assets/audio_tts/so-to-speak-as-it-were/so-to-speak-as-it-were.full.mp3",
+    "assetStatus": "generated"
+  }
+}

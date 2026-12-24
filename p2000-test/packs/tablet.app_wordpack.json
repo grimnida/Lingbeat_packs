@@ -1,0 +1,165 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.tablet.core.v1",
+  "word": "tablet",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "태블릿",
+    "accepted_meanings_ko": [
+      "태블릿",
+      "태블릿 PC",
+      "태블릿 컴퓨터",
+      "패드",
+      "판형 기기"
+    ],
+    "excluded_meanings_ko": [
+      "노트북",
+      "스마트폰",
+      "텔레비전",
+      "거울",
+      "공책"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈtæblət",
+    "full_audio_asset_id": "assets/audio_tts/tablet/tablet.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈtæ",
+        "cumulative_spelling": "ta",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈtæb",
+        "cumulative_spelling": "tab",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈtæblət",
+        "cumulative_spelling": "tablet",
+        "audio_asset_id": "assets/audio_tts/tablet/tablet.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/tablet/tablet.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "낮은 눈높이 거실 바닥: 공책 크기의 얇은 판 모양 화면 기기가 눕혀져 있음 · 화면 속 연못에 주황 물고기 두 마리 → 회색 고양이가 다가와 앉아 화면을 내려다보며 갸웃 → 앞발로 화면을 톡 · 물결 동그라미가 퍼지고 물고기가 휙 달아남 · 한 번 더 톡 → 앞발이 닿은 기기로 화면이 다가감 → 고양이가 기기 모서리를 들춰 봄 · 밑에는 얇은 판뿐 · 눈이 동그래짐 → 판 기기 전체 초록 윤곽 + \"태블릿\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "거실 바닥",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "cat"
+        ],
+        "description_ko": "모서리를 들춘 고양이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "cat",
+          "tablet",
+          "fish1",
+          "fish2",
+          "link"
+        ],
+        "description_ko": "화면 속 물고기가 보이는 얇은 판 기기",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10150,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "화면을 손으로 만지는 태블릿!!!",
+    "anchor_group_id": "tablet"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "tablet",
+    "spelling_chunks": [
+      "ta",
+      "tab",
+      "tablet"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/tablet/tablet.master.svg",
+    "motionRecipePath": "motion_recipes/tablet.motion.json",
+    "audioSpecPath": "assets/audio_tts/tablet/tablet.full.mp3",
+    "assetStatus": "generated"
+  }
+}

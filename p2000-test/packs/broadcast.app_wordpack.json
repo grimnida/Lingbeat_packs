@@ -1,0 +1,191 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.broadcast.core.v1",
+  "word": "broadcast",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "방송하다",
+    "accepted_meanings_ko": [
+      "방송하다",
+      "방송",
+      "내보내다",
+      "방영하다",
+      "송출하다",
+      "널리 알리다"
+    ],
+    "excluded_meanings_ko": [
+      "알리다",
+      "퍼뜨리다",
+      "외치다",
+      "전달하다",
+      "녹음하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈbrɔːdkæst",
+    "full_audio_asset_id": "assets/audio_tts/broadcast/broadcast.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈbrɔːd",
+        "cumulative_spelling": "broad",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈbrɔːdkæ",
+        "cumulative_spelling": "broadca",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈbrɔːdkæst",
+        "cumulative_spelling": "broadcast",
+        "audio_asset_id": "assets/audio_tts/broadcast/broadcast.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/broadcast/broadcast.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 작은 학교 방송실: 책상 위 스탠드 마이크 · 꺼진 빨간 불 → 내 검지가 버튼을 눌러 빨간 불이 켜짐 → 마이크에서 음표 두 개 든 말풍선 → 화면이 넓어지며 오른쪽에 교실 네 칸: 벽 스피커마다 똑같은 음표 말풍선이 동시에 나오고 학생들이 한꺼번에 고개를 듦 (흰 집중선) → 마이크를 누른 내 손 핑크 → 초록 화살표 + \"방송하다\" → 네 교실 학생들 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "cells",
+          "spk0",
+          "spk1",
+          "spk2",
+          "spk3"
+        ],
+        "description_ko": "방송실 책상 · 교실 네 칸과 벽 스피커",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "cells",
+          "spk0",
+          "spk1",
+          "spk2",
+          "spk3",
+          "sup0",
+          "sup1",
+          "sup2",
+          "sup3"
+        ],
+        "description_ko": "고개를 든 네 교실 학생들",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "cells",
+          "spk0",
+          "spk1",
+          "spk2",
+          "spk3",
+          "sup0",
+          "sup1",
+          "sup2",
+          "sup3",
+          "mic",
+          "lamp",
+          "say",
+          "nb0",
+          "nb1",
+          "nb2",
+          "nb3",
+          "link"
+        ],
+        "description_ko": "마이크를 누른 내 손과 네 스피커에서 동시에 나온 같은 음표",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13700,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "네 교실에 한꺼번에 방송했어!!!",
+    "anchor_group_id": "mic"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "broadcast",
+    "spelling_chunks": [
+      "broad",
+      "broadca",
+      "broadcast"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/broadcast/broadcast.master.svg",
+    "motionRecipePath": "motion_recipes/broadcast.motion.json",
+    "audioSpecPath": "assets/audio_tts/broadcast/broadcast.full.mp3",
+    "assetStatus": "generated"
+  }
+}

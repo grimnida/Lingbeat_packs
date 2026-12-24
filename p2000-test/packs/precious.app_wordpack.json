@@ -1,0 +1,175 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.precious.core.v1",
+  "word": "precious",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "귀중한",
+    "accepted_meanings_ko": [
+      "귀중한",
+      "소중한",
+      "값진",
+      "아끼는",
+      "보배로운"
+    ],
+    "excluded_meanings_ko": [
+      "깨지기 쉬운",
+      "비싼",
+      "오래된",
+      "무거운",
+      "반짝이는"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈpreʃəs",
+    "full_audio_asset_id": "assets/audio_tts/precious/precious.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈpre",
+        "cumulative_spelling": "pre",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈpreʃə",
+        "cumulative_spelling": "preci",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈpreʃəs",
+        "cumulative_spelling": "precious",
+        "audio_asset_id": "assets/audio_tts/precious/precious.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/precious/precious.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 은행 금고 앞, 내 키보다 몇 배 큰 둥근 강철 문 · 내 손바닥 위 금빛 회중시계 → 내 손이 금고 안 붉은 벨벳 방석 위에 시계를 조심스레 내려놓음 → 손이 빠지자 시계 둘레에 붉은 빛줄이 여러 겹 켜지고 거대한 강철 문이 천천히 닫히며 철컥 (화면이 문틈의 시계로 다가감) → 시계 핑크 윤곽 → 시계에서 내 손까지 초록 막대 + \"귀중한\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "hole",
+          "ped",
+          "door"
+        ],
+        "description_ko": "거대한 금고 문과 받침대",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "hole",
+          "ped",
+          "door",
+          "hand"
+        ],
+        "description_ko": "시계를 내려놓는 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "hole",
+          "ped",
+          "door",
+          "hand",
+          "ring0",
+          "ring1",
+          "ring2",
+          "watch",
+          "link"
+        ],
+        "description_ko": "빛줄 한가운데 지켜지는 작은 시계",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "금고에 지킬 만큼 귀중한!!!",
+    "anchor_group_id": "watch"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "precious",
+    "spelling_chunks": [
+      "pre",
+      "preci",
+      "precious"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/precious/precious.master.svg",
+    "motionRecipePath": "motion_recipes/precious.motion.json",
+    "audioSpecPath": "assets/audio_tts/precious/precious.full.mp3",
+    "assetStatus": "generated"
+  }
+}

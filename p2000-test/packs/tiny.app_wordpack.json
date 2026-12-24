@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.tiny.core.v1",
+  "word": "tiny",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "아주 작은",
+    "accepted_meanings_ko": [
+      "아주 작은",
+      "작은",
+      "조그마한",
+      "자그마한",
+      "미세한"
+    ],
+    "excluded_meanings_ko": [
+      "먼",
+      "가벼운",
+      "얇은",
+      "거대한",
+      "좁은"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈtaɪni",
+    "full_audio_asset_id": "assets/audio_tts/tiny/tiny.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "t",
+        "cumulative_spelling": "t",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈtaɪ",
+        "cumulative_spelling": "ti",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈtaɪni",
+        "cumulative_spelling": "tiny",
+        "audio_asset_id": "assets/audio_tts/tiny/tiny.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/tiny/tiny.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 · 마당 돌 옆 흙바닥에 내 검지를 댐 · 깨알 같은 검은 점이 움직임 → 그 점이 검지를 타고 손톱 위로 기어오름 → 카메라가 천천히 손톱으로 다가감 — 손톱이 화면을 채워도 개미는 손톱 한 귀퉁이의 작은 몸 → 멈춤 (흰 집중선) → 개미 핑크 윤곽 → 개미에서 손톱 끝까지 짧은 초록 막대 + \"아주 작은\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "ground"
+        ],
+        "description_ko": "마당 흙바닥과 돌",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "ground",
+          "finger"
+        ],
+        "description_ko": "땅에 댄 내 검지",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "ground",
+          "finger",
+          "ant",
+          "link"
+        ],
+        "description_ko": "손톱 위에 오른 아주 작은 개미",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11600,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "손톱 위 개미, 아주 작은!!!",
+    "anchor_group_id": "ant"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "tiny",
+    "spelling_chunks": [
+      "t",
+      "ti",
+      "tiny"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/tiny/tiny.master.svg",
+    "motionRecipePath": "motion_recipes/tiny.motion.json",
+    "audioSpecPath": "assets/audio_tts/tiny/tiny.full.mp3",
+    "assetStatus": "generated"
+  }
+}

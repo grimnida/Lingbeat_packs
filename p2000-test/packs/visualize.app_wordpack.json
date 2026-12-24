@@ -1,0 +1,173 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.visualize.core.v1",
+  "word": "visualize",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "마음속에 그리다",
+    "accepted_meanings_ko": [
+      "마음속에 그리다",
+      "상상하다",
+      "떠올리다",
+      "머릿속에 그리다",
+      "그려 보다"
+    ],
+    "excluded_meanings_ko": [
+      "계획하다",
+      "그리다",
+      "기억해 내다",
+      "꾸미다",
+      "읽다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈvɪʒuəlaɪz",
+    "full_audio_asset_id": "assets/audio_tts/visualize/visualize.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈvɪ",
+        "cumulative_spelling": "vi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈvɪʒuəl",
+        "cumulative_spelling": "visual",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈvɪʒuəlaɪz",
+        "cumulative_spelling": "visualize",
+        "audio_asset_id": "assets/audio_tts/visualize/visualize.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/visualize/visualize.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "이사 온 빈 방, 맨 바닥 · 큰 창 · 문가의 나와 접힌 상자 → 나는 방을 둘러본 뒤 눈을 감음 → 빈 바닥 위에 반쯤 비치는 흰 선 물건이 하나씩 떠오름: 깔개 → 소파 (옆으로 돌았다가 앞으로) → 스탠드 등 → 화분 → 방이 흰 선 가구로 꽉 차고 나는 눈 감은 채 살짝 미소, 진짜 바닥은 빈 채 (화면이 다가감) → 나 핑크 → 초록 화살표 + \"마음속에 그리다\" → 흰 선 가구 무리 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "win",
+          "box"
+        ],
+        "description_ko": "이사 온 빈 방",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "win",
+          "box",
+          "me"
+        ],
+        "description_ko": "눈을 감은 나",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "win",
+          "box",
+          "me",
+          "rugo",
+          "rugi",
+          "sofa",
+          "lamp",
+          "plant",
+          "link"
+        ],
+        "description_ko": "빈 바닥 위에 흰 선으로 떠오른 가구",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14000,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "가구를 마음속에 그렸어!!!",
+    "anchor_group_id": "sofa"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "visualize",
+    "spelling_chunks": [
+      "vi",
+      "visual",
+      "visualize"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/visualize/visualize.master.svg",
+    "motionRecipePath": "motion_recipes/visualize.motion.json",
+    "audioSpecPath": "assets/audio_tts/visualize/visualize.full.mp3",
+    "assetStatus": "generated"
+  }
+}

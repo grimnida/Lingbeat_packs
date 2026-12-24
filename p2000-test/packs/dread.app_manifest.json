@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.dread.core.v1",
+  "word": "dread",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "dread.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/dread.motion.json",
+    "fallback_svg_path": "assets/images/dread/dread.master.svg",
+    "artboard": "dread",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/dread/dread.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/dread/dread.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/dread/dread.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/dread/dread.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "dread.app_wordpack.json",
+      "bytes": 4882,
+      "sha256": "d1180ec59a6e006c5cf24ef89d52a85ae662f900c0ad2a7334cdf50d320cc239"
+    }
+  ]
+}

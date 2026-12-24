@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.occur-to.core.v1",
+  "word": "occur to",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "생각이 떠오르다",
+    "accepted_meanings_ko": [
+      "생각이 떠오르다",
+      "떠오르다",
+      "생각나다",
+      "문득 생각나다",
+      "머리에 떠오르다"
+    ],
+    "excluded_meanings_ko": [
+      "기억하다",
+      "생각나게 하다",
+      "잊다",
+      "후회하다",
+      "상상하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "əˈkɜːr tuː",
+    "full_audio_asset_id": "assets/audio_tts/occur-to/occur-to.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ə",
+        "cumulative_spelling": "oc",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "əˈkɜːr",
+        "cumulative_spelling": "occur",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "əˈkɜːr tuː",
+        "cumulative_spelling": "occur to",
+        "audio_asset_id": "assets/audio_tts/occur-to/occur-to.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/occur-to/occur-to.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "현관 문 밖, 외투 입은 어른이 문을 닫고 빈손으로 돌계단을 내려섬 (문틈 안 우산꽂이에 노란 우산) → 우산꽂이에서 날개에 노란 우산이 그려진 종이비행기가 문틈으로 빠져나와 사람 쪽으로 곧게 날아옴 → 종이비행기가 사람 머리 옆에 콕 꽂히고 발이 계단 위에서 멈춤 (화면이 머리로 다가감) → 사람이 몸을 돌려 문을 봄 → 종이비행기 핑크 → 초록 화살표 + \"생각이 떠오르다\" → 사람 머리 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "door"
+        ],
+        "description_ko": "현관 문",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "door",
+          "steps"
+        ],
+        "description_ko": "돌계단",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "door",
+          "steps",
+          "man",
+          "plane",
+          "link"
+        ],
+        "description_ko": "머리에 우산 종이비행기가 날아와 꽂힌 사람",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12700,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "우산 생각이 떠오르다!!!",
+    "anchor_group_id": "plane"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "occur to",
+    "spelling_chunks": [
+      "oc",
+      "occur",
+      "occur to"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/occur-to/occur-to.master.svg",
+    "motionRecipePath": "motion_recipes/occur-to.motion.json",
+    "audioSpecPath": "assets/audio_tts/occur-to/occur-to.full.mp3",
+    "assetStatus": "generated"
+  }
+}

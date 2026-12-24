@@ -1,0 +1,186 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.contaminate.core.v1",
+  "word": "contaminate",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "오염시키다",
+    "accepted_meanings_ko": [
+      "오염시키다",
+      "더럽히다",
+      "오염하다",
+      "더럽게 하다",
+      "물들이다"
+    ],
+    "excluded_meanings_ko": [
+      "흐르다",
+      "섞다",
+      "정화하다",
+      "염색하다",
+      "새다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "kənˈtæmɪneɪt",
+    "full_audio_asset_id": "assets/audio_tts/contaminate/contaminate.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "kən",
+        "cumulative_spelling": "con",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "kənˈtæmɪ",
+        "cumulative_spelling": "contami",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "kənˈtæmɪneɪt",
+        "cumulative_spelling": "contaminate",
+        "audio_asset_id": "assets/audio_tts/contaminate/contaminate.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/contaminate/contaminate.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "맑은 냇물: 바닥 조약돌이 다 보이고 은빛 물고기 셋이 헤엄침 · 왼쪽 둑에 회색 공장 벽과 둥근 쇠 배수관 → 관에서 검붉은 물이 콸콸 쏟아짐 → 검붉은 색이 연기처럼 번져 하류로 퍼지고 조약돌이 안 보이게 됨 → 물고기들이 지느러미를 늘이고 둑 쪽에 웅크림 → 화면 가득 탁한 물 (화면이 다가감) → 관에서 계속 흘러나옴 → 배수관 입구 핑크 → 초록 화살표 + \"오염시키다\" → 탁해진 냇물 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "pebbles"
+        ],
+        "description_ko": "맑은 냇물의 조약돌",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "pebbles",
+          "pipe",
+          "fd0",
+          "fd1",
+          "fd2",
+          "murk",
+          "mc0",
+          "mc1",
+          "mc2",
+          "mc3",
+          "mc4",
+          "mc5"
+        ],
+        "description_ko": "공장 배수관과 웅크린 물고기",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "pebbles",
+          "pipe",
+          "fd0",
+          "fd1",
+          "fd2",
+          "murk",
+          "mc0",
+          "mc1",
+          "mc2",
+          "mc3",
+          "mc4",
+          "mc5",
+          "stream",
+          "link"
+        ],
+        "description_ko": "배수관에서 쏟아진 검붉은 물로 탁해진 냇물",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13500,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "공장 물이 냇물을 오염시켰어!!!",
+    "anchor_group_id": "stream"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "contaminate",
+    "spelling_chunks": [
+      "con",
+      "contami",
+      "contaminate"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/contaminate/contaminate.master.svg",
+    "motionRecipePath": "motion_recipes/contaminate.motion.json",
+    "audioSpecPath": "assets/audio_tts/contaminate/contaminate.full.mp3",
+    "assetStatus": "generated"
+  }
+}

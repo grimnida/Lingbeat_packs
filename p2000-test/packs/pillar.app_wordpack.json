@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.pillar.core.v1",
+  "word": "pillar",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "기둥",
+    "accepted_meanings_ko": [
+      "기둥",
+      "받침",
+      "대들보",
+      "지주",
+      "원기둥",
+      "버팀목"
+    ],
+    "excluded_meanings_ko": [
+      "지붕",
+      "벽",
+      "탑",
+      "사다리",
+      "다리"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈpɪlər",
+    "full_audio_asset_id": "assets/audio_tts/pillar/pillar.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈpɪ",
+        "cumulative_spelling": "pi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈpɪl",
+        "cumulative_spelling": "pil",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈpɪlər",
+        "cumulative_spelling": "pillar",
+        "audio_asset_id": "assets/audio_tts/pillar/pillar.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/pillar/pillar.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "옆에서 본 짓는 중인 나무 정자 · 세 모서리는 둥근 대가 받치고 오른쪽 앞 모서리만 비어 일꾼 둘이 어깨와 두 손으로 버팀 (다리가 휨 · 찡그림) → 셋째 일꾼이 곧은 둥근 나무 대를 안아 와 주춧돌 위에 쿵 세움 → 두 일꾼이 조심조심 손을 떼자 지붕 모서리가 살짝 내려앉다 새 대 위에서 딱 멈춤 → 지붕 모서리 · 새 대 · 주춧돌로 화면이 다가감 (흰 집중선) → 두 일꾼이 물러나 어깨를 주무름 → 새 대 초록 윤곽 + \"기둥\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "pavilion"
+        ],
+        "description_ko": "짓는 중인 정자 — 한 모서리가 빔",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "pavilion",
+          "rest_a",
+          "rest_b"
+        ],
+        "description_ko": "물러나 어깨를 주무르는 일꾼 둘",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "pavilion",
+          "rest_a",
+          "rest_b",
+          "post",
+          "link"
+        ],
+        "description_ko": "지붕 모서리를 받친 새 둥근 대 — 기둥",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10250,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "지붕을 받친 기둥!!!",
+    "anchor_group_id": "post"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "pillar",
+    "spelling_chunks": [
+      "pi",
+      "pil",
+      "pillar"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/pillar/pillar.master.svg",
+    "motionRecipePath": "motion_recipes/pillar.motion.json",
+    "audioSpecPath": "assets/audio_tts/pillar/pillar.full.mp3",
+    "assetStatus": "generated"
+  }
+}

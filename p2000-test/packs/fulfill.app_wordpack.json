@@ -1,0 +1,171 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.fulfill.core.v1",
+  "word": "fulfill",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "충족시키다",
+    "accepted_meanings_ko": [
+      "충족시키다",
+      "채우다",
+      "이루어 주다",
+      "실현하다",
+      "이행하다",
+      "만족시키다"
+    ],
+    "excluded_meanings_ko": [
+      "봉사하다",
+      "주문하다",
+      "모으다",
+      "보상하다",
+      "상상하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "fʊlˈfɪl",
+    "full_audio_asset_id": "assets/audio_tts/fulfill/fulfill.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "fʊl",
+        "cumulative_spelling": "ful",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "fʊlˈfɪ",
+        "cumulative_spelling": "fulfi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "fʊlˈfɪl",
+        "cumulative_spelling": "fulfill",
+        "audio_asset_id": "assets/audio_tts/fulfill/fulfill.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/fulfill/fulfill.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 운동장 트랙 끝: 앞에 할아버지 · 머리 위에 하얀 꿈 구름 (안에 메달 · 테이프 · 트로피 모양의 점선 빈 칸 셋) · 앞에 금메달 · 결승 테이프 · 트로피 → 내 손이 메달을 들어 첫 칸에 딱 끼움 → 결승 테이프를 둘째 칸에 → 트로피를 셋째 칸에 (가장 크게) → 구름 테두리가 실선이 되고 빈 칸이 없음 · 할아버지가 편안히 웃음 (화면이 다가감) → 내 손 핑크 → 초록 화살표 + \"충족시키다\" → 다 찬 꿈 구름 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "lanes"
+        ],
+        "description_ko": "운동장 트랙",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "lanes",
+          "gp"
+        ],
+        "description_ko": "꿈 구름을 바라는 할아버지",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "lanes",
+          "gp",
+          "cloud",
+          "medal",
+          "tape",
+          "trophy",
+          "hand",
+          "link"
+        ],
+        "description_ko": "메달 · 테이프 · 트로피로 다 찬 꿈 구름과 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13700,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "할아버지의 꿈을 충족시켰어!!!",
+    "anchor_group_id": "cloud"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "fulfill",
+    "spelling_chunks": [
+      "ful",
+      "fulfi",
+      "fulfill"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/fulfill/fulfill.master.svg",
+    "motionRecipePath": "motion_recipes/fulfill.motion.json",
+    "audioSpecPath": "assets/audio_tts/fulfill/fulfill.full.mp3",
+    "assetStatus": "generated"
+  }
+}

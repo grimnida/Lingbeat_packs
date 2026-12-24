@@ -1,0 +1,165 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.provide-a-with-b-a.core.v1",
+  "word": "provide A with B",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "A에게 B를 제공하다",
+    "accepted_meanings_ko": [
+      "A에게 B를 제공하다",
+      "제공하다",
+      "공급하다",
+      "마련해 주다",
+      "주다",
+      "A에게 B를 주다"
+    ],
+    "excluded_meanings_ko": [
+      "A와 B를 비교하다",
+      "A에게서 B를 빼앗다",
+      "A에게 B를 요청하다",
+      "A를 B로 바꾸다",
+      "A가 B하지 못하게 하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "prəˈvaɪd eɪ wɪð biː",
+    "full_audio_asset_id": "assets/audio_tts/provide-a-with-b-a/provide-a-with-b-a.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "prəˈvaɪd",
+        "cumulative_spelling": "provide",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "prəˈvaɪd eɪ wɪð",
+        "cumulative_spelling": "provide A with",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "prəˈvaɪd eɪ wɪð biː",
+        "cumulative_spelling": "provide A with B",
+        "audio_asset_id": "assets/audio_tts/provide-a-with-b-a/provide-a-with-b-a.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/provide-a-with-b-a/provide-a-with-b-a.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "운동장: 빈 책상 셋에 학생 셋 · 뒤에 학교 건물 (창문 닫힘) → 학생들이 빈 손을 들썩 → 학교 창문 셋이 열리고 노란 미끄럼 관이 뻗어 나옴 → 관에서 책 · 연필 · 사과가 줄줄이 내려와 책상마다 수북이 (화면이 가운데 학생으로 다가감) → 세 학생이 더미를 두 팔로 감쌈 → 학교 건물 핑크 → 초록 화살표 + \"A에게 B를 제공하다\" → 학생 셋 초록 (A) · 더미 초록 점선 (B) → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "운동장",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "sch"
+        ],
+        "description_ko": "창문에서 미끄럼 관을 뻗은 학교 건물",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "sch",
+          "kid",
+          "bmk",
+          "link"
+        ],
+        "description_ko": "책 · 연필 · 사과를 받은 학생 셋",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13900,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "학교가 학생들에게 책을 제공했어!!!",
+    "anchor_group_id": "kid"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "provide A with B",
+    "spelling_chunks": [
+      "provide",
+      "provide A with",
+      "provide A with B"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/provide-a-with-b-a/provide-a-with-b-a.master.svg",
+    "motionRecipePath": "motion_recipes/provide-a-with-b-a.motion.json",
+    "audioSpecPath": "assets/audio_tts/provide-a-with-b-a/provide-a-with-b-a.full.mp3",
+    "assetStatus": "generated"
+  }
+}

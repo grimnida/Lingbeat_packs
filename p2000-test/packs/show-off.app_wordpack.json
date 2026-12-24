@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.show-off.core.v1",
+  "word": "show off",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "뽐내다",
+    "accepted_meanings_ko": [
+      "뽐내다",
+      "과시하다",
+      "자랑하다",
+      "내보이다",
+      "자랑해 보이다"
+    ],
+    "excluded_meanings_ko": [
+      "발표하다",
+      "나타나다",
+      "숨기다",
+      "벗다",
+      "제출하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ʃoʊ ɔːf",
+    "full_audio_asset_id": "assets/audio_tts/show-off/show-off.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ʃoʊ",
+        "cumulative_spelling": "show",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ʃoʊ ɔː",
+        "cumulative_spelling": "show o",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ʃoʊ ɔːf",
+        "cumulative_spelling": "show off",
+        "audio_asset_id": "assets/audio_tts/show-off/show-off.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/show-off/show-off.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "작은 나무 무대 가운데 물감 묻은 흰 작업복의 열두 살 화가가 붓을 들고 섬 · 아래에 관객 뒷머리 셋 → 화가가 숨을 들이쉬고 두 팔을 양옆으로 쫙 펴고 턱을 듦 → 등 뒤에서 금색 틀 그림 일곱 장 (해바라기 · 고래 · 성 · 고양이 · 기차 · 산 · 풍선) 이 한 장씩 촤르륵 솟아 공작 꼬리처럼 부채꼴로 펼쳐짐 → 모두 멈춤 (그림 부채와 가슴을 편 화가) → 화가가 몸을 좌우로 한 번씩 돌려 부채를 보임 → 화가 핑크 → 살짝 휜 초록 화살표 + \"뽐내다\" → 그림 부채 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "무대",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "heads"
+        ],
+        "description_ko": "관객 뒷머리",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "heads",
+          "fan0",
+          "fan1",
+          "fan2",
+          "fan3",
+          "fan4",
+          "fan5",
+          "fan6",
+          "painter",
+          "link"
+        ],
+        "description_ko": "두 팔을 편 화가와 등 뒤로 펼쳐진 그림 일곱 장",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13300,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "내 그림 솜씨를 뽐냈어!!!",
+    "anchor_group_id": "fan3"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "show off",
+    "spelling_chunks": [
+      "show",
+      "show o",
+      "show off"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/show-off/show-off.master.svg",
+    "motionRecipePath": "motion_recipes/show-off.motion.json",
+    "audioSpecPath": "assets/audio_tts/show-off/show-off.full.mp3",
+    "assetStatus": "generated"
+  }
+}

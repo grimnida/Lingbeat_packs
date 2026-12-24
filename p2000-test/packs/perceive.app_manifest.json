@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.perceive.core.v1",
+  "word": "perceive",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "perceive.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/perceive.motion.json",
+    "fallback_svg_path": "assets/images/perceive/perceive.master.svg",
+    "artboard": "perceive",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/perceive/perceive.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/perceive/perceive.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/perceive/perceive.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/perceive/perceive.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "perceive.app_wordpack.json",
+      "bytes": 4893,
+      "sha256": "5d54bb8dd8d1ac9c34e2b62fbf838838ffc55783eb069a19fc41d95ef2417492"
+    }
+  ]
+}

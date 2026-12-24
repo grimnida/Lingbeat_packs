@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.despite.core.v1",
+  "word": "despite",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "preposition",
+    "core_meaning_ko": "~에도 불구하고",
+    "accepted_meanings_ko": [
+      "~에도 불구하고",
+      "~인데도",
+      "~임에도",
+      "~했는데도",
+      "~을 무릅쓰고"
+    ],
+    "excluded_meanings_ko": [
+      "~때문에",
+      "~대신에",
+      "~에 따르면",
+      "~덕분에",
+      "~로 인해"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "dɪˈspaɪt",
+    "full_audio_asset_id": "assets/audio_tts/despite/despite.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "dɪ",
+        "cumulative_spelling": "de",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "dɪˈspaɪ",
+        "cumulative_spelling": "despi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "dɪˈspaɪt",
+        "cumulative_spelling": "despite",
+        "audio_asset_id": "assets/audio_tts/despite/despite.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/despite/despite.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "학교 농구장: 오른팔에 하얀 깁스와 파란 팔걸이를 한 소년이 왼손에 주황 공 → 깁스 팔을 한 번 내려다보고 담담히 고개를 듦 → 왼손 하나로 공을 튕기고 무릎을 굽혀 던짐 → 공이 높이 날아 그물에 쏙 (화면이 깁스 팔과 골대로 다가감) → 공을 다시 주워 한 손으로 튕기며 다음 슛 자세 → 소년에 핑크 윤곽 → 깁스에서 그물까지 초록 막대 + \"~에도 불구하고\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "hoop"
+        ],
+        "description_ko": "농구장 골대",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "hoop",
+          "b_drib"
+        ],
+        "description_ko": "깁스 팔 소년",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "hoop_in",
+          "b_drib",
+          "ball",
+          "link"
+        ],
+        "description_ko": "그물에 들어간 공",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12800,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "깁스에도 불구하고 골인!!!",
+    "anchor_group_id": "hoop_in"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "despite",
+    "spelling_chunks": [
+      "de",
+      "despi",
+      "despite"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/despite/despite.master.svg",
+    "motionRecipePath": "motion_recipes/despite.motion.json",
+    "audioSpecPath": "assets/audio_tts/despite/despite.full.mp3",
+    "assetStatus": "generated"
+  }
+}

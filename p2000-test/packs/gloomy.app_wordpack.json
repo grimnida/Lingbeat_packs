@@ -1,0 +1,174 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.gloomy.core.v1",
+  "word": "gloomy",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "우울한",
+    "accepted_meanings_ko": [
+      "우울한",
+      "침울한",
+      "울적한",
+      "시무룩한",
+      "의기소침한",
+      "어두운"
+    ],
+    "excluded_meanings_ko": [
+      "피곤한",
+      "외로운",
+      "화난",
+      "졸린",
+      "비 오는"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈɡluːmi",
+    "full_audio_asset_id": "assets/audio_tts/gloomy/gloomy.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈɡluː",
+        "cumulative_spelling": "gloo",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈɡluːm",
+        "cumulative_spelling": "gloom",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈɡluːmi",
+        "cumulative_spelling": "gloomy",
+        "audio_asset_id": "assets/audio_tts/gloomy/gloomy.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/gloomy/gloomy.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "밝은 광장 (풍선 든 아이들 · 분수), 여덟 살 아이가 아이스크림을 들고 웃으며 걸음 → 아이스크림 덩이가 콘에서 떨어져 바닥에 철퍼덕, 아이가 빈 콘을 내려다봄 → 어깨가 처지고 고개가 떨어지며 머리 위에만 작은 회색 구름이 생겨 커지고 짙어짐, 아이 발밑에만 둥근 그늘, 아이 색이 탁해짐, 둘레는 밝음 (화면이 다가감) → 아이가 터벅터벅 걸어도 구름과 그늘이 따라감 → 아이 핑크 윤곽 → 아래 초록 막대 + \"우울한\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "fount",
+          "scoop"
+        ],
+        "description_ko": "밝은 광장의 분수와 떨어진 아이스크림",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "fount",
+          "scoop",
+          "bal_a",
+          "bal_b"
+        ],
+        "description_ko": "풍선 든 밝은 아이들",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "fount",
+          "scoop",
+          "bal_a",
+          "bal_b",
+          "kid",
+          "cloud",
+          "shade",
+          "link"
+        ],
+        "description_ko": "머리 위 구름과 그늘 속 처진 아이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13800,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "머리 위에 먹구름, 우울한!!!",
+    "anchor_group_id": "kid"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "gloomy",
+    "spelling_chunks": [
+      "gloo",
+      "gloom",
+      "gloomy"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/gloomy/gloomy.master.svg",
+    "motionRecipePath": "motion_recipes/gloomy.motion.json",
+    "audioSpecPath": "assets/audio_tts/gloomy/gloomy.full.mp3",
+    "assetStatus": "generated"
+  }
+}

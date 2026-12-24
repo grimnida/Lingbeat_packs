@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.institution.core.v1",
+  "word": "institution",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "기관",
+    "accepted_meanings_ko": [
+      "기관",
+      "단체",
+      "조직",
+      "협회",
+      "공공 기관"
+    ],
+    "excluded_meanings_ko": [
+      "건물",
+      "은행",
+      "회사",
+      "사무실",
+      "정부"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˌɪnstɪˈtuːʃən",
+    "full_audio_asset_id": "assets/audio_tts/institution/institution.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˌɪns",
+        "cumulative_spelling": "ins",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˌɪnstɪˈtuː",
+        "cumulative_spelling": "institu",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˌɪnstɪˈtuːʃən",
+        "cumulative_spelling": "institution",
+        "audio_asset_id": "assets/audio_tts/institution/institution.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/institution/institution.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "돌기둥 큰 베이지 건물 정면 · 지붕 위 파란 별 표지 → 앞벽 두 짝이 양옆으로 스르륵 열림 → 5층 단면 · 방마다 같은 남색 조끼 · 파란 별 배지 사람들이 손님 맞기 · 서류 · 시험관 · 회의 · 책 꽂기 · 흰 서류 묶음이 계단 길로 위아래 오감 (흰 집중선) → 1층 문으로 손님 셋이 들어와 창구로 → 단면 건물과 사람들 초록 윤곽 + \"기관\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "길",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "build"
+        ],
+        "description_ko": "5층 단면 건물",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "build",
+          "papers",
+          "staff_a",
+          "staff_b",
+          "staff_c",
+          "staff_d",
+          "staff_e",
+          "staff_f",
+          "staff_g",
+          "staff_h",
+          "staff_i",
+          "link"
+        ],
+        "description_ko": "같은 배지 사람들이 나눠 일하며 하나로 돌아가는 건물 — 기관",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "함께 일하는 기관!!!",
+    "anchor_group_id": "staff_a"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "institution",
+    "spelling_chunks": [
+      "ins",
+      "institu",
+      "institution"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/institution/institution.master.svg",
+    "motionRecipePath": "motion_recipes/institution.motion.json",
+    "audioSpecPath": "assets/audio_tts/institution/institution.full.mp3",
+    "assetStatus": "generated"
+  }
+}

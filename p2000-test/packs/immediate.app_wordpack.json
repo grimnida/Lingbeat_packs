@@ -1,0 +1,164 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.immediate.core.v1",
+  "word": "immediate",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "즉각적인",
+    "accepted_meanings_ko": [
+      "즉각적인",
+      "즉시의",
+      "바로 하는",
+      "당장의",
+      "즉석의"
+    ],
+    "excluded_meanings_ko": [
+      "지연된",
+      "갑작스러운",
+      "잦은",
+      "끊임없는",
+      "빠른"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ɪˈmiːdiət",
+    "full_audio_asset_id": "assets/audio_tts/immediate/immediate.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ɪ",
+        "cumulative_spelling": "im",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ɪˈmiː",
+        "cumulative_spelling": "imme",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ɪˈmiːdiət",
+        "cumulative_spelling": "immediate",
+        "audio_asset_id": "assets/audio_tts/immediate/immediate.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/immediate/immediate.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 · 책상 위 내 손에 휴대폰 채팅 화면 → 내 엄지가 보내기를 누르자 파란 내 말풍선이 위로 올라감 (엄지는 단추 위에 그대로) → 틈 없이 바로 친구의 회색 답 말풍선이 띵 튀어 올라 내 말풍선 바로 아래 붙음 → 모두 멈춤 (화면이 엄지와 두 말풍선으로 다가감) → 답 말풍선 핑크 윤곽 → 옆에 짧은 초록 막대 + \"즉각적인\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "책상",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "hand"
+        ],
+        "description_ko": "휴대폰을 쥔 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "hand",
+          "me",
+          "reply",
+          "link"
+        ],
+        "description_ko": "내가 보낸 파란 말풍선과 바로 붙은 친구의 답 말풍선",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10600,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "보내자마자 바로 온 답, 즉각적인!!!",
+    "anchor_group_id": "reply"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "immediate",
+    "spelling_chunks": [
+      "im",
+      "imme",
+      "immediate"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/immediate/immediate.master.svg",
+    "motionRecipePath": "motion_recipes/immediate.motion.json",
+    "audioSpecPath": "assets/audio_tts/immediate/immediate.full.mp3",
+    "assetStatus": "generated"
+  }
+}

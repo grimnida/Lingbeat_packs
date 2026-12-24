@@ -1,0 +1,171 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.labor.core.v1",
+  "word": "labor",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "노동",
+    "accepted_meanings_ko": [
+      "노동",
+      "근로",
+      "육체노동",
+      "힘든 일",
+      "고된 일",
+      "일손"
+    ],
+    "excluded_meanings_ko": [
+      "노력",
+      "농사",
+      "운동",
+      "직업",
+      "힘"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈleɪbər",
+    "full_audio_asset_id": "assets/audio_tts/labor/labor.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈleɪ",
+        "cumulative_spelling": "la",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈleɪbə",
+        "cumulative_spelling": "labo",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈleɪbər",
+        "cumulative_spelling": "labor",
+        "audio_asset_id": "assets/audio_tts/labor/labor.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/labor/labor.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "옛 마을 마당: 집채만 한 돌 맷돌과 손잡이 · 곡식 자루 · 손잡이 앞에 선 일꾼 → 일꾼이 온몸을 기대 손잡이를 밀기 시작 (발이 미끄러짐) → 몸을 비스듬히 기울여 한 걸음씩 밀고 땀이 뚝뚝 → 한 바퀴 끝에 맷돌 틈에서 하얀 가루 한 줌이 조르륵 (화면이 맷돌 · 가루 · 일꾼으로 다가감) → 일꾼 · 손잡이 · 맷돌 초록 윤곽 + \"노동\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "mill",
+          "sack"
+        ],
+        "description_ko": "옛 마을 마당의 거대한 돌 맷돌과 곡식 자루",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "mill",
+          "sack",
+          "pole"
+        ],
+        "description_ko": "맷돌 손잡이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "mill",
+          "sack",
+          "pole",
+          "wk",
+          "flour",
+          "link"
+        ],
+        "description_ko": "온몸으로 맷돌을 미는 일꾼과 흘러나온 가루 한 줌",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11050,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "온몸으로 하는 힘든 노동!!!",
+    "anchor_group_id": "wk"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "labor",
+    "spelling_chunks": [
+      "la",
+      "labo",
+      "labor"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/labor/labor.master.svg",
+    "motionRecipePath": "motion_recipes/labor.motion.json",
+    "audioSpecPath": "assets/audio_tts/labor/labor.full.mp3",
+    "assetStatus": "generated"
+  }
+}

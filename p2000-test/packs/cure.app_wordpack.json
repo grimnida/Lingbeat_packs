@@ -1,0 +1,165 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.cure.core.v1",
+  "word": "cure",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "치료하다",
+    "accepted_meanings_ko": [
+      "치료하다",
+      "고치다",
+      "낫게 하다",
+      "치유하다",
+      "완치하다"
+    ],
+    "excluded_meanings_ko": [
+      "완화하다",
+      "바르다",
+      "보호하다",
+      "예방하다",
+      "씻다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "kjʊr",
+    "full_audio_asset_id": "assets/audio_tts/cure/cure.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "k",
+        "cumulative_spelling": "c",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "kjʊ",
+        "cumulative_spelling": "cu",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "kjʊr",
+        "cumulative_spelling": "cure",
+        "audio_asset_id": "assets/audio_tts/cure/cure.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/cure/cure.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈높이 식탁, 내 왼손 손등에 빨갛게 긁혀 부은 줄 셋 · 손가락이 움찔 · 옆에 알로에 화분 → 내 오른손이 알로에 잎을 꺾음 → 잎 단면을 상처에 쓱 바름 → 부기가 빠지고 · 빨간 줄이 옅은 분홍 선이 되고 · 흔적 없는 맑은 피부 (화면이 손등과 잎 단면으로 다가감) → 손가락을 쫙 폈다 쥠 → 알로에 잎 핑크 → 초록 화살표 + \"치료하다\" → 손등 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "pot"
+        ],
+        "description_ko": "식탁과 알로에 화분",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "pot"
+        ],
+        "description_ko": "식탁과 알로에 화분",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "pot",
+          "hand",
+          "aloe",
+          "link"
+        ],
+        "description_ko": "알로에 잎을 쥔 오른손과 상처가 깨끗이 나은 왼손 손등",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13900,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "알로에가 상처를 치료하다!!!",
+    "anchor_group_id": "hand"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "cure",
+    "spelling_chunks": [
+      "c",
+      "cu",
+      "cure"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/cure/cure.master.svg",
+    "motionRecipePath": "motion_recipes/cure.motion.json",
+    "audioSpecPath": "assets/audio_tts/cure/cure.full.mp3",
+    "assetStatus": "generated"
+  }
+}

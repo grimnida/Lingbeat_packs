@@ -1,0 +1,180 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.alternate.core.v1",
+  "word": "alternate",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "번갈아 나오는",
+    "accepted_meanings_ko": [
+      "번갈아 나오는",
+      "번갈아 하는",
+      "교대의",
+      "하나 걸러의",
+      "번갈아 일어나는",
+      "교대로"
+    ],
+    "excluded_meanings_ko": [
+      "반복되는",
+      "섞인",
+      "일정한",
+      "대체의",
+      "줄무늬의"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈɔːltərnət",
+    "full_audio_asset_id": "assets/audio_tts/alternate/alternate.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈɔːl",
+        "cumulative_spelling": "al",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈɔːltər",
+        "cumulative_spelling": "alter",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈɔːltərnət",
+        "cumulative_spelling": "alternate",
+        "audio_asset_id": "assets/audio_tts/alternate/alternate.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/alternate/alternate.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 앞: 빨간 작은 북 · 파란 작은 북 · 두 손에 북채 · 벽에 빈 동그라미 8칸 한 줄 → 왼손이 빨간 북을 둥, 첫 칸에 빨간 점 → 오른손이 파란 북을 탁, 둘째 칸에 파란 점 → 빨강 · 파랑이 박자 맞춰 번갈아 찍혀 여덟 칸이 빨-파-빨-파로 참 (화면이 점 줄로 다가감) → 점이 왼쪽부터 하나씩 깜빡 → 점 줄에 핑크 윤곽 → 줄 아래 초록 막대 + \"번갈아 나오는\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "row"
+        ],
+        "description_ko": "벽의 빈 동그라미 8칸",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "row",
+          "drum_r",
+          "drum_b",
+          "lh_up",
+          "rh_up"
+        ],
+        "description_ko": "두 북과 북채 든 두 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "row",
+          "drum_r",
+          "drum_b",
+          "lh_up",
+          "rh_up",
+          "dot0",
+          "dot1",
+          "dot2",
+          "dot3",
+          "dot4",
+          "dot5",
+          "dot6",
+          "dot7",
+          "link"
+        ],
+        "description_ko": "빨-파-빨-파로 찬 점 줄",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13000,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "빨강 파랑이 번갈아 나오는!!!",
+    "anchor_group_id": "dot7"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "alternate",
+    "spelling_chunks": [
+      "al",
+      "alter",
+      "alternate"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/alternate/alternate.master.svg",
+    "motionRecipePath": "motion_recipes/alternate.motion.json",
+    "audioSpecPath": "assets/audio_tts/alternate/alternate.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.soak.core.v1",
+  "word": "soak",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "흠뻑 적시다",
+    "accepted_meanings_ko": [
+      "흠뻑 적시다",
+      "흠뻑 젖게 하다",
+      "적시다",
+      "흠뻑 젖다",
+      "담그다"
+    ],
+    "excluded_meanings_ko": [
+      "튀기다",
+      "붓다",
+      "비가 오다",
+      "씻다",
+      "쏟다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "soʊk",
+    "full_audio_asset_id": "assets/audio_tts/soak/soak.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "s",
+        "cumulative_spelling": "s",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "soʊ",
+        "cumulative_spelling": "soa",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "soʊk",
+        "cumulative_spelling": "soak",
+        "audio_asset_id": "assets/audio_tts/soak/soak.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/soak/soak.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "맑은 공원 길, 마른 정장 차림 회사원이 걷는데 머리 위에만 작은 먹구름 하나가 따라옴 · 다른 곳은 바싹 마름 → 먹구름이 수건을 짜듯 오므라들며 그 사람 위에만 물을 콸콸 → 옷이 짙게 젖고 구두 위로 물이 넘침 (흠뻑 젖은 사람과 옆 마른 길로 화면이 다가감) → 구름은 작아진 채 떠 있고 발밑에 물이 고임 → 먹구름 핑크 → 구름에서 사람으로 초록 화살표 + \"흠뻑 적시다\" → 사람 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "마른 공원 길",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "cloud"
+        ],
+        "description_ko": "머리 위 작은 먹구름",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "cloud",
+          "man",
+          "puddle",
+          "link"
+        ],
+        "description_ko": "물을 뒤집어써 흠뻑 젖은 회사원과 발밑 물 고임",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12600,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "먹구름이 회사원을 흠뻑 적셨어!!!",
+    "anchor_group_id": "man"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "soak",
+    "spelling_chunks": [
+      "s",
+      "soa",
+      "soak"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/soak/soak.master.svg",
+    "motionRecipePath": "motion_recipes/soak.motion.json",
+    "audioSpecPath": "assets/audio_tts/soak/soak.full.mp3",
+    "assetStatus": "generated"
+  }
+}

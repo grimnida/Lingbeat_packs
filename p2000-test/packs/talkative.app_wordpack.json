@@ -1,0 +1,200 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.talkative.core.v1",
+  "word": "talkative",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "수다스러운",
+    "accepted_meanings_ko": [
+      "수다스러운",
+      "말이 많은",
+      "떠들기 좋아하는",
+      "입담 좋은"
+    ],
+    "excluded_meanings_ko": [
+      "시끄러운",
+      "친절한",
+      "큰 소리의",
+      "호기심 많은",
+      "재미있는"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈtɔːkətɪv",
+    "full_audio_asset_id": "assets/audio_tts/talkative/talkative.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "tɔː",
+        "cumulative_spelling": "tal",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈtɔːkə",
+        "cumulative_spelling": "talka",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈtɔːkətɪv",
+        "cumulative_spelling": "talkative",
+        "audio_asset_id": "assets/audio_tts/talkative/talkative.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/talkative/talkative.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "미용실, 거울 앞 의자에 가운 두른 손님과 뒤에 가위 든 미용사 → 미용사가 가위질하며 입을 열고 첫 말풍선 (물결 낙서) → 말풍선이 가위질보다 빨리 부풀며 줄줄이 나와 천장까지 쌓이고 거울을 덮음, 손님이 말풍선 속에 턱까지 파묻힘 · 가위는 같은 자리 → 말풍선으로 꽉 찬 방 (흰 선) → 미용사 핑크 윤곽 → 아래 초록 막대 + \"수다스러운\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "salon",
+          "cust"
+        ],
+        "description_ko": "미용실의 손님",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "salon",
+          "cust",
+          "bub0",
+          "bub1",
+          "bub2",
+          "bub3",
+          "bub4",
+          "bub5",
+          "bub6",
+          "bub7",
+          "bub8",
+          "bub9",
+          "bub10",
+          "bub11",
+          "bub12",
+          "bub13",
+          "bub14",
+          "bub15",
+          "bub16"
+        ],
+        "description_ko": "방을 가득 채운 말풍선",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "salon",
+          "cust",
+          "bub0",
+          "bub1",
+          "bub2",
+          "bub3",
+          "bub4",
+          "bub5",
+          "bub6",
+          "bub7",
+          "bub8",
+          "bub9",
+          "bub10",
+          "bub11",
+          "bub12",
+          "bub13",
+          "bub14",
+          "bub15",
+          "bub16",
+          "sty",
+          "link"
+        ],
+        "description_ko": "쉬지 않고 말하는 미용사",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "말이 끝이 없어, 수다스러운!!!",
+    "anchor_group_id": "sty"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "talkative",
+    "spelling_chunks": [
+      "tal",
+      "talka",
+      "talkative"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/talkative/talkative.master.svg",
+    "motionRecipePath": "motion_recipes/talkative.motion.json",
+    "audioSpecPath": "assets/audio_tts/talkative/talkative.full.mp3",
+    "assetStatus": "generated"
+  }
+}

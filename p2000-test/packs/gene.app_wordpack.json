@@ -1,0 +1,171 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.gene.core.v1",
+  "word": "gene",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "유전자",
+    "accepted_meanings_ko": [
+      "유전자",
+      "유전 단위",
+      "유전 인자"
+    ],
+    "excluded_meanings_ko": [
+      "세포",
+      "DNA",
+      "기관",
+      "피",
+      "염색체"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "dʒiːn",
+    "full_audio_asset_id": "assets/audio_tts/gene/gene.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "dʒiː",
+        "cumulative_spelling": "ge",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "dʒiːn",
+        "cumulative_spelling": "gen",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "dʒiːn",
+        "cumulative_spelling": "gene",
+        "audio_asset_id": "assets/audio_tts/gene/gene.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/gene/gene.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "둥근 방석 위 주황 줄무늬 어미 고양이와 무늬 없는 하얀 새끼 고양이 → 두 가슴에 투명한 꼬인 사다리 (어미 것은 한 마디가 주황 · 새끼 것은 그 자리가 빔) → 어미의 주황 한 마디가 리본처럼 떨어져 나와 천천히 공중을 건너 새끼 사다리의 빈 자리에 착 끼워짐 → 새끼 하얀 털에 어미와 똑같은 주황 줄무늬가 번짐 (방석 회색) → 새끼 가슴 속 주황 한 마디 초록 윤곽 + \"유전자\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "room",
+          "cushion",
+          "mom"
+        ],
+        "description_ko": "방석 위 어미 고양이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "room",
+          "cushion",
+          "mom",
+          "kit_s",
+          "mhelix",
+          "khelix"
+        ],
+        "description_ko": "두 고양이 가슴의 꼬인 사다리 · 줄무늬 새끼",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "room",
+          "cushion",
+          "mom",
+          "kit_s",
+          "mhelix",
+          "khelix",
+          "kseg",
+          "link"
+        ],
+        "description_ko": "어미에게서 건너와 끼워진 주황 한 마디",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12450,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "어미에게서 받은 한 마디, 유전자!!!",
+    "anchor_group_id": "kseg"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "gene",
+    "spelling_chunks": [
+      "ge",
+      "gen",
+      "gene"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/gene/gene.master.svg",
+    "motionRecipePath": "motion_recipes/gene.motion.json",
+    "audioSpecPath": "assets/audio_tts/gene/gene.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.assemble.core.v1",
+  "word": "assemble",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "조립하다",
+    "accepted_meanings_ko": [
+      "조립하다",
+      "맞추다",
+      "짜 맞추다",
+      "맞춰 세우다",
+      "조립했다"
+    ],
+    "excluded_meanings_ko": [
+      "짓다",
+      "고치다",
+      "모으다",
+      "붙이다",
+      "쌓다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "əˈsembəl",
+    "full_audio_asset_id": "assets/audio_tts/assemble/assemble.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ə",
+        "cumulative_spelling": "a",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "əˈsem",
+        "cumulative_spelling": "assem",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "əˈsembəl",
+        "cumulative_spelling": "assemble",
+        "audio_asset_id": "assets/audio_tts/assemble/assemble.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/assemble/assemble.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 거실 바닥: 흰 판자 여섯 장 · 나사 · 뚜껑 열린 납작한 상자 → 내 두 손이 옆판 두 장을 세우고 밑판을 끼움 (딸깍) → ㄷ 틀 → 선반을 끼우고 드라이버로 나사를 조임 → 칸이 생김 → 윗판을 얹고 꾹 누름 → 다 맞춘 것을 일으켜 세움, 내 키만 한 흰 책장이 우뚝 · 바닥은 텅 빔 (화면이 다가감) → 내 손 핑크 → 초록 화살표 + \"조립하다\" → 책장 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "box",
+          "boards",
+          "screws"
+        ],
+        "description_ko": "거실 바닥의 흰 판자 · 나사 · 상자",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "box",
+          "hl",
+          "hr"
+        ],
+        "description_ko": "판자를 맞추는 내 두 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "box",
+          "hl",
+          "hr",
+          "shelf",
+          "link"
+        ],
+        "description_ko": "다 맞춰 우뚝 선 책장과 내 두 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 16500,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "책장을 조립했어!!!",
+    "anchor_group_id": "shelf"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "assemble",
+    "spelling_chunks": [
+      "a",
+      "assem",
+      "assemble"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/assemble/assemble.master.svg",
+    "motionRecipePath": "motion_recipes/assemble.motion.json",
+    "audioSpecPath": "assets/audio_tts/assemble/assemble.full.mp3",
+    "assetStatus": "generated"
+  }
+}

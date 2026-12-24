@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.adequate.core.v1",
+  "word": "adequate",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "충분한",
+    "accepted_meanings_ko": [
+      "충분한",
+      "적당한",
+      "필요한 만큼의",
+      "알맞은",
+      "넉넉한"
+    ],
+    "excluded_meanings_ko": [
+      "텅 빈",
+      "지나친",
+      "배고픈",
+      "맛있는",
+      "부족한"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈædɪkwət",
+    "full_audio_asset_id": "assets/audio_tts/adequate/adequate.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "æ",
+        "cumulative_spelling": "a",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈædɪ",
+        "cumulative_spelling": "ade",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈædɪkwət",
+        "cumulative_spelling": "adequate",
+        "audio_asset_id": "assets/audio_tts/adequate/adequate.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/adequate/adequate.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "숲속 빈터에 기운 없이 앉은 갈색 곰, 배에 둥근 게이지 (바늘은 빈 쪽 끝, 가운데 금색 눈금) → 곰이 꿀단지를 들어 한 모금 마시자 바늘이 반쯤 오름 → 두 모금 세 모금, 바늘이 착착 올라 금색 눈금에 딱 멈춤 (화면이 게이지로 다가감) → 꿀이 남은 단지를 내려놓고 허리를 펴며 기운 차림 → 게이지 핑크 윤곽 → 빈 쪽에서 금색 눈금까지 초록 막대 + \"충분한\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bear"
+        ],
+        "description_ko": "숲속 빈터의 곰",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bear",
+          "pot"
+        ],
+        "description_ko": "꿀이 남은 단지",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "bear",
+          "pot",
+          "fill",
+          "needle",
+          "link"
+        ],
+        "description_ko": "금색 눈금까지 딱 찬 게이지",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12800,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "필요한 만큼 딱, 충분한!!!",
+    "anchor_group_id": "needle"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "adequate",
+    "spelling_chunks": [
+      "a",
+      "ade",
+      "adequate"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/adequate/adequate.master.svg",
+    "motionRecipePath": "motion_recipes/adequate.motion.json",
+    "audioSpecPath": "assets/audio_tts/adequate/adequate.full.mp3",
+    "assetStatus": "generated"
+  }
+}

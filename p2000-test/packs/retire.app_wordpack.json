@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.retire.core.v1",
+  "word": "retire",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "은퇴하다",
+    "accepted_meanings_ko": [
+      "은퇴하다",
+      "퇴직하다",
+      "물러나다",
+      "정년퇴직하다"
+    ],
+    "excluded_meanings_ko": [
+      "그만두다",
+      "떠나다",
+      "쉬다",
+      "사직하다",
+      "출발하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "rɪˈtaɪər",
+    "full_audio_asset_id": "assets/audio_tts/retire/retire.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "rɪ",
+        "cumulative_spelling": "re",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "rɪˈtaɪ",
+        "cumulative_spelling": "reti",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "rɪˈtaɪər",
+        "cumulative_spelling": "retire",
+        "audio_asset_id": "assets/audio_tts/retire/retire.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/retire/retire.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "시내버스 운전석을 옆에서 봄: 흰머리 기사가 모자를 쓰고 운전대를 잡고 앉아 있음 → 모자를 벗어 운전대 위에 올려놓음 → 천천히 일어나 버스 문 쪽으로 걸어 나감 · 기사가 일어난 운전석은 몸 모양대로 깊게 패여 있음 → 깊은 몸 자국이 난 빈 운전석 · 운전대 위 모자 · 문 밖 기사 뒷모습 (화면이 다가감) → 기사 핑크 → 기사에서 빈 운전석까지 초록 막대 + \"은퇴하다\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "door",
+          "wheel"
+        ],
+        "description_ko": "버스 운전석 · 운전대 · 문",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "door",
+          "wheel",
+          "cap",
+          "db"
+        ],
+        "description_ko": "운전대 위 모자와 나가는 기사",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "door",
+          "wheel",
+          "cap",
+          "db",
+          "seat",
+          "link"
+        ],
+        "description_ko": "몸 자국이 깊게 난 빈 운전석",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "오래 일한 기사가 은퇴했어!!!",
+    "anchor_group_id": "seat"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "retire",
+    "spelling_chunks": [
+      "re",
+      "reti",
+      "retire"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/retire/retire.master.svg",
+    "motionRecipePath": "motion_recipes/retire.motion.json",
+    "audioSpecPath": "assets/audio_tts/retire/retire.full.mp3",
+    "assetStatus": "generated"
+  }
+}

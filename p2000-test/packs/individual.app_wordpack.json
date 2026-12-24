@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.individual.core.v1",
+  "word": "individual",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "개인",
+    "accepted_meanings_ko": [
+      "개인",
+      "개체",
+      "한 사람",
+      "개개인",
+      "사람"
+    ],
+    "excluded_meanings_ko": [
+      "집단",
+      "사진",
+      "분리",
+      "독특함",
+      "구성원"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˌɪndɪˈvɪdʒuəl",
+    "full_audio_asset_id": "assets/audio_tts/individual/individual.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˌɪn",
+        "cumulative_spelling": "in",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˌɪndɪˈvɪ",
+        "cumulative_spelling": "indivi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˌɪndɪˈvɪdʒuəl",
+        "cumulative_spelling": "individual",
+        "audio_asset_id": "assets/audio_tts/individual/individual.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/individual/individual.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "책상 위, 손을 잡고 이어진 똑같은 흰 종이 인형 10개 → 은색 가위가 가운데 인형의 양손 이음새를 싹둑 싹둑 → 잘린 인형이 혼자 앞으로 걸어 나옴 → 그 인형에만 색이 번짐 — 주황 옷 · 갈색 곱슬머리 · 웃는 얼굴 · 노란 우산 (화면이 인형으로 다가감) → 뒤 흰 사슬에 빈자리 하나 → 색 입은 인형 초록 윤곽 + 위에 \"개인\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "cl",
+          "cr"
+        ],
+        "description_ko": "손잡고 이어진 흰 종이 인형 사슬 (가운데 빈자리)",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "cl",
+          "cr",
+          "sc"
+        ],
+        "description_ko": "이음새를 자른 가위",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "cl",
+          "cr",
+          "sc",
+          "dc",
+          "link"
+        ],
+        "description_ko": "사슬에서 나와 제 색을 얻은 인형 하나",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10050,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "무리 속 한 사람, 개인!!!",
+    "anchor_group_id": "dc"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "individual",
+    "spelling_chunks": [
+      "in",
+      "indivi",
+      "individual"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/individual/individual.master.svg",
+    "motionRecipePath": "motion_recipes/individual.motion.json",
+    "audioSpecPath": "assets/audio_tts/individual/individual.full.mp3",
+    "assetStatus": "generated"
+  }
+}

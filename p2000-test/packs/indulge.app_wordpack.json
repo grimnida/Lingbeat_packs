@@ -1,0 +1,162 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.indulge.core.v1",
+  "word": "indulge",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "탐닉하다",
+    "accepted_meanings_ko": [
+      "탐닉하다",
+      "빠지다",
+      "마음껏 즐기다",
+      "실컷 하다",
+      "흠뻑 빠지다"
+    ],
+    "excluded_meanings_ko": [
+      "먹다",
+      "즐기다",
+      "게걸스럽게 먹다",
+      "갈망하다",
+      "쉬다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ɪnˈdʌldʒ",
+    "full_audio_asset_id": "assets/audio_tts/indulge/indulge.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ɪn",
+        "cumulative_spelling": "in",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ɪnˈdʌl",
+        "cumulative_spelling": "indul",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ɪnˈdʌldʒ",
+        "cumulative_spelling": "indulge",
+        "audio_asset_id": "assets/audio_tts/indulge/indulge.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/indulge/indulge.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "거실 바닥을 소파 높이만 한 아주 큰 초콜릿 케이크가 가득 채움, 윗면 크림과 딸기 · 노랑 후드 사람이 숟가락을 들고 가장자리에 섬 → 숟가락으로 한 입 떠 먹고 눈을 감음 → 케이크 속으로 풍덩 뛰어들어 어깨까지 잠김 → 크림 속에 둥둥 뜬 채 숟가락으로 계속 떠먹음, 눈 감은 황홀한 얼굴 (화면이 다가감) → 숟가락 든 손 핑크 → 초록 화살표 + \"탐닉하다\" → 케이크 전체 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "거실",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "거실",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "cake",
+          "person",
+          "link"
+        ],
+        "description_ko": "거실만 한 케이크 속에 어깨까지 잠겨 떠먹는 사람",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12700,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "케이크에 푹 탐닉하다!!!",
+    "anchor_group_id": "cake"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "indulge",
+    "spelling_chunks": [
+      "in",
+      "indul",
+      "indulge"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/indulge/indulge.master.svg",
+    "motionRecipePath": "motion_recipes/indulge.motion.json",
+    "audioSpecPath": "assets/audio_tts/indulge/indulge.full.mp3",
+    "assetStatus": "generated"
+  }
+}

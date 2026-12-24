@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.official.core.v1",
+  "word": "official",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "공식적인",
+    "accepted_meanings_ko": [
+      "공식적인",
+      "공식의",
+      "정식의",
+      "공인된",
+      "본부가 낸"
+    ],
+    "excluded_meanings_ko": [
+      "유명한",
+      "격식을 차린",
+      "진짜의",
+      "특별한",
+      "공공의"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "əˈfɪʃəl",
+    "full_audio_asset_id": "assets/audio_tts/official/official.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ə",
+        "cumulative_spelling": "o",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "əˈfɪ",
+        "cumulative_spelling": "offi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "əˈfɪʃəl",
+        "cumulative_spelling": "official",
+        "audio_asset_id": "assets/audio_tts/official/official.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/official/official.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 축제 거리: 왼쪽 노점에 무늬가 제각각인 티셔츠 · 오른쪽에 주황 원 남색 별 문장 깃발의 축제 본부 천막 → 별 문장 조끼의 진행 요원이 접힌 흰 티셔츠를 건넴 → 내 두 손이 티셔츠를 펼치니 가슴에 같은 별 문장 → 화면이 깃발 문장까지 올라가 두 문장이 한 화면 (흰 집중선) → 티셔츠 핑크 윤곽 + 문장 ↔ 깃발 문장 초록 막대 + \"공식적인\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "stall"
+        ],
+        "description_ko": "축제 거리의 노점과 본부 천막",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "stall",
+          "staff"
+        ],
+        "description_ko": "티셔츠를 건네는 진행 요원",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "stall",
+          "staff",
+          "tent",
+          "shirt",
+          "link"
+        ],
+        "description_ko": "본부 깃발과 같은 별 문장 티셔츠",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12800,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "본부가 낸 공식 티셔츠!!!",
+    "anchor_group_id": "shirt"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "official",
+    "spelling_chunks": [
+      "o",
+      "offi",
+      "official"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/official/official.master.svg",
+    "motionRecipePath": "motion_recipes/official.motion.json",
+    "audioSpecPath": "assets/audio_tts/official/official.full.mp3",
+    "assetStatus": "generated"
+  }
+}

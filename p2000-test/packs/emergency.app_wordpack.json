@@ -1,0 +1,196 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.emergency.core.v1",
+  "word": "emergency",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "비상 사태",
+    "accepted_meanings_ko": [
+      "비상 사태",
+      "비상",
+      "응급",
+      "위급 상황",
+      "긴급 사태",
+      "응급 상황"
+    ],
+    "excluded_meanings_ko": [
+      "사고",
+      "경보",
+      "위험",
+      "홍수",
+      "공황"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ɪˈmɜːrdʒənsi",
+    "full_audio_asset_id": "assets/audio_tts/emergency/emergency.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ɪ",
+        "cumulative_spelling": "e",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ɪˈmɜːr",
+        "cumulative_spelling": "emer",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ɪˈmɜːrdʒənsi",
+        "cumulative_spelling": "emergency",
+        "audio_asset_id": "assets/audio_tts/emergency/emergency.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/emergency/emergency.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "비행기 객실 · 승객들이 졸거나 책을 봄 · 창 밖 흰 구름 → 기체가 쿵 크게 흔들리고 천장 등이 빨갛게 → 천장 칸이 열리며 노란 산소마스크가 좌석마다 → 수십 개로 쏟아져 통로까지 가득 · 승객 모두 고개를 들고 손을 뻗음 (주황 톱니 · 확대) → 빨간 등이 깜빡이고 승객들이 마스크를 얼굴에 대고 굳음 → 쏟아진 마스크와 마스크를 쥔 승객들 초록 윤곽 + \"비상 사태\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "cabin"
+        ],
+        "description_ko": "조용한 비행기 객실",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "cabin",
+          "pass"
+        ],
+        "description_ko": "마스크를 얼굴에 댄 승객들",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "cabin",
+          "pass",
+          "mk0",
+          "mk1",
+          "mk2",
+          "mk3",
+          "mk4",
+          "mk5",
+          "mk6",
+          "mk7",
+          "mk8",
+          "mk9",
+          "mk10",
+          "mk11",
+          "mk12",
+          "mk13",
+          "mk14",
+          "mk15",
+          "mk16",
+          "mk17",
+          "mk18",
+          "mk19",
+          "mk20",
+          "mk21",
+          "mk22",
+          "mk23",
+          "mk24",
+          "mk25",
+          "mk26",
+          "mk27",
+          "mk28",
+          "mk29",
+          "link"
+        ],
+        "description_ko": "천장에서 쏟아진 산소마스크 숲 — 비상 사태",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11250,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "마스크가 쏟아진 비상 사태!!!",
+    "anchor_group_id": "pass"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "emergency",
+    "spelling_chunks": [
+      "e",
+      "emer",
+      "emergency"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/emergency/emergency.master.svg",
+    "motionRecipePath": "motion_recipes/emergency.motion.json",
+    "audioSpecPath": "assets/audio_tts/emergency/emergency.full.mp3",
+    "assetStatus": "generated"
+  }
+}

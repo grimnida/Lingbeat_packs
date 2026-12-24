@@ -1,0 +1,184 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.violate.core.v1",
+  "word": "violate",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "위반하다",
+    "accepted_meanings_ko": [
+      "위반하다",
+      "어기다",
+      "침해하다",
+      "깨다",
+      "규칙을 어기다"
+    ],
+    "excluded_meanings_ko": [
+      "무시하다",
+      "방해하다",
+      "건너다",
+      "침입하다",
+      "피하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈvaɪəleɪt",
+    "full_audio_asset_id": "assets/audio_tts/violate/violate.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈvaɪ",
+        "cumulative_spelling": "vi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈvaɪə",
+        "cumulative_spelling": "vio",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈvaɪəleɪt",
+        "cumulative_spelling": "violate",
+        "audio_asset_id": "assets/audio_tts/violate/violate.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/violate/violate.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "옆에서 본 학교 매점 앞: 교복 학생 다섯이 한 줄로 서 있고, 통로 입구 공중에 한 줄로 선 사람 셋이 그려진 투명 유리판이 떠서 길을 막음 → 빨간 후드 학생이 와서 유리판과 줄 맨 뒤를 번갈아 봄 → 줄 뒤로 가지 않고 유리판을 몸으로 밀며 걸어 들어감 → 유리판에 금이 퍼지다 와장창 깨져 조각들이 바닥에 흩어지고 학생은 맨 앞에 섬 (화면이 다가감) → 학생 핑크 → 초록 화살표 + \"위반하다\" → 깨진 유리판 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "kiosk",
+          "q0",
+          "q1",
+          "q2",
+          "q3",
+          "q4"
+        ],
+        "description_ko": "매점 앞에 한 줄로 선 학생들",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "kiosk",
+          "q0",
+          "q1",
+          "q2",
+          "q3",
+          "q4",
+          "glass"
+        ],
+        "description_ko": "통로를 막은 유리 규칙판",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "kiosk",
+          "q0",
+          "q1",
+          "q2",
+          "q3",
+          "q4",
+          "sh0",
+          "sh1",
+          "sh2",
+          "sh3",
+          "hood",
+          "link"
+        ],
+        "description_ko": "깨져 흩어진 규칙판과 맨 앞에 선 후드 학생",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13800,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "줄 서기 규칙을 위반했어!!!",
+    "anchor_group_id": "sh1"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "violate",
+    "spelling_chunks": [
+      "vi",
+      "vio",
+      "violate"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/violate/violate.master.svg",
+    "motionRecipePath": "motion_recipes/violate.motion.json",
+    "audioSpecPath": "assets/audio_tts/violate/violate.full.mp3",
+    "assetStatus": "generated"
+  }
+}

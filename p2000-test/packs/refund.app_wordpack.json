@@ -1,0 +1,174 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.refund.core.v1",
+  "word": "refund",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "환불",
+    "accepted_meanings_ko": [
+      "환불",
+      "환불금",
+      "돌려받은 돈",
+      "환급",
+      "환불하다"
+    ],
+    "excluded_meanings_ko": [
+      "교환",
+      "지불",
+      "영수증",
+      "할인",
+      "거스름돈"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈriːfʌnd",
+    "full_audio_asset_id": "assets/audio_tts/refund/refund.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈriː",
+        "cumulative_spelling": "re",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈriːf",
+        "cumulative_spelling": "ref",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈriːfʌnd",
+        "cumulative_spelling": "refund",
+        "audio_asset_id": "assets/audio_tts/refund/refund.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/refund/refund.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 옷가게 계산대 · 내 손이 가격표가 그대로 달린 접힌 청바지와 영수증을 계산대에 올림 → 점원이 바지를 받아 뒤 선반 봉투 속에 넣음 → 금전등록기 서랍이 찰칵 열림 → 점원 손이 지폐 두 장을 계산대 위로 천천히 밀어 위로 편 내 손바닥에 내려앉음 · 계산대 위엔 바지 없음 (화면이 내 손으로 다가감 · 흰 집중선) → 내 손 위 지폐 초록 윤곽 + \"환불\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "shelf",
+          "reg_o",
+          "receipt"
+        ],
+        "description_ko": "선반 봉투 속 바지 · 열린 금전등록기",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "shelf",
+          "reg_o",
+          "receipt",
+          "clerk_p",
+          "palm"
+        ],
+        "description_ko": "지폐를 민 점원 · 내 손바닥",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "shelf",
+          "reg_o",
+          "receipt",
+          "clerk_p",
+          "palm",
+          "bills",
+          "link"
+        ],
+        "description_ko": "내 손바닥 위로 돌아온 지폐 두 장 — 환불",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11350,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "돈을 돌려받는 환불!!!",
+    "anchor_group_id": "bills"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "refund",
+    "spelling_chunks": [
+      "re",
+      "ref",
+      "refund"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/refund/refund.master.svg",
+    "motionRecipePath": "motion_recipes/refund.motion.json",
+    "audioSpecPath": "assets/audio_tts/refund/refund.full.mp3",
+    "assetStatus": "generated"
+  }
+}

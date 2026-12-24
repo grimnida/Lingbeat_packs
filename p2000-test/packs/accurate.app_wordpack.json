@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.accurate.core.v1",
+  "word": "accurate",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "정확한",
+    "accepted_meanings_ko": [
+      "정확한",
+      "정밀한",
+      "틀림없는",
+      "올바른",
+      "딱 맞는"
+    ],
+    "excluded_meanings_ko": [
+      "비슷한",
+      "분명한",
+      "같은",
+      "명백한",
+      "완전한"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈækjərət",
+    "full_audio_asset_id": "assets/audio_tts/accurate/accurate.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈæk",
+        "cumulative_spelling": "ac",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈækjə",
+        "cumulative_spelling": "accu",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈækjərət",
+        "cumulative_spelling": "accurate",
+        "audio_asset_id": "assets/audio_tts/accurate/accurate.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/accurate/accurate.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 골목: 내 손의 폰 지도에 빨간 도착 핀 · 앞에 꽃집 · 빵집 · 문구점 → 걸으며 가게가 가까워짐 → 멈춰 폰을 들어 카메라로 빵집 문을 비춤 → 화면 속 핀 끝이 문 손잡이 바로 앞에 한 치도 어긋나지 않고 꽂힘 (흰 집중선) → 핀 표시 + 핀 끝 ↔ 문 앞 막대 + \"정확한\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "shop"
+        ],
+        "description_ko": "골목의 가게 셋",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "shop",
+          "phone"
+        ],
+        "description_ko": "카메라로 문을 비춘 폰",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "shop",
+          "phone",
+          "pin",
+          "link"
+        ],
+        "description_ko": "문 손잡이 앞에 딱 꽂힌 핀 — 정확한",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12000,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "딱 맞는 정확한 핀!!!",
+    "anchor_group_id": "pin"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "accurate",
+    "spelling_chunks": [
+      "ac",
+      "accu",
+      "accurate"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/accurate/accurate.master.svg",
+    "motionRecipePath": "motion_recipes/accurate.motion.json",
+    "audioSpecPath": "assets/audio_tts/accurate/accurate.full.mp3",
+    "assetStatus": "generated"
+  }
+}

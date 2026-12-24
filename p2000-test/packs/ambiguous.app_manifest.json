@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.ambiguous.core.v1",
+  "word": "ambiguous",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "ambiguous.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/ambiguous.motion.json",
+    "fallback_svg_path": "assets/images/ambiguous/ambiguous.master.svg",
+    "artboard": "ambiguous",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/ambiguous/ambiguous.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/ambiguous/ambiguous.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/ambiguous/ambiguous.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/ambiguous/ambiguous.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "ambiguous.app_wordpack.json",
+      "bytes": 4952,
+      "sha256": "fac76846dced0d4c28d53995f8c42bcdeeeeb9b7664f99a11ed36b89cd2fcca1"
+    }
+  ]
+}

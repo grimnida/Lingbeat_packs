@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.strike.core.v1",
+  "word": "strike",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "치다",
+    "accepted_meanings_ko": [
+      "치다",
+      "때리다",
+      "부딪치다",
+      "세게 치다",
+      "두드리다"
+    ],
+    "excluded_meanings_ko": [
+      "망치질하다",
+      "울리다",
+      "떨어지다",
+      "밀다",
+      "깨다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "straɪk",
+    "full_audio_asset_id": "assets/audio_tts/strike/strike.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "str",
+        "cumulative_spelling": "str",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "straɪ",
+        "cumulative_spelling": "stri",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "straɪk",
+        "cumulative_spelling": "strike",
+        "audio_asset_id": "assets/audio_tts/strike/strike.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/strike/strike.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "언덕 위 나무 틀에 큰 청동 종이 매달려 있음, 흐린 하늘 → 하늘에서 수박만 한 물방울 하나가 곧게 떨어져 옴 → 종 윗면을 쾅, 물방울이 사방으로 튀고 종이 크게 흔들리며 소리 물결 세 겹 → 종이 좌우로 크게 세 번 흔들림 (화면이 다가감) → 튄 물방울 핑크 → 초록 화살표 + \"치다\" → 종 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "hill",
+          "frame"
+        ],
+        "description_ko": "언덕 위 나무 틀",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "hill",
+          "frame",
+          "waves"
+        ],
+        "description_ko": "퍼지는 소리 물결",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "hill",
+          "frame",
+          "waves",
+          "bellg",
+          "link"
+        ],
+        "description_ko": "물방울에 맞아 흔들린 청동 종",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13100,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "물방울이 종을 치다!!!",
+    "anchor_group_id": "bellg"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "strike",
+    "spelling_chunks": [
+      "str",
+      "stri",
+      "strike"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/strike/strike.master.svg",
+    "motionRecipePath": "motion_recipes/strike.motion.json",
+    "audioSpecPath": "assets/audio_tts/strike/strike.full.mp3",
+    "assetStatus": "generated"
+  }
+}

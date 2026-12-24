@@ -1,0 +1,175 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.subconscious.core.v1",
+  "word": "subconscious",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "잠재의식의",
+    "accepted_meanings_ko": [
+      "잠재의식의",
+      "잠재의식적인",
+      "의식 아래의",
+      "무의식 중의",
+      "잠재의식"
+    ],
+    "excluded_meanings_ko": [
+      "의식적인",
+      "졸린",
+      "지하의",
+      "꿈의",
+      "부지런한"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˌsʌbˈkɑːnʃəs",
+    "full_audio_asset_id": "assets/audio_tts/subconscious/subconscious.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "sʌb",
+        "cumulative_spelling": "sub",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˌsʌbˈkɑːn",
+        "cumulative_spelling": "subcon",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˌsʌbˈkɑːnʃəs",
+        "cumulative_spelling": "subconscious",
+        "audio_asset_id": "assets/audio_tts/subconscious/subconscious.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/subconscious/subconscious.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "공원길, 하늘색 티 소년이 자전거를 타며 하품함 → 눈이 스르르 감김 → 머릿속이 2층 집으로 펼쳐짐: 위층 작은 방에서 작은 주인이 흔들의자에 앉아 꾸벅 졸고, 아래 지하실 큰 방에서는 작은 일꾼 다섯이 도르래 줄을 번갈아 당김 → 자전거가 길 위의 돌을 비켜 계속 나아감 → 모두 멈춤 (화면이 지하실로 다가감) → 지하실에 핑크 윤곽 → 지하실에서 핸들 쥔 손으로 초록 막대 + \"잠재의식의\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "stone"
+        ],
+        "description_ko": "공원길과 돌",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "stone",
+          "boy",
+          "house",
+          "owner"
+        ],
+        "description_ko": "눈 감고 자전거 타는 소년과 머릿속 2층 집, 위층에서 조는 주인",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "stone",
+          "boy",
+          "house",
+          "owner",
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "ropes",
+          "link"
+        ],
+        "description_ko": "지하실에서 줄을 당기는 일꾼 다섯",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11600,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "위층은 졸아도 아래층이 몸을 움직이는, 잠재의식의!!!",
+    "anchor_group_id": "basement"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "subconscious",
+    "spelling_chunks": [
+      "sub",
+      "subcon",
+      "subconscious"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/subconscious/subconscious.master.svg",
+    "motionRecipePath": "motion_recipes/subconscious.motion.json",
+    "audioSpecPath": "assets/audio_tts/subconscious/subconscious.full.mp3",
+    "assetStatus": "generated"
+  }
+}

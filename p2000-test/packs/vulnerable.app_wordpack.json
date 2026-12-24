@@ -1,0 +1,182 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.vulnerable.core.v1",
+  "word": "vulnerable",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "취약한",
+    "accepted_meanings_ko": [
+      "취약한",
+      "연약한",
+      "상처받기 쉬운",
+      "무방비의",
+      "다치기 쉬운"
+    ],
+    "excluded_meanings_ko": [
+      "위험한",
+      "약한",
+      "파괴된",
+      "일시적인",
+      "부주의한"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈvʌlnərəbəl",
+    "full_audio_asset_id": "assets/audio_tts/vulnerable/vulnerable.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈvʌl",
+        "cumulative_spelling": "vul",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈvʌlnərə",
+        "cumulative_spelling": "vulnera",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈvʌlnərəbəl",
+        "cumulative_spelling": "vulnerable",
+        "audio_asset_id": "assets/audio_tts/vulnerable/vulnerable.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/vulnerable/vulnerable.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "마당 빨랫줄: 거북이 제 등딱지를 줄에 널고 맨몸으로 풀밭에 엎드림 → 얼음 알이 떨어져 양철 물뿌리개에 깡 튕김 → 거북이 올려다보고 움츠리지만 맨 등이 그대로 드러남 · 알이 옆 흙에 박히고 · 줄의 등딱지에는 통 튕겨 나가고 · 다음 알이 등을 스쳐 붉은 자국 → 굵은 알이 맨 등 바로 위에 멈춤 (주황 톱니) → 등딱지와 맨몸 거북이 한 화면 · 다리를 뻗지만 닿지 않음 → 맨몸 거북 핑크 윤곽 + 아래 초록 막대 + \"취약한\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "line",
+          "shell",
+          "can"
+        ],
+        "description_ko": "빨랫줄에 걸린 등딱지와 마당",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "line",
+          "shell",
+          "can",
+          "h1",
+          "h2",
+          "h3",
+          "h4",
+          "h5"
+        ],
+        "description_ko": "떨어지는 얼음 알",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "line",
+          "shell",
+          "can",
+          "h1",
+          "h2",
+          "h3",
+          "h4",
+          "h5",
+          "tu",
+          "mark",
+          "big",
+          "link"
+        ],
+        "description_ko": "막아 줄 등딱지 없이 드러난 맨몸 거북",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12400,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "등딱지 없이 우박 앞에 취약한 거북!!!",
+    "anchor_group_id": "tu"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "vulnerable",
+    "spelling_chunks": [
+      "vul",
+      "vulnera",
+      "vulnerable"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/vulnerable/vulnerable.master.svg",
+    "motionRecipePath": "motion_recipes/vulnerable.motion.json",
+    "audioSpecPath": "assets/audio_tts/vulnerable/vulnerable.full.mp3",
+    "assetStatus": "generated"
+  }
+}

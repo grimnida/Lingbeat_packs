@@ -1,0 +1,173 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.obscure.core.v1",
+  "word": "obscure",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "모호한",
+    "accepted_meanings_ko": [
+      "모호한",
+      "애매한",
+      "불분명한",
+      "분명하지 않은",
+      "알기 어려운",
+      "무명의"
+    ],
+    "excluded_meanings_ko": [
+      "분명한",
+      "흐릿한",
+      "어려운",
+      "보이지 않는",
+      "아주 작은"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "əbˈskjʊr",
+    "full_audio_asset_id": "assets/audio_tts/obscure/obscure.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "əb",
+        "cumulative_spelling": "ob",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "əbˈskjʊ",
+        "cumulative_spelling": "obscu",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "əbˈskjʊr",
+        "cumulative_spelling": "obscure",
+        "audio_asset_id": "assets/audio_tts/obscure/obscure.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/obscure/obscure.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "도서관 책상, 아이가 펼친 큰 책에서 사과 · 집 · 물고기가 또렷한 모양으로 일어서는데 한 자리만 회보라 안개 덩이가 피어오름 → 아이가 가리키다 안개 앞에서 찡그림 → 손전등을 비춰도 모양이 없음 → 두 손으로 움켜쥐자 안개가 손가락 사이로 빠져나가 다시 책 위에 뭉침, 또 움켜쥐어도 또 빠져나감 (화면이 다가감 · 흰 집중선) → 아이가 턱을 굄 → 안개 덩이 핑크 + 아래 막대 + \"모호한\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "kid",
+          "desk",
+          "book"
+        ],
+        "description_ko": "책상 · 펼친 큰 책 · 아이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "kid",
+          "desk",
+          "book",
+          "shapes"
+        ],
+        "description_ko": "책에서 일어선 또렷한 모양들 (사과 · 집 · 물고기)",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "kid",
+          "desk",
+          "book",
+          "shapes",
+          "fog",
+          "link"
+        ],
+        "description_ko": "아무 모양도 되지 않는 안개 덩이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 15600,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "아무리 잡아도 모양이 없어, 모호한!!!",
+    "anchor_group_id": "fog"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "obscure",
+    "spelling_chunks": [
+      "ob",
+      "obscu",
+      "obscure"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/obscure/obscure.master.svg",
+    "motionRecipePath": "motion_recipes/obscure.motion.json",
+    "audioSpecPath": "assets/audio_tts/obscure/obscure.full.mp3",
+    "assetStatus": "generated"
+  }
+}

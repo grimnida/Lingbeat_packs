@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.differ.core.v1",
+  "word": "differ",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "다르다",
+    "accepted_meanings_ko": [
+      "다르다",
+      "서로 다르다",
+      "차이가 있다",
+      "같지 않다",
+      "달라지다"
+    ],
+    "excluded_meanings_ko": [
+      "비교하다",
+      "바꾸다",
+      "어울리다",
+      "나누다",
+      "떼어 놓다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈdɪfər",
+    "full_audio_asset_id": "assets/audio_tts/differ/differ.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈdɪf",
+        "cumulative_spelling": "dif",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈdɪfə",
+        "cumulative_spelling": "diffe",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈdɪfər",
+        "cumulative_spelling": "differ",
+        "audio_asset_id": "assets/audio_tts/differ/differ.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/differ/differ.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "욕실 거울 앞: 노란 티셔츠 소녀가 뒤에서 비스듬히 보이고 거울 속에도 똑같은 옷 · 머리의 소녀 → 소녀가 손을 어깨 높이로 들어 손바닥을 펴 흔듦 → 거울 속 손은 손바닥 대신 엄지를 척 세우고 고개도 반대로 살짝 기울임, 표정은 둘 다 차분 (화면이 두 손짓으로 다가감) → 거울 속 소녀 핑크 → 거울 밖 소녀까지 초록 막대 + \"다르다\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "mirror",
+          "sink"
+        ],
+        "description_ko": "욕실 거울과 세면대",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "mirror",
+          "sink",
+          "rg"
+        ],
+        "description_ko": "손바닥을 펴 흔드는 소녀",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "mirror",
+          "sink",
+          "rg",
+          "mg",
+          "link"
+        ],
+        "description_ko": "엄지를 세운 거울 속 소녀",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12600,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "거울 속 나와 다르다!!!",
+    "anchor_group_id": "mg"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "differ",
+    "spelling_chunks": [
+      "dif",
+      "diffe",
+      "differ"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/differ/differ.master.svg",
+    "motionRecipePath": "motion_recipes/differ.motion.json",
+    "audioSpecPath": "assets/audio_tts/differ/differ.full.mp3",
+    "assetStatus": "generated"
+  }
+}

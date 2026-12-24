@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.vapor.core.v1",
+  "word": "vapor",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "수증기",
+    "accepted_meanings_ko": [
+      "수증기",
+      "증기",
+      "김",
+      "기체 상태의 물"
+    ],
+    "excluded_meanings_ko": [
+      "연기",
+      "안개",
+      "구름",
+      "거품",
+      "먼지"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈveɪpər",
+    "full_audio_asset_id": "assets/audio_tts/vapor/vapor.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈveɪ",
+        "cumulative_spelling": "va",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈveɪp",
+        "cumulative_spelling": "vap",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈveɪpər",
+        "cumulative_spelling": "vapor",
+        "audio_asset_id": "assets/audio_tts/vapor/vapor.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/vapor/vapor.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "작은 욕실: 빈 흰 욕조 · 하늘색 타일 벽의 맑은 거울 · 은색 수도꼭지 → 수도꼭지에서 뜨거운 물이 콸콸 쏟아져 욕조에 차오름 → 물 표면에서 흰 김이 가닥가닥 피어올라 굵은 기둥이 되어 욕실 위를 채움 (수면 위 김으로 화면이 다가감 · 욕실 회색) → 김이 거울에 닿아 거울이 뿌옇게 · 물방울 한 줄이 흘러내림 → 물 위로 피어오른 흰 김 덩어리에 초록 윤곽 + \"수증기\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "mir_c",
+          "faucet"
+        ],
+        "description_ko": "욕실 타일 벽 · 거울 · 수도꼭지",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "mir_c",
+          "faucet",
+          "tub_f",
+          "mir_f",
+          "drip"
+        ],
+        "description_ko": "물이 찬 욕조 · 뿌연 거울",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "mir_c",
+          "faucet",
+          "tub_f",
+          "mir_f",
+          "drip",
+          "steam",
+          "link"
+        ],
+        "description_ko": "물 위로 피어오른 흰 김 — 수증기",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10650,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "물 위로 오르는 수증기!!!",
+    "anchor_group_id": "steam"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "vapor",
+    "spelling_chunks": [
+      "va",
+      "vap",
+      "vapor"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/vapor/vapor.master.svg",
+    "motionRecipePath": "motion_recipes/vapor.motion.json",
+    "audioSpecPath": "assets/audio_tts/vapor/vapor.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.bother.core.v1",
+  "word": "bother",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "괴롭히다",
+    "accepted_meanings_ko": [
+      "괴롭히다",
+      "귀찮게 하다",
+      "성가시게 하다",
+      "방해하다",
+      "신경 쓰이게 하다"
+    ],
+    "excluded_meanings_ko": [
+      "위로하다",
+      "깨우다",
+      "놀다",
+      "겁주다",
+      "따라가다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈbɑːðər",
+    "full_audio_asset_id": "assets/audio_tts/bother/bother.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈbɑː",
+        "cumulative_spelling": "bo",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈbɑːð",
+        "cumulative_spelling": "both",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈbɑːðər",
+        "cumulative_spelling": "bother",
+        "audio_asset_id": "assets/audio_tts/bother/bother.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/bother/bother.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "어두운 침실: 연노랑 잠옷 아이가 하늘색 이불을 덮고 잠듦 · 베개 옆에 작은 모기 → 모기가 아이 귀 옆을 맴돌고 날갯소리가 굵은 노랑 지그재그 줄이 되어 아이 머리를 한 바퀴 · 두 바퀴 · 세 바퀴 감음 → 아이 눈이 꿈틀 → 이불을 머리끝까지 당김 → 아이가 벌떡 일어나 앉아 두 손으로 귀를 막음 (화면이 다가감) → 찡그린 아이 · 머리에 감긴 줄 · 모기는 코앞에서 계속 맴돎 (물지 않음) → 모기 핑크 → 초록 화살표 + \"괴롭히다\" → 아이 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bed"
+        ],
+        "description_ko": "침실 침대",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bed",
+          "kid"
+        ],
+        "description_ko": "귀를 막고 앉은 아이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "bed",
+          "kid",
+          "zz",
+          "mosq",
+          "link"
+        ],
+        "description_ko": "아이 머리를 감은 노랑 지그재그 줄과 모기",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12900,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "모기가 잠을 괴롭혔어!!!",
+    "anchor_group_id": "mosq"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "bother",
+    "spelling_chunks": [
+      "bo",
+      "both",
+      "bother"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/bother/bother.master.svg",
+    "motionRecipePath": "motion_recipes/bother.motion.json",
+    "audioSpecPath": "assets/audio_tts/bother/bother.full.mp3",
+    "assetStatus": "generated"
+  }
+}

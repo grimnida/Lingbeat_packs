@@ -1,0 +1,165 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.deprive.core.v1",
+  "word": "deprive",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "빼앗다",
+    "accepted_meanings_ko": [
+      "빼앗다",
+      "박탈하다",
+      "앗아가다",
+      "빼앗아 가다",
+      "못 가지게 하다"
+    ],
+    "excluded_meanings_ko": [
+      "흡수하다",
+      "훔치다",
+      "시들다",
+      "제거하다",
+      "물을 빼다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "dɪˈpraɪv",
+    "full_audio_asset_id": "assets/audio_tts/deprive/deprive.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "dɪ",
+        "cumulative_spelling": "de",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "dɪˈpraɪ",
+        "cumulative_spelling": "depri",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "dɪˈpraɪv",
+        "cumulative_spelling": "deprive",
+        "audio_asset_id": "assets/audio_tts/deprive/deprive.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/deprive/deprive.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "언덕 땅을 반으로 자른 단면: 땅 위에 싱싱한 노란 들꽃 한 포기 · 옆에 큰 나무 밑동 · 들꽃 뿌리 둘레 흙에 파란 물기 → 큰 나무의 굵은 뿌리 끝이 땅속에서 쭉 뻗어 와 물기에 닿음 → 파란 물기가 뿌리 속을 타고 나무 쪽으로 빨려 감 · 들꽃 밑 흙이 마른 회갈색으로 갈라짐 → 마지막 물방울이 빠져나가자 들꽃 고개가 툭 꺾임 (화면이 다가감) → 나무 뿌리 핑크 → 초록 화살표 + \"빼앗다\" → 시든 들꽃과 마른 흙 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "땅 단면",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "tree"
+        ],
+        "description_ko": "큰 나무 밑동과 뿌리",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "tree",
+          "soil",
+          "flower",
+          "root",
+          "link"
+        ],
+        "description_ko": "물을 빼앗겨 갈라진 흙과 시든 들꽃",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13100,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "나무가 들꽃의 물을 빼앗다!!!",
+    "anchor_group_id": "flower"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "deprive",
+    "spelling_chunks": [
+      "de",
+      "depri",
+      "deprive"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/deprive/deprive.master.svg",
+    "motionRecipePath": "motion_recipes/deprive.motion.json",
+    "audioSpecPath": "assets/audio_tts/deprive/deprive.full.mp3",
+    "assetStatus": "generated"
+  }
+}

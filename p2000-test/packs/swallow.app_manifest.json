@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.swallow.core.v1",
+  "word": "swallow",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "swallow.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/swallow.motion.json",
+    "fallback_svg_path": "assets/images/swallow/swallow.master.svg",
+    "artboard": "swallow",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/swallow/swallow.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/swallow/swallow.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/swallow/swallow.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/swallow/swallow.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "swallow.app_wordpack.json",
+      "bytes": 4651,
+      "sha256": "bba37851174b3bc27e2e3f16263a7f7ea123df73c20d6d03b4a3600c9509bf8e"
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.catastrophe.core.v1",
+  "word": "catastrophe",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "재해",
+    "accepted_meanings_ko": [
+      "재해",
+      "참사",
+      "재난",
+      "대재앙",
+      "큰 재난",
+      "대참사"
+    ],
+    "excluded_meanings_ko": [
+      "홍수",
+      "피해",
+      "사고",
+      "폭풍",
+      "위기"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "kəˈtæstrəfi",
+    "full_audio_asset_id": "assets/audio_tts/catastrophe/catastrophe.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "kə",
+        "cumulative_spelling": "ca",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "kəˈtæs",
+        "cumulative_spelling": "catas",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "kəˈtæstrəfi",
+        "cumulative_spelling": "catastrophe",
+        "audio_asset_id": "assets/audio_tts/catastrophe/catastrophe.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/catastrophe/catastrophe.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "언덕에서 내려다본 평온한 농사 마을 (붉은 지붕 집 · 노란 논 · 개울 위 나무다리 · 나무) → 소용돌이 먹구름이 마을보다 넓게 덮고 굵은 비 → 흙탕물이 왼쪽부터 번져 다리가 끊기고 논이 잠기고 집은 지붕만 · 나무가 쓰러짐 → 마을 전체가 한눈에 (주황 톱니) → 구름이 걷히고 망가진 마을이 그대로 → 망가진 범위 전체 초록 윤곽 + \"재해\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "마을 언덕",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "rvl"
+        ],
+        "description_ko": "왼쪽부터 물에 잠긴 마을",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "rvl",
+          "rvm",
+          "rvr",
+          "link"
+        ],
+        "description_ko": "끝에서 끝까지 망가진 마을 전체",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11450,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "마을을 덮친 재해!!!",
+    "anchor_group_id": "rvm"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "catastrophe",
+    "spelling_chunks": [
+      "ca",
+      "catas",
+      "catastrophe"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/catastrophe/catastrophe.master.svg",
+    "motionRecipePath": "motion_recipes/catastrophe.motion.json",
+    "audioSpecPath": "assets/audio_tts/catastrophe/catastrophe.full.mp3",
+    "assetStatus": "generated"
+  }
+}

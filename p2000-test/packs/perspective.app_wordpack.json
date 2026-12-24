@@ -1,0 +1,175 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.perspective.core.v1",
+  "word": "perspective",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "관점",
+    "accepted_meanings_ko": [
+      "관점",
+      "시각",
+      "시점",
+      "보는 자리",
+      "견해",
+      "관점에서"
+    ],
+    "excluded_meanings_ko": [
+      "보기",
+      "의견",
+      "각도",
+      "위치",
+      "통찰"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "pərˈspektɪv",
+    "full_audio_asset_id": "assets/audio_tts/perspective/perspective.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "pər",
+        "cumulative_spelling": "per",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "pərˈspek",
+        "cumulative_spelling": "perspec",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "pərˈspektɪv",
+        "cumulative_spelling": "perspective",
+        "audio_asset_id": "assets/audio_tts/perspective/perspective.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/perspective/perspective.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 운동장 흙바닥: 내 빨간 운동화 앞에 분필로 크게 그린 숫자 그림 · 내 쪽에서는 6 · 건너편에 주황 옷 친구 → 내 눈에서 핑크 점선이 그림에 머묾 · 친구는 같은 그림을 보며 갸웃 → 내가 그림 둘레를 돌아 친구 옆 건너편에 섬 (화면도 함께 돎) · 옛 자리에 회색 발자국 → 같은 그림이 이제 9 로 보이고 내 눈에서 그림까지 시야가 펼쳐짐 (옛 자리 발자국 · 지금 자리의 나 · 가운데 그림 한 화면 · 흰 집중선) → 친구가 끄덕이며 그림을 가리킴 → 지금 자리의 나 + 부채꼴 시야 초록 윤곽 + \"관점\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "patch",
+          "fig"
+        ],
+        "description_ko": "흙바닥의 분필 숫자 그림",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "patch",
+          "fig",
+          "pr_l",
+          "pr_r",
+          "fr_n"
+        ],
+        "description_ko": "옛 자리 발자국과 끄덕이는 친구",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "patch",
+          "fig",
+          "pr_l",
+          "pr_r",
+          "fr_n",
+          "me",
+          "fan",
+          "link"
+        ],
+        "description_ko": "자리를 옮긴 나와 내 시야 — 같은 그림이 달리 보이는 관점",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11450,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "자리를 바꾸면 달라지는 관점!!!",
+    "anchor_group_id": "me"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "perspective",
+    "spelling_chunks": [
+      "per",
+      "perspec",
+      "perspective"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/perspective/perspective.master.svg",
+    "motionRecipePath": "motion_recipes/perspective.motion.json",
+    "audioSpecPath": "assets/audio_tts/perspective/perspective.full.mp3",
+    "assetStatus": "generated"
+  }
+}

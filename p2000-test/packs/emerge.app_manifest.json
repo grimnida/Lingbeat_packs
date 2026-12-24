@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.emerge.core.v1",
+  "word": "emerge",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "emerge.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/emerge.motion.json",
+    "fallback_svg_path": "assets/images/emerge/emerge.master.svg",
+    "artboard": "emerge",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/emerge/emerge.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/emerge/emerge.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/emerge/emerge.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/emerge/emerge.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "emerge.app_wordpack.json",
+      "bytes": 5140,
+      "sha256": "416e41f9246495177a8c10fed2690113df3582ede59edcd607d0277c5faa51f9"
+    }
+  ]
+}

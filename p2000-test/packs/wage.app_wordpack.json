@@ -1,0 +1,173 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.wage.core.v1",
+  "word": "wage",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "임금",
+    "accepted_meanings_ko": [
+      "임금",
+      "급여",
+      "품삯",
+      "일당",
+      "보수",
+      "노임"
+    ],
+    "excluded_meanings_ko": [
+      "저축",
+      "보상",
+      "세금",
+      "가격",
+      "보너스"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "weɪdʒ",
+    "full_audio_asset_id": "assets/audio_tts/wage/wage.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "w",
+        "cumulative_spelling": "w",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "weɪ",
+        "cumulative_spelling": "wa",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "weɪdʒ",
+        "cumulative_spelling": "wage",
+        "audio_asset_id": "assets/audio_tts/wage/wage.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/wage/wage.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "작은 공장: 남색 작업복 노동자가 작업대 옆에서 의자 다리를 사포질 (작업대 위 다듬은 의자 다리 6개 · 벽에 작은 시계) → 문 옆 카드 기계 쪽으로 가 카드를 딸깍 → 잠깐 조용 → 창구 직원 손이 갈색 돈 봉투를 노동자가 펼친 손바닥 위에 천천히 놓음 · 손이 무게로 살짝 내려감 (화면이 손바닥 위 봉투로 다가감 · 흰 집중선) → 노동자가 차분히 끄덕 → 손바닥 위 돈 봉투 초록 윤곽 + \"임금\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "wclock",
+          "tclock",
+          "bench"
+        ],
+        "description_ko": "공장 작업대 · 다듬은 의자 다리 · 카드 기계",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "wclock",
+          "tclock",
+          "bench",
+          "wp"
+        ],
+        "description_ko": "손바닥을 편 노동자",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "wclock",
+          "tclock",
+          "bench",
+          "wp",
+          "env",
+          "link"
+        ],
+        "description_ko": "손바닥 위 돈 봉투 — 일한 대가로 받는 돈 (임금)",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "일한 대가, 임금!!!",
+    "anchor_group_id": "env"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "wage",
+    "spelling_chunks": [
+      "w",
+      "wa",
+      "wage"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/wage/wage.master.svg",
+    "motionRecipePath": "motion_recipes/wage.motion.json",
+    "audioSpecPath": "assets/audio_tts/wage/wage.full.mp3",
+    "assetStatus": "generated"
+  }
+}

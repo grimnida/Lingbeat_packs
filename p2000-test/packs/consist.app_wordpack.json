@@ -1,0 +1,162 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.consist.core.v1",
+  "word": "consist",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "이루어지다",
+    "accepted_meanings_ko": [
+      "이루어지다",
+      "구성되다",
+      "~으로 이루어지다",
+      "되어 있다"
+    ],
+    "excluded_meanings_ko": [
+      "나누다",
+      "포함하다",
+      "들어 있다",
+      "꿰매다",
+      "결합하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "kənˈsɪst",
+    "full_audio_asset_id": "assets/audio_tts/consist/consist.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "kən",
+        "cumulative_spelling": "con",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "kənˈsɪs",
+        "cumulative_spelling": "consis",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "kənˈsɪst",
+        "cumulative_spelling": "consist",
+        "audio_asset_id": "assets/audio_tts/consist/consist.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/consist/consist.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "한옥 대청 방문 앞 막대에 연한 베이지 천 한 장이 걸려 있음 → 천이 저 혼자 부르르 떨며 꿰맨 선 (가로 둘 · 세로 둘) 이 드러남 → 선을 따라 아홉 조각으로 한 뼘씩 벌어지며 조각마다 서로 다른 색 · 무늬가 또렷해짐 (화면이 다가감) → 아홉 조각이 한꺼번에 착 맞붙어 다시 천 한 장 → 천 바깥 윤곽 핑크 → 초록 화살표 + \"이루어지다\" → 아홉 조각 하나하나 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "한옥 대청",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "hall"
+        ],
+        "description_ko": "대청의 방문과 가로 막대",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "hall",
+          "cloth",
+          "link"
+        ],
+        "description_ko": "아홉 조각으로 이루어진 천 한 장",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12900,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "아홉 조각으로 이루어졌어!!!",
+    "anchor_group_id": "cloth"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "consist",
+    "spelling_chunks": [
+      "con",
+      "consis",
+      "consist"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/consist/consist.master.svg",
+    "motionRecipePath": "motion_recipes/consist.motion.json",
+    "audioSpecPath": "assets/audio_tts/consist/consist.full.mp3",
+    "assetStatus": "generated"
+  }
+}

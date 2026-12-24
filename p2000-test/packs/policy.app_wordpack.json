@@ -1,0 +1,192 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.policy.core.v1",
+  "word": "policy",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "정책",
+    "accepted_meanings_ko": [
+      "정책",
+      "방침",
+      "방책",
+      "규정"
+    ],
+    "excluded_meanings_ko": [
+      "교통",
+      "표지판",
+      "투표",
+      "금지",
+      "도시"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈpɑːləsi",
+    "full_audio_asset_id": "assets/audio_tts/policy/policy.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈpɑː",
+        "cumulative_spelling": "po",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈpɑːlə",
+        "cumulative_spelling": "poli",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈpɑːləsi",
+        "cumulative_spelling": "policy",
+        "audio_asset_id": "assets/audio_tts/policy/policy.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/policy/policy.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "시청 창 안 책상 위 도시 지도 · 창밖에 신호등 여럿과 달리는 차들 → 시장 손이 큰 나무 도장을 지도 한가운데 위로 → 쾅, 자전거 그림 도장 자국 → 같은 순간 창밖 신호등이 가까운 것부터 먼 것까지 자전거 그림으로 (흰 집중선) → 차들이 멈추고 자전거들이 길로 → 지도 위 도장 자국 초록 윤곽 + \"정책\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "wall",
+          "window",
+          "map",
+          "car0",
+          "car1",
+          "car2"
+        ],
+        "description_ko": "시청 창 · 책상 위 도시 지도 · 창밖 차들",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "wall",
+          "window",
+          "map",
+          "car0",
+          "car1",
+          "car2",
+          "lb0",
+          "lb1",
+          "lb2",
+          "lb3",
+          "bike0",
+          "bike1",
+          "bike2"
+        ],
+        "description_ko": "자전거 신호등으로 바뀐 도시",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "wall",
+          "window",
+          "map",
+          "car0",
+          "car1",
+          "car2",
+          "lb0",
+          "lb1",
+          "lb2",
+          "lb3",
+          "bike0",
+          "bike1",
+          "bike2",
+          "mark",
+          "link"
+        ],
+        "description_ko": "지도 위 자전거 도장 자국 — 도시 전체를 바꾼 결정",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11450,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "도시를 바꾼 정책!!!",
+    "anchor_group_id": "mark"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "policy",
+    "spelling_chunks": [
+      "po",
+      "poli",
+      "policy"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/policy/policy.master.svg",
+    "motionRecipePath": "motion_recipes/policy.motion.json",
+    "audioSpecPath": "assets/audio_tts/policy/policy.full.mp3",
+    "assetStatus": "generated"
+  }
+}

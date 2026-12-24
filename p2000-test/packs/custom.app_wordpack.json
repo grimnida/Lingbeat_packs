@@ -1,0 +1,174 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.custom.core.v1",
+  "word": "custom",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "관습",
+    "accepted_meanings_ko": [
+      "관습",
+      "풍습",
+      "관례",
+      "풍속",
+      "전해 오는 방식"
+    ],
+    "excluded_meanings_ko": [
+      "절",
+      "명절",
+      "가족",
+      "존경",
+      "습관"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈkʌstəm",
+    "full_audio_asset_id": "assets/audio_tts/custom/custom.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈkʌs",
+        "cumulative_spelling": "cus",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈkʌstə",
+        "cumulative_spelling": "custo",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈkʌstəm",
+        "cumulative_spelling": "custom",
+        "audio_asset_id": "assets/audio_tts/custom/custom.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/custom/custom.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "거실 벽에 위에서 아래로 액자 셋 (갈색으로 바랜 아주 옛 사진 · 흑백 사진 · 컬러 사진) · 사진마다 전통 옷 사람들이 서 있음 · 아래 방석에 할머니 → 갈색 사진 속 사람들이 두 손을 이마에 모아 엎드려 절함 → 흑백 사진 속 사람들이 똑같이 절함 → 컬러 사진 속 사람들도 똑같이 → 방 안 아이 둘도 같은 자세로 절함 → 네 겹의 같은 절 모습 (흰 집중선) → 네 겹 전체 초록 윤곽 + \"관습\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "gma"
+        ],
+        "description_ko": "거실과 방석의 할머니",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "gma",
+          "sep_s",
+          "bw_s",
+          "col_s"
+        ],
+        "description_ko": "옛 사진 셋 속 서 있는 사람들",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "gma",
+          "sep_s",
+          "bw_s",
+          "col_s",
+          "sep_b",
+          "bw_b",
+          "col_b",
+          "kid0",
+          "kid1",
+          "link"
+        ],
+        "description_ko": "세대마다 똑같이 절하는 네 겹 모습",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11650,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "대대로 이어 온 관습!!!",
+    "anchor_group_id": "col_b"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "custom",
+    "spelling_chunks": [
+      "cus",
+      "custo",
+      "custom"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/custom/custom.master.svg",
+    "motionRecipePath": "motion_recipes/custom.motion.json",
+    "audioSpecPath": "assets/audio_tts/custom/custom.full.mp3",
+    "assetStatus": "generated"
+  }
+}

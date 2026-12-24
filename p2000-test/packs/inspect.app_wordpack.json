@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.inspect.core.v1",
+  "word": "inspect",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "검사하다",
+    "accepted_meanings_ko": [
+      "검사하다",
+      "점검하다",
+      "살펴보다",
+      "조사하다",
+      "시찰하다"
+    ],
+    "excluded_meanings_ko": [
+      "찾다",
+      "관찰하다",
+      "청소하다",
+      "발견하다",
+      "비교하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ɪnˈspekt",
+    "full_audio_asset_id": "assets/audio_tts/inspect/inspect.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ɪn",
+        "cumulative_spelling": "in",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ɪnˈsp",
+        "cumulative_spelling": "insp",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ɪnˈspekt",
+        "cumulative_spelling": "inspect",
+        "audio_asset_id": "assets/audio_tts/inspect/inspect.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/inspect/inspect.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "옆에서 본 군대 막사: 금속 사물함 앞에 이불 · 베개가 반듯이 접힌 쇠 침대 → 모자 쓴 교관이 문으로 들어와 침대 앞에 멈춰 허리를 숙임 → 교관 눈에서 핑크 점선이 나와 베개 → 이불 접힌 선 → 침대 모서리 → 침대 밑으로 하나씩 옮겨 가며 머묾 → 점선이 모서리 접힌 곳 한 점에 멈춤 (화면이 눈과 모서리 사이로 다가감) · 교관은 차분히 내려다봄 → 교관 핑크 → 초록 화살표 + \"검사하다\" → 침대 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "lockers",
+          "door"
+        ],
+        "description_ko": "막사 방 사물함과 문",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "lockers",
+          "door",
+          "bed"
+        ],
+        "description_ko": "반듯이 접힌 쇠 침대",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "lockers",
+          "door",
+          "bed",
+          "officer",
+          "link"
+        ],
+        "description_ko": "허리를 숙여 침대를 살피는 교관",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14500,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "교관이 침대를 검사했어!!!",
+    "anchor_group_id": "bed"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "inspect",
+    "spelling_chunks": [
+      "in",
+      "insp",
+      "inspect"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/inspect/inspect.master.svg",
+    "motionRecipePath": "motion_recipes/inspect.motion.json",
+    "audioSpecPath": "assets/audio_tts/inspect/inspect.full.mp3",
+    "assetStatus": "generated"
+  }
+}

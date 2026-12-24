@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.ambiguous.core.v1",
+  "word": "ambiguous",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "애매모호한",
+    "accepted_meanings_ko": [
+      "애매모호한",
+      "모호한",
+      "애매한",
+      "두 가지로 해석되는",
+      "불분명한",
+      "분명하지 않은"
+    ],
+    "excluded_meanings_ko": [
+      "이상한",
+      "변하는",
+      "배고픈",
+      "귀여운",
+      "숨은"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "æmˈbɪɡjuəs",
+    "full_audio_asset_id": "assets/audio_tts/ambiguous/ambiguous.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "æm",
+        "cumulative_spelling": "am",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "æmˈbɪɡ",
+        "cumulative_spelling": "ambig",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "æmˈbɪɡjuəs",
+        "cumulative_spelling": "ambiguous",
+        "audio_asset_id": "assets/audio_tts/ambiguous/ambiguous.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/ambiguous/ambiguous.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "풀밭: 키 큰 풀숲에서 동그란 눈 하나와 왼쪽으로 길게 뻗은 두 가닥의 흰 머리가 옆모습으로 나옴 → 아이 둘이 양쪽에서 다가옴 → 왼쪽 아이 오리 그림 말풍선 + 빵 · 오른쪽 아이 토끼 그림 말풍선 + 당근 → 머리가 왼쪽을 볼 때 두 가닥은 부리, 고개를 살짝 들면 귀 (모양은 그대로, 두 번) (화면이 머리로 다가감 · 흰 집중선) → 빵과 당근이 허공에 멈추고 두 아이가 갸웃 → 머리 핑크 + 아래 막대 + \"애매모호한\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "grass"
+        ],
+        "description_ko": "풀밭 · 키 큰 풀숲",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "grass",
+          "kb",
+          "kc"
+        ],
+        "description_ko": "빵을 내민 아이 · 당근을 내민 아이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "grass",
+          "kb",
+          "kc",
+          "head",
+          "link"
+        ],
+        "description_ko": "눈 하나와 두 가닥의 흰 머리",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14700,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "오리야 토끼야? 애매모호한!!!",
+    "anchor_group_id": "head"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "ambiguous",
+    "spelling_chunks": [
+      "am",
+      "ambig",
+      "ambiguous"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/ambiguous/ambiguous.master.svg",
+    "motionRecipePath": "motion_recipes/ambiguous.motion.json",
+    "audioSpecPath": "assets/audio_tts/ambiguous/ambiguous.full.mp3",
+    "assetStatus": "generated"
+  }
+}

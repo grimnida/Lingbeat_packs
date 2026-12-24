@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.portion.core.v1",
+  "word": "portion",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "부분",
+    "accepted_meanings_ko": [
+      "부분",
+      "일부",
+      "몫",
+      "1인분",
+      "구역"
+    ],
+    "excluded_meanings_ko": [
+      "전체",
+      "가장자리",
+      "절반",
+      "층",
+      "한 쌍"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈpɔːrʃn",
+    "full_audio_asset_id": "assets/audio_tts/portion/portion.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈpɔːr",
+        "cumulative_spelling": "por",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈpɔːrʃ",
+        "cumulative_spelling": "port",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈpɔːrʃn",
+        "cumulative_spelling": "portion",
+        "audio_asset_id": "assets/audio_tts/portion/portion.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/portion/portion.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "책상 위 큰 지구본 · 밀짚모자 농부가 모종삽과 새싹 화분을 들고 섬 → 농부가 지구본을 돌리다 한 곳을 손끝으로 톡 누름 → 가는 쐐기 하나만 서랍처럼 스르륵 빠져나옴 (윗면 밭 고랑) · 나머지 지구본은 그대로 (화면이 다가감) → 농부가 다가가 쐐기 윗면에 새싹 → 지구본 회색 · 쐐기 초록 윤곽 + \"부분\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "desk",
+          "globe_g"
+        ],
+        "description_ko": "책상 위 쐐기 모양 빈 틈이 난 지구본",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "desk",
+          "globe_g",
+          "farm_h"
+        ],
+        "description_ko": "새싹 화분을 든 농부",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "desk",
+          "globe_g",
+          "farm_h",
+          "wedge",
+          "sprout",
+          "link"
+        ],
+        "description_ko": "지구본에서 빠져나온 가는 쐐기 한 쪽",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "전체 중 한 부분!!!",
+    "anchor_group_id": "wedge"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "portion",
+    "spelling_chunks": [
+      "por",
+      "port",
+      "portion"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/portion/portion.master.svg",
+    "motionRecipePath": "motion_recipes/portion.motion.json",
+    "audioSpecPath": "assets/audio_tts/portion/portion.full.mp3",
+    "assetStatus": "generated"
+  }
+}

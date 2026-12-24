@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.ripe.core.v1",
+  "word": "ripe",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "ripe.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/ripe.motion.json",
+    "fallback_svg_path": "assets/images/ripe/ripe.master.svg",
+    "artboard": "ripe",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/ripe/ripe.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/ripe/ripe.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/ripe/ripe.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/ripe/ripe.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "ripe.app_wordpack.json",
+      "bytes": 5006,
+      "sha256": "ff371d1b3d57d5121acb6bbc8fed590f0261928a3c787d57355c63d4c9625240"
+    }
+  ]
+}

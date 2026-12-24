@@ -1,0 +1,162 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.flat.core.v1",
+  "word": "flat",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "평평한",
+    "accepted_meanings_ko": [
+      "평평한",
+      "납작한",
+      "판판한",
+      "고른",
+      "반반한"
+    ],
+    "excluded_meanings_ko": [
+      "얇은",
+      "둥근",
+      "무늬가 없는",
+      "넓은"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "flæt",
+    "full_audio_asset_id": "assets/audio_tts/flat/flat.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "f",
+        "cumulative_spelling": "f",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "flæ",
+        "cumulative_spelling": "fla",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "flæt",
+        "cumulative_spelling": "flat",
+        "audio_asset_id": "assets/audio_tts/flat/flat.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/flat/flat.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "검은 우주, 파랑 바다와 갈색 대륙의 둥근 지구 위에 큰 은색 다리미가 떠 있음 → 다리미가 지구 위에 내려앉음 → 앞뒤로 한 번 · 두 번 · 세 번 지날 때마다 지구가 공 → 빵 → 얇은 원판 → 다리미가 떠나고 옆에서 본 지구가 곧은 한 줄의 얇은 원판 (화면이 다가감) → 원판 윗면에 빨간 지붕 작은 집 하나가 그대로 서 있음 → 원판 지구 핑크 윤곽 → 윗면과 나란한 초록 막대 + \"평평한\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "검은 우주",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "house"
+        ],
+        "description_ko": "원판 위에 그대로 선 작은 집",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "house",
+          "disc",
+          "link"
+        ],
+        "description_ko": "다리미에 눌려 얇은 원판이 된 평평한 지구",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "둥근 지구가 평평한 원판으로!!!",
+    "anchor_group_id": "disc"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "flat",
+    "spelling_chunks": [
+      "f",
+      "fla",
+      "flat"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/flat/flat.master.svg",
+    "motionRecipePath": "motion_recipes/flat.motion.json",
+    "audioSpecPath": "assets/audio_tts/flat/flat.full.mp3",
+    "assetStatus": "generated"
+  }
+}

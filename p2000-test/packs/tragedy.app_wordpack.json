@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.tragedy.core.v1",
+  "word": "tragedy",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "비극",
+    "accepted_meanings_ko": [
+      "비극",
+      "비극적인 일",
+      "참사",
+      "참극",
+      "불행",
+      "재앙"
+    ],
+    "excluded_meanings_ko": [
+      "재난",
+      "슬픔",
+      "사고",
+      "탐욕",
+      "손실"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈtrædʒədi",
+    "full_audio_asset_id": "assets/audio_tts/tragedy/tragedy.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈtræ",
+        "cumulative_spelling": "tra",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈtrædʒə",
+        "cumulative_spelling": "trage",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈtrædʒədi",
+        "cumulative_spelling": "tragedy",
+        "audio_asset_id": "assets/audio_tts/tragedy/tragedy.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/tragedy/tragedy.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "언덕 위 커다란 오래된 사과나무 (굵은 가지에 그네) · 마을 사람 다섯이 둘레에서 사과를 나누며 웃음 → 저마다 바구니를 끼고 앞다퉈 가지를 잡아당김 → 가지가 뚝뚝 · 사과가 우수수 → 나무가 크게 기울더니 뿌리째 쿵 쓰러짐 · 그네 줄이 끊어짐 (쓰러진 나무로 화면이 다가감 · 보라 세로줄 · 화면 색 바램) → 사람들이 바구니를 떨어뜨리고 무릎 꿇음 · 아이가 끊긴 그네 줄을 쥠 → 쓰러진 나무와 사람들에 초록 윤곽 + \"비극\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "언덕",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bsk_a",
+          "bsk_b"
+        ],
+        "description_ko": "떨어진 바구니",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "bsk_a",
+          "bsk_b",
+          "fallen",
+          "g_l",
+          "g_r",
+          "link"
+        ],
+        "description_ko": "뿌리째 쓰러진 사과나무와 무릎 꿇은 사람들 — 비극",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11450,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "모두가 잃은 비극!!!",
+    "anchor_group_id": "fallen"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "tragedy",
+    "spelling_chunks": [
+      "tra",
+      "trage",
+      "tragedy"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/tragedy/tragedy.master.svg",
+    "motionRecipePath": "motion_recipes/tragedy.motion.json",
+    "audioSpecPath": "assets/audio_tts/tragedy/tragedy.full.mp3",
+    "assetStatus": "generated"
+  }
+}

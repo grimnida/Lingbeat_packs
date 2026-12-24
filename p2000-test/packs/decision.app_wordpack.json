@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.decision.core.v1",
+  "word": "decision",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "결정",
+    "accepted_meanings_ko": [
+      "결정",
+      "결심",
+      "판단",
+      "결단"
+    ],
+    "excluded_meanings_ko": [
+      "선택",
+      "방향",
+      "걷기",
+      "지도",
+      "실수"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "dɪˈsɪʒən",
+    "full_audio_asset_id": "assets/audio_tts/decision/decision.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "dɪ",
+        "cumulative_spelling": "de",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "dɪˈsɪ",
+        "cumulative_spelling": "deci",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "dɪˈsɪʒən",
+        "cumulative_spelling": "decision",
+        "audio_asset_id": "assets/audio_tts/decision/decision.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/decision/decision.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 · 넓은 들판 한가운데: 발밑에서 다섯 색 자갈길이 부챗살로 뻗음 → 시선 점선이 다섯 길을 차례로 훑음 · 발끝이 들썩 → 멈춤 → 내 발이 파란 길에 턱 → 나머지 네 길이 끝에서부터 카펫처럼 말려 들판 밖으로 굴러 사라지고 파란 길만 지평선까지 (흰 집중선) → 파란 길 + 내 발 초록 윤곽 + \"결정\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "red",
+          "gold",
+          "purple",
+          "orange",
+          "blue"
+        ],
+        "description_ko": "발밑에서 뻗은 다섯 갈래 길",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "blue",
+          "step_l"
+        ],
+        "description_ko": "나머지 길이 말려 사라지고 파란 길만 남음",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "blue",
+          "step_l",
+          "step_r",
+          "link"
+        ],
+        "description_ko": "파란 길에 디딘 내 발 — 하나로 정함",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11450,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "이 길로 결정!!!",
+    "anchor_group_id": "step_r"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "decision",
+    "spelling_chunks": [
+      "de",
+      "deci",
+      "decision"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/decision/decision.master.svg",
+    "motionRecipePath": "motion_recipes/decision.motion.json",
+    "audioSpecPath": "assets/audio_tts/decision/decision.full.mp3",
+    "assetStatus": "generated"
+  }
+}

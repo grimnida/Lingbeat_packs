@@ -1,0 +1,177 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.colony.core.v1",
+  "word": "colony",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "군집",
+    "accepted_meanings_ko": [
+      "군집",
+      "집단",
+      "무리",
+      "벌 떼",
+      "개미 떼",
+      "서식 집단",
+      "식민지"
+    ],
+    "excluded_meanings_ko": [
+      "벌집",
+      "떼",
+      "군중",
+      "둥지",
+      "곤충"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈkɑləni",
+    "full_audio_asset_id": "assets/audio_tts/colony/colony.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈkɑ",
+        "cumulative_spelling": "co",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈkɑlə",
+        "cumulative_spelling": "colo",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈkɑləni",
+        "cumulative_spelling": "colony",
+        "audio_asset_id": "assets/audio_tts/colony/colony.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/colony/colony.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "노랑 · 보라 들꽃 언덕의 나무 벌통 하나 · 꿀벌 한 마리가 꽃에서 벌통 입구로 날아옴 (화면이 가까이 따라감) → 입구 발판에 내려앉음 → 화면이 천천히 물러나며 유리 옆면 안 육각형 칸마다 일하는 벌 무리가 보이고 입구로 벌들이 줄지어 들고 남 → 벌통 하나에 꽉 찬 무리 전체 (흰 집중선 · 언덕 회색) → 무리가 같은 박자로 날개를 떪 → 벌통과 안팎 벌 무리 전체에 초록 윤곽 + \"군집\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "flowers"
+        ],
+        "description_ko": "들꽃 언덕",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "flowers",
+          "bee"
+        ],
+        "description_ko": "나무 벌통",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "flowers",
+          "bee",
+          "hive",
+          "crowd",
+          "sb0",
+          "sb1",
+          "sb2",
+          "sb3",
+          "sb4",
+          "sb5",
+          "sb6",
+          "sb7",
+          "link"
+        ],
+        "description_ko": "벌통 안팎에 모여 사는 벌 무리 전체 — 군집",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10650,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "함께 사는 벌의 군집!!!",
+    "anchor_group_id": "crowd"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "colony",
+    "spelling_chunks": [
+      "co",
+      "colo",
+      "colony"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/colony/colony.master.svg",
+    "motionRecipePath": "motion_recipes/colony.motion.json",
+    "audioSpecPath": "assets/audio_tts/colony/colony.full.mp3",
+    "assetStatus": "generated"
+  }
+}

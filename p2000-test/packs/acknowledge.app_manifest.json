@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.acknowledge.core.v1",
+  "word": "acknowledge",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "acknowledge.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/acknowledge.motion.json",
+    "fallback_svg_path": "assets/images/acknowledge/acknowledge.master.svg",
+    "artboard": "acknowledge",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/acknowledge/acknowledge.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/acknowledge/acknowledge.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/acknowledge/acknowledge.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/acknowledge/acknowledge.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "acknowledge.app_wordpack.json",
+      "bytes": 4917,
+      "sha256": "e5c74a9041d5a9bec79bf737bb82ef7c14ca025046a297e5a3700f1e75ca2265"
+    }
+  ]
+}

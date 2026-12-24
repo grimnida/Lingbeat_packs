@@ -1,0 +1,179 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.ceremony.core.v1",
+  "word": "ceremony",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "의식",
+    "accepted_meanings_ko": [
+      "의식",
+      "식",
+      "행사",
+      "의례",
+      "기념식",
+      "개막식"
+    ],
+    "excluded_meanings_ko": [
+      "파티",
+      "축제",
+      "졸업",
+      "상",
+      "사건"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈserəmoʊni",
+    "full_audio_asset_id": "assets/audio_tts/ceremony/ceremony.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈse",
+        "cumulative_spelling": "ce",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈserə",
+        "cumulative_spelling": "cere",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈserəmoʊni",
+        "cumulative_spelling": "ceremony",
+        "audio_asset_id": "assets/audio_tts/ceremony/ceremony.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/ceremony/ceremony.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "공원 새 연못 앞: 리본이 걸린 작은 단상 · 빨간 카펫 · 의자에 앉은 사람들 → 연못에서 흰 엄마 오리와 노랑 새끼 넷이 나와 카펫 위를 한 줄로 또박또박 걸음 → 엄마 오리가 단상에 올라 꾸벅, 새끼들도 차례로 꾸벅 → 진행자가 큰 가위를 내밀고 엄마 오리가 가위를 물어 리본을 싹둑 (화면이 다가감) → 줄 선 오리 가족 · 단상 · 사람들 → 단상 · 카펫 · 오리 줄 · 사람 줄 초록 윤곽 + \"의식\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "pond",
+          "carpet",
+          "stw"
+        ],
+        "description_ko": "연못 앞 카펫 · 앉은 사람들",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "pond",
+          "carpet",
+          "stw",
+          "aud",
+          "host"
+        ],
+        "description_ko": "카펫 위 한 줄로 선 오리 가족",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "pond",
+          "carpet",
+          "aud",
+          "host",
+          "mom",
+          "dk0",
+          "dk1",
+          "dk2",
+          "dk3",
+          "stc",
+          "link"
+        ],
+        "description_ko": "리본이 잘린 단상",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11050,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "차례대로 격식을 갖춘 의식!!!",
+    "anchor_group_id": "stc"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "ceremony",
+    "spelling_chunks": [
+      "ce",
+      "cere",
+      "ceremony"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/ceremony/ceremony.master.svg",
+    "motionRecipePath": "motion_recipes/ceremony.motion.json",
+    "audioSpecPath": "assets/audio_tts/ceremony/ceremony.full.mp3",
+    "assetStatus": "generated"
+  }
+}

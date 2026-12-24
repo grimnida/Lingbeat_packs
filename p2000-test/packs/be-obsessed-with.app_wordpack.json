@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.be-obsessed-with.core.v1",
+  "word": "be obsessed with",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "~에 집착하다",
+    "accepted_meanings_ko": [
+      "~에 집착하다",
+      "~에 사로잡혀 있다",
+      "~에 너무 집착하다",
+      "~에 빠져 있다",
+      "~에 매달리다"
+    ],
+    "excluded_meanings_ko": [
+      "~에 관심이 있다",
+      "~에 집중하다",
+      "~에 싫증 나다",
+      "~을 자랑스러워하다",
+      "~을 두려워하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "bi əbˈsɛst wɪð",
+    "full_audio_asset_id": "assets/audio_tts/be-obsessed-with/be-obsessed-with.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "bi əb",
+        "cumulative_spelling": "be ob",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "bi əbˈsɛst",
+        "cumulative_spelling": "be obsessed",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "bi əbˈsɛst wɪð",
+        "cumulative_spelling": "be obsessed with",
+        "audio_asset_id": "assets/audio_tts/be-obsessed-with/be-obsessed-with.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/be-obsessed-with/be-obsessed-with.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "방: 소년이 금빛 동전 유리병을 두 손으로 감싸 쥐고 들여다봄 (눈 → 병 핑크 점선) · 눈 밑에 옅은 그늘 → 병을 흔들어 봄 → 어른 손이 김 나는 밥 쟁반을 놓음 · 소년은 병만 봄 · 김이 사라짐 → 문가에서 친구가 축구공을 들고 손짓하다 감 → 방 불이 꺼지고 얼굴이 병에 더 가까워짐 (화면이 눈과 병으로 다가감) → 어깨가 굽고 눈 밑 그늘이 짙어짐 → 소년 핑크 → 눈에서 병까지 초록 화살표 + \"~에 집착하다\" → 동전 병 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "room"
+        ],
+        "description_ko": "책상 · 문 · 시계가 있는 방",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "room",
+          "tray"
+        ],
+        "description_ko": "식은 밥 쟁반",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "room",
+          "tray",
+          "boy",
+          "jar",
+          "link"
+        ],
+        "description_ko": "병만 들여다보는 소년과 동전 병",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 15600,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "동전 병에 집착해서 아무것도 안 보여!!!",
+    "anchor_group_id": "jar"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "be obsessed with",
+    "spelling_chunks": [
+      "be ob",
+      "be obsessed",
+      "be obsessed with"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/be-obsessed-with/be-obsessed-with.master.svg",
+    "motionRecipePath": "motion_recipes/be-obsessed-with.motion.json",
+    "audioSpecPath": "assets/audio_tts/be-obsessed-with/be-obsessed-with.full.mp3",
+    "assetStatus": "generated"
+  }
+}

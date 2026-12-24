@@ -1,0 +1,179 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.convert.core.v1",
+  "word": "convert",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "전환시키다",
+    "accepted_meanings_ko": [
+      "전환시키다",
+      "바꾸다",
+      "변환하다",
+      "전환하다",
+      "바꾸어 놓다"
+    ],
+    "excluded_meanings_ko": [
+      "충전하다",
+      "흡수하다",
+      "생산하다",
+      "자라다",
+      "반사하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "kənˈvɜːrt",
+    "full_audio_asset_id": "assets/audio_tts/convert/convert.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "kən",
+        "cumulative_spelling": "con",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "kənˈvɜːr",
+        "cumulative_spelling": "conver",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "kənˈvɜːrt",
+        "cumulative_spelling": "convert",
+        "audio_asset_id": "assets/audio_tts/convert/convert.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/convert/convert.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 더운 베란다: 작은 선풍기가 멈춰 있고 전선이 난간의 납작한 남색 판에 이어짐 · 판은 베이지 천 덮개로 덮임 → 내 손이 덮개를 걷어 냄 → 노란 둥근 빛 알갱이들이 줄지어 판 안으로 들어가 각진 파란 번개 알갱이가 되어 전선을 따라 줄지어 나감 → 판 왼쪽엔 노란 알갱이 줄 · 오른쪽엔 파란 알갱이 줄 · 선풍기 날개가 막 돌기 시작 (화면이 다가감) → 판 핑크 → 초록 화살표 + \"전환시키다\" → 노란 줄과 파란 줄 흐름 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "wire",
+          "fan",
+          "blades"
+        ],
+        "description_ko": "베란다의 멈춘 선풍기와 전선",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "wire",
+          "fan",
+          "blades",
+          "panel"
+        ],
+        "description_ko": "난간의 태양광 판",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "wire",
+          "fan",
+          "blades",
+          "panel",
+          "ld6",
+          "ld7",
+          "ld8",
+          "bd1",
+          "bd2",
+          "bd3",
+          "bd4",
+          "bd5",
+          "link"
+        ],
+        "description_ko": "노란 빛 알갱이를 파란 번개 알갱이로 바꾸는 판",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14300,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "판이 햇빛을 전기로 전환시켰어!!!",
+    "anchor_group_id": "panel"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "convert",
+    "spelling_chunks": [
+      "con",
+      "conver",
+      "convert"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/convert/convert.master.svg",
+    "motionRecipePath": "motion_recipes/convert.motion.json",
+    "audioSpecPath": "assets/audio_tts/convert/convert.full.mp3",
+    "assetStatus": "generated"
+  }
+}

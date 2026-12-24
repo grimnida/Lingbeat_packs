@@ -1,0 +1,164 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.boredom.core.v1",
+  "word": "boredom",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "지루함",
+    "accepted_meanings_ko": [
+      "지루함",
+      "따분함",
+      "권태",
+      "심심함"
+    ],
+    "excluded_meanings_ko": [
+      "피곤함",
+      "인내",
+      "게으름",
+      "슬픔",
+      "잠"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈbɔːrdəm",
+    "full_audio_asset_id": "assets/audio_tts/boredom/boredom.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈbɔːr",
+        "cumulative_spelling": "bor",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈbɔːrd",
+        "cumulative_spelling": "bored",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈbɔːrdəm",
+        "cumulative_spelling": "boredom",
+        "audio_asset_id": "assets/audio_tts/boredom/boredom.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/boredom/boredom.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "강의실: 큰 화면에 회색 막대 셋 그림 · 책상에 사람 하나가 똑바로 앉아 있음 → 화면이 찰칵 넘어가도 똑같은 막대 그림 (세 번) → 찰칵마다 사람이 한 단계씩 녹음: 어깨가 흘러내리고 · 두 팔이 책상 위로 늘어지고 · 얼굴까지 책상에 납작 퍼져 가장자리로 한 방울 (화면이 퍼진 사람으로 다가감 · 뒤에서 또 찰칵) → 눈은 뜬 채 → 녹아 퍼진 사람 초록 윤곽 + \"지루함\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "강의실",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "screen",
+          "bars"
+        ],
+        "description_ko": "같은 막대 그림만 띄운 큰 화면",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "screen",
+          "bars",
+          "person",
+          "link"
+        ],
+        "description_ko": "책상 위에 녹아 퍼진 사람",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11450,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "끝없는 지루함!!!",
+    "anchor_group_id": "person"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "boredom",
+    "spelling_chunks": [
+      "bor",
+      "bored",
+      "boredom"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/boredom/boredom.master.svg",
+    "motionRecipePath": "motion_recipes/boredom.motion.json",
+    "audioSpecPath": "assets/audio_tts/boredom/boredom.full.mp3",
+    "assetStatus": "generated"
+  }
+}

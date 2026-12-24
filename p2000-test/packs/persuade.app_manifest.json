@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.persuade.core.v1",
+  "word": "persuade",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "persuade.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/persuade.motion.json",
+    "fallback_svg_path": "assets/images/persuade/persuade.master.svg",
+    "artboard": "persuade",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/persuade/persuade.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/persuade/persuade.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/persuade/persuade.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/persuade/persuade.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "persuade.app_wordpack.json",
+      "bytes": 4844,
+      "sha256": "e5cf296ffc66b451b014eb2ad4f328c215f40a62672abfa2fca6873db8fa0609"
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.efficient.core.v1",
+  "word": "efficient",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "효율적인",
+    "accepted_meanings_ko": [
+      "효율적인",
+      "능률적인",
+      "효과적으로 빠른",
+      "낭비 없는",
+      "능률 좋은"
+    ],
+    "excluded_meanings_ko": [
+      "효과적인",
+      "빠른",
+      "쉬운",
+      "힘센",
+      "쓸모 있는"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ɪˈfɪʃənt",
+    "full_audio_asset_id": "assets/audio_tts/efficient/efficient.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ɪˈf",
+        "cumulative_spelling": "ef",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ɪˈfɪ",
+        "cumulative_spelling": "effi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ɪˈfɪʃənt",
+        "cumulative_spelling": "efficient",
+        "audio_asset_id": "assets/audio_tts/efficient/efficient.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/efficient/efficient.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 학교 도서관, 바닥에 책 더미 · 친구가 책 한 권을 안고 책장 쪽으로 걸어감 → 화면 아래에서 내 두 손이 짐수레를 끌고 와 책을 모두 실음 → 친구는 한 권씩 왔다 갔다, 나는 수레를 한 번 밀어 책장 앞에 책을 모두 내려놓음 (화면이 다가감) → 수레 핑크 윤곽 → 수레에서 책 더미까지 초록 막대 + \"효율적인\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "shelf"
+        ],
+        "description_ko": "도서관 책장",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "shelf",
+          "friend"
+        ],
+        "description_ko": "한 권씩 나르는 친구",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "shelf",
+          "friend",
+          "cart",
+          "pile",
+          "link"
+        ],
+        "description_ko": "한 번에 옮긴 수레와 책 더미",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "한 번에 다 옮겼어, 효율적인!!!",
+    "anchor_group_id": "cart"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "efficient",
+    "spelling_chunks": [
+      "ef",
+      "effi",
+      "efficient"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/efficient/efficient.master.svg",
+    "motionRecipePath": "motion_recipes/efficient.motion.json",
+    "audioSpecPath": "assets/audio_tts/efficient/efficient.full.mp3",
+    "assetStatus": "generated"
+  }
+}

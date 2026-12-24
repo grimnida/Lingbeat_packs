@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.relieve.core.v1",
+  "word": "relieve",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "완화하다",
+    "accepted_meanings_ko": [
+      "완화하다",
+      "덜어 주다",
+      "누그러뜨리다",
+      "줄여 주다",
+      "가라앉히다"
+    ],
+    "excluded_meanings_ko": [
+      "치료하다",
+      "줄이다",
+      "마시다",
+      "위로하다",
+      "데우다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "rɪˈliːv",
+    "full_audio_asset_id": "assets/audio_tts/relieve/relieve.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "rɪ",
+        "cumulative_spelling": "re",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "rɪˈliː",
+        "cumulative_spelling": "relie",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "rɪˈliːv",
+        "cumulative_spelling": "relieve",
+        "audio_asset_id": "assets/audio_tts/relieve/relieve.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/relieve/relieve.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "밤의 방, 이불 덮고 침대에 앉은 소년이 웅크리며 콜록 기침 두 번 (입 앞 회색 기침 줄 · 목에 빨간 통증 표시가 번쩍) → 협탁 위 김 나는 노란 레몬차 머그를 집어 듦 → 한 모금 · 노란 줄기가 목으로 내려가 표시에 닿음 → 표시가 빨강 → 주홍 → 옅은 분홍으로 작아지고 · 어깨가 내려가고 찡그림이 풀림 (화면이 머그와 목으로 다가감) → 숨을 내쉬고 기댐 → 머그 핑크 → 초록 화살표 + \"완화하다\" → 목의 옅은 표시 자리 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bed",
+          "ns"
+        ],
+        "description_ko": "밤의 방 침대와 협탁",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bed",
+          "ns"
+        ],
+        "description_ko": "밤의 방 침대와 협탁",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "bed",
+          "ns",
+          "boy",
+          "sp3",
+          "link"
+        ],
+        "description_ko": "머그를 쥐고 편해진 소년과 옅어진 목의 표시",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14900,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "레몬차가 목 아픔을 완화하다!!!",
+    "anchor_group_id": "boy"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "relieve",
+    "spelling_chunks": [
+      "re",
+      "relie",
+      "relieve"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/relieve/relieve.master.svg",
+    "motionRecipePath": "motion_recipes/relieve.motion.json",
+    "audioSpecPath": "assets/audio_tts/relieve/relieve.full.mp3",
+    "assetStatus": "generated"
+  }
+}

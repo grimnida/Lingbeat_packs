@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.lottery.core.v1",
+  "word": "lottery",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "lottery.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/lottery.motion.json",
+    "fallback_svg_path": "assets/images/lottery/lottery.master.svg",
+    "artboard": "lottery",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/lottery/lottery.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/lottery/lottery.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/lottery/lottery.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/lottery/lottery.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "lottery.app_wordpack.json",
+      "bytes": 5135,
+      "sha256": "a3e7890a0423462a7748957c0de4291b2f0aa1cc952f5609fcdd6716e418671e"
+    }
+  ]
+}

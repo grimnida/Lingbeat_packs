@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.agency.core.v1",
+  "word": "agency",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "대행사",
+    "accepted_meanings_ko": [
+      "대행사",
+      "대리점",
+      "여행사",
+      "대행 업체",
+      "대리 기관"
+    ],
+    "excluded_meanings_ko": [
+      "사무실",
+      "여행",
+      "공장",
+      "서비스",
+      "은행"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈeɪdʒənsi",
+    "full_audio_asset_id": "assets/audio_tts/agency/agency.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈeɪ",
+        "cumulative_spelling": "a",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈeɪdʒən",
+        "cumulative_spelling": "agen",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈeɪdʒənsi",
+        "cumulative_spelling": "agency",
+        "audio_asset_id": "assets/audio_tts/agency/agency.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/agency/agency.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 작은 창구 사무실: 내 손에는 바다 사진 한 장뿐 · 창구 뒤 직원과 비행기 · 호텔 · 지도 그림이 붙은 서랍 벽 → 내가 사진을 창구 안으로 밀어 줌 → 직원 쪽 서랍 칸에서 비행기표 → 호텔 열쇠 → 접은 지도가 하나씩 나와 사진 위에 겹쳐짐 → 빨간 끈 꾸러미로 묶여 내 빈 두 손에 툭 (화면이 다가감) → 창구 사무실 초록 윤곽 + \"대행사\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "내 눈앞",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "rl",
+          "rr",
+          "bundle"
+        ],
+        "description_ko": "꾸러미를 받은 내 두 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "rl",
+          "rr",
+          "bundle",
+          "office",
+          "link"
+        ],
+        "description_ko": "창구 · 직원 · 서랍 벽의 사무실",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11450,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "대신 다 해 주는 대행사!!!",
+    "anchor_group_id": "office"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "agency",
+    "spelling_chunks": [
+      "a",
+      "agen",
+      "agency"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/agency/agency.master.svg",
+    "motionRecipePath": "motion_recipes/agency.motion.json",
+    "audioSpecPath": "assets/audio_tts/agency/agency.full.mp3",
+    "assetStatus": "generated"
+  }
+}

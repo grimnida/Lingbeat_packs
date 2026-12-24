@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.toll.core.v1",
+  "word": "toll",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "toll.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/toll.motion.json",
+    "fallback_svg_path": "assets/images/toll/toll.master.svg",
+    "artboard": "toll",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/toll/toll.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/toll/toll.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/toll/toll.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/toll/toll.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "toll.app_wordpack.json",
+      "bytes": 4787,
+      "sha256": "a96ad6f2130bd5c7727202fdc5b91d8fe21ee5168b2ef3ae245f5f241c7b314a"
+    }
+  ]
+}

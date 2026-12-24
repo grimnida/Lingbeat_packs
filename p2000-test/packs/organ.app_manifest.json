@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.organ.core.v1",
+  "word": "organ",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "organ.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/organ.motion.json",
+    "fallback_svg_path": "assets/images/organ/organ.master.svg",
+    "artboard": "organ",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/organ/organ.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/organ/organ.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/organ/organ.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/organ/organ.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "organ.app_wordpack.json",
+      "bytes": 4889,
+      "sha256": "7aa95a43a341cec7833730beac0950c5b4429420e30d648e751deba433e4586c"
+    }
+  ]
+}

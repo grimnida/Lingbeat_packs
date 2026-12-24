@@ -1,0 +1,180 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.expose.core.v1",
+  "word": "expose",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "노출시키다",
+    "accepted_meanings_ko": [
+      "노출시키다",
+      "노출하다",
+      "접하게 하다",
+      "드러내다",
+      "경험하게 하다"
+    ],
+    "excluded_meanings_ko": [
+      "소개하다",
+      "밝히다",
+      "보호하다",
+      "보여 주다",
+      "열다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ɪkˈspoʊz",
+    "full_audio_asset_id": "assets/audio_tts/expose/expose.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ɪk",
+        "cumulative_spelling": "ex",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ɪkˈspoʊ",
+        "cumulative_spelling": "expo",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ɪkˈspoʊz",
+        "cumulative_spelling": "expose",
+        "audio_asset_id": "assets/audio_tts/expose/expose.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/expose/expose.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 거리 축제 가장자리: 길바닥에 아이 키만 한 갈색 거북 등딱지가 엎어져 있고 아래 틈으로 노란 운동화 끝 · 음표와 소리 물결이 등딱지에 부딪혀 튕겨 나감 → 내 두 손이 등딱지 가장자리를 잡아 들어 올림 → 웅크린 노란 티셔츠 아이가 드러나고 음표 · 색 리본 · 소리 물결이 아이 몸 사방으로 닿음 · 아이가 천천히 일어섬 (화면이 다가감) → 그대로 → 내 두 손 핑크 → 초록 화살표 + \"노출시키다\" → 아이 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "p1",
+          "p2",
+          "p3"
+        ],
+        "description_ko": "거리 축제의 공연자들",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "p1",
+          "p2",
+          "p3",
+          "shell"
+        ],
+        "description_ko": "엎어진 거북 등딱지",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "p1",
+          "p2",
+          "p3",
+          "shell",
+          "child",
+          "s0",
+          "s1",
+          "s2",
+          "s3",
+          "s4",
+          "s5",
+          "hl",
+          "hr",
+          "link"
+        ],
+        "description_ko": "등딱지가 들려 축제 소리와 리본이 몸에 닿는 아이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12700,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "아이를 축제에 노출시켰어!!!",
+    "anchor_group_id": "child"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "expose",
+    "spelling_chunks": [
+      "ex",
+      "expo",
+      "expose"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/expose/expose.master.svg",
+    "motionRecipePath": "motion_recipes/expose.motion.json",
+    "audioSpecPath": "assets/audio_tts/expose/expose.full.mp3",
+    "assetStatus": "generated"
+  }
+}

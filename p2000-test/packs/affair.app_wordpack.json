@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.affair.core.v1",
+  "word": "affair",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "일",
+    "accepted_meanings_ko": [
+      "일",
+      "일들",
+      "문제",
+      "사건",
+      "용무",
+      "업무",
+      "사정"
+    ],
+    "excluded_meanings_ko": [
+      "직장 일",
+      "바쁜",
+      "문제점",
+      "우편",
+      "일정"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "əˈfer",
+    "full_audio_asset_id": "assets/audio_tts/affair/affair.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ə",
+        "cumulative_spelling": "a",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "əˈf",
+        "cumulative_spelling": "af",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "əˈfer",
+        "cumulative_spelling": "affair",
+        "audio_asset_id": "assets/audio_tts/affair/affair.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/affair/affair.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "방 한가운데 겨자색 니트를 입은 사람, 머리 둘레에 봉투 · 열쇠 · 줄 무늬 종이 · 작은 화분 · 달력 다섯이 행성처럼 각자 궤도로 돎 → 물건들이 빨라져 머리 둘레가 붐빔 → 사람이 하나씩 손을 뻗어 봉투를 잡아 열어 보고 놓고, 열쇠 · 화분도 잡았다 놓음 → 궤도가 차분히 가지런해짐 (화면이 다가감) → 다섯이 머리 둘레를 차분히 돎 → 물건 다섯 초록 윤곽 + \"일\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "방",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "look"
+        ],
+        "description_ko": "겨자색 니트를 입은 사람",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "look",
+          "o0",
+          "o1",
+          "o2",
+          "o3",
+          "o4",
+          "link"
+        ],
+        "description_ko": "머리 둘레를 가지런히 도는 다섯 가지 일",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "내가 챙길 일!!!",
+    "anchor_group_id": "o0"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "affair",
+    "spelling_chunks": [
+      "a",
+      "af",
+      "affair"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/affair/affair.master.svg",
+    "motionRecipePath": "motion_recipes/affair.motion.json",
+    "audioSpecPath": "assets/audio_tts/affair/affair.full.mp3",
+    "assetStatus": "generated"
+  }
+}

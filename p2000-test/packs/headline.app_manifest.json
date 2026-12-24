@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.headline.core.v1",
+  "word": "headline",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "headline.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/headline.motion.json",
+    "fallback_svg_path": "assets/images/headline/headline.master.svg",
+    "artboard": "headline",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/headline/headline.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/headline/headline.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/headline/headline.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/headline/headline.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "headline.app_wordpack.json",
+      "bytes": 4736,
+      "sha256": "24863eb2eeba67006158934310b1aef9b6b873959cc697d9caf4d0fcf0e806a9"
+    }
+  ]
+}

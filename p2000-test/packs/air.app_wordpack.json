@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.air.core.v1",
+  "word": "air",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "공기",
+    "accepted_meanings_ko": [
+      "공기",
+      "대기",
+      "바깥 공기",
+      "신선한 공기",
+      "공중"
+    ],
+    "excluded_meanings_ko": [
+      "바람",
+      "숨",
+      "산소",
+      "공간",
+      "연기"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "er",
+    "full_audio_asset_id": "assets/audio_tts/air/air.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "e",
+        "cumulative_spelling": "a",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "eə",
+        "cumulative_spelling": "ai",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "er",
+        "cumulative_spelling": "air",
+        "audio_asset_id": "assets/audio_tts/air/air.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/air/air.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 창이 닫힌 작은 방, 커튼이 처져 있고 내 손이 책상 위 공책을 덮음 → 내 손이 창 손잡이를 잡아 창을 활짝 엶 → 열린 창으로 연하늘 물결 줄이 천천히 밀려 들어와 방 안을 구석까지 채우고 책상 위 종이 귀퉁이가 들썩임 (화면이 다가감) → 물결 줄이 천천히 흐름 → 방을 채운 물결 줄 덩어리 초록 윤곽 + \"공기\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "desk",
+          "paper"
+        ],
+        "description_ko": "창이 닫혀 있던 작은 방과 책상",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "desk",
+          "paper",
+          "wopen"
+        ],
+        "description_ko": "활짝 열린 창",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "desk",
+          "paper",
+          "wopen",
+          "air",
+          "link"
+        ],
+        "description_ko": "방 안을 가득 채운 물결 줄",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10450,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "방을 가득 채운 공기!!!",
+    "anchor_group_id": "air"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "air",
+    "spelling_chunks": [
+      "a",
+      "ai",
+      "air"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/air/air.master.svg",
+    "motionRecipePath": "motion_recipes/air.motion.json",
+    "audioSpecPath": "assets/audio_tts/air/air.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.breathe.core.v1",
+  "word": "breathe",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "숨을 쉬다",
+    "accepted_meanings_ko": [
+      "숨을 쉬다",
+      "숨쉬다",
+      "호흡하다",
+      "숨을 들이쉬다",
+      "숨을 내쉬다"
+    ],
+    "excluded_meanings_ko": [
+      "한숨 쉬다",
+      "불다",
+      "쉬다",
+      "냄새 맡다",
+      "오르다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "briːð",
+    "full_audio_asset_id": "assets/audio_tts/breathe/breathe.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "b",
+        "cumulative_spelling": "b",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "briː",
+        "cumulative_spelling": "brea",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "briːð",
+        "cumulative_spelling": "breathe",
+        "audio_asset_id": "assets/audio_tts/breathe/breathe.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/breathe/breathe.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "옆에서 본 겨울 산 정상 바위: 빨간 패딩 · 남색 털모자 등산객이 막 올라와 무릎을 짚고 헐떡임 (작은 하얀 김 셋) → 몸을 펴고 똑바로 서서 눈을 감음 → 코로 찬 공기가 연하늘 선이 되어 천천히 들어가고 가슴 · 어깨가 크게 올라감 → 잠깐 멈춤 → 입에서 하얀 김이 앞으로 길게 뻗고 어깨가 내려옴 (화면이 다가감) → 차분한 얼굴 · 김이 천천히 옅어짐 → 등산객 상반신 핑크 → 입에서 김 끝까지 초록 막대 + \"숨을 쉬다\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "ridges"
+        ],
+        "description_ko": "멀리 겹친 산줄기",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "ridges",
+          "rock"
+        ],
+        "description_ko": "정상 바위",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "ridges",
+          "rock",
+          "hiker",
+          "breath",
+          "link"
+        ],
+        "description_ko": "깊게 숨을 내쉬는 등산객과 길게 뻗은 하얀 김",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13800,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "깊게 숨을 쉬었어!!!",
+    "anchor_group_id": "hiker"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "breathe",
+    "spelling_chunks": [
+      "b",
+      "brea",
+      "breathe"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/breathe/breathe.master.svg",
+    "motionRecipePath": "motion_recipes/breathe.motion.json",
+    "audioSpecPath": "assets/audio_tts/breathe/breathe.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.receipt.core.v1",
+  "word": "receipt",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "receipt.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/receipt.motion.json",
+    "fallback_svg_path": "assets/images/receipt/receipt.master.svg",
+    "artboard": "receipt",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/receipt/receipt.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/receipt/receipt.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/receipt/receipt.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/receipt/receipt.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "receipt.app_wordpack.json",
+      "bytes": 4939,
+      "sha256": "ad577aec8badc1a233d6d2dcf90b2fb586079029c3367937fa990101f9945c48"
+    }
+  ]
+}

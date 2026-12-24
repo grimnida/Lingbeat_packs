@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.fill-out-in.core.v1",
+  "word": "fill out",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "작성하다",
+    "accepted_meanings_ko": [
+      "작성하다",
+      "기입하다",
+      "채우다",
+      "써 넣다",
+      "적어 넣다"
+    ],
+    "excluded_meanings_ko": [
+      "제출하다",
+      "적어 두다",
+      "가입하다",
+      "집어 들다",
+      "훑어보다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "fɪl aʊt",
+    "full_audio_asset_id": "assets/audio_tts/fill-out-in/fill-out-in.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "fɪl",
+        "cumulative_spelling": "fill",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "fɪl aʊ",
+        "cumulative_spelling": "fill ou",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "fɪl aʊt",
+        "cumulative_spelling": "fill out",
+        "audio_asset_id": "assets/audio_tts/fill-out-in/fill-out-in.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/fill-out-in/fill-out-in.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 책상 위 큰 서류 한 장 (제목 띠 · 깊이 있는 빈 칸 넷 · 넷째가 가장 큼) 과 굵은 만년필을 쥔 내 손 → 펜촉을 첫 칸에 대자 파란 잉크가 바닥부터 차올라 구불구불한 글씨 줄로 굳음 → 둘째 · 셋째 칸도 똑같이 → 가장 큰 넷째 칸이 천천히 끝까지 차올라 글씨 줄이 됨, 잉크는 넘치지 않음 (화면이 네 칸이 다 찬 서류로 다가감) → 내 손이 펜을 들어 올림 → 펜 쥔 내 손 핑크 → 초록 화살표 + \"작성하다\" → 서류 한 장 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "책상",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "책상",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "form",
+          "scr0",
+          "scr1",
+          "scr2",
+          "scr3",
+          "hand",
+          "link"
+        ],
+        "description_ko": "네 칸이 글씨로 다 찬 서류와 펜을 쥔 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14500,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "빈칸을 다 채워 작성했어!!!",
+    "anchor_group_id": "form"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "fill out",
+    "spelling_chunks": [
+      "fill",
+      "fill ou",
+      "fill out"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/fill-out-in/fill-out-in.master.svg",
+    "motionRecipePath": "motion_recipes/fill-out-in.motion.json",
+    "audioSpecPath": "assets/audio_tts/fill-out-in/fill-out-in.full.mp3",
+    "assetStatus": "generated"
+  }
+}

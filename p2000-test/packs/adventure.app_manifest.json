@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.adventure.core.v1",
+  "word": "adventure",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "adventure.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/adventure.motion.json",
+    "fallback_svg_path": "assets/images/adventure/adventure.master.svg",
+    "artboard": "adventure",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/adventure/adventure.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/adventure/adventure.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/adventure/adventure.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/adventure/adventure.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "adventure.app_wordpack.json",
+      "bytes": 4634,
+      "sha256": "161ab307dc73ae683a89cb2e3e3ace4fd8bd7dde9803389d95e6c74fb1c63885"
+    }
+  ]
+}

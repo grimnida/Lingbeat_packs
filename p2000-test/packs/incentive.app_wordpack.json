@@ -1,0 +1,179 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.incentive.core.v1",
+  "word": "incentive",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "장려책",
+    "accepted_meanings_ko": [
+      "장려책",
+      "보상",
+      "유인책",
+      "동기",
+      "혜택",
+      "인센티브"
+    ],
+    "excluded_meanings_ko": [
+      "벌칙",
+      "뇌물",
+      "월급",
+      "규칙",
+      "경고"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ɪnˈsentɪv",
+    "full_audio_asset_id": "assets/audio_tts/incentive/incentive.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ɪn",
+        "cumulative_spelling": "in",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ɪnˈsen",
+        "cumulative_spelling": "incen",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ɪnˈsentɪv",
+        "cumulative_spelling": "incentive",
+        "audio_asset_id": "assets/audio_tts/incentive/incentive.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/incentive/incentive.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "사무실: 흰 셔츠 회사원이 의자에 늘어져 서류 더미 앞에서 크게 하품 → 등 뒤 위쪽에서 낚싯대가 내려와 줄 끝 금화가 코앞에서 흔들림 (화면이 다가감 · 흰 집중선) → 벌떡 바로 앉아 금화를 보며 서류를 빠르게 처리 · 왼쪽 높은 서류 더미가 오른쪽으로 옮겨짐 · 금화는 늘 코앞 한 뼘 앞 → 줄 + 금화 초록 윤곽 + \"장려책\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "desk",
+          "pl0",
+          "pr0",
+          "pl2",
+          "pl1"
+        ],
+        "description_ko": "사무실 책상과 서류 더미",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "desk",
+          "pl0",
+          "pr0",
+          "pl2",
+          "pl1",
+          "rush"
+        ],
+        "description_ko": "바로 앉아 일하는 회사원",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "desk",
+          "pl0",
+          "pr0",
+          "pl2",
+          "pl1",
+          "rush",
+          "rod",
+          "link"
+        ],
+        "description_ko": "코앞에 매달린 줄 끝 금화",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11250,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "금화가 장려책이 됐어!!!",
+    "anchor_group_id": "rod"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "incentive",
+    "spelling_chunks": [
+      "in",
+      "incen",
+      "incentive"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/incentive/incentive.master.svg",
+    "motionRecipePath": "motion_recipes/incentive.motion.json",
+    "audioSpecPath": "assets/audio_tts/incentive/incentive.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.air.core.v1",
+  "word": "air",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "air.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/air.motion.json",
+    "fallback_svg_path": "assets/images/air/air.master.svg",
+    "artboard": "air",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/air/air.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/air/air.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/air/air.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/air/air.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "air.app_wordpack.json",
+      "bytes": 4613,
+      "sha256": "951bc10fb043ac4adeac4f84e726813bfd6a0a5e71c931641eb5ec4088239ecd"
+    }
+  ]
+}

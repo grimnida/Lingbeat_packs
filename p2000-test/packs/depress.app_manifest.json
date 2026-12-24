@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.depress.core.v1",
+  "word": "depress",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "depress.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/depress.motion.json",
+    "fallback_svg_path": "assets/images/depress/depress.master.svg",
+    "artboard": "depress",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/depress/depress.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/depress/depress.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/depress/depress.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/depress/depress.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "depress.app_wordpack.json",
+      "bytes": 4807,
+      "sha256": "a236dcd351ddaae6fdc7ff19f269ba5ea34e39a11b2be55a8b0dc8fee2ea9427"
+    }
+  ]
+}

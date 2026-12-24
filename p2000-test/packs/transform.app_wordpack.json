@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.transform.core.v1",
+  "word": "transform",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "변형하다",
+    "accepted_meanings_ko": [
+      "변형하다",
+      "바꾸다",
+      "변화시키다",
+      "탈바꿈시키다",
+      "변신시키다"
+    ],
+    "excluded_meanings_ko": [
+      "장식하다",
+      "수리하다",
+      "만들다",
+      "접다",
+      "모으다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "trænsˈfɔːrm",
+    "full_audio_asset_id": "assets/audio_tts/transform/transform.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "træns",
+        "cumulative_spelling": "trans",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "trænsˈfɔːr",
+        "cumulative_spelling": "transfor",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "trænsˈfɔːrm",
+        "cumulative_spelling": "transform",
+        "audio_asset_id": "assets/audio_tts/transform/transform.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/transform/transform.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 책상, 가운데가 찌그러진 빈 빨강 음료 깡통 하나 → 내 두 손이 깡통을 양쪽에서 꾹 누름 → 잠깐 멈춤 → 손을 떼자 깡통이 철컥철컥 접히며 빨강 바탕과 흰 띠가 그대로 남은 작은 자동차가 되어 앞으로 한 뼘 굴러 나감 (화면이 다가감, 흰 집중선) → 내 두 손 핑크 → 초록 화살표 + \"변형하다\" → 작은 자동차 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "can"
+        ],
+        "description_ko": "책상 위 찌그러진 빈 깡통",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "can",
+          "hl",
+          "hr"
+        ],
+        "description_ko": "깡통을 양쪽에서 누르는 내 두 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "can",
+          "hl",
+          "hr",
+          "car",
+          "link"
+        ],
+        "description_ko": "깡통 무늬 그대로 작은 자동차로 바뀐 것과 내 두 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13800,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "깡통을 자동차로 변형하다!!!",
+    "anchor_group_id": "car"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "transform",
+    "spelling_chunks": [
+      "trans",
+      "transfor",
+      "transform"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/transform/transform.master.svg",
+    "motionRecipePath": "motion_recipes/transform.motion.json",
+    "audioSpecPath": "assets/audio_tts/transform/transform.full.mp3",
+    "assetStatus": "generated"
+  }
+}

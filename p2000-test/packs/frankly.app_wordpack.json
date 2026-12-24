@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.frankly.core.v1",
+  "word": "frankly",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adverb",
+    "core_meaning_ko": "솔직히",
+    "accepted_meanings_ko": [
+      "솔직히",
+      "솔직하게",
+      "정직하게",
+      "터놓고",
+      "솔직히 말해서",
+      "숨김없이"
+    ],
+    "excluded_meanings_ko": [
+      "공손하게",
+      "몰래",
+      "조용히",
+      "자랑스럽게",
+      "농담으로"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈfræŋkli",
+    "full_audio_asset_id": "assets/audio_tts/frankly/frankly.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈfræŋ",
+        "cumulative_spelling": "fran",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈfræŋk",
+        "cumulative_spelling": "frank",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈfræŋkli",
+        "cumulative_spelling": "frankly",
+        "audio_asset_id": "assets/audio_tts/frankly/frankly.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/frankly/frankly.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "교실 책상: 학생 앞에 빽빽한 문제집, 옆에서 선생님이 미소로 내려다봄 → 선생님 \"할 만하지?\" → 학생이 웃으며 끄덕이려다 멈칫 → 웃음을 거두고 한 손을 가슴에 얹음 → 선생님 눈을 똑바로 보고 \"솔직히, 너무 어려워요\" → 가슴에 얹은 손과 곧은 눈 (화면이 다가감) → 선생님이 아! 하며 문제집을 집어 듦 → 학생 핑크 → 가슴의 손에서 입 앞까지 초록 막대 + \"솔직히\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "desk"
+        ],
+        "description_ko": "교실 책상",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "desk",
+          "t_oh"
+        ],
+        "description_ko": "문제집을 든 선생님",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "desk",
+          "t_oh",
+          "s_speak",
+          "link"
+        ],
+        "description_ko": "손을 가슴에 얹고 말하는 학생",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 15700,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "솔직히 너무 어려워요!!!",
+    "anchor_group_id": "s_speak"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "frankly",
+    "spelling_chunks": [
+      "fran",
+      "frank",
+      "frankly"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/frankly/frankly.master.svg",
+    "motionRecipePath": "motion_recipes/frankly.motion.json",
+    "audioSpecPath": "assets/audio_tts/frankly/frankly.full.mp3",
+    "assetStatus": "generated"
+  }
+}

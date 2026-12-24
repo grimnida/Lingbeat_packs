@@ -1,0 +1,162 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.telescope.core.v1",
+  "word": "telescope",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "망원경",
+    "accepted_meanings_ko": [
+      "망원경",
+      "천체 망원경",
+      "관측 망원경"
+    ],
+    "excluded_meanings_ko": [
+      "현미경",
+      "행성",
+      "쌍안경",
+      "카메라",
+      "렌즈"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈtelɪskoʊp",
+    "full_audio_asset_id": "assets/audio_tts/telescope/telescope.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈtel",
+        "cumulative_spelling": "tel",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈtelɪs",
+        "cumulative_spelling": "teles",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈtelɪskoʊp",
+        "cumulative_spelling": "telescope",
+        "audio_asset_id": "assets/audio_tts/telescope/telescope.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/telescope/telescope.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 · 밤 학교 운동장: 삼각대 위 흰 망원경 · 하늘에 작은 빛점 몇 개 · 내 손이 손잡이를 잡음 → 눈이 접안렌즈로 다가가고 화면이 검은 원으로 좁아짐 → 원 안 작은 빛점이 천천히 커져 고리 두른 토성이 원을 가득 채움 (흰 집중선 · 멈춤) → 화면이 물러나 통에 눈을 댄 내 모습 · 하늘의 토성은 여전히 작은 점 → 망원경 초록 윤곽 + \"망원경\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "sky"
+        ],
+        "description_ko": "밤 운동장 · 작은 별들 · 작은 토성 점",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "sky"
+        ],
+        "description_ko": "밤 운동장",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "sky",
+          "me",
+          "link"
+        ],
+        "description_ko": "통에 눈을 대고 먼 토성을 크게 보는 망원경",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10250,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "멀리 있는 것을 크게 보는 망원경!!!",
+    "anchor_group_id": "me"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "telescope",
+    "spelling_chunks": [
+      "tel",
+      "teles",
+      "telescope"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/telescope/telescope.master.svg",
+    "motionRecipePath": "motion_recipes/telescope.motion.json",
+    "audioSpecPath": "assets/audio_tts/telescope/telescope.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.wrinkle.core.v1",
+  "word": "wrinkle",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "주름",
+    "accepted_meanings_ko": [
+      "주름",
+      "주름살",
+      "구김",
+      "주름지다"
+    ],
+    "excluded_meanings_ko": [
+      "피부",
+      "접힌 곳",
+      "흉터",
+      "늙은",
+      "선"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈrɪŋkəl",
+    "full_audio_asset_id": "assets/audio_tts/wrinkle/wrinkle.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈrɪŋ",
+        "cumulative_spelling": "wrin",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈrɪŋk",
+        "cumulative_spelling": "wrink",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈrɪŋkəl",
+        "cumulative_spelling": "wrinkle",
+        "audio_asset_id": "assets/audio_tts/wrinkle/wrinkle.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/wrinkle/wrinkle.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 거품 덮인 흰 욕조, 내 손이 물에 잠겨 있음 · 욕조 가장자리에 노란 고무 오리와 건포도 한 알이 놓인 하늘색 접시 → 내 손이 물에서 올라옴 (손끝 매끈) → 손끝 피부에 골이 하나둘 잡혀 점점 깊어지고 다섯 손끝이 건포도와 같은 무늬로 쪼글쪼글해짐 (화면이 손끝과 건포도로 다가감) → 손가락을 꼼지락거려도 골은 그대로 → 손끝 골 초록 윤곽 + \"주름\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "tub",
+          "duck",
+          "water"
+        ],
+        "description_ko": "욕조 · 오리 · 건포도 접시",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "tub",
+          "duck",
+          "water",
+          "raisin"
+        ],
+        "description_ko": "건포도 한 알",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "tub",
+          "duck",
+          "water",
+          "raisin",
+          "hr",
+          "link"
+        ],
+        "description_ko": "건포도처럼 골이 잡힌 내 손끝",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10650,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "손끝에 생긴 주름!!!",
+    "anchor_group_id": "hr"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "wrinkle",
+    "spelling_chunks": [
+      "wrin",
+      "wrink",
+      "wrinkle"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/wrinkle/wrinkle.master.svg",
+    "motionRecipePath": "motion_recipes/wrinkle.motion.json",
+    "audioSpecPath": "assets/audio_tts/wrinkle/wrinkle.full.mp3",
+    "assetStatus": "generated"
+  }
+}

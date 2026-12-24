@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.pleasant.core.v1",
+  "word": "pleasant",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "기분 좋은",
+    "accepted_meanings_ko": [
+      "기분 좋은",
+      "즐거운",
+      "쾌적한",
+      "상쾌한",
+      "좋은"
+    ],
+    "excluded_meanings_ko": [
+      "맛있는",
+      "행복한",
+      "졸린",
+      "배고픈",
+      "따뜻한"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈplezənt",
+    "full_audio_asset_id": "assets/audio_tts/pleasant/pleasant.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈple",
+        "cumulative_spelling": "plea",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈplez",
+        "cumulative_spelling": "pleas",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈplezənt",
+        "cumulative_spelling": "pleasant",
+        "audio_asset_id": "assets/audio_tts/pleasant/pleasant.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/pleasant/pleasant.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "옆에서 본 현관: 가방 멘 학생이 지친 얼굴로 현관문을 엶 → 부엌 오븐 판의 갓 구운 빵 세 개에서 연노랑 냄새 물결이 피어나 흘러옴 → 물결이 코에 닿음 → 눈이 감기고 어깨가 풀리며 작은 미소 (노랑 집중선 · 화면이 얼굴로 다가감) → 빵 핑크 윤곽 + 빵 → 얼굴 휜 초록 막대 + \"기분 좋은\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "counter",
+          "door"
+        ],
+        "description_ko": "현관과 부엌 조리대",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "counter",
+          "door",
+          "kid"
+        ],
+        "description_ko": "지친 학생",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "counter",
+          "door",
+          "kid",
+          "tray",
+          "smell",
+          "link"
+        ],
+        "description_ko": "갓 구운 빵 냄새에 눈 감고 미소 짓는 얼굴",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13700,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "빵 냄새가 기분 좋아!!!",
+    "anchor_group_id": "tray"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "pleasant",
+    "spelling_chunks": [
+      "plea",
+      "pleas",
+      "pleasant"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/pleasant/pleasant.master.svg",
+    "motionRecipePath": "motion_recipes/pleasant.motion.json",
+    "audioSpecPath": "assets/audio_tts/pleasant/pleasant.full.mp3",
+    "assetStatus": "generated"
+  }
+}

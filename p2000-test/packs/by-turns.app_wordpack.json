@@ -1,0 +1,163 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.by-turns.core.v1",
+  "word": "by turns",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adverb",
+    "core_meaning_ko": "교대로",
+    "accepted_meanings_ko": [
+      "교대로",
+      "차례로",
+      "번갈아",
+      "번갈아 가며",
+      "돌아가며"
+    ],
+    "excluded_meanings_ko": [
+      "함께",
+      "동시에",
+      "연달아",
+      "우연히",
+      "일부러"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "baɪ tɝːnz",
+    "full_audio_asset_id": "assets/audio_tts/by-turns/by-turns.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "baɪ",
+        "cumulative_spelling": "by",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "baɪ tɝːn",
+        "cumulative_spelling": "by turn",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "baɪ tɝːnz",
+        "cumulative_spelling": "by turns",
+        "audio_asset_id": "assets/audio_tts/by-turns/by-turns.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/by-turns/by-turns.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "마룻바닥, 자루 걸레를 든 작은 로봇 둘 (주황 · 보라) 과 하나뿐인 큰 건전지 → 주황 로봇이 걸레질을 한 줄 하고 자기 등의 건전지를 뽑아 보라 로봇 등에 꽂음 (주황 눈 꺼짐 · 보라 눈 켜짐) → 보라 로봇이 한 줄 하고 건전지를 다시 주황 로봇 등에 꽂음 (화면이 다가감) → 주황이 다시 걸레질 → 두 로봇 핑크 → 초록 화살표 + \"교대로\" → 건전지 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "마룻바닥",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "건전지를 넘겨받아 일하는 보라 로봇",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "orange",
+          "purple_off",
+          "battery",
+          "link"
+        ],
+        "description_ko": "건전지를 주고받으며 번갈아 일하는 두 로봇",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "건전지 하나로 교대로!!!",
+    "anchor_group_id": "battery"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "by turns",
+    "spelling_chunks": [
+      "by",
+      "by turn",
+      "by turns"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/by-turns/by-turns.master.svg",
+    "motionRecipePath": "motion_recipes/by-turns.motion.json",
+    "audioSpecPath": "assets/audio_tts/by-turns/by-turns.full.mp3",
+    "assetStatus": "generated"
+  }
+}

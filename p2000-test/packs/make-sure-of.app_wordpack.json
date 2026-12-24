@@ -1,0 +1,164 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.make-sure-of.core.v1",
+  "word": "make sure (of)",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "확실히 하다",
+    "accepted_meanings_ko": [
+      "확실히 하다",
+      "확인하다",
+      "반드시 ~하게 하다",
+      "꼭 ~하다",
+      "틀림없이 하다"
+    ],
+    "excluded_meanings_ko": [
+      "꾸며 내다",
+      "잊다",
+      "추측하다",
+      "포기하다",
+      "놀리다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "meɪk ʃʊr",
+    "full_audio_asset_id": "assets/audio_tts/make-sure-of/make-sure-of.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "meɪk",
+        "cumulative_spelling": "make",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "meɪk ʃʊ",
+        "cumulative_spelling": "make su",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "meɪk ʃʊr",
+        "cumulative_spelling": "make sure",
+        "audio_asset_id": "assets/audio_tts/make-sure-of/make-sure-of.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/make-sure-of/make-sure-of.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 현관문 밖, 닫힌 문 · 막대 손잡이 · 그 위 열쇠 구멍 → 내 손이 열쇠를 돌려 찰칵 잠그고 열쇠를 뺌 → \"제대로 잠겼나?\" → 손잡이를 꽉 쥐고 힘껏 당김, 덜컹 · 안 열림 → 한 번 더 당김, 꿈쩍도 않음 · 문틈으로 빗장이 걸린 것이 보임 (화면이 다가감) → 손을 놓고 물러남 → 내 손 핑크 → 초록 화살표 + \"확실히 하다\" → 잠긴 문 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "현관문 앞",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bolt"
+        ],
+        "description_ko": "문틈으로 보이는 걸린 빗장",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "bolt",
+          "door",
+          "hand",
+          "link"
+        ],
+        "description_ko": "당겨도 꿈쩍 않는 잠긴 문과 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14900,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "잠겼는지 확실히 하다!!!",
+    "anchor_group_id": "door"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "make sure (of)",
+    "spelling_chunks": [
+      "make",
+      "make su",
+      "make sure"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/make-sure-of/make-sure-of.master.svg",
+    "motionRecipePath": "motion_recipes/make-sure-of.motion.json",
+    "audioSpecPath": "assets/audio_tts/make-sure-of/make-sure-of.full.mp3",
+    "assetStatus": "generated"
+  }
+}

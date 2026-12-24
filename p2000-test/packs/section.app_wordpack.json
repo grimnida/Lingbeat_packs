@@ -1,0 +1,206 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.section.core.v1",
+  "word": "section",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "구역",
+    "accepted_meanings_ko": [
+      "구역",
+      "부분",
+      "코너",
+      "칸",
+      "구획",
+      "섹션"
+    ],
+    "excluded_meanings_ko": [
+      "도서관",
+      "책장",
+      "경계",
+      "나누다",
+      "가게"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈsekʃən",
+    "full_audio_asset_id": "assets/audio_tts/section/section.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈsek",
+        "cumulative_spelling": "sec",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈsekʃ",
+        "cumulative_spelling": "sect",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈsekʃən",
+        "cumulative_spelling": "section",
+        "audio_asset_id": "assets/audio_tts/section/section.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/section/section.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "위에서 비스듬히 본 넓은 도서관 · 책장들이 바닥 색 띠 (파랑 · 노랑 · 주황 · 보라) 로 네 칸 · 칸마다 그림 표지판 (별 · 배 · 공룡 · 음표) · 입구에 공룡 책 든 소년 → 소년이 책과 표지판들을 봄 → 나머지 세 칸이 회색으로 가라앉고 공룡 칸만 밝음 · 소년이 주황 띠를 넘어 그 칸으로 → 주황 띠로 둘러싸인 칸 전체 (화면이 다가가고 흰 집중선) → 소년이 공룡 책을 한 권 더 뽑음 → 칸 경계 초록 윤곽 + \"구역\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "z0",
+          "sg0",
+          "sa0",
+          "sb0",
+          "z1",
+          "sg1",
+          "sa1",
+          "sb1",
+          "z3",
+          "sg3",
+          "sa3",
+          "sb3",
+          "dim"
+        ],
+        "description_ko": "색 띠로 나뉜 다른 칸들",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "z0",
+          "sg0",
+          "sa0",
+          "sb0",
+          "z1",
+          "sg1",
+          "sa1",
+          "sb1",
+          "z3",
+          "sg3",
+          "sa3",
+          "sb3",
+          "dim",
+          "sg2"
+        ],
+        "description_ko": "공룡 표지판 · 공룡 책장 · 소년",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "z0",
+          "sg0",
+          "sa0",
+          "sb0",
+          "z1",
+          "sg1",
+          "sa1",
+          "sb1",
+          "z3",
+          "sg3",
+          "sa3",
+          "sb3",
+          "dim",
+          "sg2",
+          "z2",
+          "sa2",
+          "sb2",
+          "boy1",
+          "link"
+        ],
+        "description_ko": "주황 띠로 둘러싸인 공룡 칸",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "공룡 책만 모인 구역!!!",
+    "anchor_group_id": "z2"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "section",
+    "spelling_chunks": [
+      "sec",
+      "sect",
+      "section"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/section/section.master.svg",
+    "motionRecipePath": "motion_recipes/section.motion.json",
+    "audioSpecPath": "assets/audio_tts/section/section.full.mp3",
+    "assetStatus": "generated"
+  }
+}

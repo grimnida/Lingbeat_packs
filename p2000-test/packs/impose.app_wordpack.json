@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.impose.core.v1",
+  "word": "impose",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "부과하다",
+    "accepted_meanings_ko": [
+      "부과하다",
+      "지우다",
+      "부담을 지우다",
+      "강요하다",
+      "물리다",
+      "매기다"
+    ],
+    "excluded_meanings_ko": [
+      "청구하다",
+      "붙이다",
+      "무게를 재다",
+      "배달하다",
+      "짓누르다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ɪmˈpoʊz",
+    "full_audio_asset_id": "assets/audio_tts/impose/impose.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ɪm",
+        "cumulative_spelling": "im",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ɪmˈpoʊ",
+        "cumulative_spelling": "impo",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ɪmˈpoʊz",
+        "cumulative_spelling": "impose",
+        "audio_asset_id": "assets/audio_tts/impose/impose.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/impose/impose.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 공항 체크인 카운터: 내 파란 여행 가방이 저울 위 · 카운터 너머 남색 제복 직원이 큰 나무 도장을 듦 → 직원이 서류에 도장을 쾅 → 잠깐 아무 일도 없음 → 허공에서 검은 쇠 추가 천천히 내려와 내 가방 위에 쿵 얹히고 가방이 찌그러짐 (화면이 추와 가방으로 다가감) → 내 두 손이 가방을 끌어 보지만 꿈쩍 안 함 → 직원 핑크 → 초록 화살표 + \"부과하다\" → 쇠 추 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "공항 대합실 벽과 바닥",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "counter"
+        ],
+        "description_ko": "체크인 카운터",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "counter",
+          "clerk",
+          "case",
+          "weight",
+          "hands",
+          "link"
+        ],
+        "description_ko": "도장을 찍은 직원과 내 가방 위에 얹힌 쇠 추",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12700,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "도장 한 번에 부담을 부과했어!!!",
+    "anchor_group_id": "weight"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "impose",
+    "spelling_chunks": [
+      "im",
+      "impo",
+      "impose"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/impose/impose.master.svg",
+    "motionRecipePath": "motion_recipes/impose.motion.json",
+    "audioSpecPath": "assets/audio_tts/impose/impose.full.mp3",
+    "assetStatus": "generated"
+  }
+}

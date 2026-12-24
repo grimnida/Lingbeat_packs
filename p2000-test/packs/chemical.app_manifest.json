@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.chemical.core.v1",
+  "word": "chemical",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "chemical.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/chemical.motion.json",
+    "fallback_svg_path": "assets/images/chemical/chemical.master.svg",
+    "artboard": "chemical",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/chemical/chemical.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/chemical/chemical.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/chemical/chemical.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/chemical/chemical.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "chemical.app_wordpack.json",
+      "bytes": 4830,
+      "sha256": "37d2423293198dd5ae25c815ed46e9a65e217bb9491292d0d4b0c356d3ee3354"
+    }
+  ]
+}

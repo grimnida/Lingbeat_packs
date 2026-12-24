@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.strength.core.v1",
+  "word": "strength",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "strength.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/strength.motion.json",
+    "fallback_svg_path": "assets/images/strength/strength.master.svg",
+    "artboard": "strength",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/strength/strength.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/strength/strength.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/strength/strength.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/strength/strength.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "strength.app_wordpack.json",
+      "bytes": 4665,
+      "sha256": "5496549e1fc37f0fd86cfab9a26bff073b5fc5d2c768d9e633ea3b5fb1acc29f"
+    }
+  ]
+}

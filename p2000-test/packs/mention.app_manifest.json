@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.mention.core.v1",
+  "word": "mention",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "mention.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/mention.motion.json",
+    "fallback_svg_path": "assets/images/mention/mention.master.svg",
+    "artboard": "mention",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/mention/mention.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/mention/mention.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/mention/mention.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/mention/mention.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "mention.app_wordpack.json",
+      "bytes": 4921,
+      "sha256": "bd18cda6f90928f36fa08d8fc7146030758b23f47dd7bfdfa560dbc038ab0acb"
+    }
+  ]
+}

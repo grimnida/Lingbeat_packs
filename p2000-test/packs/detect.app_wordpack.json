@@ -1,0 +1,181 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.detect.core.v1",
+  "word": "detect",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "발견하다",
+    "accepted_meanings_ko": [
+      "발견하다",
+      "탐지하다",
+      "찾아내다",
+      "알아내다",
+      "감지하다"
+    ],
+    "excluded_meanings_ko": [
+      "냄새 맡다",
+      "찾다",
+      "고르다",
+      "숨기다",
+      "지키다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "dɪˈtekt",
+    "full_audio_asset_id": "assets/audio_tts/detect/detect.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "dɪ",
+        "cumulative_spelling": "de",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "dɪˈtek",
+        "cumulative_spelling": "detec",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "dɪˈtekt",
+        "cumulative_spelling": "detect",
+        "audio_asset_id": "assets/audio_tts/detect/detect.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/detect/detect.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "공항 짐 찾는 곳: 똑같은 검은 여행 가방 6개가 한 줄 · 그 앞 주황 조끼의 탐지견 → 개가 코를 대고 가방을 하나씩 킁킁 지나감 → 넷째 가방 앞에서 코가 딱 멈추고 가는 냄새 물결 한 줄이 코로 → 개가 그 앞에 앉아 코끝으로 콕 짚자 그 가방만 옆이 반투명해져 안 깊이 숨긴 작은 갈색 꾸러미가 보임 (화면이 다가감) → 개 코 핑크 → 초록 화살표 + \"발견하다\" → 그 가방 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bag0",
+          "bag1",
+          "bag2",
+          "bag",
+          "bag4",
+          "bag5"
+        ],
+        "description_ko": "공항의 똑같은 검은 가방 한 줄",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bag0",
+          "bag1",
+          "bag2",
+          "bag",
+          "bag4",
+          "bag5",
+          "dog"
+        ],
+        "description_ko": "가방 앞에 앉아 코로 짚는 탐지견",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "bag0",
+          "bag1",
+          "bag2",
+          "bag",
+          "bag4",
+          "bag5",
+          "dog",
+          "xray",
+          "link"
+        ],
+        "description_ko": "옆이 비쳐 숨긴 꾸러미가 보이는 넷째 가방",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 15000,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "숨긴 꾸러미를 발견했어!!!",
+    "anchor_group_id": "xray"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "detect",
+    "spelling_chunks": [
+      "de",
+      "detec",
+      "detect"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/detect/detect.master.svg",
+    "motionRecipePath": "motion_recipes/detect.motion.json",
+    "audioSpecPath": "assets/audio_tts/detect/detect.full.mp3",
+    "assetStatus": "generated"
+  }
+}

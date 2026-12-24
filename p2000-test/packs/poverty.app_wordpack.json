@@ -1,0 +1,175 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.poverty.core.v1",
+  "word": "poverty",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "가난",
+    "accepted_meanings_ko": [
+      "가난",
+      "빈곤",
+      "궁핍",
+      "가난함",
+      "어려운 살림"
+    ],
+    "excluded_meanings_ko": [
+      "배고픔",
+      "슬픔",
+      "빈",
+      "빚",
+      "기근"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈpɑːvərti",
+    "full_audio_asset_id": "assets/audio_tts/poverty/poverty.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈpɑːv",
+        "cumulative_spelling": "pov",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈpɑːvər",
+        "cumulative_spelling": "pover",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈpɑːvərti",
+        "cumulative_spelling": "poverty",
+        "audio_asset_id": "assets/audio_tts/poverty/poverty.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/poverty/poverty.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "정면에서 본 좁은 부엌 저녁: 흐린 전구 하나 · 낡은 식탁에 무릎을 기운 옷의 엄마와 아이 둘 → 찬장 문이 열리자 안이 텅 빔 (빈 통만) → 엄마가 지갑을 거꾸로 털어도 동전 하나 안 나옴 → 묽은 죽 한 그릇에 숟가락 셋 · 아이가 그릇을 엄마 쪽으로 밂 · 엄마 어깨가 처짐 (화면이 그릇 · 빈 지갑 · 빈 찬장으로 다가감) → 전구가 깜빡이고 어두워짐 → 가족 셋 + 식탁 + 빈 그릇 · 지갑 초록 윤곽 + \"가난\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bulb",
+          "cup"
+        ],
+        "description_ko": "좁은 부엌 · 전구 · 빈 찬장",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bulb",
+          "cup",
+          "kida",
+          "kidb",
+          "table"
+        ],
+        "description_ko": "식탁에 앉은 기운 옷의 아이 둘",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "bulb",
+          "cup",
+          "kida",
+          "kidb",
+          "table",
+          "mom",
+          "bowl",
+          "wallet",
+          "link"
+        ],
+        "description_ko": "어깨가 처진 엄마 앞 한 그릇 죽 · 숟가락 셋 · 빈 지갑",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11650,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "먹을 것도 돈도 없는 가난!!!",
+    "anchor_group_id": "bowl"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "poverty",
+    "spelling_chunks": [
+      "pov",
+      "pover",
+      "poverty"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/poverty/poverty.master.svg",
+    "motionRecipePath": "motion_recipes/poverty.motion.json",
+    "audioSpecPath": "assets/audio_tts/poverty/poverty.full.mp3",
+    "assetStatus": "generated"
+  }
+}

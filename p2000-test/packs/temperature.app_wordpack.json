@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.temperature.core.v1",
+  "word": "temperature",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "온도",
+    "accepted_meanings_ko": [
+      "온도",
+      "기온",
+      "체온"
+    ],
+    "excluded_meanings_ko": [
+      "날씨",
+      "열",
+      "계절",
+      "발열",
+      "온도계"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈtemprətʃər",
+    "full_audio_asset_id": "assets/audio_tts/temperature/temperature.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈtem",
+        "cumulative_spelling": "tem",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈtemprə",
+        "cumulative_spelling": "tempera",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈtemprətʃər",
+        "cumulative_spelling": "temperature",
+        "audio_asset_id": "assets/audio_tts/temperature/temperature.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/temperature/temperature.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 겨울 방: 벽에 큰 막대 온도계 (빨간 기둥 낮음) · 내 두 손이 입김을 호호 · 왼쪽 꺼진 난로 → 내 손이 난로 단추를 눌러 빨갛게 켬 → 기둥이 눈금을 따라 쭉 올라감 · 입김이 사라짐 → 내 손이 창문을 엶 · 눈송이 섞인 찬바람 → 기둥이 쭉 내려감 · 다시 입김 → 기둥 끝과 눈금 (화면이 다가감) · 가운데쯤에서 멈춤 → 온도계 초록 윤곽 + \"온도\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "window",
+          "heater"
+        ],
+        "description_ko": "겨울 방 · 난로 · 창문",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "window",
+          "heater",
+          "thermo"
+        ],
+        "description_ko": "벽의 막대 온도계",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "window",
+          "heater",
+          "thermo",
+          "col",
+          "link"
+        ],
+        "description_ko": "오르내리다 가운데쯤 멈춘 빨간 기둥",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12750,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "오르내리는 온도!!!",
+    "anchor_group_id": "thermo"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "temperature",
+    "spelling_chunks": [
+      "tem",
+      "tempera",
+      "temperature"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/temperature/temperature.master.svg",
+    "motionRecipePath": "motion_recipes/temperature.motion.json",
+    "audioSpecPath": "assets/audio_tts/temperature/temperature.full.mp3",
+    "assetStatus": "generated"
+  }
+}

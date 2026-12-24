@@ -1,0 +1,209 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.boycott.core.v1",
+  "word": "boycott",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "불매하다",
+    "accepted_meanings_ko": [
+      "불매하다",
+      "불매 운동을 하다",
+      "사지 않다",
+      "구매를 거부하다",
+      "보이콧하다"
+    ],
+    "excluded_meanings_ko": [
+      "거절하다",
+      "피하다",
+      "항의하다",
+      "고르다",
+      "무시하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈbɔɪkɑːt",
+    "full_audio_asset_id": "assets/audio_tts/boycott/boycott.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈbɔɪ",
+        "cumulative_spelling": "boy",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈbɔɪk",
+        "cumulative_spelling": "boyc",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈbɔɪkɑːt",
+        "cumulative_spelling": "boycott",
+        "audio_asset_id": "assets/audio_tts/boycott/boycott.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/boycott/boycott.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "위에서 비스듬히 내려다본 붐비는 시장 광장: 가판대마다 손님이 북적이고 한가운데에 빨간 병이 쌓인 가판대 (검은 세모 깃발) · 뒤 벽에 검은 공장이 강에 검은 물을 쏟는 포스터 → 손님 무리가 그 가판대 앞에 와 포스터를 봄 → 손님들이 하나 둘 돌아서 가판대를 크게 둘러 지나가고 가판대 둘레에 사람 없는 동그란 빈 땅이 넓어짐, 다른 가판대는 계속 붐빔 (화면이 다가감) → 손님 물결은 원 바깥으로만, 병 더미는 그대로 → 원 둘레 손님 무리 핑크 → 초록 화살표 + \"불매하다\" → 빨간 병 더미 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "plaza",
+          "poster",
+          "st0",
+          "st1",
+          "st2",
+          "st3",
+          "cw0",
+          "cw1",
+          "cw2",
+          "cw3",
+          "cw4",
+          "cw5",
+          "cw6",
+          "cw7"
+        ],
+        "description_ko": "붐비는 시장 광장과 포스터",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "plaza",
+          "poster",
+          "st0",
+          "st1",
+          "st2",
+          "st3",
+          "cw0",
+          "cw1",
+          "cw2",
+          "cw3",
+          "cw4",
+          "cw5",
+          "cw6",
+          "cw7"
+        ],
+        "description_ko": "붐비는 시장 광장과 포스터",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "plaza",
+          "poster",
+          "st0",
+          "st1",
+          "st2",
+          "st3",
+          "cw0",
+          "cw1",
+          "cw2",
+          "cw3",
+          "cw4",
+          "cw5",
+          "cw6",
+          "cw7",
+          "stall",
+          "g0",
+          "g1",
+          "g2",
+          "g3",
+          "g4",
+          "g5",
+          "link"
+        ],
+        "description_ko": "빈 원 가운데 빨간 병 가판대와 둘레의 손님 무리",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13300,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "나쁜 상품을 불매했어!!!",
+    "anchor_group_id": "stall"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "boycott",
+    "spelling_chunks": [
+      "boy",
+      "boyc",
+      "boycott"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/boycott/boycott.master.svg",
+    "motionRecipePath": "motion_recipes/boycott.motion.json",
+    "audioSpecPath": "assets/audio_tts/boycott/boycott.full.mp3",
+    "assetStatus": "generated"
+  }
+}

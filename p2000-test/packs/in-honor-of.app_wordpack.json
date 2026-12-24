@@ -1,0 +1,192 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.in-honor-of.core.v1",
+  "word": "in honor of",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adverb",
+    "core_meaning_ko": "~을 기리어",
+    "accepted_meanings_ko": [
+      "~을 기리어",
+      "~에게 경의를 표하여",
+      "~을 기념하여",
+      "~을 축하하여",
+      "~을 기려",
+      "~를 위해"
+    ],
+    "excluded_meanings_ko": [
+      "~을 대신하여",
+      "~을 맡아",
+      "~에도 불구하고",
+      "~에 찬성하여",
+      "~ 대신에"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ɪn ˈɑːnər əv",
+    "full_audio_asset_id": "assets/audio_tts/in-honor-of/in-honor-of.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ɪn",
+        "cumulative_spelling": "in",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ɪn ˈɑːnər",
+        "cumulative_spelling": "in honor",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ɪn ˈɑːnər əv",
+        "cumulative_spelling": "in honor of",
+        "audio_asset_id": "assets/audio_tts/in-honor-of/in-honor-of.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/in-honor-of/in-honor-of.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "학교 강당, 빈 무대 뒤 벽 가운데 깃펜을 든 흰 머리 늙은 시인의 초상 (금빛 액자) → 학생 하나가 초상 바로 아래에 꽃 화분 둘을 놓고, 다른 학생이 초상 쪽으로 나무 낭송대를 밀어 세움 → 낭송대 앞 의자가 한 줄 · 두 줄 · 세 줄 채워지고 모두 초상 쪽을 봄 → 학생이 시집을 펴 들고 초상을 올려다보며 읽기 시작 (화면이 초상과 낭송대로 다가감 · 흰 선) → 시인 초상 핑크 → 낭송 무대에서 초상까지 초록 막대 + \"~을 기리어\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "portrait"
+        ],
+        "description_ko": "강당 무대 뒤 시인 초상",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "portrait",
+          "s00",
+          "s01",
+          "s02",
+          "s03",
+          "s10",
+          "s11",
+          "s12",
+          "s13",
+          "s20",
+          "s21",
+          "s22",
+          "s23"
+        ],
+        "description_ko": "초상 쪽을 보고 앉은 사람들",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "portrait",
+          "s00",
+          "s01",
+          "s02",
+          "s03",
+          "s10",
+          "s11",
+          "s12",
+          "s13",
+          "s20",
+          "s21",
+          "s22",
+          "s23",
+          "pot1",
+          "pot2",
+          "lectern",
+          "reader",
+          "link"
+        ],
+        "description_ko": "초상을 위해 꾸민 꽃과 낭송 무대",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "시인을 기리어 시를 읽어요!!!",
+    "anchor_group_id": "portrait"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "in honor of",
+    "spelling_chunks": [
+      "in",
+      "in honor",
+      "in honor of"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/in-honor-of/in-honor-of.master.svg",
+    "motionRecipePath": "motion_recipes/in-honor-of.motion.json",
+    "audioSpecPath": "assets/audio_tts/in-honor-of/in-honor-of.full.mp3",
+    "assetStatus": "generated"
+  }
+}

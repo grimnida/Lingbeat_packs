@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.delight.core.v1",
+  "word": "delight",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "delight.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/delight.motion.json",
+    "fallback_svg_path": "assets/images/delight/delight.master.svg",
+    "artboard": "delight",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/delight/delight.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/delight/delight.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/delight/delight.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/delight/delight.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "delight.app_wordpack.json",
+      "bytes": 5014,
+      "sha256": "c8f1c756bc3a8c5c9a55287a8682412d866a3f9caaf5a90df4dafee015a6d9fe"
+    }
+  ]
+}

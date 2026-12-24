@@ -1,0 +1,176 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.the-former-the-latter.core.v1",
+  "word": "the former, the latter",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "전자, 후자",
+    "accepted_meanings_ko": [
+      "전자, 후자",
+      "전자 · 후자",
+      "앞의 것, 뒤의 것",
+      "먼저 말한 것, 나중에 말한 것",
+      "전자와 후자"
+    ],
+    "excluded_meanings_ko": [
+      "하나, 다른 하나",
+      "둘 다",
+      "서로",
+      "일부, 다른 일부",
+      "둘 중 하나"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ðə ˈfɔːrmər ðə ˈlætər",
+    "full_audio_asset_id": "assets/audio_tts/the-former-the-latter/the-former-the-latter.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ðə ˈfɔːrmər",
+        "cumulative_spelling": "the former",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ðə ˈfɔːrmər ðə ˈlæt",
+        "cumulative_spelling": "the former, the lat",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ðə ˈfɔːrmər ðə ˈlætər",
+        "cumulative_spelling": "the former, the latter",
+        "audio_asset_id": "assets/audio_tts/the-former-the-latter/the-former-the-latter.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/the-former-the-latter/the-former-the-latter.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈높이 간식 가게 계산대, 주황 앞치마 점원 앞 낮은 진열대에 아이스크림 콘 (왼쪽) 과 도넛 (오른쪽) → 점원 말풍선에 아이스크림 그림이 먼저, 이어 오른쪽에 도넛 그림 (사이에 점) → 점원이 진열대의 아이스크림을 가리키자 말풍선 속 아이스크림이 통 커짐 → 도넛을 가리키자 도넛 그림이 통 (화면이 말풍선과 두 물건으로 다가감) → 아이스크림 · 도넛 초록 윤곽 + \"전자, 후자\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "clerk_p",
+          "shelf"
+        ],
+        "description_ko": "간식 가게 점원과 진열대",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "clerk_p",
+          "shelf",
+          "bub",
+          "bic",
+          "bdot",
+          "bdn"
+        ],
+        "description_ko": "먼저 아이스크림, 나중에 도넛을 그린 말풍선",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "clerk_p",
+          "shelf",
+          "bub",
+          "bic",
+          "bdot",
+          "bdn",
+          "ic",
+          "dn",
+          "link"
+        ],
+        "description_ko": "말한 순서대로 가리킨 진열대의 아이스크림과 도넛",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13550,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "먼저 말한 건 전자, 나중 건 후자!!!",
+    "anchor_group_id": "ic"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "the former, the latter",
+    "spelling_chunks": [
+      "the former",
+      "the former, the lat",
+      "the former, the latter"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/the-former-the-latter/the-former-the-latter.master.svg",
+    "motionRecipePath": "motion_recipes/the-former-the-latter.motion.json",
+    "audioSpecPath": "assets/audio_tts/the-former-the-latter/the-former-the-latter.full.mp3",
+    "assetStatus": "generated"
+  }
+}

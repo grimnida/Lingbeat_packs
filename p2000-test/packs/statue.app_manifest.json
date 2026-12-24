@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.statue.core.v1",
+  "word": "statue",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "statue.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/statue.motion.json",
+    "fallback_svg_path": "assets/images/statue/statue.master.svg",
+    "artboard": "statue",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/statue/statue.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/statue/statue.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/statue/statue.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/statue/statue.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "statue.app_wordpack.json",
+      "bytes": 4836,
+      "sha256": "add213356e3682c30593557a04eb8312a323e9a3347210052ca3c7928f67d22f"
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.recollect.core.v1",
+  "word": "recollect",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "회상하다",
+    "accepted_meanings_ko": [
+      "회상하다",
+      "기억해 내다",
+      "떠올리다",
+      "돌이켜 보다",
+      "추억하다",
+      "기억하다"
+    ],
+    "excluded_meanings_ko": [
+      "상상하다",
+      "꿈꾸다",
+      "알아보다",
+      "발견하다",
+      "잊다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˌrekəˈlekt",
+    "full_audio_asset_id": "assets/audio_tts/recollect/recollect.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˌre",
+        "cumulative_spelling": "re",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˌrekəˈl",
+        "cumulative_spelling": "recol",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˌrekəˈlekt",
+        "cumulative_spelling": "recollect",
+        "audio_asset_id": "assets/audio_tts/recollect/recollect.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/recollect/recollect.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "방에 선 나 옆모습, 관자놀이 옆에 작은 나무 서랍 (닫힘) → 오른손으로 머리 옆 서랍을 당겨 엶 → 서랍에서 빛바랜 바닷가 사진 카드 한 장을 꺼내 앞으로 펼침 → 카드가 점점 커지며 방 앞을 덮는 바닷가 장면 (모래 · 파도 · 모래성을 쌓는 어린 나) → 펼쳐진 빛바랜 바닷가와 열린 머리 서랍 (화면이 다가감) → 나 핑크 → 초록 화살표 + \"회상하다\" → 펼쳐진 바닷가 장면 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "방",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "me"
+        ],
+        "description_ko": "머리 옆 서랍을 연 나",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "me",
+          "beach",
+          "link"
+        ],
+        "description_ko": "펼쳐진 빛바랜 바닷가 장면 (어린 나)",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13900,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "어릴 적 바닷가를 회상했어!!!",
+    "anchor_group_id": "beach"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "recollect",
+    "spelling_chunks": [
+      "re",
+      "recol",
+      "recollect"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/recollect/recollect.master.svg",
+    "motionRecipePath": "motion_recipes/recollect.motion.json",
+    "audioSpecPath": "assets/audio_tts/recollect/recollect.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.in-advance.core.v1",
+  "word": "in-advance",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adverb",
+    "core_meaning_ko": "미리",
+    "accepted_meanings_ko": [
+      "미리",
+      "사전에",
+      "앞서",
+      "먼저",
+      "미리미리"
+    ],
+    "excluded_meanings_ko": [
+      "일찍",
+      "나중에",
+      "곧",
+      "제때",
+      "갑자기"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ɪn ədˈvæns",
+    "full_audio_asset_id": "assets/audio_tts/in-advance/in-advance.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ɪn",
+        "cumulative_spelling": "in",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ɪn əd",
+        "cumulative_spelling": "in ad",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ɪn ədˈvæns",
+        "cumulative_spelling": "in advance",
+        "audio_asset_id": "assets/audio_tts/in-advance/in-advance.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/in-advance/in-advance.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 내 방: 벽에 7칸 달력 (마지막 칸 빨간 동그라미) · 내 손에 휴대폰 → 엄지가 좌석 칸 하나를 눌러 보라로 채움 · 달력 첫 칸에 점 → 달력 칸이 한 칸씩 넘어가 동그라미 칸 → 공연장 입구: 매표소 앞 긴 줄 · 판에 빨간 엑스 → 줄 옆을 지나 안쪽으로 · 좌석 줄에 한 칸만 비어 있음 → 내가 그 좌석에 앉음 (화면이 다가감 · 흰 집중선) → 작은 달력과 휴대폰 든 손이 다시 뜸 → 손 핑크 → 달력 첫 칸에서 동그라미 칸까지 초록 줄 + \"미리\" → 내 좌석 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "hall",
+          "booth",
+          "xsign",
+          "line_b",
+          "line_a"
+        ],
+        "description_ko": "공연장 입구 매표소 앞 긴 줄",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "hall",
+          "booth",
+          "xsign",
+          "line_b",
+          "line_a",
+          "cal_e",
+          "dot_e",
+          "hand_e"
+        ],
+        "description_ko": "빈 칸 하나가 남은 좌석 줄과 달력 · 휴대폰",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "hall",
+          "booth",
+          "xsign",
+          "line_b",
+          "line_a",
+          "cal_e",
+          "dot_e",
+          "hand_e",
+          "row",
+          "me",
+          "link"
+        ],
+        "description_ko": "미리 예약해 둔 좌석에 앉은 나",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14700,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "하루 전에 미리 예약해 둬!!!",
+    "anchor_group_id": "me"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "in-advance",
+    "spelling_chunks": [
+      "in",
+      "in ad",
+      "in advance"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/in-advance/in-advance.master.svg",
+    "motionRecipePath": "motion_recipes/in-advance.motion.json",
+    "audioSpecPath": "assets/audio_tts/in-advance/in-advance.full.mp3",
+    "assetStatus": "generated"
+  }
+}

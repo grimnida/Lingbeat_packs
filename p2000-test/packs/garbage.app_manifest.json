@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.garbage.core.v1",
+  "word": "garbage",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "garbage.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/garbage.motion.json",
+    "fallback_svg_path": "assets/images/garbage/garbage.master.svg",
+    "artboard": "garbage",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/garbage/garbage.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/garbage/garbage.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/garbage/garbage.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/garbage/garbage.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "garbage.app_wordpack.json",
+      "bytes": 4972,
+      "sha256": "20e5de274af3422fbea56693979686be6e730a19a3824989b7bd29bed45a3881"
+    }
+  ]
+}

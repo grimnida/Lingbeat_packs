@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.instrument.core.v1",
+  "word": "instrument",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "instrument.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/instrument.motion.json",
+    "fallback_svg_path": "assets/images/instrument/instrument.master.svg",
+    "artboard": "instrument",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/instrument/instrument.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/instrument/instrument.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/instrument/instrument.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/instrument/instrument.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "instrument.app_wordpack.json",
+      "bytes": 4746,
+      "sha256": "914b262b9c1b7736a00b536a4339f2f223bda6fa297d9fbe88b1b2fbc89c47a6"
+    }
+  ]
+}

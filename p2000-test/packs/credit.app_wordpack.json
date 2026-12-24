@@ -1,0 +1,176 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.credit.core.v1",
+  "word": "credit",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "신용",
+    "accepted_meanings_ko": [
+      "신용",
+      "외상",
+      "신용 거래",
+      "믿고 먼저 줌",
+      "신용 대출"
+    ],
+    "excluded_meanings_ko": [
+      "현금",
+      "선물",
+      "할인",
+      "도둑질",
+      "저금"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈkredɪt",
+    "full_audio_asset_id": "assets/audio_tts/credit/credit.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "kre",
+        "cumulative_spelling": "cre",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈkred",
+        "cumulative_spelling": "cred",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈkredɪt",
+        "cumulative_spelling": "credit",
+        "audio_asset_id": "assets/audio_tts/credit/credit.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/credit/credit.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 보는 자전거 가게 계산대, 점원이 새 파란 자전거를 옆으로 밀어 줌 → 내 손이 갈색 지갑을 엶, 동전 두 개뿐 → 손이 하늘색 카드 한 장을 뽑아 단말기에 댐, 작은 불빛이 켜짐 → 돈은 건너가지 않았는데 자전거가 내 쪽으로 넘어옴 → 모두 멈춤 (화면이 카드와 받아 든 자전거로 다가감) → 벽의 달력에 카드 그림 쪽지가 착 붙음 → 카드 · 먼저 받은 자전거 · 나중에 갚을 쪽지에 초록 윤곽 + \"신용\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "cal",
+          "clerk",
+          "counter"
+        ],
+        "description_ko": "자전거 가게 계산대와 점원, 벽의 달력",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "cal",
+          "clerk",
+          "counter",
+          "term",
+          "beep"
+        ],
+        "description_ko": "카드 단말기와 켜진 불빛",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "cal",
+          "clerk",
+          "counter",
+          "term",
+          "beep",
+          "bike",
+          "card",
+          "note",
+          "link"
+        ],
+        "description_ko": "카드로 먼저 받은 자전거와 나중에 갚을 날의 쪽지",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11350,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "믿고 먼저 받는 것, 신용!!!",
+    "anchor_group_id": "card"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "credit",
+    "spelling_chunks": [
+      "cre",
+      "cred",
+      "credit"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/credit/credit.master.svg",
+    "motionRecipePath": "motion_recipes/credit.motion.json",
+    "audioSpecPath": "assets/audio_tts/credit/credit.full.mp3",
+    "assetStatus": "generated"
+  }
+}

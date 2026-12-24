@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.mode.core.v1",
+  "word": "mode",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "방식",
+    "accepted_meanings_ko": [
+      "방식",
+      "방법",
+      "양식",
+      "모드",
+      "수단",
+      "형태"
+    ],
+    "excluded_meanings_ko": [
+      "경로",
+      "속도",
+      "선택",
+      "탈것",
+      "단추"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "moʊd",
+    "full_audio_asset_id": "assets/audio_tts/mode/mode.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "m",
+        "cumulative_spelling": "m",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "moʊ",
+        "cumulative_spelling": "mo",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "moʊd",
+        "cumulative_spelling": "mode",
+        "audio_asset_id": "assets/audio_tts/mode/mode.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/mode/mode.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "옆에서 본 곧은 길 · 길 끝 학교 문 · 노란 윗옷 학생이 걸음 · 운동화 발등에 둥근 다이얼 (발바닥 · 바퀴 · 날개 칸, 바늘 = 발바닥) → 숙여 딸깍 (바늘 = 바퀴) → 밑창에서 바퀴가 착 · 서서 스르륵 구름 → 다시 딸깍 (바늘 = 날개) → 신발 양옆 흰 날개가 펄럭 · 한 뼘 떠서 같은 빠르기로 날아감 → 다이얼과 날개 신발로 다가감 (흰 집중선) → 날개 두 번 펄럭 · 다른 두 칸 연회색 → 날개 칸 초록 윤곽 + \"방식\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "gate"
+        ],
+        "description_ko": "길 · 학교 문 · 학생",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "gate",
+          "st_s"
+        ],
+        "description_ko": "날개 신발",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "gate",
+          "st_s",
+          "wg",
+          "dial",
+          "dgray",
+          "needle",
+          "link"
+        ],
+        "description_ko": "다이얼에서 고른 한 칸 (날개)",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13650,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "다이얼로 고른 방식!!!",
+    "anchor_group_id": "dial"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "mode",
+    "spelling_chunks": [
+      "m",
+      "mo",
+      "mode"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/mode/mode.master.svg",
+    "motionRecipePath": "motion_recipes/mode.motion.json",
+    "audioSpecPath": "assets/audio_tts/mode/mode.full.mp3",
+    "assetStatus": "generated"
+  }
+}

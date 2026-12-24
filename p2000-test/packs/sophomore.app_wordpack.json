@@ -1,0 +1,173 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.sophomore.core.v1",
+  "word": "sophomore",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "2학년생",
+    "accepted_meanings_ko": [
+      "2학년생",
+      "2학년",
+      "이학년생",
+      "2년차 학생",
+      "고교 2학년생",
+      "대학 2학년생"
+    ],
+    "excluded_meanings_ko": [
+      "신입생",
+      "학생",
+      "둘째",
+      "졸업반",
+      "졸업생"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈsɑːfəmɔːr",
+    "full_audio_asset_id": "assets/audio_tts/sophomore/sophomore.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈsɑː",
+        "cumulative_spelling": "so",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈsɑːfə",
+        "cumulative_spelling": "sopho",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈsɑːfəmɔːr",
+        "cumulative_spelling": "sophomore",
+        "audio_asset_id": "assets/audio_tts/sophomore/sophomore.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/sophomore/sophomore.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "옆에서 본 운동장 · 숫자 1 · 2 · 3 · 4 블록 계단 · 책가방 멘 학생이 1 블록 위 (가슴 배지 1) → 무릎을 굽혔다 2 블록으로 폴짝 → 2 블록이 켜지고 배지가 찰칵 넘어가 2 · 낱장 1 이 팔랑 떨어짐 → 배지 2 와 블록 2 로 다가감 (흰 집중선) → 위로 3 · 4 칸은 빔 · 학생이 위를 한 번 올려다봄 → 2 블록 위 학생 초록 윤곽 + \"2학년생\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "blocks",
+          "nums"
+        ],
+        "description_ko": "운동장 숫자 블록 계단",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "blocks",
+          "nums",
+          "lit",
+          "num2"
+        ],
+        "description_ko": "켜진 2 블록",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "blocks",
+          "nums",
+          "lit",
+          "num2",
+          "s_lk",
+          "bn2",
+          "link"
+        ],
+        "description_ko": "둘째 칸에 선 학생 (배지 2)",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "둘째 칸의 2학년생!!!",
+    "anchor_group_id": "s_lk"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "sophomore",
+    "spelling_chunks": [
+      "so",
+      "sopho",
+      "sophomore"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/sophomore/sophomore.master.svg",
+    "motionRecipePath": "motion_recipes/sophomore.motion.json",
+    "audioSpecPath": "assets/audio_tts/sophomore/sophomore.full.mp3",
+    "assetStatus": "generated"
+  }
+}

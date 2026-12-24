@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.previous.core.v1",
+  "word": "previous",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "이전의",
+    "accepted_meanings_ko": [
+      "이전의",
+      "앞의",
+      "바로 전의",
+      "먼젓번의",
+      "지난"
+    ],
+    "excluded_meanings_ko": [
+      "비슷한",
+      "고대의",
+      "다음의",
+      "최근의",
+      "원래의"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈpriːviəs",
+    "full_audio_asset_id": "assets/audio_tts/previous/previous.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈpriː",
+        "cumulative_spelling": "pre",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈpriːvi",
+        "cumulative_spelling": "previ",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈpriːviəs",
+        "cumulative_spelling": "previous",
+        "audio_asset_id": "assets/audio_tts/previous/previous.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/previous/previous.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 책상, 펼친 스케치북 새 장에 내 연필이 고양이 머리 동그라미를 그리다 멈춤 → 왼손이 한 장 앞으로 넘김 → 앞 장에 같은 앉은 고양이 그림 (오른쪽 귀 비뚤) · 손가락이 그 귀를 짚음 → 앞 장은 왼쪽 · 오늘 장은 오른쪽으로 나란히 펴고 오늘 고양이를 바르게 그려 넣음 → 두 그림이 나란히 멈춤 (흰 집중선) → 앞 장 고양이 윤곽 → 앞 장에서 오늘 장으로 막대 + \"이전의\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "book"
+        ],
+        "description_ko": "펼친 스케치북",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "book",
+          "catnew"
+        ],
+        "description_ko": "오늘 그린 고양이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "book",
+          "catnew",
+          "catold",
+          "link"
+        ],
+        "description_ko": "바로 앞 장의 고양이 그림",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "바로 앞 장, 이전의 그림!!!",
+    "anchor_group_id": "catold"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "previous",
+    "spelling_chunks": [
+      "pre",
+      "previ",
+      "previous"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/previous/previous.master.svg",
+    "motionRecipePath": "motion_recipes/previous.motion.json",
+    "audioSpecPath": "assets/audio_tts/previous/previous.full.mp3",
+    "assetStatus": "generated"
+  }
+}

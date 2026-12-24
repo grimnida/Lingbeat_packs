@@ -1,0 +1,162 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.signature.core.v1",
+  "word": "signature",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "서명",
+    "accepted_meanings_ko": [
+      "서명",
+      "사인",
+      "자필 서명",
+      "이름 쓰기"
+    ],
+    "excluded_meanings_ko": [
+      "도장",
+      "편지",
+      "로고",
+      "주소",
+      "영수증"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈsɪɡnətʃər",
+    "full_audio_asset_id": "assets/audio_tts/signature/signature.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈsɪɡ",
+        "cumulative_spelling": "sig",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈsɪɡnə",
+        "cumulative_spelling": "signa",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈsɪɡnətʃər",
+        "cumulative_spelling": "signature",
+        "audio_asset_id": "assets/audio_tts/signature/signature.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/signature/signature.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 식탁 · 내 손이 학교 안내 종이를 엄마 쪽으로 내밂 (맨 아래 긴 빈 줄) → 엄마 손이 펜 뚜껑을 딸깍 열고 빈 줄에 펜 끝을 댐 → 펜이 휘릭 한 번에 구불구불한 이름을 흘려 쓰고 밑줄 → 펜이 떨어지는 순간 흘려 쓴 이름 (흰 집중선) → 엄마 손이 종이를 내 쪽으로 밀어 줌 → 흘려 쓴 이름 초록 윤곽 + \"서명\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "식탁",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "paper"
+        ],
+        "description_ko": "학교 안내 종이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "paper",
+          "sig",
+          "link"
+        ],
+        "description_ko": "빈 줄 위에 흘려 쓴 이름",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10450,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "엄마의 서명!!!",
+    "anchor_group_id": "sig"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "signature",
+    "spelling_chunks": [
+      "sig",
+      "signa",
+      "signature"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/signature/signature.master.svg",
+    "motionRecipePath": "motion_recipes/signature.motion.json",
+    "audioSpecPath": "assets/audio_tts/signature/signature.full.mp3",
+    "assetStatus": "generated"
+  }
+}

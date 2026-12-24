@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.correspond-with.core.v1",
+  "word": "correspond with",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "~와 일치하다",
+    "accepted_meanings_ko": [
+      "~와 일치하다",
+      "~와 맞다",
+      "~와 부합하다",
+      "~와 들어맞다",
+      "~와 같다",
+      "일치하다"
+    ],
+    "excluded_meanings_ko": [
+      "~와 비교하다",
+      "~와 합치다",
+      "~에 대처하다",
+      "~와 경쟁하다",
+      "~을 방해하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˌkɔːrəˈspɑːnd wɪð",
+    "full_audio_asset_id": "assets/audio_tts/correspond-with/correspond-with.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˌkɔːr",
+        "cumulative_spelling": "cor",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˌkɔːrəˈspɑːnd",
+        "cumulative_spelling": "correspond",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˌkɔːrəˈspɑːnd wɪð",
+        "cumulative_spelling": "correspond with",
+        "audio_asset_id": "assets/audio_tts/correspond-with/correspond-with.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/correspond-with/correspond-with.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 비행기 창가: 내 손에 굵은 파란 펜으로 삐뚤빼뚤 섬 윤곽을 그린 투명 필름 (만 하나 · 곶 둘 · 새끼 섬) → 창밖 아래로 진짜 섬이 들어옴 → 필름을 창에 대고 조금씩 밀자 곶 · 만 · 곶 · 새끼 섬이 차례로 딱딱 맞음 → 파란 선과 해안선이 한 줄 (화면이 창으로 다가감 · 흰 선) → 떼면 선 둘 · 대면 한 줄 → 필름을 옆으로 벌려 그림과 섬이 나란히 → 섬 그림 핑크 → 그림에서 창밖 섬까지 초록 막대 + \"~와 일치하다\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "window"
+        ],
+        "description_ko": "비행기 창",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "window",
+          "island"
+        ],
+        "description_ko": "창밖 진짜 섬",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "window",
+          "island",
+          "film",
+          "drawing",
+          "hand",
+          "link"
+        ],
+        "description_ko": "해안선과 딱 맞는 필름의 섬 그림",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14300,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "그림이 섬과 딱 일치해!!!",
+    "anchor_group_id": "drawing"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "correspond with",
+    "spelling_chunks": [
+      "cor",
+      "correspond",
+      "correspond with"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/correspond-with/correspond-with.master.svg",
+    "motionRecipePath": "motion_recipes/correspond-with.motion.json",
+    "audioSpecPath": "assets/audio_tts/correspond-with/correspond-with.full.mp3",
+    "assetStatus": "generated"
+  }
+}

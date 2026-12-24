@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.device.core.v1",
+  "word": "device",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "기기",
+    "accepted_meanings_ko": [
+      "기기",
+      "장치",
+      "전자 기기",
+      "기계 장치",
+      "디지털 기기"
+    ],
+    "excluded_meanings_ko": [
+      "휴대폰",
+      "기계",
+      "배터리",
+      "화면",
+      "연장"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "dɪˈvaɪs",
+    "full_audio_asset_id": "assets/audio_tts/device/device.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "dɪ",
+        "cumulative_spelling": "de",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "dɪˈvaɪ",
+        "cumulative_spelling": "devi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "dɪˈvaɪs",
+        "cumulative_spelling": "device",
+        "audio_asset_id": "assets/audio_tts/device/device.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/device/device.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈높이의 시험장 책상: 감독 선생님 손이 빈 회색 바구니를 놓음 → 내 손이 휴대폰 → 스마트워치 → 무선 이어폰 → 태블릿을 하나씩 바구니에 넣고 넣을 때마다 화면이 \"띵\" 켜졌다 꺼짐 → 바구니 안 넷이 함께 마지막 불빛 (화면이 바구니 안으로 다가감) → 빈 내 손 · 바구니 안 화면 달린 물건 넷 → 넷 한 묶음 초록 윤곽 + \"기기\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "시험장 책상",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "basket",
+          "ehand"
+        ],
+        "description_ko": "빈 바구니와 빈 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "basket",
+          "ehand",
+          "phone",
+          "watch",
+          "budl",
+          "budr",
+          "tablet",
+          "link"
+        ],
+        "description_ko": "바구니 안 휴대폰 · 스마트워치 · 이어폰 · 태블릿",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11450,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "바구니에 모은 전자 기기!!!",
+    "anchor_group_id": "tablet"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "device",
+    "spelling_chunks": [
+      "de",
+      "devi",
+      "device"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/device/device.master.svg",
+    "motionRecipePath": "motion_recipes/device.motion.json",
+    "audioSpecPath": "assets/audio_tts/device/device.full.mp3",
+    "assetStatus": "generated"
+  }
+}

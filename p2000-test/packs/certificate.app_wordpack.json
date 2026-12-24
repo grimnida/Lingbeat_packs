@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.certificate.core.v1",
+  "word": "certificate",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "증명서",
+    "accepted_meanings_ko": [
+      "증명서",
+      "수료증",
+      "자격증",
+      "인증서",
+      "증서",
+      "이수증"
+    ],
+    "excluded_meanings_ko": [
+      "상",
+      "편지",
+      "졸업장",
+      "상품",
+      "표"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "sərˈtɪfɪkət",
+    "full_audio_asset_id": "assets/audio_tts/certificate/certificate.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "sər",
+        "cumulative_spelling": "cer",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "sərˈtɪfɪ",
+        "cumulative_spelling": "certifi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "sərˈtɪfɪkət",
+        "cumulative_spelling": "certificate",
+        "audio_asset_id": "assets/audio_tts/certificate/certificate.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/certificate/certificate.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 곧은 달리기 코스, 주황 소매 두 팔이 흔들리고 저 앞 흰 기둥 둘 사이에 흰 결승 테이프 → 달려가 가슴으로 테이프를 끊음 → 끊긴 테이프가 말려 두루마리가 되어 내 두 손 위로 내려와 금테 · 금 도장 · 빨간 리본이 찍힌 종이로 쫙 펼쳐짐 (화면이 다가감, 노란 집중선) → 손이 종이를 꼭 쥐고 살짝 오르내림 → 종이 한 장 초록 윤곽 + \"증명서\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "track"
+        ],
+        "description_ko": "달리기 코스 · 결승 기둥",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "track",
+          "hl",
+          "hr"
+        ],
+        "description_ko": "종이를 받는 내 두 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "track",
+          "hl",
+          "hr",
+          "cert",
+          "link"
+        ],
+        "description_ko": "금테 · 도장 찍힌 종이 한 장",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "완주를 증명하는 증명서!!!",
+    "anchor_group_id": "cert"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "certificate",
+    "spelling_chunks": [
+      "cer",
+      "certifi",
+      "certificate"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/certificate/certificate.master.svg",
+    "motionRecipePath": "motion_recipes/certificate.motion.json",
+    "audioSpecPath": "assets/audio_tts/certificate/certificate.full.mp3",
+    "assetStatus": "generated"
+  }
+}

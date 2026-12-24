@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.bark.core.v1",
+  "word": "bark",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "bark.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/bark.motion.json",
+    "fallback_svg_path": "assets/images/bark/bark.master.svg",
+    "artboard": "bark",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/bark/bark.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/bark/bark.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/bark/bark.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/bark/bark.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "bark.app_wordpack.json",
+      "bytes": 4638,
+      "sha256": "1bb855c8d3a0012799052b8f9a823d44608fce3284e5e8b8d8e59e17145cfaa3"
+    }
+  ]
+}

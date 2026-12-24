@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.theme.core.v1",
+  "word": "theme",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "주제",
+    "accepted_meanings_ko": [
+      "주제",
+      "테마",
+      "중심 생각",
+      "화제"
+    ],
+    "excluded_meanings_ko": [
+      "대회",
+      "바다",
+      "장식하다",
+      "따라 하다",
+      "파티"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "θiːm",
+    "full_audio_asset_id": "assets/audio_tts/theme/theme.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "θ",
+        "cumulative_spelling": "th",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "θiː",
+        "cumulative_spelling": "thee",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "θiːm",
+        "cumulative_spelling": "theme",
+        "audio_asset_id": "assets/audio_tts/theme/theme.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/theme/theme.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "생일 파티 방: 평범한 케이크 · 풍선 · 고깔모자 · 의자 · 아이들 셋 → 아이가 방 문에 공룡 그림 한 장을 붙임 → 방 안 물건이 하나씩 퐁 바뀜 (고깔모자는 등 가시 모자 · 케이크 위에 공룡 · 풍선은 공룡알 · 의자 등받이는 꼬리) → 문의 그림과 바뀐 방 전체가 한 화면 (화면이 다가감) → 문의 공룡 그림 초록 윤곽 + \"주제\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "door"
+        ],
+        "description_ko": "파티 방 문",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "door",
+          "kids",
+          "cake",
+          "chair"
+        ],
+        "description_ko": "공룡 모양으로 바뀐 아이들 모자 · 케이크 · 의자",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "door",
+          "kids",
+          "cake",
+          "chair",
+          "paper",
+          "link"
+        ],
+        "description_ko": "문에 붙인 공룡 그림 한 장",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "파티의 주제는 공룡!!!",
+    "anchor_group_id": "paper"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "theme",
+    "spelling_chunks": [
+      "th",
+      "thee",
+      "theme"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/theme/theme.master.svg",
+    "motionRecipePath": "motion_recipes/theme.motion.json",
+    "audioSpecPath": "assets/audio_tts/theme/theme.full.mp3",
+    "assetStatus": "generated"
+  }
+}

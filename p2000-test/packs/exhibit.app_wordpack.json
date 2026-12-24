@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.exhibit.core.v1",
+  "word": "exhibit",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "(특징을) 보이다",
+    "accepted_meanings_ko": [
+      "(특징을) 보이다",
+      "보이다",
+      "드러내다",
+      "나타내다",
+      "내보이다",
+      "전시하다"
+    ],
+    "excluded_meanings_ko": [
+      "겁주다",
+      "피하다",
+      "떨다",
+      "숨기다",
+      "짖다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ɪɡˈzɪbɪt",
+    "full_audio_asset_id": "assets/audio_tts/exhibit/exhibit.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ɪɡ",
+        "cumulative_spelling": "ex",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ɪɡˈzɪ",
+        "cumulative_spelling": "exhi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ɪɡˈzɪbɪt",
+        "cumulative_spelling": "exhibit",
+        "audio_asset_id": "assets/audio_tts/exhibit/exhibit.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/exhibit/exhibit.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "거실 바닥, 흰 바탕 갈색 얼룩 강아지가 귀를 세우고 꼬리를 흔들며 걸어옴 → 처음 보는 큰 갈색 상자가 덜컹 → 강아지 가슴이 둥근 나무테 유리 진열창으로 열려 안에서 떠는 빨간 심장이 훤히 보임 · 귀가 젖혀지고 몸을 낮춤 (화면이 진열창으로 다가감) → 강아지 핑크 → 초록 화살표 + \"(특징을) 보이다\" → 진열창 속 심장 · 젖힌 귀 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "box"
+        ],
+        "description_ko": "거실 바닥과 큰 상자",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "box",
+          "dog"
+        ],
+        "description_ko": "몸을 낮춘 강아지",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "box",
+          "dog",
+          "win",
+          "link"
+        ],
+        "description_ko": "가슴 진열창으로 드러난 떠는 심장",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12300,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "겁먹은 마음을 보였어!!!",
+    "anchor_group_id": "win"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "exhibit",
+    "spelling_chunks": [
+      "ex",
+      "exhi",
+      "exhibit"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/exhibit/exhibit.master.svg",
+    "motionRecipePath": "motion_recipes/exhibit.motion.json",
+    "audioSpecPath": "assets/audio_tts/exhibit/exhibit.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.warranty.core.v1",
+  "word": "warranty",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "warranty.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/warranty.motion.json",
+    "fallback_svg_path": "assets/images/warranty/warranty.master.svg",
+    "artboard": "warranty",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/warranty/warranty.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/warranty/warranty.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/warranty/warranty.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/warranty/warranty.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "warranty.app_wordpack.json",
+      "bytes": 4932,
+      "sha256": "46daace7086b62e5fb59766caa5c1cece7847bc7afb14e560353905be8e1d71f"
+    }
+  ]
+}

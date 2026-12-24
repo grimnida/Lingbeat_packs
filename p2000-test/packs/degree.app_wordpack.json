@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.degree.core.v1",
+  "word": "degree",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "정도",
+    "accepted_meanings_ko": [
+      "정도",
+      "수준",
+      "정도의 차이",
+      "얼마만큼",
+      "강도"
+    ],
+    "excluded_meanings_ko": [
+      "온도",
+      "양",
+      "크기",
+      "증가"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "dɪˈɡriː",
+    "full_audio_asset_id": "assets/audio_tts/degree/degree.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "dɪ",
+        "cumulative_spelling": "de",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "dɪˈɡr",
+        "cumulative_spelling": "degr",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "dɪˈɡriː",
+        "cumulative_spelling": "degree",
+        "audio_asset_id": "assets/audio_tts/degree/degree.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/degree/degree.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "풀숲, 작은 고슴도치 셋이 가시를 눕히고 나란히 엎드려 있음 → 우르릉 소리에 셋이 함께 움찔 → 첫째 가시는 살짝, 둘째는 몸 두 배, 셋째는 몸 다섯 배 큰 공으로 펑 → 모두 멈춤 (화면이 다가감) → 각 고슴도치 옆에 가시 높이만큼의 막대 셋이 자라남 → 막대 셋 초록 윤곽 + \"정도\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "풀숲",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "h0",
+          "h1",
+          "h2"
+        ],
+        "description_ko": "같은 소리에 가시를 세운 고슴도치 셋 (살짝 · 두 배 · 다섯 배)",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "h0",
+          "h1",
+          "h2",
+          "bar0",
+          "bar1",
+          "bar2",
+          "link"
+        ],
+        "description_ko": "가시 높이만큼의 막대 셋",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11450,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "같은 소리, 놀란 정도가 달라!!!",
+    "anchor_group_id": "h2"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "degree",
+    "spelling_chunks": [
+      "de",
+      "degr",
+      "degree"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/degree/degree.master.svg",
+    "motionRecipePath": "motion_recipes/degree.motion.json",
+    "audioSpecPath": "assets/audio_tts/degree/degree.full.mp3",
+    "assetStatus": "generated"
+  }
+}

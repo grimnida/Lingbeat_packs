@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.result.core.v1",
+  "word": "result",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "결과",
+    "accepted_meanings_ko": [
+      "결과",
+      "성과",
+      "결실",
+      "결말",
+      "산물"
+    ],
+    "excluded_meanings_ko": [
+      "원인",
+      "과정",
+      "성장",
+      "노력",
+      "변화"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "rɪˈzʌlt",
+    "full_audio_asset_id": "assets/audio_tts/result/result.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "rɪ",
+        "cumulative_spelling": "re",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "rɪˈzʌl",
+        "cumulative_spelling": "resul",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "rɪˈzʌlt",
+        "cumulative_spelling": "result",
+        "audio_asset_id": "assets/audio_tts/result/result.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/result/result.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 베란다: 손바닥 위 해바라기 씨 한 알 · 앞에 작은 흙 화분 → 씨를 흙에 꾹 → 빨간 물뿌리개로 물 한 번 → 흙에서 싹이 나 줄기가 순식간에 솟아 천장에 닿을 만큼 큰 해바라기가 활짝 (화분은 그대로 작음, 화면이 꽃으로 다가감) → 빈 손바닥 · 작은 화분 · 큰 꽃 → 해바라기 초록 윤곽 + \"결과\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "pot"
+        ],
+        "description_ko": "베란다의 작은 흙 화분",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "pot",
+          "palm"
+        ],
+        "description_ko": "씨를 심은 빈 손바닥",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "pot",
+          "palm",
+          "flower",
+          "link"
+        ],
+        "description_ko": "화분 밖으로 솟은 큰 해바라기",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11050,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "씨 한 알의 결과!!!",
+    "anchor_group_id": "flower"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "result",
+    "spelling_chunks": [
+      "re",
+      "resul",
+      "result"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/result/result.master.svg",
+    "motionRecipePath": "motion_recipes/result.motion.json",
+    "audioSpecPath": "assets/audio_tts/result/result.full.mp3",
+    "assetStatus": "generated"
+  }
+}

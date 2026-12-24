@@ -1,0 +1,179 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.protest.core.v1",
+  "word": "protest",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "항의하다",
+    "accepted_meanings_ko": [
+      "항의하다",
+      "반대하다",
+      "이의를 제기하다",
+      "시위하다",
+      "항의",
+      "시위"
+    ],
+    "excluded_meanings_ko": [
+      "따지다",
+      "불평하다",
+      "거절하다",
+      "소리치다",
+      "요구하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "prəˈtest",
+    "full_audio_asset_id": "assets/audio_tts/protest/protest.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "prə",
+        "cumulative_spelling": "pro",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "prəˈt",
+        "cumulative_spelling": "prot",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "prəˈtest",
+        "cumulative_spelling": "protest",
+        "audio_asset_id": "assets/audio_tts/protest/protest.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/protest/protest.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "욕실: 노란 티셔츠 주인이 물 받은 하얀 욕조 앞에서 샤워기를 듦 · 문간에 주황 고양이 한 마리 → 주인이 고양이를 가리키고 욕조를 가리킴 (씻을 차례) → 잠깐 조용 → 문간에서 고양이 열 마리가 줄지어 나와 뒷발로 서서 욕조 X 피켓을 치켜들고 입을 크게 벌려 외치며 주인 쪽으로 다가옴 (화면이 피켓과 주인으로 다가감) → 주인은 굳고 고양이들은 피켓을 흔듦 → 고양이 무리 핑크 → 맨 앞 고양이 입에서 초록 화살표 + \"항의하다\" → 주인 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "door",
+          "tub"
+        ],
+        "description_ko": "욕실 · 문 · 물 받은 욕조",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "door",
+          "tub",
+          "o_f"
+        ],
+        "description_ko": "샤워기를 든 주인",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "door",
+          "tub",
+          "o_f",
+          "cat0",
+          "cat1",
+          "cat2",
+          "cat3",
+          "cat4",
+          "cat5",
+          "cat6",
+          "cat7",
+          "cat8",
+          "cat9",
+          "link"
+        ],
+        "description_ko": "피켓을 치켜들고 주인에게 외치는 고양이 열 마리",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13100,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "목욕에 항의하다!!!",
+    "anchor_group_id": "cat0"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "protest",
+    "spelling_chunks": [
+      "pro",
+      "prot",
+      "protest"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/protest/protest.master.svg",
+    "motionRecipePath": "motion_recipes/protest.motion.json",
+    "audioSpecPath": "assets/audio_tts/protest/protest.full.mp3",
+    "assetStatus": "generated"
+  }
+}

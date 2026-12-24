@@ -1,0 +1,180 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.more-often-than-not.core.v1",
+  "word": "more often than not",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adverb",
+    "core_meaning_ko": "대개",
+    "accepted_meanings_ko": [
+      "대개",
+      "대체로",
+      "보통",
+      "흔히",
+      "자주",
+      "대부분"
+    ],
+    "excluded_meanings_ko": [
+      "항상",
+      "가끔",
+      "전혀 ~않다",
+      "이따금",
+      "더 이상 ~않다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "mɔːr ˈɔːfən ðən nɑːt",
+    "full_audio_asset_id": "assets/audio_tts/more-often-than-not/more-often-than-not.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "mɔːr",
+        "cumulative_spelling": "more",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "mɔːr ˈɔːfən",
+        "cumulative_spelling": "more often",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "mɔːr ˈɔːfən ðən nɑːt",
+        "cumulative_spelling": "more often than not",
+        "audio_asset_id": "assets/audio_tts/more-often-than-not/more-often-than-not.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/more-often-than-not/more-often-than-not.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 현관문 앞, 내 손이 문손잡이를 잡음 · 위쪽에 빈 사진 칸 5개 → 문을 열자 매트에 주황 고양이가 앉아 올려다봄 · 그 모습이 사진이 되어 첫 칸에 → 문이 닫혔다 열리기를 네 번 더 (소매 색이 날마다 다름): 고양이 · 빈 매트 · 고양이 · 고양이 — 열 때마다 사진이 한 칸씩 참 → 사진 5장 줄이 가운데로 크게 내려옴 (화면이 다가감) · 빈 매트 사진만 옅어짐 → 사진 속 문틀 핑크 → 긴 초록 막대 + \"대개\" · 그 아래 짧은 회색 막대 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "door_a"
+        ],
+        "description_ko": "현관문",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "door_a",
+          "fr0",
+          "fr1",
+          "fr2",
+          "fr3",
+          "fr4"
+        ],
+        "description_ko": "사진 칸 다섯",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "door_a",
+          "fr0",
+          "fr1",
+          "fr2",
+          "fr3",
+          "fr4",
+          "mi0",
+          "mi1",
+          "mi2",
+          "mi3",
+          "mi4",
+          "gbar",
+          "link"
+        ],
+        "description_ko": "고양이 사진 넷과 빈 매트 사진 하나",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13400,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "대개 고양이가 기다려!!!",
+    "anchor_group_id": "mi0"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "more often than not",
+    "spelling_chunks": [
+      "more",
+      "more often",
+      "more often than not"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/more-often-than-not/more-often-than-not.master.svg",
+    "motionRecipePath": "motion_recipes/more-often-than-not.motion.json",
+    "audioSpecPath": "assets/audio_tts/more-often-than-not/more-often-than-not.full.mp3",
+    "assetStatus": "generated"
+  }
+}

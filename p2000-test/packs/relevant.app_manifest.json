@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.relevant.core.v1",
+  "word": "relevant",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "relevant.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/relevant.motion.json",
+    "fallback_svg_path": "assets/images/relevant/relevant.master.svg",
+    "artboard": "relevant",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/relevant/relevant.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/relevant/relevant.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/relevant/relevant.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/relevant/relevant.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "relevant.app_wordpack.json",
+      "bytes": 5171,
+      "sha256": "60bc60773ee9d0b9cde6bafc55dcf930109d62f3c23cf27abf946138af3f3ff8"
+    }
+  ]
+}

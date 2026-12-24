@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.applause.core.v1",
+  "word": "applause",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "박수갈채",
+    "accepted_meanings_ko": [
+      "박수갈채",
+      "박수",
+      "손뼉",
+      "기립 박수",
+      "갈채"
+    ],
+    "excluded_meanings_ko": [
+      "손뼉 한 번",
+      "환호",
+      "청중",
+      "음악회",
+      "칭찬"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "əˈplɔːz",
+    "full_audio_asset_id": "assets/audio_tts/applause/applause.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ə",
+        "cumulative_spelling": "ap",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "əˈplɔː",
+        "cumulative_spelling": "applau",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "əˈplɔːz",
+        "cumulative_spelling": "applause",
+        "audio_asset_id": "assets/audio_tts/applause/applause.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/applause/applause.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 학교 강당 무대: 화면 아래 마이크를 쥔 내 손 · 음표 하나가 사라지며 노래가 끝남 → 객석을 가득 채운 학생들이 모두 가만히 · 조용 → 객석 전체가 일어서며 두 손바닥을 마주 침 · 손마다 노란 소리 물결이 퍼져 강당을 채움 (객석 전체로 다가감 · 노랑 집중선 · 반짝임) → 손뼉이 계속되고 물결이 내 쪽으로 밀려오며 마이크 든 내 손이 살짝 내려감 → 손뼉 치는 객석 + 소리 물결 초록 윤곽 + \"박수갈채\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "stage"
+        ],
+        "description_ko": "무대 위 마이크를 든 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "stage",
+          "hand"
+        ],
+        "description_ko": "노래가 끝난 무대",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "stage",
+          "hand",
+          "aud_c",
+          "waves",
+          "link"
+        ],
+        "description_ko": "일어서서 손뼉 치는 객석 전체와 소리 물결 — 박수갈채",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10250,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "객석 가득 박수갈채!!!",
+    "anchor_group_id": "aud_c"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "applause",
+    "spelling_chunks": [
+      "ap",
+      "applau",
+      "applause"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/applause/applause.master.svg",
+    "motionRecipePath": "motion_recipes/applause.motion.json",
+    "audioSpecPath": "assets/audio_tts/applause/applause.full.mp3",
+    "assetStatus": "generated"
+  }
+}

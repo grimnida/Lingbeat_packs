@@ -1,0 +1,189 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.overtake.core.v1",
+  "word": "overtake",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "앞지르다",
+    "accepted_meanings_ko": [
+      "앞지르다",
+      "추월하다",
+      "따라잡다",
+      "앞서다",
+      "제치다"
+    ],
+    "excluded_meanings_ko": [
+      "쫓다",
+      "초과하다",
+      "따라가다",
+      "경주하다",
+      "멈추다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˌoʊvərˈteɪk",
+    "full_audio_asset_id": "assets/audio_tts/overtake/overtake.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "oʊ",
+        "cumulative_spelling": "o",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˌoʊvər",
+        "cumulative_spelling": "over",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˌoʊvərˈteɪk",
+        "cumulative_spelling": "overtake",
+        "audio_asset_id": "assets/audio_tts/overtake/overtake.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/overtake/overtake.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "옆에서 본 나란한 선로 두 줄, 위 선로 파랑 화물 기차가 오른쪽으로 달리며 앞서 있고 아래 선로 빨강 기차는 뒤 (화면 고정 · 전봇대 하나) → 빨강 기차 전조등이 번쩍 켜지고 빨라짐 → 천천히 따라붙어 두 앞머리가 나란 → 빨강 앞머리가 파랑 앞머리를 지나 차 한 칸 앞으로 (화면이 두 앞머리로 다가감) → 빨강 기차 핑크 → 빨강 앞머리에서 파랑 앞머리로 초록 화살표 + \"앞지르다\" → 파랑 기차 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "pole",
+          "rail00",
+          "rail01",
+          "rail02",
+          "rail03",
+          "rail10",
+          "rail11",
+          "rail12",
+          "rail13"
+        ],
+        "description_ko": "선로 두 줄과 전봇대",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "pole",
+          "rail00",
+          "rail01",
+          "rail02",
+          "rail03",
+          "rail10",
+          "rail11",
+          "rail12",
+          "rail13"
+        ],
+        "description_ko": "앞서 달리는 파랑 화물 기차",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "pole",
+          "rail00",
+          "rail01",
+          "rail02",
+          "rail03",
+          "rail10",
+          "rail11",
+          "rail12",
+          "rail13",
+          "blue",
+          "red",
+          "link"
+        ],
+        "description_ko": "파랑 기차를 차 한 칸 앞지른 빨강 기차",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14400,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "빨강 기차가 파랑 기차를 앞질렀어!!!",
+    "anchor_group_id": "red"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "overtake",
+    "spelling_chunks": [
+      "o",
+      "over",
+      "overtake"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/overtake/overtake.master.svg",
+    "motionRecipePath": "motion_recipes/overtake.motion.json",
+    "audioSpecPath": "assets/audio_tts/overtake/overtake.full.mp3",
+    "assetStatus": "generated"
+  }
+}

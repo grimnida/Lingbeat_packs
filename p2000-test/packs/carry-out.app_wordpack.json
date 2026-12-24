@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.carry-out.core.v1",
+  "word": "carry out",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "수행하다",
+    "accepted_meanings_ko": [
+      "수행하다",
+      "실행하다",
+      "해내다",
+      "실시하다",
+      "이행하다",
+      "행하다"
+    ],
+    "excluded_meanings_ko": [
+      "미루다",
+      "포기하다",
+      "곰곰이 생각하다",
+      "거절하다",
+      "찾다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈkæri aʊt",
+    "full_audio_asset_id": "assets/audio_tts/carry-out/carry-out.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈkær",
+        "cumulative_spelling": "car",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈkæri",
+        "cumulative_spelling": "carry",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈkæri aʊt",
+        "cumulative_spelling": "carry out",
+        "audio_asset_id": "assets/audio_tts/carry-out/carry-out.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/carry-out/carry-out.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "과학실 1인칭: 왼쪽 순서 카드 (붓기 · 젓기 · 떨어뜨리기 그림 · 칸 옆 빈 네모) · 가운데 빈 비커 → 핑크 점선이 카드 첫째 칸으로 → 내 손이 물을 붓고 첫째 칸 체크 → 유리 막대로 젓고 둘째 칸 체크 → 스포이트로 한 방울, 비커가 보라색으로 가득 · 셋째 칸 체크 (화면이 다가감) → 스포이트를 든 손을 내림 → 내 손 핑크 → 초록 화살표 + \"수행하다\" → 체크 셋이 찬 순서 카드 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "card"
+        ],
+        "description_ko": "순서 카드",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "card",
+          "beaker"
+        ],
+        "description_ko": "보라색이 된 비커",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "card",
+          "beaker",
+          "chk0",
+          "chk1",
+          "chk2",
+          "hand",
+          "link"
+        ],
+        "description_ko": "체크 셋이 찬 카드와 스포이트를 든 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 15000,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "실험 순서대로 수행했어!!!",
+    "anchor_group_id": "card"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "carry out",
+    "spelling_chunks": [
+      "car",
+      "carry",
+      "carry out"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/carry-out/carry-out.master.svg",
+    "motionRecipePath": "motion_recipes/carry-out.motion.json",
+    "audioSpecPath": "assets/audio_tts/carry-out/carry-out.full.mp3",
+    "assetStatus": "generated"
+  }
+}

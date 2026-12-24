@@ -1,0 +1,176 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.rational.core.v1",
+  "word": "rational",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "합리적인",
+    "accepted_meanings_ko": [
+      "합리적인",
+      "이성적인",
+      "이치에 맞는",
+      "합리적",
+      "분별 있는"
+    ],
+    "excluded_meanings_ko": [
+      "감정적인",
+      "값싼",
+      "충동적인",
+      "큰",
+      "인색한"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈræʃnəl",
+    "full_audio_asset_id": "assets/audio_tts/rational/rational.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ræ",
+        "cumulative_spelling": "ra",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈræʃn",
+        "cumulative_spelling": "ration",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈræʃnəl",
+        "cumulative_spelling": "rational",
+        "audio_asset_id": "assets/audio_tts/rational/rational.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/rational/rational.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "마트 과자 진열대, 왼쪽 금박 작은 봉지 (가격표 3000원 · 100g) 의 캐릭터가 윙크하며 흔들리고, 오른쪽 수수한 갈색 큰 봉지 (4000원 · 300g) → 금박 봉지에서 통통한 만화 팔이 쭉 나와 나를 끌어당김 → 내 손이 휴대폰 계산기를 들어 1g 값을 봄: 금박 30, 갈색 13 → 만화 팔이 봉지 안으로 들어감 → 내 손이 갈색 큰 봉지를 집어 빨간 장바구니에 넣음 → 모두 멈춤 (화면이 장바구니로 다가감) → 내 손과 큰 봉지에 핑크 윤곽 → 봉지 옆 초록 막대 + \"합리적인\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "shelf",
+          "tags",
+          "basket",
+          "basketf"
+        ],
+        "description_ko": "마트 진열대와 가격표, 장바구니",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "shelf",
+          "tags",
+          "basket",
+          "basketf",
+          "shiny"
+        ],
+        "description_ko": "윙크하는 금박 작은 봉지",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "shelf",
+          "tags",
+          "basket",
+          "basketf",
+          "shiny",
+          "big",
+          "grab",
+          "link"
+        ],
+        "description_ko": "내 손이 장바구니에 넣은 갈색 큰 봉지",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14100,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "끌려가지 않고 따져 보고 고르는, 합리적인!!!",
+    "anchor_group_id": "big"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "rational",
+    "spelling_chunks": [
+      "ra",
+      "ration",
+      "rational"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/rational/rational.master.svg",
+    "motionRecipePath": "motion_recipes/rational.motion.json",
+    "audioSpecPath": "assets/audio_tts/rational/rational.full.mp3",
+    "assetStatus": "generated"
+  }
+}

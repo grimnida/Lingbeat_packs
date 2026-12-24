@@ -1,0 +1,188 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.average.core.v1",
+  "word": "average",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "평균의",
+    "accepted_meanings_ko": [
+      "평균의",
+      "보통의",
+      "평균적인",
+      "평균"
+    ],
+    "excluded_meanings_ko": [
+      "같은",
+      "균형",
+      "수평의",
+      "전체의",
+      "나누다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈævərɪdʒ",
+    "full_audio_asset_id": "assets/audio_tts/average/average.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈæv",
+        "cumulative_spelling": "av",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈævər",
+        "cumulative_spelling": "aver",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈævərɪdʒ",
+        "cumulative_spelling": "average",
+        "audio_asset_id": "assets/audio_tts/average/average.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/average/average.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 식탁 쟁반 위 투명 컵 다섯 — 주황 주스 높이가 제각각, 위에서 친구 손 다섯이 기다림 → 내 손이 가장 높은 컵을 들어 가장 낮은 컵에 따름, 둘이 가운데 높이 → 두 번째로 높은 컵을 두 번째로 낮은 컵에 따름 → 다섯 수면이 한 줄로 딱 맞음 (화면이 다가감) → 다섯 수면을 지나는 흰 점선 → 같은 높이 띠 + 처음 가장 높던 컵 ↔ 가장 낮던 컵 막대 + \"평균의\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "tray",
+          "friends",
+          "cup0",
+          "cup1",
+          "cup2",
+          "cup3",
+          "cup4",
+          "jold"
+        ],
+        "description_ko": "높이가 제각각인 주스 다섯 컵",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "tray",
+          "friends",
+          "cup0",
+          "cup1",
+          "cup2",
+          "cup3",
+          "cup4",
+          "jold"
+        ],
+        "description_ko": "높이가 제각각인 주스 다섯 컵",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "tray",
+          "friends",
+          "cup0",
+          "cup1",
+          "cup2",
+          "cup3",
+          "cup4",
+          "jc0",
+          "jc1",
+          "jc2",
+          "jc3",
+          "jc4",
+          "dash",
+          "link"
+        ],
+        "description_ko": "한 줄로 같아진 다섯 수면",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12400,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "모두 같은 평균의 높이!!!",
+    "anchor_group_id": "jc2"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "average",
+    "spelling_chunks": [
+      "av",
+      "aver",
+      "average"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/average/average.master.svg",
+    "motionRecipePath": "motion_recipes/average.motion.json",
+    "audioSpecPath": "assets/audio_tts/average/average.full.mp3",
+    "assetStatus": "generated"
+  }
+}

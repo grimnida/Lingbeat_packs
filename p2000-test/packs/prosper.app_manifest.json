@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.prosper.core.v1",
+  "word": "prosper",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "prosper.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/prosper.motion.json",
+    "fallback_svg_path": "assets/images/prosper/prosper.master.svg",
+    "artboard": "prosper",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/prosper/prosper.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/prosper/prosper.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/prosper/prosper.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/prosper/prosper.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "prosper.app_wordpack.json",
+      "bytes": 4979,
+      "sha256": "5aa21ba70bc23d5808f04394b69ba109dc939a379b2f8c1e1bf3903180387b2e"
+    }
+  ]
+}

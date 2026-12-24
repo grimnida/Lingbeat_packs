@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.experiment.core.v1",
+  "word": "experiment",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "experiment.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/experiment.motion.json",
+    "fallback_svg_path": "assets/images/experiment/experiment.master.svg",
+    "artboard": "experiment",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/experiment/experiment.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/experiment/experiment.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/experiment/experiment.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/experiment/experiment.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "experiment.app_wordpack.json",
+      "bytes": 4780,
+      "sha256": "92e89b4f7c093de875229085ac7a34a9904a972f32b32c605485eb0603e25df4"
+    }
+  ]
+}

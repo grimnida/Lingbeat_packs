@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.stain.core.v1",
+  "word": "stain",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "얼룩",
+    "accepted_meanings_ko": [
+      "얼룩",
+      "자국",
+      "때",
+      "얼룩지다",
+      "더럽히다"
+    ],
+    "excluded_meanings_ko": [
+      "빨래",
+      "주름",
+      "먼지",
+      "냅킨",
+      "엎지름"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "steɪn",
+    "full_audio_asset_id": "assets/audio_tts/stain/stain.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "s",
+        "cumulative_spelling": "s",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "steɪ",
+        "cumulative_spelling": "sta",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "steɪn",
+        "cumulative_spelling": "stain",
+        "audio_asset_id": "assets/audio_tts/stain/stain.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/stain/stain.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 세탁기 앞: 두 손이 새하얀 셔츠를 펼쳐 듦 · 가슴에 갈색 점 하나 → 셔츠를 세탁기에 넣음 → 세탁기가 힘차게 돌고 흰 거품이 넘쳐 바닥에 거품 산 → 내 손이 거품 속에서 셔츠를 꺼내 펼침 · 셔츠는 눈부시게 하얌 → 그런데 가슴의 갈색 점만 처음 그대로 (화면이 점으로 다가감) → 하얀 셔츠 위에 그 점 하나만 색이 있음 → 갈색 점 초록 윤곽 + \"얼룩\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "washer"
+        ],
+        "description_ko": "세탁기 앞",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "washer",
+          "foam",
+          "shirt"
+        ],
+        "description_ko": "거품 산과 펼쳐 든 흰 셔츠",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "washer",
+          "foam",
+          "shirt",
+          "spot",
+          "link"
+        ],
+        "description_ko": "셔츠 가슴에 그대로 남은 갈색 점",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "빨아도 남는 얼룩!!!",
+    "anchor_group_id": "spot"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "stain",
+    "spelling_chunks": [
+      "s",
+      "sta",
+      "stain"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/stain/stain.master.svg",
+    "motionRecipePath": "motion_recipes/stain.motion.json",
+    "audioSpecPath": "assets/audio_tts/stain/stain.full.mp3",
+    "assetStatus": "generated"
+  }
+}

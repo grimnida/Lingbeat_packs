@@ -1,0 +1,173 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.vivid.core.v1",
+  "word": "vivid",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "생생한",
+    "accepted_meanings_ko": [
+      "생생한",
+      "선명한",
+      "또렷한",
+      "살아 있는 듯한",
+      "실감 나는"
+    ],
+    "excluded_meanings_ko": [
+      "화려한",
+      "밝은",
+      "오래된",
+      "바랜",
+      "행복한"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈvɪvɪd",
+    "full_audio_asset_id": "assets/audio_tts/vivid/vivid.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈvɪ",
+        "cumulative_spelling": "vi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈvɪvɪ",
+        "cumulative_spelling": "vivi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈvɪvɪd",
+        "cumulative_spelling": "vivid",
+        "audio_asset_id": "assets/audio_tts/vivid/vivid.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/vivid/vivid.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 책상, 서랍에서 꺼낸 옛 사진 — 바닷가 모래성 옆 어린 나와 아빠, 사진 전체가 누렇게 바램 → 두 손이 사진을 눈앞으로 들고 엄지로 귀퉁이를 쓸어 봄 → 색이 번져 파란 바다 · 노란 모래 · 빨간 양동이, 사진 속 파도가 밀려왔다 빠지고 갈매기가 날갯짓 (멈춤) → 사진 핑크 윤곽 → 사진 틀에서 파도까지 초록 막대 + \"생생한\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "faded",
+          "handl",
+          "handr"
+        ],
+        "description_ko": "책상 위 바랜 옛 사진과 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "faded",
+          "handl",
+          "handr",
+          "photo"
+        ],
+        "description_ko": "색이 돌아온 사진",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "faded",
+          "handl",
+          "handr",
+          "photo",
+          "wave",
+          "gull",
+          "link"
+        ],
+        "description_ko": "살아 움직이는 파도와 갈매기",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12600,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "눈앞에 살아나는 기억, 생생한!!!",
+    "anchor_group_id": "photo"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "vivid",
+    "spelling_chunks": [
+      "vi",
+      "vivi",
+      "vivid"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/vivid/vivid.master.svg",
+    "motionRecipePath": "motion_recipes/vivid.motion.json",
+    "audioSpecPath": "assets/audio_tts/vivid/vivid.full.mp3",
+    "assetStatus": "generated"
+  }
+}

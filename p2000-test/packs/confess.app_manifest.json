@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.confess.core.v1",
+  "word": "confess",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "confess.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/confess.motion.json",
+    "fallback_svg_path": "assets/images/confess/confess.master.svg",
+    "artboard": "confess",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/confess/confess.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/confess/confess.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/confess/confess.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/confess/confess.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "confess.app_wordpack.json",
+      "bytes": 4789,
+      "sha256": "f2b1ca61c54ddc75ab648d12f16f123c1ddad78a16cdc7b0f468dc4e34b03559"
+    }
+  ]
+}

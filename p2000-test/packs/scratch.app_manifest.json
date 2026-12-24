@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.scratch.core.v1",
+  "word": "scratch",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "scratch.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/scratch.motion.json",
+    "fallback_svg_path": "assets/images/scratch/scratch.master.svg",
+    "artboard": "scratch",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/scratch/scratch.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/scratch/scratch.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/scratch/scratch.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/scratch/scratch.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "scratch.app_wordpack.json",
+      "bytes": 4852,
+      "sha256": "6691d50c52cf8ba1243273b40a38c8c7099bb3a7a31bbaa5d4757b04fd3d13af"
+    }
+  ]
+}

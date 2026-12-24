@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.perceive.core.v1",
+  "word": "perceive",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "감지하다",
+    "accepted_meanings_ko": [
+      "감지하다",
+      "인지하다",
+      "알아차리다",
+      "느끼다",
+      "지각하다"
+    ],
+    "excluded_meanings_ko": [
+      "듣다",
+      "잡다",
+      "달아나다",
+      "깨다",
+      "피하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "pərˈsiːv",
+    "full_audio_asset_id": "assets/audio_tts/perceive/perceive.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "pər",
+        "cumulative_spelling": "per",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "pərˈsiː",
+        "cumulative_spelling": "perce",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "pərˈsiːv",
+        "cumulative_spelling": "perceive",
+        "audio_asset_id": "assets/audio_tts/perceive/perceive.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/perceive/perceive.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "낮 풀밭: 흰 토끼가 고개를 숙이고 풀을 뜯음 · 멀리 둥근 산 하나 → 산 너머에서 가는 물결 세 줄이 넘어옴 → 토끼 두 귀가 쫑긋 서더니 커다란 접시처럼 활짝 펼쳐져 물결을 받음 (토끼는 그대로) → 카메라가 산 너머로 넘어가 걷는 작은 여우를 보여 줌 → 왼쪽 접시 귀 토끼 · 오른쪽 산 너머 여우를 물결이 이음 → 토끼 귀 핑크 → 초록 화살표 + \"감지하다\" → 여우 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "hill",
+          "rabbit"
+        ],
+        "description_ko": "풀밭의 풀 뜯는 토끼와 둥근 산",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "hill",
+          "rabbit",
+          "waves"
+        ],
+        "description_ko": "산을 넘어오는 가는 물결",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "hill",
+          "rabbit",
+          "waves",
+          "fox",
+          "ears",
+          "link"
+        ],
+        "description_ko": "접시처럼 펼친 토끼 귀와 산 너머 작은 여우",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14000,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "산 너머 여우를 감지했어!!!",
+    "anchor_group_id": "ears"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "perceive",
+    "spelling_chunks": [
+      "per",
+      "perce",
+      "perceive"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/perceive/perceive.master.svg",
+    "motionRecipePath": "motion_recipes/perceive.motion.json",
+    "audioSpecPath": "assets/audio_tts/perceive/perceive.full.mp3",
+    "assetStatus": "generated"
+  }
+}

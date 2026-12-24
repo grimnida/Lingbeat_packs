@@ -1,0 +1,181 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.alien.core.v1",
+  "word": "alien",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "이질적인",
+    "accepted_meanings_ko": [
+      "이질적인",
+      "외래의",
+      "낯선",
+      "외래종의",
+      "다른 데서 온"
+    ],
+    "excluded_meanings_ko": [
+      "토착의",
+      "이상한",
+      "침입하는",
+      "희귀한",
+      "적대적인"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈeɪliən",
+    "full_audio_asset_id": "assets/audio_tts/alien/alien.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈeɪ",
+        "cumulative_spelling": "a",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈeɪli",
+        "cumulative_spelling": "ali",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈeɪliən",
+        "cumulative_spelling": "alien",
+        "audio_asset_id": "assets/audio_tts/alien/alien.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/alien/alien.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "흙길 위 개미 행렬, 개미들 몸에서 같은 연노랑 냄새 줄기가 피어 하나로 이어짐 → 풀잎에서 다른 굴 개미가 내려와 행렬 사이에 끼어듦 → 그 개미 몸에서만 진한 보라 냄새 연기가 뭉게뭉게 커져 행렬 위로 솟음, 앞뒤 개미들이 멈춰 돌아봄 → 연노랑 줄 한가운데 보라 연기 기둥 (화면이 다가감) → 행렬은 서 있고 보라 연기만 피어오름 → 그 개미 핑크 윤곽 → 아래 초록 막대 + \"이질적인\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "grass",
+          "a0",
+          "a1",
+          "a2",
+          "a3",
+          "wisp"
+        ],
+        "description_ko": "같은 연노랑 냄새로 이어진 개미 행렬",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "grass",
+          "a0",
+          "a1",
+          "a2",
+          "a3",
+          "wisp",
+          "stranger"
+        ],
+        "description_ko": "다른 굴에서 끼어든 개미 한 마리",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "grass",
+          "a0",
+          "a1",
+          "a2",
+          "a3",
+          "wisp",
+          "stranger",
+          "smoke",
+          "link"
+        ],
+        "description_ko": "그 개미에서만 솟는 보라 냄새 연기",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13400,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "혼자만 다른 냄새, 이질적인!!!",
+    "anchor_group_id": "stranger"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "alien",
+    "spelling_chunks": [
+      "a",
+      "ali",
+      "alien"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/alien/alien.master.svg",
+    "motionRecipePath": "motion_recipes/alien.motion.json",
+    "audioSpecPath": "assets/audio_tts/alien/alien.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.depend-on-upon.core.v1",
+  "word": "depend on",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "달려 있다",
+    "accepted_meanings_ko": [
+      "달려 있다",
+      "좌우되다",
+      "의존하다",
+      "의지하다",
+      "따라 다르다",
+      "결정되다"
+    ],
+    "excluded_meanings_ko": [
+      "비교하다",
+      "다양하다",
+      "뜨다",
+      "결정하다",
+      "받치다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "dɪˈpend ɑːn",
+    "full_audio_asset_id": "assets/audio_tts/depend-on-upon/depend-on-upon.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "dɪ",
+        "cumulative_spelling": "de",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "dɪˈpend",
+        "cumulative_spelling": "depend",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "dɪˈpend ɑːn",
+        "cumulative_spelling": "depend on",
+        "audio_asset_id": "assets/audio_tts/depend-on-upon/depend-on-upon.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/depend-on-upon/depend-on-upon.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "옆에서 본 하늘, 작은 집 한 채가 굴뚝에 묶인 풍선 여덟 개 다발에 매달려 떠 있음 · 아래 땅과 키 큰 나무 → 작은 새가 풍선 셋을 톡톡톡 터뜨림 → 집이 나무 중간 높이까지 쑥 내려감 → 새 풍선 다발이 날아와 묶임 → 집이 나무 꼭대기보다 높이 둥실 떠오름 → 집과 풍선 다발이 멈춤 (화면이 다가감) → 집 핑크 → 집에서 풍선 다발로 초록 화살표 + \"달려 있다\" → 풍선 다발 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "하늘과 땅",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "tree"
+        ],
+        "description_ko": "키 큰 나무",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "tree",
+          "house",
+          "ba",
+          "bb",
+          "link"
+        ],
+        "description_ko": "풍선 다발에 매달린 집",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 15200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "집의 높이는 풍선에 달려 있다!!!",
+    "anchor_group_id": "ba"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "depend on",
+    "spelling_chunks": [
+      "de",
+      "depend",
+      "depend on"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/depend-on-upon/depend-on-upon.master.svg",
+    "motionRecipePath": "motion_recipes/depend-on-upon.motion.json",
+    "audioSpecPath": "assets/audio_tts/depend-on-upon/depend-on-upon.full.mp3",
+    "assetStatus": "generated"
+  }
+}

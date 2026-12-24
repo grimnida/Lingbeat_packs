@@ -1,0 +1,164 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.take-part-in.core.v1",
+  "word": "take part in",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "참가하다",
+    "accepted_meanings_ko": [
+      "참가하다",
+      "참여하다",
+      "함께하다",
+      "가담하다",
+      "끼다"
+    ],
+    "excluded_meanings_ko": [
+      "가입하다",
+      "경쟁하다",
+      "돕다",
+      "협력하다",
+      "출석하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "teɪk pɑːrt ɪn",
+    "full_audio_asset_id": "assets/audio_tts/take-part-in/take-part-in.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "teɪk",
+        "cumulative_spelling": "take",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "teɪk pɑːrt",
+        "cumulative_spelling": "take part",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "teɪk pɑːrt ɪn",
+        "cumulative_spelling": "take part in",
+        "audio_asset_id": "assets/audio_tts/take-part-in/take-part-in.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/take-part-in/take-part-in.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 운동장, 같은 체육복 친구 여섯이 굵은 밧줄을 한 줄로 잡고 하나 둘 당기는 중, 줄 맨 끝 한 칸 (분필 표시) 만 비어 있고 내 두 손은 비어 있음 → 줄 끝 친구가 고개를 돌려 빈 칸을 가리킴 → 내 두 손이 앞으로 나가 빈 칸 줄을 꽉 쥠 → 쥐자마자 내 손이 친구들과 같은 박자로 두 번 뒤로 당김 → 모두 뒤로 기운 채 멈춤 (화면이 내 손과 줄, 친구들로 다가감) → 내 두 손 핑크 → 초록 화살표 + \"참가하다\" → 줄과 친구 무리 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "운동장",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "rope"
+        ],
+        "description_ko": "줄을 당기는 친구 여섯과 빈 한 칸",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "rope",
+          "kids",
+          "grip",
+          "link"
+        ],
+        "description_ko": "빈 칸 줄을 쥐고 함께 당기는 내 두 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13500,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "함께하는 활동에 참가하다!!!",
+    "anchor_group_id": "grip"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "take part in",
+    "spelling_chunks": [
+      "take",
+      "take part",
+      "take part in"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/take-part-in/take-part-in.master.svg",
+    "motionRecipePath": "motion_recipes/take-part-in.motion.json",
+    "audioSpecPath": "assets/audio_tts/take-part-in/take-part-in.full.mp3",
+    "assetStatus": "generated"
+  }
+}

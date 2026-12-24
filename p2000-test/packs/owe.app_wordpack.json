@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.owe.core.v1",
+  "word": "owe",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "빚지고 있다",
+    "accepted_meanings_ko": [
+      "빚지고 있다",
+      "빚지다",
+      "신세를 지다",
+      "갚아야 하다",
+      "은혜를 입다"
+    ],
+    "excluded_meanings_ko": [
+      "지불하다",
+      "빌리다",
+      "빌려주다",
+      "감사하다",
+      "나누다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "oʊ",
+    "full_audio_asset_id": "assets/audio_tts/owe/owe.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "oʊ",
+        "cumulative_spelling": "o",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "oʊ",
+        "cumulative_spelling": "ow",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "oʊ",
+        "cumulative_spelling": "owe",
+        "audio_asset_id": "assets/audio_tts/owe/owe.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/owe/owe.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 분식집 계산대, 쟁반에 떡볶이 두 그릇 · 내 손이 지갑을 엶 — 텅 빔 → 옆 친구가 카드를 내밀어 두 그릇 값을 한 번에 냄 · 영수증이 나옴 → 영수증 위 두 그릇 그림 중 내 그릇이 떨어져 나와 내 손 위로 떠옴 → 그 그릇이 동전 무더기로 바뀌고 동전에서 친구 쪽으로 점선, 동전은 건너가지 않음 → 친구는 웃으며 쟁반을 듦 (흰 집중선) → 내 손 핑크 → 초록 화살표 + \"빚지고 있다\" → 친구 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "counter"
+        ],
+        "description_ko": "분식집 계산대",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "counter",
+          "rcpt",
+          "hb1"
+        ],
+        "description_ko": "친구가 낸 영수증",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "counter",
+          "rcpt",
+          "hb1",
+          "friend",
+          "hand",
+          "coin",
+          "link"
+        ],
+        "description_ko": "빈 지갑 든 내 손 위 갚을 동전과 친구",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13700,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "친구에게 빚지고 있다!!!",
+    "anchor_group_id": "hand"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "owe",
+    "spelling_chunks": [
+      "o",
+      "ow",
+      "owe"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/owe/owe.master.svg",
+    "motionRecipePath": "motion_recipes/owe.motion.json",
+    "audioSpecPath": "assets/audio_tts/owe/owe.full.mp3",
+    "assetStatus": "generated"
+  }
+}

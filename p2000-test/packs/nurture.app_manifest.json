@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.nurture.core.v1",
+  "word": "nurture",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "nurture.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/nurture.motion.json",
+    "fallback_svg_path": "assets/images/nurture/nurture.master.svg",
+    "artboard": "nurture",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/nurture/nurture.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/nurture/nurture.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/nurture/nurture.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/nurture/nurture.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "nurture.app_wordpack.json",
+      "bytes": 4757,
+      "sha256": "e8bb882c35a8088f19d3681fa2cf678c93efb51e0cc55782561ec60d56757f9c"
+    }
+  ]
+}

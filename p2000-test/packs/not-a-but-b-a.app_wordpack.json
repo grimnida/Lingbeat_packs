@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.not-a-but-b-a.core.v1",
+  "word": "not A but B",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "conjunction",
+    "core_meaning_ko": "A가 아니라 B",
+    "accepted_meanings_ko": [
+      "A가 아니라 B",
+      "A가 아니고 B",
+      "A 대신 B",
+      "A가 아닌 B"
+    ],
+    "excluded_meanings_ko": [
+      "A뿐 아니라 B도",
+      "A도 B도 아닌",
+      "A와 B 둘 다",
+      "A 또는 B",
+      "A보다 B"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "nɑːt eɪ bʌt biː",
+    "full_audio_asset_id": "assets/audio_tts/not-a-but-b-a/not-a-but-b-a.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "nɑːt eɪ",
+        "cumulative_spelling": "not A",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "nɑːt eɪ bʌt",
+        "cumulative_spelling": "not A but",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "nɑːt eɪ bʌt biː",
+        "cumulative_spelling": "not A but B",
+        "audio_asset_id": "assets/audio_tts/not-a-but-b-a/not-a-but-b-a.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/not-a-but-b-a/not-a-but-b-a.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "밤 캠프: 주황 텐트 천에 입을 크게 벌린 공룡 그림자가 크게 비침 → 내 손이 텐트 문을 확 젖힘 → 그림자 위에 회색 ✗ → 카메라가 따라가 랜턴 앞 돌 위의 손가락만 한 도마뱀에 다가감 (흰 집중선) → 큰 그림자 (✗) 와 작은 도마뱀이 한 화면 → 그림자 핑크 → 초록 줄 + \"A가 아니라 B\" → 도마뱀 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "tent",
+          "lantern"
+        ],
+        "description_ko": "밤 캠프의 주황 텐트와 랜턴",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "tent",
+          "lantern"
+        ],
+        "description_ko": "텐트 천의 큰 공룡 그림자",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "tent",
+          "lantern",
+          "dino",
+          "xmark",
+          "lizard",
+          "link"
+        ],
+        "description_ko": "그림자가 아니라 진짜 정체인 작은 도마뱀",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13700,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "공룡이 아니라 도마뱀이었어!!!",
+    "anchor_group_id": "lizard"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "not A but B",
+    "spelling_chunks": [
+      "not A",
+      "not A but",
+      "not A but B"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/not-a-but-b-a/not-a-but-b-a.master.svg",
+    "motionRecipePath": "motion_recipes/not-a-but-b-a.motion.json",
+    "audioSpecPath": "assets/audio_tts/not-a-but-b-a/not-a-but-b-a.full.mp3",
+    "assetStatus": "generated"
+  }
+}

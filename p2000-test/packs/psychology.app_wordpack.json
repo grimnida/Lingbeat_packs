@@ -1,0 +1,173 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.psychology.core.v1",
+  "word": "psychology",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "심리학",
+    "accepted_meanings_ko": [
+      "심리학",
+      "심리",
+      "심리 연구",
+      "마음 연구",
+      "행동 과학"
+    ],
+    "excluded_meanings_ko": [
+      "과학",
+      "감정",
+      "실험",
+      "마음",
+      "인내심"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "saɪˈkɑːlədʒi",
+    "full_audio_asset_id": "assets/audio_tts/psychology/psychology.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "saɪ",
+        "cumulative_spelling": "psy",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "saɪˈkɑːl",
+        "cumulative_spelling": "psychol",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "saɪˈkɑːlədʒi",
+        "cumulative_spelling": "psychology",
+        "audio_asset_id": "assets/audio_tts/psychology/psychology.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/psychology/psychology.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "연구실: 관찰창 너머 아이 앞 책상에 쿠키 하나 · 흰 가운 연구자가 노트를 무릎에 놓고 앉음 → 아이가 두 손을 깔고 앉음 · 연구자가 창을 봄 → 아이가 쿠키 쪽으로 손을 슬쩍 뻗었다 되돌림 → 연구자가 노트에 머리 속 하트 · 구름 그림과 손 그림을 그림 → 둘 사이에 화살표 줄 (화면이 노트로 다가감) → 연구자 + 노트 초록 윤곽 + \"심리학\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "win",
+          "desk"
+        ],
+        "description_ko": "연구실 관찰창과 쿠키 책상",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "win",
+          "desk",
+          "kid"
+        ],
+        "description_ko": "창 너머 참는 아이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "win",
+          "desk",
+          "kid",
+          "res",
+          "note",
+          "skh",
+          "skd",
+          "arr",
+          "link"
+        ],
+        "description_ko": "마음 그림 → 손 그림을 노트에 잇는 연구자",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11650,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "마음을 연구하는 심리학!!!",
+    "anchor_group_id": "note"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "psychology",
+    "spelling_chunks": [
+      "psy",
+      "psychol",
+      "psychology"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/psychology/psychology.master.svg",
+    "motionRecipePath": "motion_recipes/psychology.motion.json",
+    "audioSpecPath": "assets/audio_tts/psychology/psychology.full.mp3",
+    "assetStatus": "generated"
+  }
+}

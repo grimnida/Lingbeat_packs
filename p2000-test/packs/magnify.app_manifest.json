@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.magnify.core.v1",
+  "word": "magnify",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "magnify.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/magnify.motion.json",
+    "fallback_svg_path": "assets/images/magnify/magnify.master.svg",
+    "artboard": "magnify",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/magnify/magnify.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/magnify/magnify.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/magnify/magnify.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/magnify/magnify.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "magnify.app_wordpack.json",
+      "bytes": 5042,
+      "sha256": "605893b9d4582465d0af9b4c68546b782af68ec2ce1e0ac88d477ffcf9f15cb9"
+    }
+  ]
+}

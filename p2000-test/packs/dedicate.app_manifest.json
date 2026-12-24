@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.dedicate.core.v1",
+  "word": "dedicate",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "dedicate.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/dedicate.motion.json",
+    "fallback_svg_path": "assets/images/dedicate/dedicate.master.svg",
+    "artboard": "dedicate",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/dedicate/dedicate.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/dedicate/dedicate.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/dedicate/dedicate.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/dedicate/dedicate.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "dedicate.app_wordpack.json",
+      "bytes": 4863,
+      "sha256": "6f23cd104358629b3b79b4b21443a0bdb308c2acb4f33194f1aa2f87187ce26b"
+    }
+  ]
+}

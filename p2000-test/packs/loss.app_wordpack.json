@@ -1,0 +1,164 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.loss.core.v1",
+  "word": "loss",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "상실",
+    "accepted_meanings_ko": [
+      "상실",
+      "손실",
+      "잃음",
+      "분실",
+      "손해",
+      "감소"
+    ],
+    "excluded_meanings_ko": [
+      "파도",
+      "파괴하다",
+      "해변",
+      "슬픈",
+      "퍼즐"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "lɔːs",
+    "full_audio_asset_id": "assets/audio_tts/loss/loss.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "l",
+        "cumulative_spelling": "l",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "lɔː",
+        "cumulative_spelling": "lo",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "lɔːs",
+        "cumulative_spelling": "loss",
+        "audio_asset_id": "assets/audio_tts/loss/loss.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/loss/loss.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "해변: 노란 모자 아이가 탑 셋 큰 모래성 꼭대기에 빨간 깃발을 꽂음 → 한 걸음 물러나 팔을 벌리고 뿌듯하게 봄 → 큰 파도가 밀려와 성을 덮음 → 파도가 물러나며 탑이 하나 · 둘 · 셋 무너져 쓸려 감 → 납작한 젖은 모래와 비스듬한 깃발만 남음 · 아이 어깨가 처지고 삽이 늘어짐 (화면이 빈 자리로 다가감 · 주황 톱니) → 빈 자리 초록 윤곽 + \"상실\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "해변과 바다",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "kid"
+        ],
+        "description_ko": "어깨가 처진 아이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "kid",
+          "flat",
+          "link"
+        ],
+        "description_ko": "성이 쓸려 간 빈 자리",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11050,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "한순간에 잃은 상실!!!",
+    "anchor_group_id": "flat"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "loss",
+    "spelling_chunks": [
+      "l",
+      "lo",
+      "loss"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/loss/loss.master.svg",
+    "motionRecipePath": "motion_recipes/loss.motion.json",
+    "audioSpecPath": "assets/audio_tts/loss/loss.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.abundant.core.v1",
+  "word": "abundant",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "풍부한",
+    "accepted_meanings_ko": [
+      "풍부한",
+      "많은",
+      "넉넉한",
+      "풍족한",
+      "흔한"
+    ],
+    "excluded_meanings_ko": [
+      "부족한",
+      "익은",
+      "무거운",
+      "신선한",
+      "가득 찬"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "əˈbʌndənt",
+    "full_audio_asset_id": "assets/audio_tts/abundant/abundant.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ə",
+        "cumulative_spelling": "a",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "əˈbʌn",
+        "cumulative_spelling": "abun",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "əˈbʌndənt",
+        "cumulative_spelling": "abundant",
+        "audio_asset_id": "assets/audio_tts/abundant/abundant.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/abundant/abundant.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭, 과수원 사과나무 한 그루에 가지가 휠 만큼 빨간 사과 · 발밑에 빈 바구니 → 내 두 손이 사과를 따서 바구니에 담음 → 바구니 하나 · 둘이 가득 차도 나무는 그대로 → 셋째 바구니가 넘쳐 사과가 굴러 떨어짐 → 나무는 여전히 주렁주렁 (넘친 바구니 셋과 꽉 찬 나무가 한 화면) → 나무 핑크 → 나무 옆 초록 막대 + \"풍부한\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "과수원",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bk0",
+          "bk1",
+          "bk2"
+        ],
+        "description_ko": "가득 찬 바구니 셋과 굴러 떨어진 사과",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "bk0",
+          "bk1",
+          "bk2",
+          "roll0",
+          "roll1",
+          "tree",
+          "link"
+        ],
+        "description_ko": "여전히 사과가 주렁주렁한 나무",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14800,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "따도 따도 가득, 풍부한!!!",
+    "anchor_group_id": "tree"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "abundant",
+    "spelling_chunks": [
+      "a",
+      "abun",
+      "abundant"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/abundant/abundant.master.svg",
+    "motionRecipePath": "motion_recipes/abundant.motion.json",
+    "audioSpecPath": "assets/audio_tts/abundant/abundant.full.mp3",
+    "assetStatus": "generated"
+  }
+}

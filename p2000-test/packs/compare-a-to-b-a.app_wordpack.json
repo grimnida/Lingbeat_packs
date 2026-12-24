@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.compare-a-to-b-a.core.v1",
+  "word": "compare A to B",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "A를 B에 견주다",
+    "accepted_meanings_ko": [
+      "A를 B에 견주다",
+      "견주다",
+      "비교하다",
+      "A를 B에 비유하다",
+      "대 보다",
+      "비교해 보다"
+    ],
+    "excluded_meanings_ko": [
+      "재다",
+      "기대다",
+      "올려다보다",
+      "B보다 A를 좋아하다",
+      "A를 B에 붙이다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "kəmˈpɛr eɪ tuː biː",
+    "full_audio_asset_id": "assets/audio_tts/compare-a-to-b-a/compare-a-to-b-a.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "kəmˈpɛr",
+        "cumulative_spelling": "compare",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "kəmˈpɛr eɪ tuː",
+        "cumulative_spelling": "compare A to",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "kəmˈpɛr eɪ tuː biː",
+        "cumulative_spelling": "compare A to B",
+        "audio_asset_id": "assets/audio_tts/compare-a-to-b-a/compare-a-to-b-a.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/compare-a-to-b-a/compare-a-to-b-a.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "옆에서 본 학교 운동장, 한가운데 기린이 가만히 서서 입을 오물거림 · 왼쪽에서 키 작은 여학생 (노란 윗옷 · 단발) 이 걸어옴 → 기린 다리 옆에서 고개를 젖혀 올려다봄 → 멈춤 · 말풍선 \"얼마나 차이 날까?\" → 돌아서서 손바닥을 머리 위에 얹음 → 그 높이로 팔을 뻗어 손끝이 기린 무릎에 톡 (화면이 다가감 · 흰 집중선) · 닿은 자리에 흰 가로 눈금 → 무릎 높이의 여학생과 아득히 솟은 기린 → 여학생 핑크 → 손에서 기린 무릎으로 초록 화살표 + \"A를 B에 견주다\" → 기린 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "school"
+        ],
+        "description_ko": "학교 운동장",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "school",
+          "girl"
+        ],
+        "description_ko": "자기 키를 재 보는 여학생",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "school",
+          "girl",
+          "giraffe",
+          "tick",
+          "link"
+        ],
+        "description_ko": "손끝을 기린 무릎에 댄 여학생과 기린",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14900,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "내 키를 기린에 견줬어!!!",
+    "anchor_group_id": "giraffe"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "compare A to B",
+    "spelling_chunks": [
+      "compare",
+      "compare A to",
+      "compare A to B"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/compare-a-to-b-a/compare-a-to-b-a.master.svg",
+    "motionRecipePath": "motion_recipes/compare-a-to-b-a.motion.json",
+    "audioSpecPath": "assets/audio_tts/compare-a-to-b-a/compare-a-to-b-a.full.mp3",
+    "assetStatus": "generated"
+  }
+}

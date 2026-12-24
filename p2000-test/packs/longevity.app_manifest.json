@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.longevity.core.v1",
+  "word": "longevity",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "longevity.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/longevity.motion.json",
+    "fallback_svg_path": "assets/images/longevity/longevity.master.svg",
+    "artboard": "longevity",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/longevity/longevity.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/longevity/longevity.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/longevity/longevity.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/longevity/longevity.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "longevity.app_wordpack.json",
+      "bytes": 5412,
+      "sha256": "b34c25d91d90d428aec3dcb6b9e4a2a5113d84c2133a99709b92d10e200841db"
+    }
+  ]
+}

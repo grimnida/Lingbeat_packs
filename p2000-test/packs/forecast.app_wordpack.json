@@ -1,0 +1,175 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.forecast.core.v1",
+  "word": "forecast",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "예보",
+    "accepted_meanings_ko": [
+      "예보",
+      "일기 예보",
+      "기상 예보",
+      "예측",
+      "날씨 예보"
+    ],
+    "excluded_meanings_ko": [
+      "날씨",
+      "기후",
+      "뉴스",
+      "구름",
+      "일정"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈfɔːrkæst",
+    "full_audio_asset_id": "assets/audio_tts/forecast/forecast.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈfɔːr",
+        "cumulative_spelling": "fore",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈfɔːrk",
+        "cumulative_spelling": "forec",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈfɔːrkæst",
+        "cumulative_spelling": "forecast",
+        "audio_asset_id": "assets/audio_tts/forecast/forecast.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/forecast/forecast.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈높이 아침 거실, 창밖은 맑고 화면 아래 내 손이 운동화 끈을 묶음 → 앞 벽걸이 TV 의 정장 입은 기상 캐스터가 지도의 한쪽을 가리킴 → 그 칸에 둥근 비구름이 크게 떠오르고 빗줄기 세 줄 · 화면이 TV 로 다가감 → 맑은 창밖과 TV 속 비구름이 한 화면에 (아직 오지 않은 비) → 내 손이 신발장 옆 접힌 우산을 집음 → TV 화면 초록 윤곽 + 아래 \"예보\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "window",
+          "cabinet",
+          "hands"
+        ],
+        "description_ko": "아침 거실과 맑은 창밖, 신발 끈 묶는 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "window",
+          "cabinet",
+          "hands",
+          "tv",
+          "caster"
+        ],
+        "description_ko": "TV 속 기상 캐스터와 지도",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "window",
+          "cabinet",
+          "hands",
+          "tv",
+          "caster",
+          "cloud",
+          "rain",
+          "link"
+        ],
+        "description_ko": "지도에 뜬 비구름 — 일기 예보 화면",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10650,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "오늘 오후 비 예보!!!",
+    "anchor_group_id": "cloud"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "forecast",
+    "spelling_chunks": [
+      "fore",
+      "forec",
+      "forecast"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/forecast/forecast.master.svg",
+    "motionRecipePath": "motion_recipes/forecast.motion.json",
+    "audioSpecPath": "assets/audio_tts/forecast/forecast.full.mp3",
+    "assetStatus": "generated"
+  }
+}

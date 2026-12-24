@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.clarify.core.v1",
+  "word": "clarify",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "clarify.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/clarify.motion.json",
+    "fallback_svg_path": "assets/images/clarify/clarify.master.svg",
+    "artboard": "clarify",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/clarify/clarify.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/clarify/clarify.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/clarify/clarify.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/clarify/clarify.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "clarify.app_wordpack.json",
+      "bytes": 4947,
+      "sha256": "bdc1c0bdee2886a7482496f957f45b33743e2ca897bff7e6e4f69ae3fe05ec46"
+    }
+  ]
+}

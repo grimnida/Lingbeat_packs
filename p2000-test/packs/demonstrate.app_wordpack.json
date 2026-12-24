@@ -1,0 +1,174 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.demonstrate.core.v1",
+  "word": "demonstrate",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "증명하다",
+    "accepted_meanings_ko": [
+      "증명하다",
+      "입증하다",
+      "보여 주다",
+      "실증하다",
+      "증명"
+    ],
+    "excluded_meanings_ko": [
+      "시험하다",
+      "떨어뜨리다",
+      "비교하다",
+      "측정하다",
+      "추측하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈdemənstreɪt",
+    "full_audio_asset_id": "assets/audio_tts/demonstrate/demonstrate.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈdem",
+        "cumulative_spelling": "dem",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈdemən",
+        "cumulative_spelling": "demon",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈdemənstreɪt",
+        "cumulative_spelling": "demonstrate",
+        "audio_asset_id": "assets/audio_tts/demonstrate/demonstrate.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/demonstrate/demonstrate.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈높이 과학실: 긴 투명 관 위에 남색 볼링공과 흰 깃털 · 옆 칠판에 두 공이 나란히 떨어지는 내 그림 → 친구 말풍선 (볼링공은 바닥 · 깃털은 아직 위) → 내 손이 펌프를 두 번 당겨 관 속 공기 점이 빠져나감 → 내 검지가 단추를 누름 → 볼링공과 깃털이 나란히 곧게 떨어져 동시에 바닥에 닿음 · 보라 \"=\" (화면이 다가감) → 내 손 핑크 → 초록 화살표 + \"증명하다\" → 칠판 그림 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "tube",
+          "btn"
+        ],
+        "description_ko": "과학실의 긴 관",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "tube",
+          "btn",
+          "ball",
+          "feather",
+          "eq"
+        ],
+        "description_ko": "관 바닥에 동시에 닿은 볼링공 · 깃털과 =",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "tube",
+          "btn",
+          "ball",
+          "feather",
+          "eq",
+          "board",
+          "hand",
+          "link"
+        ],
+        "description_ko": "나란히 떨어지는 칠판 그림과 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 15100,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "실험으로 증명했어!!!",
+    "anchor_group_id": "board"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "demonstrate",
+    "spelling_chunks": [
+      "dem",
+      "demon",
+      "demonstrate"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/demonstrate/demonstrate.master.svg",
+    "motionRecipePath": "motion_recipes/demonstrate.motion.json",
+    "audioSpecPath": "assets/audio_tts/demonstrate/demonstrate.full.mp3",
+    "assetStatus": "generated"
+  }
+}

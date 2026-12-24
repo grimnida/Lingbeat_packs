@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.stroll.core.v1",
+  "word": "stroll",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "stroll.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/stroll.motion.json",
+    "fallback_svg_path": "assets/images/stroll/stroll.master.svg",
+    "artboard": "stroll",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/stroll/stroll.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/stroll/stroll.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/stroll/stroll.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/stroll/stroll.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "stroll.app_wordpack.json",
+      "bytes": 4882,
+      "sha256": "0525dfbebcadaea24cf06713cc5c87017b8693bc3790d9f04eaa32b4b1443d58"
+    }
+  ]
+}

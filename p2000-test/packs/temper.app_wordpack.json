@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.temper.core.v1",
+  "word": "temper",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "성질(화)",
+    "accepted_meanings_ko": [
+      "성질(화)",
+      "성질",
+      "화",
+      "성미",
+      "욱하는 성질",
+      "분노",
+      "울화"
+    ],
+    "excluded_meanings_ko": [
+      "화난",
+      "속상한",
+      "인내심",
+      "기분",
+      "스트레스"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈtɛmpər",
+    "full_audio_asset_id": "assets/audio_tts/temper/temper.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈtɛm",
+        "cumulative_spelling": "tem",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈtɛmp",
+        "cumulative_spelling": "temp",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈtɛmpər",
+        "cumulative_spelling": "temper",
+        "audio_asset_id": "assets/audio_tts/temper/temper.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/temper/temper.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "놀이터 모래밭 · 노란 원피스 소녀가 탑 셋 모래성을 거의 다 쌓음 (정수리에 작은 은빛 주전자 뚜껑) → 굴러온 공이 탑 하나를 툭 무너뜨림 → 소녀가 굳음 → 얼굴이 빨개지며 머리 위 뚜껑이 딸깍 → 딸깍딸깍 → 크게 들썩 · 하얀 김이 칙 → 칙칙 → 기둥처럼 솟음 → 뚜껑이 가장 높이 튄 순간 (화면이 다가감 · 주황 톱니 · 나머지 회색) → 김이 계속 나고 소녀는 두 주먹을 꽉 → 뚜껑 · 김 기둥 · 빨간 얼굴에 초록 윤곽 + \"성질(화)\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "ball"
+        ],
+        "description_ko": "모래밭 · 무너진 모래성 · 공",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "ball",
+          "castle_b"
+        ],
+        "description_ko": "두 주먹 쥔 빨간 얼굴 소녀",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "ball",
+          "castle_b",
+          "girl_b",
+          "lid",
+          "steam",
+          "link"
+        ],
+        "description_ko": "머리 위 들썩이는 뚜껑과 김 기둥 — 성질(화)",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11150,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "확 끓어오른 성질(화)!!!",
+    "anchor_group_id": "lid"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "temper",
+    "spelling_chunks": [
+      "tem",
+      "temp",
+      "temper"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/temper/temper.master.svg",
+    "motionRecipePath": "motion_recipes/temper.motion.json",
+    "audioSpecPath": "assets/audio_tts/temper/temper.full.mp3",
+    "assetStatus": "generated"
+  }
+}

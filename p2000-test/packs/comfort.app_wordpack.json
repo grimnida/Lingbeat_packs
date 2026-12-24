@@ -1,0 +1,173 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.comfort.core.v1",
+  "word": "comfort",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "안락",
+    "accepted_meanings_ko": [
+      "안락",
+      "편안함",
+      "편안",
+      "안락함",
+      "위안"
+    ],
+    "excluded_meanings_ko": [
+      "휴식하다",
+      "잠",
+      "따뜻함",
+      "휴식",
+      "소파"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈkʌmfərt",
+    "full_audio_asset_id": "assets/audio_tts/comfort/comfort.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈkʌm",
+        "cumulative_spelling": "com",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈkʌmfər",
+        "cumulative_spelling": "comfor",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈkʌmfərt",
+        "cumulative_spelling": "comfort",
+        "audio_asset_id": "assets/audio_tts/comfort/comfort.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/comfort/comfort.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "거실: 비에 흠뻑 젖어 웅크린 학생이 현관으로 들어옴 → 가방을 내려놓고 큰 소파에 털썩 앉음 → 쿠션에 푹 파묻혀 어깨가 내려가고 담요를 덮음 · 따뜻한 주황빛 (노란 집중선) → 김 나는 우유 컵 · 반쯤 감긴 눈 · 젖은 운동화는 회색 → 파묻힌 몸 + 담요 초록 윤곽 + \"안락\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "door",
+          "shoes",
+          "bag"
+        ],
+        "description_ko": "현관 · 젖은 운동화 · 가방",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "door",
+          "shoes",
+          "bag",
+          "glow"
+        ],
+        "description_ko": "큰 소파",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "door",
+          "shoes",
+          "bag",
+          "glow",
+          "sofa",
+          "sink",
+          "link"
+        ],
+        "description_ko": "소파에 파묻혀 풀린 몸 — 안락",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10450,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "소파에 파묻힌 안락!!!",
+    "anchor_group_id": "sink"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "comfort",
+    "spelling_chunks": [
+      "com",
+      "comfor",
+      "comfort"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/comfort/comfort.master.svg",
+    "motionRecipePath": "motion_recipes/comfort.motion.json",
+    "audioSpecPath": "assets/audio_tts/comfort/comfort.full.mp3",
+    "assetStatus": "generated"
+  }
+}

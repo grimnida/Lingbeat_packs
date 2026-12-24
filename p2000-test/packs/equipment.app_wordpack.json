@@ -1,0 +1,171 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.equipment.core.v1",
+  "word": "equipment",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "장비",
+    "accepted_meanings_ko": [
+      "장비",
+      "용품",
+      "도구 일체",
+      "설비",
+      "기구"
+    ],
+    "excluded_meanings_ko": [
+      "도구",
+      "짐",
+      "옷",
+      "보급품",
+      "기계"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ɪˈkwɪpmənt",
+    "full_audio_asset_id": "assets/audio_tts/equipment/equipment.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ɪ",
+        "cumulative_spelling": "e",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ɪˈkwɪp",
+        "cumulative_spelling": "equip",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ɪˈkwɪpmənt",
+        "cumulative_spelling": "equipment",
+        "audio_asset_id": "assets/audio_tts/equipment/equipment.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/equipment/equipment.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 · 위에서 본 빈 거실 바닥 · 벽에 바위산 사진 → 내 손이 빨간 헬멧 · 감긴 주황 로프 · 검은 장갑 · 갈색 등산화 · 배낭을 하나씩 꺼내 바닥에 놓음 → 다섯 가지를 한 줄로 가지런히 (흰 집중선 · 바닥 회색) → 다섯 가지 초록 윤곽 하나 + \"장비\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "closet"
+        ],
+        "description_ko": "옷장 앞 빈 바닥",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "closet",
+          "photo"
+        ],
+        "description_ko": "바위산 사진",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "closet",
+          "photo",
+          "helmet",
+          "rope",
+          "glov",
+          "bootl",
+          "bootr",
+          "pack",
+          "link"
+        ],
+        "description_ko": "산에 오를 다섯 가지 물건 한 줄",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11250,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "산에 오를 장비!!!",
+    "anchor_group_id": "rope"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "equipment",
+    "spelling_chunks": [
+      "e",
+      "equip",
+      "equipment"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/equipment/equipment.master.svg",
+    "motionRecipePath": "motion_recipes/equipment.motion.json",
+    "audioSpecPath": "assets/audio_tts/equipment/equipment.full.mp3",
+    "assetStatus": "generated"
+  }
+}

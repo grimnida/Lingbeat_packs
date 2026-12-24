@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.resource-pl.core.v1",
+  "word": "resources",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "resource-pl.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/resource-pl.motion.json",
+    "fallback_svg_path": "assets/images/resource-pl/resource-pl.master.svg",
+    "artboard": "resource-pl",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/resource-pl/resource-pl.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/resource-pl/resource-pl.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/resource-pl/resource-pl.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/resource-pl/resource-pl.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "resource-pl.app_wordpack.json",
+      "bytes": 4789,
+      "sha256": "4cc4f581ed3fe737ab84eeaa6a273349cb354c808f1c3331a77d2be42a84f2f4"
+    }
+  ]
+}

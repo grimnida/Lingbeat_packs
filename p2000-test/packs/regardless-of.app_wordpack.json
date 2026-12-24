@@ -1,0 +1,230 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.regardless-of.core.v1",
+  "word": "regardless of",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adverb",
+    "core_meaning_ko": "~에 관계없이",
+    "accepted_meanings_ko": [
+      "~에 관계없이",
+      "~와 상관없이",
+      "~을 개의치 않고",
+      "~에 구애받지 않고"
+    ],
+    "excluded_meanings_ko": [
+      "~때문에",
+      "~에도 불구하고",
+      "~에 따르면",
+      "~대신에",
+      "~의 경우에"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "rɪˈɡɑːrdləs əv",
+    "full_audio_asset_id": "assets/audio_tts/regardless-of/regardless-of.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "rɪˈɡɑːrd",
+        "cumulative_spelling": "regard",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "rɪˈɡɑːrdləs",
+        "cumulative_spelling": "regardless",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "rɪˈɡɑːrdləs əv",
+        "cumulative_spelling": "regardless of",
+        "audio_asset_id": "assets/audio_tts/regardless-of/regardless-of.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/regardless-of/regardless-of.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "옆에서 본 곧은 길 하나가 칼로 자른 듯 세 구역: 맑은 하늘 마른 길 · 굵은 빗줄기와 물웅덩이 · 날리는 눈과 쌓인 눈 · 왼쪽 끝에 긴 외투를 입고 뒷짐을 진 사람 → 맑은 구역 네 걸음 (같은 간격 발자국) → 비 구역 네 걸음 (걸음 · 뒷짐 · 얼굴 그대로) → 눈 구역 네 걸음 (어깨와 머리에 눈이 쌓여도 그대로) → 화면이 물러나 세 구역과 한 줄로 같은 간격인 발자국 열두 개 → 모두 멈춤 → 사람 핑크 → 사람에서 세 구역 하늘 쪽으로 초록 막대 + \"~에 관계없이\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "road_r",
+          "road_s",
+          "rain0",
+          "rain1",
+          "rain2",
+          "rain3",
+          "rain4",
+          "rain5",
+          "rain6",
+          "snow0",
+          "snow1",
+          "snow2",
+          "snow3",
+          "snow4",
+          "snow5"
+        ],
+        "description_ko": "맑음 · 비 · 눈 세 구역의 길",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "road_r",
+          "road_s",
+          "rain0",
+          "rain1",
+          "rain2",
+          "rain3",
+          "rain4",
+          "rain5",
+          "rain6",
+          "snow0",
+          "snow1",
+          "snow2",
+          "snow3",
+          "snow4",
+          "snow5",
+          "ft0",
+          "ft1",
+          "ft2",
+          "ft3",
+          "ft4",
+          "ft5",
+          "ft6",
+          "ft7",
+          "ft8",
+          "ft9",
+          "ft10",
+          "ft11"
+        ],
+        "description_ko": "같은 간격 발자국 열두 개",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "road_r",
+          "road_s",
+          "rain0",
+          "rain1",
+          "rain2",
+          "rain3",
+          "rain4",
+          "rain5",
+          "rain6",
+          "snow0",
+          "snow1",
+          "snow2",
+          "snow3",
+          "snow4",
+          "snow5",
+          "ft0",
+          "ft1",
+          "ft2",
+          "ft3",
+          "ft4",
+          "ft5",
+          "ft6",
+          "ft7",
+          "ft8",
+          "ft9",
+          "ft10",
+          "ft11",
+          "walker",
+          "cap",
+          "link"
+        ],
+        "description_ko": "같은 걸음으로 끝까지 간 사람",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 15200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "날씨에 관계없이 같은 걸음!!!",
+    "anchor_group_id": "walker"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "regardless of",
+    "spelling_chunks": [
+      "regard",
+      "regardless",
+      "regardless of"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/regardless-of/regardless-of.master.svg",
+    "motionRecipePath": "motion_recipes/regardless-of.motion.json",
+    "audioSpecPath": "assets/audio_tts/regardless-of/regardless-of.full.mp3",
+    "assetStatus": "generated"
+  }
+}

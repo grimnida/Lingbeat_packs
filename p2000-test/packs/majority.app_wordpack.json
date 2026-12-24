@@ -1,0 +1,268 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.majority.core.v1",
+  "word": "majority",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "대다수",
+    "accepted_meanings_ko": [
+      "대다수",
+      "다수",
+      "대부분",
+      "과반수",
+      "대다수의 사람"
+    ],
+    "excluded_meanings_ko": [
+      "군중",
+      "소수",
+      "집단",
+      "전부",
+      "투표"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "məˈdʒɔːrəti",
+    "full_audio_asset_id": "assets/audio_tts/majority/majority.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "mə",
+        "cumulative_spelling": "ma",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "məˈdʒɔː",
+        "cumulative_spelling": "majo",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "məˈdʒɔːrəti",
+        "cumulative_spelling": "majority",
+        "audio_asset_id": "assets/audio_tts/majority/majority.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/majority/majority.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "교실 뒤쪽에서 본 장면, 책상에 앉은 학생 25명의 뒷모습과 칠판 앞 선생님 → 선생님이 한 손을 들어 묻고 칠판에 흰 동그라미 하나 → 학생들 손이 왼쪽 줄부터 차례로 올라가 22명이 손을 들고 3명은 손을 책상에 둔 채 그대로 → 든 손 무리가 빽빽한 교실 전체에 흰 집중선 (선생님 회색) → 손 든 22명 전체 초록 윤곽 + \"대다수\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "board",
+          "desk00",
+          "desk01",
+          "desk02",
+          "desk03",
+          "desk04",
+          "desk10",
+          "desk11",
+          "desk12",
+          "desk13",
+          "desk14",
+          "desk20",
+          "desk21",
+          "desk22",
+          "desk23",
+          "desk24",
+          "desk30",
+          "desk31",
+          "desk32",
+          "desk33",
+          "desk34",
+          "desk40",
+          "desk41",
+          "desk42",
+          "desk43",
+          "desk44"
+        ],
+        "description_ko": "교실 · 칠판 · 책상들",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "board",
+          "desk00",
+          "desk01",
+          "desk02",
+          "desk03",
+          "desk04",
+          "desk10",
+          "desk11",
+          "desk12",
+          "desk13",
+          "desk14",
+          "desk20",
+          "desk21",
+          "desk22",
+          "desk23",
+          "desk24",
+          "desk30",
+          "desk31",
+          "desk32",
+          "desk33",
+          "desk34",
+          "desk40",
+          "desk41",
+          "desk42",
+          "desk43",
+          "desk44",
+          "teacher",
+          "min34",
+          "min43",
+          "min44"
+        ],
+        "description_ko": "질문하는 선생님과 손을 들지 않은 3명",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "board",
+          "desk00",
+          "desk01",
+          "desk02",
+          "desk03",
+          "desk04",
+          "desk10",
+          "desk11",
+          "desk12",
+          "desk13",
+          "desk14",
+          "desk20",
+          "desk21",
+          "desk22",
+          "desk23",
+          "desk24",
+          "desk30",
+          "desk31",
+          "desk32",
+          "desk33",
+          "desk34",
+          "desk40",
+          "desk41",
+          "desk42",
+          "desk43",
+          "desk44",
+          "teacher",
+          "min34",
+          "min43",
+          "min44",
+          "up00",
+          "up01",
+          "up02",
+          "up03",
+          "up04",
+          "up10",
+          "up11",
+          "up12",
+          "up13",
+          "up14",
+          "up20",
+          "up21",
+          "up22",
+          "up23",
+          "up24",
+          "up30",
+          "up31",
+          "up32",
+          "up33",
+          "up40",
+          "up41",
+          "up42",
+          "link"
+        ],
+        "description_ko": "손을 든 22명 — 반의 대다수",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 9850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "반의 대다수가 손을 들었어!!!",
+    "anchor_group_id": "up21"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "majority",
+    "spelling_chunks": [
+      "ma",
+      "majo",
+      "majority"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/majority/majority.master.svg",
+    "motionRecipePath": "motion_recipes/majority.motion.json",
+    "audioSpecPath": "assets/audio_tts/majority/majority.full.mp3",
+    "assetStatus": "generated"
+  }
+}

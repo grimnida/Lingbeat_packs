@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.express.core.v1",
+  "word": "express",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "표현하다",
+    "accepted_meanings_ko": [
+      "표현하다",
+      "나타내다",
+      "드러내다",
+      "전하다",
+      "표출하다"
+    ],
+    "excluded_meanings_ko": [
+      "그리다",
+      "주다",
+      "사랑하다",
+      "쓰다",
+      "숨기다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ɪkˈsprɛs",
+    "full_audio_asset_id": "assets/audio_tts/express/express.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ɪk",
+        "cumulative_spelling": "ex",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ɪkˈspr",
+        "cumulative_spelling": "expr",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ɪkˈsprɛs",
+        "cumulative_spelling": "express",
+        "audio_asset_id": "assets/audio_tts/express/express.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/express/express.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "방 책상 앞에 앉은 소녀, 책상 위 빈 흰 카드, 소녀 가슴에 작은 주황빛이 옷 위로 비침 → 소녀가 가슴에 손을 얹었다가 분홍 크레파스를 쥠 → 크레파스가 카드 위를 지날 때마다 가슴 빛이 조금씩 줄고 카드에 엄마 얼굴 → 큰 하트 → 둘레 노란 꽃이 그려짐 → 가슴 빛이 다 사라지고 카드가 그림으로 꽉 찬 순간 (화면이 카드로 다가감) → 크레파스 쥔 소녀 손 핑크 → 초록 화살표 + \"표현하다\" → 카드 그림 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "gdraw"
+        ],
+        "description_ko": "책상 앞 소녀",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "gdraw",
+          "card_blank"
+        ],
+        "description_ko": "빈 흰 카드",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "gdraw",
+          "card_full",
+          "chand",
+          "link"
+        ],
+        "description_ko": "엄마 얼굴 · 하트 · 꽃으로 꽉 찬 카드",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13100,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "마음을 그림으로 표현하다!!!",
+    "anchor_group_id": "card_full"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "express",
+    "spelling_chunks": [
+      "ex",
+      "expr",
+      "express"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/express/express.master.svg",
+    "motionRecipePath": "motion_recipes/express.motion.json",
+    "audioSpecPath": "assets/audio_tts/express/express.full.mp3",
+    "assetStatus": "generated"
+  }
+}

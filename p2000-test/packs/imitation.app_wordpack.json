@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.imitation.core.v1",
+  "word": "imitation",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "모방",
+    "accepted_meanings_ko": [
+      "모방",
+      "흉내",
+      "따라 하기",
+      "본뜨기",
+      "흉내 내기"
+    ],
+    "excluded_meanings_ko": [
+      "복사",
+      "반영",
+      "연습",
+      "습관",
+      "상상"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˌɪmɪˈteɪʃən",
+    "full_audio_asset_id": "assets/audio_tts/imitation/imitation.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˌɪmɪ",
+        "cumulative_spelling": "imi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˌɪmɪˈteɪ",
+        "cumulative_spelling": "imita",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˌɪmɪˈteɪʃən",
+        "cumulative_spelling": "imitation",
+        "audio_asset_id": "assets/audio_tts/imitation/imitation.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/imitation/imitation.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "거실 · 남색 셔츠 아빠가 작업대에서 의자 다리에 쇠망치를 대고 있고 오른쪽 바닥에 노란 옷 아이가 장난감 망치를 쥐고 앉아 있음 → 아빠가 망치를 들어 탕 한 번 내리침 → 아이가 장난감 망치를 아빠와 같은 높이로 듦 → 아빠가 둘째로 내리칠 때 아이도 같은 박자로 블록을 톡 (두 팔이 같은 각도 · 화면이 다가감 · 흰 집중선) → 아빠가 허리를 펴자 아이도 폄 → 아이와 장난감 망치에 초록 윤곽 + \"모방\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bench"
+        ],
+        "description_ko": "거실과 작업대",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "bench",
+          "dad"
+        ],
+        "description_ko": "망치질하는 아빠",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "bench",
+          "dad",
+          "kid",
+          "block",
+          "link"
+        ],
+        "description_ko": "아빠와 똑같이 장난감 망치를 내리치는 아이 — 모방",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10050,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "아빠를 따라 하는 모방!!!",
+    "anchor_group_id": "kid"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "imitation",
+    "spelling_chunks": [
+      "imi",
+      "imita",
+      "imitation"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/imitation/imitation.master.svg",
+    "motionRecipePath": "motion_recipes/imitation.motion.json",
+    "audioSpecPath": "assets/audio_tts/imitation/imitation.full.mp3",
+    "assetStatus": "generated"
+  }
+}

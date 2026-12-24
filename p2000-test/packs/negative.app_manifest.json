@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.negative.core.v1",
+  "word": "negative",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "negative.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/negative.motion.json",
+    "fallback_svg_path": "assets/images/negative/negative.master.svg",
+    "artboard": "negative",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/negative/negative.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/negative/negative.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/negative/negative.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/negative/negative.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "negative.app_wordpack.json",
+      "bytes": 5030,
+      "sha256": "7fc75fe0b0729b3c048df7e757950c59b675189a59b20e5288db7b375151f559"
+    }
+  ]
+}

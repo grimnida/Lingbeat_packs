@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.lack.core.v1",
+  "word": "lack",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "부족",
+    "accepted_meanings_ko": [
+      "부족",
+      "결핍",
+      "모자람",
+      "부족함",
+      "없음"
+    ],
+    "excluded_meanings_ko": [
+      "낭비",
+      "갈증",
+      "빈 그릇",
+      "가뭄",
+      "누수"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "læk",
+    "full_audio_asset_id": "assets/audio_tts/lack/lack.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "l",
+        "cumulative_spelling": "l",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "læ",
+        "cumulative_spelling": "la",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "læk",
+        "cumulative_spelling": "lack",
+        "audio_asset_id": "assets/audio_tts/lack/lack.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/lack/lack.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 베란다: 흙이 쩍 갈라진 화분 · 잎이 처짐 · 내 손에 투명 물통 (위쪽에 굵은 가득 눈금선) → 수도꼭지를 돌리자 물이 똑 똑 두 방울만 → 물통을 흔들어 봄, 바닥에 물이 손톱만큼 → 화면이 물통 옆으로 붙어 눈금선부터 바닥 물까지 텅 빈 칸이 화면을 채우고 위에서 아래로 어두워짐 (주황 톱니) → 물러나 물통을 기울여도 화분에 한 방울 → 빈 칸 초록 윤곽 + \"부족\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "railing",
+          "faucet"
+        ],
+        "description_ko": "베란다의 수도꼭지",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "railing",
+          "faucet",
+          "pot"
+        ],
+        "description_ko": "흙이 갈라진 화분",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "railing",
+          "faucet",
+          "pot",
+          "bottle",
+          "link"
+        ],
+        "description_ko": "가득 눈금선까지 텅 빈 물통",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10650,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "물이 부족!!!",
+    "anchor_group_id": "bottle"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "lack",
+    "spelling_chunks": [
+      "l",
+      "la",
+      "lack"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/lack/lack.master.svg",
+    "motionRecipePath": "motion_recipes/lack.motion.json",
+    "audioSpecPath": "assets/audio_tts/lack/lack.full.mp3",
+    "assetStatus": "generated"
+  }
+}

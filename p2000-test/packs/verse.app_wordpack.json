@@ -1,0 +1,177 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.verse.core.v1",
+  "word": "verse",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "운문",
+    "accepted_meanings_ko": [
+      "운문",
+      "시",
+      "시구",
+      "절",
+      "연",
+      "노래 가사",
+      "시가"
+    ],
+    "excluded_meanings_ko": [
+      "수필",
+      "노래",
+      "일기",
+      "목록",
+      "가락"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "vɜːrs",
+    "full_audio_asset_id": "assets/audio_tts/verse/verse.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "v",
+        "cumulative_spelling": "v",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "vɜːr",
+        "cumulative_spelling": "ver",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "vɜːrs",
+        "cumulative_spelling": "verse",
+        "audio_asset_id": "assets/audio_tts/verse/verse.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/verse/verse.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭, 책상 위 펼친 공책 — 왼쪽 쪽은 가장자리까지 꽉 찬 줄글 (물결 선) · 오른쪽 쪽은 빔 · 내 오른손에 연필 → 왼손 검지가 책상을 톡 톡 톡 톡 네 박자로 두드림 (작은 박자 점 넷) → 연필이 박자에 맞춰 오른쪽 쪽에 같은 길이 짧은 줄을 한 줄씩 씀 · 줄 끝마다 같은 주황 점 · 넷 쓰고 한 줄 띄우고 다시 넷 → 짧은 줄 여덟이 가지런히 (화면이 다가감) → 왼쪽 꽉 찬 줄글과 오른쪽 짧은 줄 묶음이 나란히 → 짧은 줄 묶음 초록 윤곽 + \"운문\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "notebook"
+        ],
+        "description_ko": "펼친 공책 — 꽉 찬 줄글과 빈 쪽",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "notebook",
+          "hand_l",
+          "hand_r"
+        ],
+        "description_ko": "박자를 두드리는 왼손 · 연필 쥔 오른손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "notebook",
+          "hand_l",
+          "hand_r",
+          "ln0",
+          "ln1",
+          "ln2",
+          "ln3",
+          "ln4",
+          "ln5",
+          "ln6",
+          "ln7",
+          "link"
+        ],
+        "description_ko": "박자 맞춰 쓴 짧은 줄 여덟 (끝마다 같은 점)",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11450,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "박자 맞춰 쓴 운문!!!",
+    "anchor_group_id": "ln0"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "verse",
+    "spelling_chunks": [
+      "v",
+      "ver",
+      "verse"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/verse/verse.master.svg",
+    "motionRecipePath": "motion_recipes/verse.motion.json",
+    "audioSpecPath": "assets/audio_tts/verse/verse.full.mp3",
+    "assetStatus": "generated"
+  }
+}

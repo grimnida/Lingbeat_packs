@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.advantage.core.v1",
+  "word": "advantage",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "이점",
+    "accepted_meanings_ko": [
+      "이점",
+      "유리한 점",
+      "장점",
+      "혜택",
+      "우위"
+    ],
+    "excluded_meanings_ko": [
+      "도구",
+      "도달",
+      "승리",
+      "기술",
+      "기회"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ədˈvæntɪdʒ",
+    "full_audio_asset_id": "assets/audio_tts/advantage/advantage.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "əd",
+        "cumulative_spelling": "ad",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ədˈvæn",
+        "cumulative_spelling": "advan",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ədˈvæntɪdʒ",
+        "cumulative_spelling": "advantage",
+        "audio_asset_id": "assets/audio_tts/advantage/advantage.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/advantage/advantage.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "부엌: 높은 선반 끝 생선 접시 · 아래 고양이 둘 (보통 · 목이 기린처럼 긴) → 보통 고양이가 두 번 뛰어도 앞발이 한참 아래 → 목 긴 고양이가 앉은 채 목만 올려 생선을 묾 → 목을 접어 자기 앞 바닥에 내려놓음 · 보통 고양이 앞은 빈 바닥 (흰 집중선) → 긴 목 초록 윤곽 + \"이점\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "shelf",
+          "plate",
+          "jump"
+        ],
+        "description_ko": "선반 위 접시 · 보통 고양이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "shelf",
+          "plate",
+          "jump",
+          "fish"
+        ],
+        "description_ko": "바닥에 놓인 생선",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "shelf",
+          "plate",
+          "jump",
+          "fish",
+          "sit",
+          "link"
+        ],
+        "description_ko": "높은 데 닿는 긴 목 — 이점",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11050,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "긴 목이라는 이점!!!",
+    "anchor_group_id": "sit"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "advantage",
+    "spelling_chunks": [
+      "ad",
+      "advan",
+      "advantage"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/advantage/advantage.master.svg",
+    "motionRecipePath": "motion_recipes/advantage.motion.json",
+    "audioSpecPath": "assets/audio_tts/advantage/advantage.full.mp3",
+    "assetStatus": "generated"
+  }
+}

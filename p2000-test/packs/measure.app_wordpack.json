@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.measure.core.v1",
+  "word": "measure",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "재다",
+    "accepted_meanings_ko": [
+      "재다",
+      "측정하다",
+      "길이를 재다",
+      "치수를 재다",
+      "계측하다"
+    ],
+    "excluded_meanings_ko": [
+      "닿다",
+      "비교하다",
+      "세다",
+      "늘이다",
+      "무게를 달다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈmeʒər",
+    "full_audio_asset_id": "assets/audio_tts/measure/measure.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈme",
+        "cumulative_spelling": "mea",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈmeʒə",
+        "cumulative_spelling": "measu",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈmeʒər",
+        "cumulative_spelling": "measure",
+        "audio_asset_id": "assets/audio_tts/measure/measure.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/measure/measure.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 커튼 없는 창문, 왼손이 검은 줄자 통을 창틀 왼끝에 대고 오른손이 줄자 끝 쇠고리를 잡음 → 오른손이 줄자를 당기기 시작 → 노란 줄자 띠가 창틀을 따라 쭉 뻗으며 눈금이 차례로 지나가고 반대쪽 창틀 끝에 탁 닿음 → 끝 눈금 \"120\" 으로 다가가 멈춤 (창밖 회색) → 화면이 물러나 줄자 전체 → 줄자 끝을 쥔 오른손 핑크 → 줄자 따라 초록 화살표 + \"재다\" → 창문 (창틀 양끝 폭) 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "win"
+        ],
+        "description_ko": "커튼 없는 창문",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "win",
+          "hl",
+          "hand"
+        ],
+        "description_ko": "줄자 통을 댄 왼손과 쇠고리를 잡은 오른손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "win",
+          "hl",
+          "hand",
+          "tape",
+          "hook",
+          "link"
+        ],
+        "description_ko": "창틀 끝에서 끝까지 뻗은 노란 줄자와 눈금 120",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13100,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "줄자로 창문 폭을 재다!!!",
+    "anchor_group_id": "tape"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "measure",
+    "spelling_chunks": [
+      "mea",
+      "measu",
+      "measure"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/measure/measure.master.svg",
+    "motionRecipePath": "motion_recipes/measure.motion.json",
+    "audioSpecPath": "assets/audio_tts/measure/measure.full.mp3",
+    "assetStatus": "generated"
+  }
+}

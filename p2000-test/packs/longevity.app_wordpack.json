@@ -1,0 +1,200 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.longevity.core.v1",
+  "word": "longevity",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "장수",
+    "accepted_meanings_ko": [
+      "장수",
+      "오래 삶",
+      "긴 수명",
+      "오래 사는 것",
+      "수명"
+    ],
+    "excluded_meanings_ko": [
+      "뜨개질",
+      "취미",
+      "마을",
+      "겨울",
+      "선물"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "lɔːnˈdʒevəti",
+    "full_audio_asset_id": "assets/audio_tts/longevity/longevity.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "lɔːn",
+        "cumulative_spelling": "lon",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "lɔːnˈdʒe",
+        "cumulative_spelling": "longe",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "lɔːnˈdʒevəti",
+        "cumulative_spelling": "longevity",
+        "audio_asset_id": "assets/audio_tts/longevity/longevity.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/longevity/longevity.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "시골집 툇마루, 흰머리 할머니가 빠른 손으로 줄무늬 목도리를 뜸 → 한 줄을 다 뜨는 사이 마당 나무가 꽃 → 단풍 → 눈으로 바뀜 → 화면이 목도리를 따라감: 마당을 지나 마을을 한 바퀴 돌아 먼 언덕 꼭대기 낡은 빈 요람까지 이어짐, 멀수록 색이 바램 → 요람부터 할머니까지 이어진 목도리 전체가 한 화면에 → 할머니와 목도리 전체에 초록 윤곽 + \"장수\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "village",
+          "porch",
+          "t1",
+          "t2",
+          "t3"
+        ],
+        "description_ko": "마을과 철이 바뀌는 마당 나무",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "village",
+          "porch",
+          "t1",
+          "t2",
+          "t3",
+          "cradle"
+        ],
+        "description_ko": "언덕 위 낡은 빈 요람",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "village",
+          "porch",
+          "t1",
+          "t2",
+          "t3",
+          "cradle",
+          "grandma",
+          "sc0",
+          "sc1",
+          "sc2",
+          "sc3",
+          "sc4",
+          "sc5",
+          "sc6",
+          "sc7",
+          "sc8",
+          "sc9",
+          "sc10",
+          "sc11",
+          "sc12",
+          "sc13",
+          "sc14",
+          "sc15",
+          "sc16",
+          "sc17",
+          "sc18",
+          "sc19",
+          "sc20",
+          "sc21",
+          "link"
+        ],
+        "description_ko": "요람 때부터 지금까지 이어 뜬 목도리와 할머니",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11750,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "요람 때부터 지금까지, 장수!!!",
+    "anchor_group_id": "grandma"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "longevity",
+    "spelling_chunks": [
+      "lon",
+      "longe",
+      "longevity"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/longevity/longevity.master.svg",
+    "motionRecipePath": "motion_recipes/longevity.motion.json",
+    "audioSpecPath": "assets/audio_tts/longevity/longevity.full.mp3",
+    "assetStatus": "generated"
+  }
+}

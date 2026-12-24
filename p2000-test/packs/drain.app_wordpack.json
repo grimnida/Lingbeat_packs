@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.drain.core.v1",
+  "word": "drain",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "빼내다",
+    "accepted_meanings_ko": [
+      "빼내다",
+      "물을 빼다",
+      "배수하다",
+      "비우다",
+      "빠지게 하다",
+      "물을 빼내다"
+    ],
+    "excluded_meanings_ko": [
+      "당기다",
+      "씻다",
+      "흐르다",
+      "새다",
+      "청소하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "dreɪn",
+    "full_audio_asset_id": "assets/audio_tts/drain/drain.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "d",
+        "cumulative_spelling": "d",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "dreɪ",
+        "cumulative_spelling": "drai",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "dreɪn",
+        "cumulative_spelling": "drain",
+        "audio_asset_id": "assets/audio_tts/drain/drain.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/drain/drain.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 내려다본 욕실: 흰 욕조에 물이 가득하고 바닥 구멍을 검은 마개가 막음, 위에서 내 오른손이 마개 사슬을 쥠 → 손이 사슬을 쭉 당겨 마개가 뽁 뽑힘 → 배수구 위로 소용돌이가 생기며 수면이 쭉쭉 내려가 물 자국 선과 젖은 바닥이 드러남 → 마지막 물이 구멍으로 빨려 듦 (화면이 배수구로 다가감) → 빈 욕조, 손에는 마개가 매달린 사슬 → 내 손 핑크 → 초록 화살표 + \"빼내다\" → 물이 있던 욕조 안 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "tub"
+        ],
+        "description_ko": "욕실 벽과 물 자국이 남은 빈 욕조",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "tub",
+          "plug",
+          "hand"
+        ],
+        "description_ko": "마개 사슬을 쥔 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "tub",
+          "plug",
+          "hand",
+          "link"
+        ],
+        "description_ko": "물이 빠져나간 욕조 안",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14100,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "욕조 물을 빼냈어!!!",
+    "anchor_group_id": "tub"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "drain",
+    "spelling_chunks": [
+      "d",
+      "drai",
+      "drain"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/drain/drain.master.svg",
+    "motionRecipePath": "motion_recipes/drain.motion.json",
+    "audioSpecPath": "assets/audio_tts/drain/drain.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.confess.core.v1",
+  "word": "confess",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "고백하다",
+    "accepted_meanings_ko": [
+      "고백하다",
+      "털어놓다",
+      "자백하다",
+      "실토하다",
+      "인정하다"
+    ],
+    "excluded_meanings_ko": [
+      "보여주다",
+      "사과하다",
+      "거짓말하다",
+      "숨기다",
+      "불평하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "kənˈfes",
+    "full_audio_asset_id": "assets/audio_tts/confess/confess.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "kən",
+        "cumulative_spelling": "con",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "kənˈfe",
+        "cumulative_spelling": "confe",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "kənˈfes",
+        "cumulative_spelling": "confess",
+        "audio_asset_id": "assets/audio_tts/confess/confess.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/confess/confess.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 친구네 부엌 식탁, 앞치마 친구가 두 손을 등 뒤에 감춤 · 뒤에 오븐 문이 열림 → 친구가 눈을 피하고 머뭇 → 숨을 들이쉬고 손을 앞으로 꺼냄 → 돌처럼 새까만 빵을 식탁에 쿵 내려놓음 · 그림 말풍선 (칼이 빵에서 튕겨 나감 → 팬케이크 접시) · 볼이 붉어짐 (화면이 다가감) → 친구 핑크 → 초록 화살표 + \"고백하다\" → 탄 빵 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "oven",
+          "table"
+        ],
+        "description_ko": "친구네 부엌과 열린 오븐",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "oven",
+          "table",
+          "friend"
+        ],
+        "description_ko": "고개 숙인 친구",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "oven",
+          "table",
+          "friend",
+          "bread",
+          "link"
+        ],
+        "description_ko": "식탁 위 돌처럼 탄 빵",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14300,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "빵을 태웠다고 고백했어!!!",
+    "anchor_group_id": "bread"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "confess",
+    "spelling_chunks": [
+      "con",
+      "confe",
+      "confess"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/confess/confess.master.svg",
+    "motionRecipePath": "motion_recipes/confess.motion.json",
+    "audioSpecPath": "assets/audio_tts/confess/confess.full.mp3",
+    "assetStatus": "generated"
+  }
+}

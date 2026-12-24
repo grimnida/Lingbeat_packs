@@ -1,0 +1,165 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.orbit.core.v1",
+  "word": "orbit",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "궤도",
+    "accepted_meanings_ko": [
+      "궤도",
+      "공전 궤도",
+      "도는 길",
+      "궤도 운동"
+    ],
+    "excluded_meanings_ko": [
+      "공전",
+      "행성",
+      "원",
+      "회전"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈɔːrbɪt",
+    "full_audio_asset_id": "assets/audio_tts/orbit/orbit.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈɔːr",
+        "cumulative_spelling": "or",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈɔːrb",
+        "cumulative_spelling": "orb",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈɔːrbɪt",
+        "cumulative_spelling": "orbit",
+        "audio_asset_id": "assets/audio_tts/orbit/orbit.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/orbit/orbit.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 과학실 책상 위 모형 · 가운데 노란 큰 공 · 둘레 둥근 철사 길 · 길 위 파란 구슬 · 아래 작은 손잡이 → 내 손이 손잡이를 돌림 → 파란 구슬이 철사 길을 따라 노란 공 둘레를 한 바퀴 · 또 한 바퀴 같은 길로 → 두 바퀴째 처음 자리 (흰 집중선 · 책상 회색) → 둥근 길 고리 초록 윤곽 + \"궤도\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "hand"
+        ],
+        "description_ko": "과학실 책상과 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "hand",
+          "orr"
+        ],
+        "description_ko": "노란 공 모형과 받침",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "hand",
+          "orr",
+          "ring",
+          "bead",
+          "link"
+        ],
+        "description_ko": "구슬이 되풀이해 도는 둥근 길",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11250,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "구슬이 도는 길이 궤도!!!",
+    "anchor_group_id": "ring"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "orbit",
+    "spelling_chunks": [
+      "or",
+      "orb",
+      "orbit"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/orbit/orbit.master.svg",
+    "motionRecipePath": "motion_recipes/orbit.motion.json",
+    "audioSpecPath": "assets/audio_tts/orbit/orbit.full.mp3",
+    "assetStatus": "generated"
+  }
+}

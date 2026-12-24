@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.patent.core.v1",
+  "word": "patent",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "특허",
+    "accepted_meanings_ko": [
+      "특허",
+      "특허권",
+      "특허증",
+      "전매특허",
+      "발명 특허"
+    ],
+    "excluded_meanings_ko": [
+      "저작권",
+      "상",
+      "발명",
+      "면허",
+      "계약"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈpætnt",
+    "full_audio_asset_id": "assets/audio_tts/patent/patent.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈpæt",
+        "cumulative_spelling": "pat",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈpætən",
+        "cumulative_spelling": "paten",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈpætnt",
+        "cumulative_spelling": "patent",
+        "audio_asset_id": "assets/audio_tts/patent/patent.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/patent/patent.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 · 나무 작업대: 내가 만든 사과 깎는 기계를 돌림 · 옆에 파란 설계도 → 제복 소매 손이 금빛 도장을 쾅 → 설계도에 붉은 인장 · 금 리본 · 금 테 → 내 손이 기계 앞에 세움 → 다른 사람 손이 연필과 빈 종이로 베끼러 왔다가 인장 설계도 앞에서 연필이 멈춤 (흰 집중선) → 물러남 → 인장 설계도 초록 윤곽 + \"특허\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "machine"
+        ],
+        "description_ko": "작업대 위 내 기계",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "machine",
+          "copier"
+        ],
+        "description_ko": "빈 종이를 든 다른 사람 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "machine",
+          "copier",
+          "seal",
+          "link"
+        ],
+        "description_ko": "나라 인장이 찍힌 설계도 — 특허",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11250,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "베낄 수 없는 특허!!!",
+    "anchor_group_id": "seal"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "patent",
+    "spelling_chunks": [
+      "pat",
+      "paten",
+      "patent"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/patent/patent.master.svg",
+    "motionRecipePath": "motion_recipes/patent.motion.json",
+    "audioSpecPath": "assets/audio_tts/patent/patent.full.mp3",
+    "assetStatus": "generated"
+  }
+}

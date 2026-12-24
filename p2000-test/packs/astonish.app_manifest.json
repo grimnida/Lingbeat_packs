@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.astonish.core.v1",
+  "word": "astonish",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "astonish.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/astonish.motion.json",
+    "fallback_svg_path": "assets/images/astonish/astonish.master.svg",
+    "artboard": "astonish",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/astonish/astonish.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/astonish/astonish.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/astonish/astonish.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/astonish/astonish.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "astonish.app_wordpack.json",
+      "bytes": 4931,
+      "sha256": "118f7bc826a9ffc4851b6bee0b8a9ae13499316b951bd55293602410c5bb792c"
+    }
+  ]
+}

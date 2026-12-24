@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.sequence.core.v1",
+  "word": "sequence",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "sequence.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/sequence.motion.json",
+    "fallback_svg_path": "assets/images/sequence/sequence.master.svg",
+    "artboard": "sequence",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/sequence/sequence.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/sequence/sequence.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/sequence/sequence.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/sequence/sequence.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "sequence.app_wordpack.json",
+      "bytes": 5041,
+      "sha256": "c4740b1a0cf895f5486761a1e3aaff12e913617fd7e67037e13acc1f5a504629"
+    }
+  ]
+}

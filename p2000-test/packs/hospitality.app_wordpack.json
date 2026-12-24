@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.hospitality.core.v1",
+  "word": "hospitality",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "환대",
+    "accepted_meanings_ko": [
+      "환대",
+      "후한 대접",
+      "접대",
+      "대접",
+      "친절한 대접"
+    ],
+    "excluded_meanings_ko": [
+      "천막",
+      "여행",
+      "식사",
+      "캠핑",
+      "휴식"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˌhɑːspɪˈtæləti",
+    "full_audio_asset_id": "assets/audio_tts/hospitality/hospitality.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˌhɑːs",
+        "cumulative_spelling": "hos",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˌhɑːspɪ",
+        "cumulative_spelling": "hospi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˌhɑːspɪˈtæləti",
+        "cumulative_spelling": "hospitality",
+        "audio_asset_id": "assets/audio_tts/hospitality/hospitality.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/hospitality/hospitality.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "바람 부는 초원, 짐을 진 나그네가 둥근 흰 천막 앞에 섬 → 붉은 겉옷 아주머니가 천막 문 천을 걷어 올림 → 천막이 풍선처럼 앞으로 부풀어 나와 나그네를 폭 감쌈, 양탄자 위에 차와 빵 → 나그네가 천막 안에 앉아 찻잔을 두 손으로 받음 (화면이 다가감) → 부푼 천막 · 아주머니 · 나그네를 한 덩이로 감싼 초록 윤곽 + \"환대\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "초원",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "trav",
+          "bread",
+          "tea"
+        ],
+        "description_ko": "짐 진 나그네와 차 · 빵",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "trav",
+          "bread",
+          "tea",
+          "tent",
+          "host",
+          "sit",
+          "link"
+        ],
+        "description_ko": "나그네를 폭 감싼 천막과 반기는 아주머니",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 9550,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "나그네를 반기는 환대!!!",
+    "anchor_group_id": "tent"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "hospitality",
+    "spelling_chunks": [
+      "hos",
+      "hospi",
+      "hospitality"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/hospitality/hospitality.master.svg",
+    "motionRecipePath": "motion_recipes/hospitality.motion.json",
+    "audioSpecPath": "assets/audio_tts/hospitality/hospitality.full.mp3",
+    "assetStatus": "generated"
+  }
+}

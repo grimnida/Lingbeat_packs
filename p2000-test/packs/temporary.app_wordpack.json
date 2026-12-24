@@ -1,0 +1,163 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.temporary.core.v1",
+  "word": "temporary",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "일시적인",
+    "accepted_meanings_ko": [
+      "일시적인",
+      "임시의",
+      "잠깐 동안의",
+      "한때의",
+      "임시적인"
+    ],
+    "excluded_meanings_ko": [
+      "영원한",
+      "텅 빈",
+      "약한",
+      "짧은",
+      "고대의"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈtempəreri",
+    "full_audio_asset_id": "assets/audio_tts/temporary/temporary.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈtem",
+        "cumulative_spelling": "tem",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈtempə",
+        "cumulative_spelling": "tempo",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈtempəreri",
+        "cumulative_spelling": "temporary",
+        "audio_asset_id": "assets/audio_tts/temporary/temporary.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/temporary/temporary.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 · 다리 없는 개울 앞, 내 손에 비눗방울 막대 · 발치에 작은 모래시계 → 막대를 불자 커다란 비눗방울이 아치 다리가 되어 개울 위에 걸리고 모래시계가 뒤집힘 → 내 발이 출렁이는 다리를 건너는 동안 모래가 떨어짐 → 건너편에 닿는 순간 모래가 다 떨어지고 다리가 투명하게 엷어짐 (화면이 다가감) → 남은 다리 핑크 → 다리에서 모래시계까지 초록 막대 + \"일시적인\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "개울과 양쪽 둑",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "hg"
+        ],
+        "description_ko": "발치의 모래시계",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "hg",
+          "bridge",
+          "link"
+        ],
+        "description_ko": "건너는 동안만 있다 엷어지는 비눗방울 다리",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13800,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "건너는 동안만 있는 다리, 일시적인!!!",
+    "anchor_group_id": "bridge"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "temporary",
+    "spelling_chunks": [
+      "tem",
+      "tempo",
+      "temporary"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/temporary/temporary.master.svg",
+    "motionRecipePath": "motion_recipes/temporary.motion.json",
+    "audioSpecPath": "assets/audio_tts/temporary/temporary.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.specialize.core.v1",
+  "word": "specialize",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "전문으로 하다",
+    "accepted_meanings_ko": [
+      "전문으로 하다",
+      "전공하다",
+      "전문화하다",
+      "특화하다",
+      "한 가지에 집중하다"
+    ],
+    "excluded_meanings_ko": [
+      "집중하다",
+      "고르다",
+      "공부하다",
+      "정리하다",
+      "개선하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈspeʃəlaɪz",
+    "full_audio_asset_id": "assets/audio_tts/specialize/specialize.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈspe",
+        "cumulative_spelling": "spe",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈspeʃəl",
+        "cumulative_spelling": "special",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈspeʃəlaɪz",
+        "cumulative_spelling": "specialize",
+        "audio_asset_id": "assets/audio_tts/specialize/specialize.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/specialize/specialize.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "공장 나무 작업대, 하늘색 둥근 로봇이 팔 다섯 (망치 · 붓 · 톱 · 숟가락 · 드라이버) 으로 이것저것 건드리며 뒤뚱, 앞에 줄 선 나사 열 개는 하나도 안 조여짐 → 로봇이 네 팔을 떼어 내려놓고 드라이버 팔 하나만 남음 → 남은 팔이 길고 가늘게 바뀌어 나사 열 개를 차례로 빠르게 꼭 조임 (화면이 다가감) → 로봇 핑크 → 초록 화살표 + \"전문으로 하다\" → 조여진 나사 줄 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "공장 작업대",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "arms"
+        ],
+        "description_ko": "떼어 낸 팔 넷",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "arms",
+          "robot",
+          "st0",
+          "st1",
+          "st2",
+          "st3",
+          "st4",
+          "st5",
+          "st6",
+          "st7",
+          "st8",
+          "st9",
+          "link"
+        ],
+        "description_ko": "드라이버 팔 하나로 나사 열 개를 꼭 조인 로봇",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12900,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "한 가지 일을 전문으로 했어!!!",
+    "anchor_group_id": "robot"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "specialize",
+    "spelling_chunks": [
+      "spe",
+      "special",
+      "specialize"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/specialize/specialize.master.svg",
+    "motionRecipePath": "motion_recipes/specialize.motion.json",
+    "audioSpecPath": "assets/audio_tts/specialize/specialize.full.mp3",
+    "assetStatus": "generated"
+  }
+}

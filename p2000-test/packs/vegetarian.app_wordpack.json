@@ -1,0 +1,174 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.vegetarian.core.v1",
+  "word": "vegetarian",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "채식주의자",
+    "accepted_meanings_ko": [
+      "채식주의자",
+      "채식인",
+      "채식하는 사람",
+      "비건",
+      "채식가"
+    ],
+    "excluded_meanings_ko": [
+      "거절하다",
+      "식단",
+      "손님",
+      "초식 동물",
+      "요리사"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˌvɛdʒɪˈtɛriən",
+    "full_audio_asset_id": "assets/audio_tts/vegetarian/vegetarian.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˌvɛdʒ",
+        "cumulative_spelling": "veg",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˌvɛdʒɪˈtɛr",
+        "cumulative_spelling": "vegetar",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˌvɛdʒɪˈtɛriən",
+        "cumulative_spelling": "vegetarian",
+        "audio_asset_id": "assets/audio_tts/vegetarian/vegetarian.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/vegetarian/vegetarian.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "학교 급식 배식대: 앞 두 학생 식판에 불고기 수북 → 셋째 학생 차례 · 아주머니가 불고기 국자를 내밂 → 학생이 손바닥을 세워 막고 고개를 저음 → 채소 통을 가리키자 식판에 채소만 수북 (화면이 학생과 식판으로 다가가 멈춤) → 학생이 돌아서서 브로콜리를 한 입 → 식판을 든 학생 초록 윤곽 + \"채식주의자\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "lady",
+          "counter",
+          "bins"
+        ],
+        "description_ko": "급식 배식대 · 아주머니 · 반찬통",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "lady",
+          "counter",
+          "bins",
+          "peer1",
+          "peer2"
+        ],
+        "description_ko": "불고기 식판을 든 앞 학생 둘",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "lady",
+          "counter",
+          "bins",
+          "peer1",
+          "peer2",
+          "st_e",
+          "link"
+        ],
+        "description_ko": "채소만 담은 식판을 들고 먹는 학생",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10750,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "고기 대신 채소, 채식주의자!!!",
+    "anchor_group_id": "st_e"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "vegetarian",
+    "spelling_chunks": [
+      "veg",
+      "vegetar",
+      "vegetarian"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/vegetarian/vegetarian.master.svg",
+    "motionRecipePath": "motion_recipes/vegetarian.motion.json",
+    "audioSpecPath": "assets/audio_tts/vegetarian/vegetarian.full.mp3",
+    "assetStatus": "generated"
+  }
+}

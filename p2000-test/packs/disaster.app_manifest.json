@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.disaster.core.v1",
+  "word": "disaster",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "disaster.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/disaster.motion.json",
+    "fallback_svg_path": "assets/images/disaster/disaster.master.svg",
+    "artboard": "disaster",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/disaster/disaster.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/disaster/disaster.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/disaster/disaster.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/disaster/disaster.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "disaster.app_wordpack.json",
+      "bytes": 4919,
+      "sha256": "08734ffa8e57adda39a82aaa49f2f10beb1971016eca657be1ba09b3790a1d99"
+    }
+  ]
+}

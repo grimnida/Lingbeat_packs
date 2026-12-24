@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.purpose.core.v1",
+  "word": "purpose",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "목적",
+    "accepted_meanings_ko": [
+      "목적",
+      "목표",
+      "의도",
+      "용도",
+      "취지"
+    ],
+    "excluded_meanings_ko": [
+      "계획",
+      "이유",
+      "결과",
+      "소원",
+      "규칙"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈpɜːrpəs",
+    "full_audio_asset_id": "assets/audio_tts/purpose/purpose.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈpɜːr",
+        "cumulative_spelling": "pur",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈpɜːrpə",
+        "cumulative_spelling": "purpo",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈpɜːrpəs",
+        "cumulative_spelling": "purpose",
+        "audio_asset_id": "assets/audio_tts/purpose/purpose.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/purpose/purpose.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "물웅덩이: 이쪽 돌 위 개미 떼 · 건너편 돌 위 흰 각설탕 → 개미들이 제각각 흩어지다 물가에서 멈춤 → 모두 각설탕 쪽으로 고개를 돌림 (점선 시선이 한 점으로) → 개미들이 몸으로 다리를 이어 물 위로 뻗음 → 다리 끝이 건너편에 닿음 (화면이 다가감 · 모든 몸이 각설탕 쪽) → 다리 위로 개미들이 건너가 각설탕에 닿음 → 각설탕 초록 윤곽 + \"목적\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "puddle"
+        ],
+        "description_ko": "물웅덩이와 두 돌",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "puddle",
+          "br0",
+          "br1",
+          "br2"
+        ],
+        "description_ko": "각설탕 쪽으로 이어진 개미 다리",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "puddle",
+          "br0",
+          "br1",
+          "br2",
+          "sugar",
+          "ax0",
+          "ax1",
+          "link"
+        ],
+        "description_ko": "모두가 향한 각설탕",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12650,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "모두가 향한 목적!!!",
+    "anchor_group_id": "sugar"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "purpose",
+    "spelling_chunks": [
+      "pur",
+      "purpo",
+      "purpose"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/purpose/purpose.master.svg",
+    "motionRecipePath": "motion_recipes/purpose.motion.json",
+    "audioSpecPath": "assets/audio_tts/purpose/purpose.full.mp3",
+    "assetStatus": "generated"
+  }
+}

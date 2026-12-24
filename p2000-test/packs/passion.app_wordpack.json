@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.passion.core.v1",
+  "word": "passion",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "열정",
+    "accepted_meanings_ko": [
+      "열정",
+      "열의",
+      "정열",
+      "열망",
+      "격정",
+      "애정"
+    ],
+    "excluded_meanings_ko": [
+      "취미",
+      "음악",
+      "재능",
+      "분노",
+      "연습"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈpæʃən",
+    "full_audio_asset_id": "assets/audio_tts/passion/passion.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈpæ",
+        "cumulative_spelling": "pa",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈpæʃ",
+        "cumulative_spelling": "pas",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈpæʃən",
+        "cumulative_spelling": "passion",
+        "audio_asset_id": "assets/audio_tts/passion/passion.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/passion/passion.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "작은 연습실 · 학생이 기타를 들고 섬 · 가슴께에 촛불만 한 주황 불씨 → 첫 줄을 세게 긁자 불씨가 화르륵 커짐 → 연주가 빨라질 때마다 가슴에서 솟는 불길이 머리 위 → 더 크게 → 천장까지 닿음 · 학생은 눈 감고 몰입한 미소 (노랑 집중선 · 확대) → 불길이 연주 박자에 맞춰 넘실 → 학생 + 기타 + 불길 한 덩이 초록 윤곽 + \"열정\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "작은 연습실",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "paper0",
+          "paper1",
+          "paper2"
+        ],
+        "description_ko": "벽에 붙은 빈 종이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "paper0",
+          "paper1",
+          "paper2",
+          "player",
+          "flame",
+          "ember",
+          "link"
+        ],
+        "description_ko": "연주하는 가슴에서 천장까지 솟은 불길 — 열정",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11050,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "가슴에서 타오르는 열정!!!",
+    "anchor_group_id": "flame"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "passion",
+    "spelling_chunks": [
+      "pa",
+      "pas",
+      "passion"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/passion/passion.master.svg",
+    "motionRecipePath": "motion_recipes/passion.motion.json",
+    "audioSpecPath": "assets/audio_tts/passion/passion.full.mp3",
+    "assetStatus": "generated"
+  }
+}

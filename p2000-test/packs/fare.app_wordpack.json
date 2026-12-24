@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.fare.core.v1",
+  "word": "fare",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "교통 요금",
+    "accepted_meanings_ko": [
+      "교통 요금",
+      "요금",
+      "버스 요금",
+      "차비",
+      "운임",
+      "승차 요금"
+    ],
+    "excluded_meanings_ko": [
+      "수수료",
+      "표",
+      "동전",
+      "통행료",
+      "팁"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "fɛr",
+    "full_audio_asset_id": "assets/audio_tts/fare/fare.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "f",
+        "cumulative_spelling": "f",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "fɛ",
+        "cumulative_spelling": "fa",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "fɛr",
+        "cumulative_spelling": "fare",
+        "audio_asset_id": "assets/audio_tts/fare/fare.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/fare/fare.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 정류장: 파란 시내버스가 서 있고 앞문이 열려 있음 → 내가 앞문으로 올라 버스 안 요금함 앞에 섬 (운전석에 기사) · 화면 아래 내 손바닥에 은색 동전 셋 → 동전을 하나씩 투입구에 넣음 — 투명 창 안으로 떨어져 쌓임 (창 안 동전 셋으로 다가감 · 흰 집중선 · 나머지 회색) → 기사가 고개를 끄덕이고 내 발이 통로로 한 걸음 → 요금함 안 동전 세 개 초록 윤곽 + \"교통 요금\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "inside"
+        ],
+        "description_ko": "버스 안",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "inside",
+          "driver",
+          "farebox"
+        ],
+        "description_ko": "운전기사 · 투명 창 요금함",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "inside",
+          "driver",
+          "farebox",
+          "coin0",
+          "coin1",
+          "coin2",
+          "link"
+        ],
+        "description_ko": "요금함에 넣은 동전 세 개 — 버스 요금",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 9850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "버스 타려고 낸 교통 요금!!!",
+    "anchor_group_id": "coin0"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "fare",
+    "spelling_chunks": [
+      "f",
+      "fa",
+      "fare"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/fare/fare.master.svg",
+    "motionRecipePath": "motion_recipes/fare.motion.json",
+    "audioSpecPath": "assets/audio_tts/fare/fare.full.mp3",
+    "assetStatus": "generated"
+  }
+}

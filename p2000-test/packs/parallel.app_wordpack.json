@@ -1,0 +1,179 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.parallel.core.v1",
+  "word": "parallel",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "평행한",
+    "accepted_meanings_ko": [
+      "평행한",
+      "나란한",
+      "평행인",
+      "나란히 가는",
+      "같은 간격의"
+    ],
+    "excluded_meanings_ko": [
+      "곧은",
+      "같은",
+      "먼",
+      "좁은",
+      "반대의"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈpærəlel",
+    "full_audio_asset_id": "assets/audio_tts/parallel/parallel.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈpæ",
+        "cumulative_spelling": "pa",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈpærə",
+        "cumulative_spelling": "para",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈpærəlel",
+        "cumulative_spelling": "parallel",
+        "audio_asset_id": "assets/audio_tts/parallel/parallel.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/parallel/parallel.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "밤 옥상, 열 살 아이가 두 손에 손전등을 하나씩 들고 하늘을 겨눔 → 두 단추를 동시에 눌러 하늘색 빛줄기 두 줄이 쏘아짐 → 화면이 빛줄기를 따라 올라감: 구름 높이 · 인공위성 높이 · 고리 행성 옆, 높이마다 같은 노랑 고리가 두 줄 사이에 꼭 낌, 두 줄은 닿지도 벌어지지도 않음 → 물러나 옥상부터 행성까지 두 줄 전체와 고리 셋이 한 화면 → 두 빛줄기 핑크 윤곽 → 아래 초록 막대 + \"평행한\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "roof",
+          "o0",
+          "o1",
+          "o2"
+        ],
+        "description_ko": "밤하늘의 구름 · 위성 · 행성과 옥상",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "roof",
+          "o0",
+          "o1",
+          "o2",
+          "kid"
+        ],
+        "description_ko": "손전등 든 아이와 같은 고리 셋",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "roof",
+          "o0",
+          "o1",
+          "o2",
+          "kid",
+          "ring0",
+          "ring1",
+          "ring2",
+          "beam0",
+          "beam1",
+          "link"
+        ],
+        "description_ko": "끝까지 같은 간격인 두 빛줄기",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14400,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "끝까지 만나지 않는, 평행한!!!",
+    "anchor_group_id": "beam0"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "parallel",
+    "spelling_chunks": [
+      "pa",
+      "para",
+      "parallel"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/parallel/parallel.master.svg",
+    "motionRecipePath": "motion_recipes/parallel.motion.json",
+    "audioSpecPath": "assets/audio_tts/parallel/parallel.full.mp3",
+    "assetStatus": "generated"
+  }
+}

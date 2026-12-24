@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.gradual.core.v1",
+  "word": "gradual",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "gradual.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/gradual.motion.json",
+    "fallback_svg_path": "assets/images/gradual/gradual.master.svg",
+    "artboard": "gradual",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/gradual/gradual.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/gradual/gradual.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/gradual/gradual.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/gradual/gradual.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "gradual.app_wordpack.json",
+      "bytes": 4873,
+      "sha256": "3410217d20b1f41924c903750ece6495b693ca09fe72dd02485052896d0bb92d"
+    }
+  ]
+}

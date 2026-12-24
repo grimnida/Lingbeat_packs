@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.wrinkle.core.v1",
+  "word": "wrinkle",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "wrinkle.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/wrinkle.motion.json",
+    "fallback_svg_path": "assets/images/wrinkle/wrinkle.master.svg",
+    "artboard": "wrinkle",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/wrinkle/wrinkle.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/wrinkle/wrinkle.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/wrinkle/wrinkle.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/wrinkle/wrinkle.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "wrinkle.app_wordpack.json",
+      "bytes": 4804,
+      "sha256": "8f3498bd5140eeb3b798b3f2fc4af139bc69c1c9918022a32948961557ba5211"
+    }
+  ]
+}

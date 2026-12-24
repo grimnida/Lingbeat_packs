@@ -1,0 +1,175 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.interaction.core.v1",
+  "word": "interaction",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "상호 작용",
+    "accepted_meanings_ko": [
+      "상호 작용",
+      "상호작용",
+      "서로 영향을 줌",
+      "교류",
+      "소통"
+    ],
+    "excluded_meanings_ko": [
+      "놀이",
+      "운동",
+      "경쟁",
+      "싸움",
+      "혼자 놀기"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˌɪntərˈækʃn",
+    "full_audio_asset_id": "assets/audio_tts/interaction/interaction.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˌɪn",
+        "cumulative_spelling": "in",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˌɪntər",
+        "cumulative_spelling": "inter",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˌɪntərˈækʃn",
+        "cumulative_spelling": "interaction",
+        "audio_asset_id": "assets/audio_tts/interaction/interaction.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/interaction/interaction.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "놀이터 트램펄린 양쪽 끝에 두 아이가 섬 (왼쪽 빨강 티 · 오른쪽 파랑 티) → 빨강 아이가 쿵 내려앉자 판이 꺼지고 파랑 아이가 낮게 떠오름 → 파랑 아이가 내려앉자 빨강 아이가 더 높이 뜸 → 한쪽이 누를 때마다 다른 쪽이 뜨고 높이가 박자마다 커짐 → 한 아이는 판을 깊게 누르고 한 아이는 꼭대기에 (화면이 다가감) → 두 아이와 그 사이 판을 한 덩이로 감싼 초록 윤곽 + \"상호 작용\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "놀이터 바닥",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "tf",
+          "tl",
+          "rs",
+          "rl",
+          "bs",
+          "ba"
+        ],
+        "description_ko": "트램펄린과 두 아이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "tf",
+          "tl",
+          "rs",
+          "rl",
+          "bs",
+          "ba",
+          "tr",
+          "ra",
+          "bl",
+          "link"
+        ],
+        "description_ko": "서로 누르고 띄워 주는 두 아이와 그 사이 판",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11250,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "서로 주고받는 상호 작용!!!",
+    "anchor_group_id": "ra"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "interaction",
+    "spelling_chunks": [
+      "in",
+      "inter",
+      "interaction"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/interaction/interaction.master.svg",
+    "motionRecipePath": "motion_recipes/interaction.motion.json",
+    "audioSpecPath": "assets/audio_tts/interaction/interaction.full.mp3",
+    "assetStatus": "generated"
+  }
+}

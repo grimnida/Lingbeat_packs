@@ -1,0 +1,177 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.immune.core.v1",
+  "word": "immune",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "면역성이 있는",
+    "accepted_meanings_ko": [
+      "면역성이 있는",
+      "면역이 있는",
+      "면역의",
+      "영향받지 않는",
+      "끄떡없는",
+      "저항력이 있는"
+    ],
+    "excluded_meanings_ko": [
+      "감염된",
+      "건강한",
+      "깨끗한",
+      "용감한",
+      "안전한"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ɪˈmjuːn",
+    "full_audio_asset_id": "assets/audio_tts/immune/immune.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ɪ",
+        "cumulative_spelling": "i",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ɪˈmjuː",
+        "cumulative_spelling": "immu",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ɪˈmjuːn",
+        "cumulative_spelling": "immune",
+        "audio_asset_id": "assets/audio_tts/immune/immune.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/immune/immune.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "교실, 둘레 친구들이 콜록거리고 코를 풀고 가운데 노랑 티셔츠 아이는 공책에 필기 중 → 앞자리 친구가 크게 재채기, 뿔 달린 보라 병균 무리가 아이 쪽으로 날아감 → 병균이 아이 뺨에 닿자마자 \"팅\" 사방으로 튕겨 나감, 아이는 그대로 필기 (화면이 아이 뺨과 튕긴 병균으로 다가감, 흰 집중선) → 친구들은 계속 콜록, 병균 몇은 사라짐 → 아이에 핑크 윤곽 → 튕겨 나간 병균에서 아이 뺨까지 초록 막대 + \"면역성이 있는\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "room",
+          "cough",
+          "blow",
+          "sneeze"
+        ],
+        "description_ko": "감기 걸린 친구들이 있는 교실",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "room",
+          "cough",
+          "blow",
+          "sneeze",
+          "kid"
+        ],
+        "description_ko": "필기하는 아이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "room",
+          "cough",
+          "blow",
+          "sneeze",
+          "kid",
+          "g1",
+          "g2",
+          "link"
+        ],
+        "description_ko": "아이에게 닿았다가 튕겨 나간 병균",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11600,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "병균이 와도 끄떡없는, 면역성이 있는!!!",
+    "anchor_group_id": "kid"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "immune",
+    "spelling_chunks": [
+      "i",
+      "immu",
+      "immune"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/immune/immune.master.svg",
+    "motionRecipePath": "motion_recipes/immune.motion.json",
+    "audioSpecPath": "assets/audio_tts/immune/immune.full.mp3",
+    "assetStatus": "generated"
+  }
+}

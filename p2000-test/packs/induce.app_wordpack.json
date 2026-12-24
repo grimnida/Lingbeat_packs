@@ -1,0 +1,163 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.induce.core.v1",
+  "word": "induce",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "유발하다",
+    "accepted_meanings_ko": [
+      "유발하다",
+      "일으키다",
+      "유도하다",
+      "불러일으키다",
+      "야기하다"
+    ],
+    "excluded_meanings_ko": [
+      "달래다",
+      "설득하다",
+      "최면을 걸다",
+      "막다",
+      "생산하다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ɪnˈduːs",
+    "full_audio_asset_id": "assets/audio_tts/induce/induce.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ɪn",
+        "cumulative_spelling": "in",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ɪnˈduː",
+        "cumulative_spelling": "indu",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ɪnˈduːs",
+        "cumulative_spelling": "induce",
+        "audio_asset_id": "assets/audio_tts/induce/induce.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/induce/induce.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "어두운 아기방, 침대 속 아기가 눈을 동그랗게 뜨고 버둥거림 · 탁자 위 닫힌 오르골 → 아무도 안 건드렸는데 오르골 뚜껑이 열리고 음표 셋이 흘러나옴 → 음표가 아기 얼굴에 닿자 버둥이 멎고 눈꺼풀이 반 → 거의 → 다 감김 (화면이 아기 얼굴로 다가감) → 가슴이 천천히 오르내리고 머리 위 작은 z → 오르골 핑크 → 초록 화살표 + \"유발하다\" → 잠든 아기 얼굴 + z 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "아기방과 오르골",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "아기방과 오르골",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "box",
+          "baby",
+          "zz",
+          "link"
+        ],
+        "description_ko": "오르골이 불러온 잠에 빠진 아기",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13400,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "오르골이 잠을 유발하다!!!",
+    "anchor_group_id": "baby"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "induce",
+    "spelling_chunks": [
+      "in",
+      "indu",
+      "induce"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/induce/induce.master.svg",
+    "motionRecipePath": "motion_recipes/induce.motion.json",
+    "audioSpecPath": "assets/audio_tts/induce/induce.full.mp3",
+    "assetStatus": "generated"
+  }
+}

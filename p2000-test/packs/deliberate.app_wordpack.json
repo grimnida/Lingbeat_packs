@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.deliberate.core.v1",
+  "word": "deliberate",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "의도적인",
+    "accepted_meanings_ko": [
+      "의도적인",
+      "고의적인",
+      "일부러 한",
+      "계획적인",
+      "신중한"
+    ],
+    "excluded_meanings_ko": [
+      "부주의한",
+      "장난스러운",
+      "갑작스러운",
+      "서투른",
+      "호기심 많은"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "dɪˈlɪbərət",
+    "full_audio_asset_id": "assets/audio_tts/deliberate/deliberate.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "dɪ",
+        "cumulative_spelling": "de",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "dɪˈlɪb",
+        "cumulative_spelling": "delib",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "dɪˈlɪbərət",
+        "cumulative_spelling": "deliberate",
+        "audio_asset_id": "assets/audio_tts/deliberate/deliberate.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/deliberate/deliberate.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "부엌 식탁, 가운데 물이 반쯤 든 파란 플라스틱 컵 · 회색 줄무늬 고양이 → 고양이가 노란 줄자로 컵에서 가장자리까지 재고 작은 고글을 씀 → 몸을 낮춰 겨누며 한쪽 눈 찡긋, 앞발로 정확히 한 번 툭 — 컵이 미끄러져 가장자리를 넘음 → 고글 눈 · 앞발 · 넘어가는 컵으로 다가감 (흰 집중선) → 컵이 바닥에 톡 엎어지고 고양이가 고글을 올려 화면 쪽을 똑바로 봄 → 고양이 핑크 → 바닥의 컵 쪽 초록 막대 + \"의도적인\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "table"
+        ],
+        "description_ko": "부엌 식탁",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "table",
+          "water"
+        ],
+        "description_ko": "바닥에 엎어진 컵과 물",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "table",
+          "water",
+          "cup",
+          "cat",
+          "link"
+        ],
+        "description_ko": "고글을 올린 고양이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12400,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "재고 겨눠서 툭, 의도적인!!!",
+    "anchor_group_id": "cat"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "deliberate",
+    "spelling_chunks": [
+      "de",
+      "delib",
+      "deliberate"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/deliberate/deliberate.master.svg",
+    "motionRecipePath": "motion_recipes/deliberate.motion.json",
+    "audioSpecPath": "assets/audio_tts/deliberate/deliberate.full.mp3",
+    "assetStatus": "generated"
+  }
+}

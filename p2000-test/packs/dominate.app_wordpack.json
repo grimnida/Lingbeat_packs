@@ -1,0 +1,246 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.dominate.core.v1",
+  "word": "dominate",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "지배하다",
+    "accepted_meanings_ko": [
+      "지배하다",
+      "장악하다",
+      "우세하다",
+      "압도하다",
+      "차지하다",
+      "군림하다"
+    ],
+    "excluded_meanings_ko": [
+      "이기다",
+      "퍼지다",
+      "덮다",
+      "통제하다",
+      "모으다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈdɑːmɪneɪt",
+    "full_audio_asset_id": "assets/audio_tts/dominate/dominate.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈdɑːm",
+        "cumulative_spelling": "dom",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈdɑːmɪ",
+        "cumulative_spelling": "domi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈdɑːmɪneɪt",
+        "cumulative_spelling": "dominate",
+        "audio_asset_id": "assets/audio_tts/dominate/dominate.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/dominate/dominate.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "위에서 비스듬히 본 숲: 둥근 주황 잎 · 뾰족한 노랑 잎 · 보라빛 갈색 잎 나무들이 키가 비슷하게 섞여 있고 가운데에 넓은 잎 나무 한 그루 → 그 나무가 가지를 쭉 뻗음 → 가지와 잎이 우산 펴지듯 사방으로 퍼지며 숲 지붕을 한 겹씩 덮고 다른 나무들은 잎 아래로 가려짐 → 숲 위가 거의 다 한 그루 잎 · 가장자리에 다른 나무 꼭대기 몇만 남음 → 잎 지붕 핑크 → 초록 화살표 + \"지배하다\" → 숲 전체 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "tr00",
+          "tr01",
+          "tr02",
+          "tr03",
+          "tr04",
+          "tr10",
+          "tr11",
+          "tr12",
+          "tr13",
+          "tr14",
+          "tr20",
+          "tr21",
+          "tr23",
+          "tr24",
+          "tr30",
+          "tr31",
+          "tr32",
+          "tr33",
+          "tr34",
+          "tr40",
+          "tr41",
+          "tr42",
+          "tr43",
+          "tr44"
+        ],
+        "description_ko": "여러 나무가 섞인 숲",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "tr00",
+          "tr01",
+          "tr02",
+          "tr03",
+          "tr04",
+          "tr10",
+          "tr11",
+          "tr12",
+          "tr13",
+          "tr14",
+          "tr20",
+          "tr21",
+          "tr23",
+          "tr24",
+          "tr30",
+          "tr31",
+          "tr32",
+          "tr33",
+          "tr34",
+          "tr40",
+          "tr41",
+          "tr42",
+          "tr43",
+          "tr44"
+        ],
+        "description_ko": "여러 나무가 섞인 숲",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "tr00",
+          "tr01",
+          "tr02",
+          "tr03",
+          "tr04",
+          "tr10",
+          "tr11",
+          "tr12",
+          "tr13",
+          "tr14",
+          "tr20",
+          "tr21",
+          "tr23",
+          "tr24",
+          "tr30",
+          "tr31",
+          "tr32",
+          "tr33",
+          "tr34",
+          "tr40",
+          "tr41",
+          "tr42",
+          "tr43",
+          "tr44",
+          "spread",
+          "cp0",
+          "cp1",
+          "cp2",
+          "cp3",
+          "cp4",
+          "cp5",
+          "cp6",
+          "cp7",
+          "cp8",
+          "cp9",
+          "cp10",
+          "cp11",
+          "link"
+        ],
+        "description_ko": "한 그루의 잎 지붕이 거의 다 덮은 숲",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "한 그루가 숲을 지배했어!!!",
+    "anchor_group_id": "spread"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "dominate",
+    "spelling_chunks": [
+      "dom",
+      "domi",
+      "dominate"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/dominate/dominate.master.svg",
+    "motionRecipePath": "motion_recipes/dominate.motion.json",
+    "audioSpecPath": "assets/audio_tts/dominate/dominate.full.mp3",
+    "assetStatus": "generated"
+  }
+}

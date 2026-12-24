@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.anniversary.core.v1",
+  "word": "anniversary",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "기념일",
+    "accepted_meanings_ko": [
+      "기념일",
+      "결혼기념일",
+      "주년"
+    ],
+    "excluded_meanings_ko": [
+      "생일",
+      "결혼식",
+      "휴일",
+      "축제",
+      "축하"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˌænɪˈvɜːrsəri",
+    "full_audio_asset_id": "assets/audio_tts/anniversary/anniversary.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˌænɪ",
+        "cumulative_spelling": "anni",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˌænɪˈvɜːr",
+        "cumulative_spelling": "anniver",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˌænɪˈvɜːrsəri",
+        "cumulative_spelling": "anniversary",
+        "audio_asset_id": "assets/audio_tts/anniversary/anniversary.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/anniversary/anniversary.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈으로 본 집 식탁: 나무 액자 속 옛 결혼사진 (사진 아래 작은 빨간 하트) · 가운데 탁상 달력 → 내 손이 사진 아래 하트를 가리킴 → 달력 장이 한 장씩 착착 넘어가고 마지막 장에서 하트 날짜 칸이 켜짐 (화면이 액자 하트와 달력 하트로 다가감) → 내 손이 달력 옆에 장미 꽃바구니를 놓음 · 식탁 건너편 나이 든 부부가 마주 보며 웃음 → 달력 하트 날짜 칸 초록 윤곽 + \"기념일\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "table"
+        ],
+        "description_ko": "식탁 위 옛 결혼사진",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "table",
+          "man",
+          "woman",
+          "basket"
+        ],
+        "description_ko": "나이 든 부부 · 장미 꽃바구니",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "table",
+          "man",
+          "woman",
+          "basket",
+          "photo",
+          "cal",
+          "link"
+        ],
+        "description_ko": "하트가 켜진 달력 날짜 칸",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10450,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "그날이 돌아온 기념일!!!",
+    "anchor_group_id": "cal"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "anniversary",
+    "spelling_chunks": [
+      "anni",
+      "anniver",
+      "anniversary"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/anniversary/anniversary.master.svg",
+    "motionRecipePath": "motion_recipes/anniversary.motion.json",
+    "audioSpecPath": "assets/audio_tts/anniversary/anniversary.full.mp3",
+    "assetStatus": "generated"
+  }
+}

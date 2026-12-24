@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.misuse.core.v1",
+  "word": "misuse",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "misuse.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/misuse.motion.json",
+    "fallback_svg_path": "assets/images/misuse/misuse.master.svg",
+    "artboard": "misuse",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/misuse/misuse.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/misuse/misuse.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/misuse/misuse.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/misuse/misuse.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "misuse.app_wordpack.json",
+      "bytes": 4715,
+      "sha256": "589843b325c79d59dce95af94f800aa802a2166ff5349f1e7afe5986d680e801"
+    }
+  ]
+}

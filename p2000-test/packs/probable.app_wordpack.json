@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.probable.core.v1",
+  "word": "probable",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "~할 것 같은",
+    "accepted_meanings_ko": [
+      "할 것 같은",
+      "있음직한",
+      "개연성 있는",
+      "그럴듯한",
+      "일어날 듯한"
+    ],
+    "excluded_meanings_ko": [
+      "확실한",
+      "불가능한",
+      "귀여운",
+      "깨진",
+      "조심스러운"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈprɑːbəbl",
+    "full_audio_asset_id": "assets/audio_tts/probable/probable.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "prɑːb",
+        "cumulative_spelling": "prob",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈprɑːbə",
+        "cumulative_spelling": "proba",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈprɑːbəbl",
+        "cumulative_spelling": "probable",
+        "audio_asset_id": "assets/audio_tts/probable/probable.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/probable/probable.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "거실 낮은 탁자 위에 하늘색 머그잔, 회색 고양이가 올라옴 → 고양이가 앞발로 잔을 톡 밀어 잔이 모서리 쪽으로 미끄러짐 → 한 번 더 톡 → 잔이 모서리 끝에 반쯤 걸쳐 기우뚱거림, 고양이 앞발이 다시 들려 닿기 직전에 멈춤 → 모두 멈춤 (화면이 잔과 앞발로 다가감) → 잔이 아슬아슬하게 흔들리지만 떨어지지는 않음 → 잔에 핑크 윤곽 → 잔에서 아래 바닥 쪽으로 초록 막대 + \"~할 것 같은\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "under",
+          "floor",
+          "table"
+        ],
+        "description_ko": "거실 바닥과 낮은 탁자",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "under",
+          "floor",
+          "table",
+          "paw"
+        ],
+        "description_ko": "앞발을 든 고양이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "under",
+          "floor",
+          "table",
+          "paw",
+          "mugt",
+          "link"
+        ],
+        "description_ko": "모서리 끝에 반쯤 걸쳐 기운 머그잔",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12300,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "곧 그렇게 될 것 같은, 있음직한!!!",
+    "anchor_group_id": "mugt"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "probable",
+    "spelling_chunks": [
+      "prob",
+      "proba",
+      "probable"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/probable/probable.master.svg",
+    "motionRecipePath": "motion_recipes/probable.motion.json",
+    "audioSpecPath": "assets/audio_tts/probable/probable.full.mp3",
+    "assetStatus": "generated"
+  }
+}

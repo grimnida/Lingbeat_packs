@@ -1,0 +1,187 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.unanimous.core.v1",
+  "word": "unanimous",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "만장일치의",
+    "accepted_meanings_ko": [
+      "만장일치의",
+      "모두 찬성한",
+      "전원 일치의",
+      "한마음의",
+      "이의 없는"
+    ],
+    "excluded_meanings_ko": [
+      "인기 있는",
+      "평등한",
+      "순종하는",
+      "붐비는",
+      "자발적인"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "juˈnænɪməs",
+    "full_audio_asset_id": "assets/audio_tts/unanimous/unanimous.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ju",
+        "cumulative_spelling": "u",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "juˈnænɪ",
+        "cumulative_spelling": "unani",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "juˈnænɪməs",
+        "cumulative_spelling": "unanimous",
+        "audio_asset_id": "assets/audio_tts/unanimous/unanimous.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/unanimous/unanimous.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "동아리 방 1인칭: 긴 탁자 맞은편 학생 여섯, 벽에 두 칸 집계판 (빈 동그라미 여섯씩) → 내 손이 바다 그림 카드를 들어 보임 → 왼쪽부터 손이 하나씩 올라가며 집계판 왼 칸이 하나씩 참 → 한 명은 팔짱 끼고 망설이다 마지막으로 번쩍 → 여섯 손이 한 줄 · 왼 칸 여섯 다 참 · 오른 칸 0 (멈춤 · 흰 집중선) → 올라간 손 줄 핑크 윤곽 + 아래 초록 막대 + \"만장일치의\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "board",
+          "table",
+          "hand"
+        ],
+        "description_ko": "동아리 방 탁자와 집계판, 카드를 든 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "board",
+          "table",
+          "hand",
+          "fill0",
+          "fill1",
+          "fill2",
+          "fill3",
+          "fill4",
+          "fill5"
+        ],
+        "description_ko": "하나씩 차는 집계판 왼 칸",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "board",
+          "table",
+          "hand",
+          "fill0",
+          "fill1",
+          "fill2",
+          "fill3",
+          "fill4",
+          "fill5",
+          "up0",
+          "up1",
+          "up2",
+          "up3",
+          "up4",
+          "up5",
+          "link"
+        ],
+        "description_ko": "빠짐없이 올라간 여섯 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13300,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "한 명도 빠짐없이, 만장일치의 찬성!!!",
+    "anchor_group_id": "up5"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "unanimous",
+    "spelling_chunks": [
+      "u",
+      "unani",
+      "unanimous"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/unanimous/unanimous.master.svg",
+    "motionRecipePath": "motion_recipes/unanimous.motion.json",
+    "audioSpecPath": "assets/audio_tts/unanimous/unanimous.full.mp3",
+    "assetStatus": "generated"
+  }
+}

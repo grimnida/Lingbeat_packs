@@ -1,0 +1,181 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.hire.core.v1",
+  "word": "hire",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "고용하다",
+    "accepted_meanings_ko": [
+      "고용하다",
+      "채용하다",
+      "일꾼으로 쓰다",
+      "쓰다",
+      "고용해 일을 시키다"
+    ],
+    "excluded_meanings_ko": [
+      "돈을 내다",
+      "돕다",
+      "초대하다",
+      "가르치다",
+      "빌려주다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "haɪər",
+    "full_audio_asset_id": "assets/audio_tts/hire/hire.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "h",
+        "cumulative_spelling": "h",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "haɪ",
+        "cumulative_spelling": "hi",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "haɪər",
+        "cumulative_spelling": "hire",
+        "audio_asset_id": "assets/audio_tts/hire/hire.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/hire/hire.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "끝없이 넓은 누런 밀밭: 밀짚모자 농부가 혼자 낫질하다 허리를 짚음 → 밭둑에 배낭 멘 청년이 빈손으로 섬 → 농부가 동전 주머니를 들어 보이고 낫을 내밂 → 청년이 끄덕이고 낫을 받아 밭에 들어가 농부의 밀을 삭삭 벰 · 뒤로 베어 눕힌 밀 줄 (화면이 농부 손과 일하는 청년으로 다가감) → 농부 핑크 → 초록 화살표 + \"고용하다\" → 청년 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "far0",
+          "far1",
+          "far2",
+          "far3",
+          "far4"
+        ],
+        "description_ko": "넓은 밀밭",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "far0",
+          "far1",
+          "far2",
+          "far3",
+          "far4",
+          "farmer"
+        ],
+        "description_ko": "동전 주머니를 든 농부",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "far0",
+          "far1",
+          "far2",
+          "far3",
+          "far4",
+          "farmer",
+          "youth",
+          "cw0",
+          "cw1",
+          "cw2",
+          "link"
+        ],
+        "description_ko": "농부의 밀을 베는 청년과 누운 밀 줄",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14600,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "청년을 일꾼으로 고용했어!!!",
+    "anchor_group_id": "youth"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "hire",
+    "spelling_chunks": [
+      "h",
+      "hi",
+      "hire"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/hire/hire.master.svg",
+    "motionRecipePath": "motion_recipes/hire.motion.json",
+    "audioSpecPath": "assets/audio_tts/hire/hire.full.mp3",
+    "assetStatus": "generated"
+  }
+}

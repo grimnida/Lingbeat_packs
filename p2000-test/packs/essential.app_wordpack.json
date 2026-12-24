@@ -1,0 +1,165 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.essential.core.v1",
+  "word": "essential",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "필수적인",
+    "accepted_meanings_ko": [
+      "필수적인",
+      "꼭 필요한",
+      "없어서는 안 될",
+      "필수의",
+      "절대 필요한",
+      "본질적인"
+    ],
+    "excluded_meanings_ko": [
+      "유용한",
+      "튼튼한",
+      "신선한",
+      "무거운",
+      "빈"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ɪˈsenʃəl",
+    "full_audio_asset_id": "assets/audio_tts/essential/essential.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ɪ",
+        "cumulative_spelling": "e",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ɪˈsen",
+        "cumulative_spelling": "essen",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ɪˈsenʃəl",
+        "cumulative_spelling": "essential",
+        "audio_asset_id": "assets/audio_tts/essential/essential.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/essential/essential.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 창가 탁자: 물이 반쯤 찬 유리병에 노란 튤립이 꼿꼿이 → 내 손이 튤립을 뽑아 탁자 위에 눕힘 → 꽃잎이 오그라들고 줄기가 처짐 → 내 손이 처진 튤립을 다시 물병에 꽂음 → 줄기 속 파란 줄이 위로 올라가며 꽃이 다시 섬 (화면이 병과 꽃으로 다가감) → 병 속 물 핑크 윤곽 + 줄기 → 물 초록 막대 + \"필수적인\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "창가 탁자",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "vase"
+        ],
+        "description_ko": "꼿꼿이 선 노란 튤립",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "vase",
+          "tulip",
+          "sap",
+          "link"
+        ],
+        "description_ko": "튤립을 다시 세운 병 속 물",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 14200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "꽃에게 물은 필수적인 것!!!",
+    "anchor_group_id": "vase"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "essential",
+    "spelling_chunks": [
+      "e",
+      "essen",
+      "essential"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/essential/essential.master.svg",
+    "motionRecipePath": "motion_recipes/essential.motion.json",
+    "audioSpecPath": "assets/audio_tts/essential/essential.full.mp3",
+    "assetStatus": "generated"
+  }
+}

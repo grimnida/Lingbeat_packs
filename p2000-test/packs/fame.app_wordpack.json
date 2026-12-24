@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.fame.core.v1",
+  "word": "fame",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "명성",
+    "accepted_meanings_ko": [
+      "명성",
+      "유명함",
+      "이름이 알려짐",
+      "평판"
+    ],
+    "excluded_meanings_ko": [
+      "유명인",
+      "승리",
+      "인기도",
+      "영예",
+      "부"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "feɪm",
+    "full_audio_asset_id": "assets/audio_tts/fame/fame.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "f",
+        "cumulative_spelling": "f",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "feɪ",
+        "cumulative_spelling": "fa",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "feɪm",
+        "cumulative_spelling": "fame",
+        "audio_asset_id": "assets/audio_tts/fame/fame.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/fame/fame.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "빙판 경기장: 검정 단발 스케이트 선수가 결승선을 통과 → 시상대 맨 위에서 금메달이 걸리고 플래시 한 번 → 화면이 그 선수 얼굴 사진 한 장으로 → 사진이 거리 큰 전광판에 뜸 → 신문 1면 · 버스 옆면 · 가게 TV 에 차례로 같은 얼굴이 켜져 거리 전체가 그 얼굴로 (노랑 반짝임) → 메달을 건 선수가 코트 차림으로 거리를 걷고 행인 셋이 돌아보며 가리킴 → 거리 곳곳의 같은 얼굴들과 걷는 선수에 초록 윤곽 + \"명성\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "street"
+        ],
+        "description_ko": "거리 · 건물 · 버스",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "street",
+          "passers"
+        ],
+        "description_ko": "돌아보며 가리키는 행인 셋",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "street",
+          "passers",
+          "face_board",
+          "face_news",
+          "face_bus",
+          "face_tv",
+          "walker",
+          "link"
+        ],
+        "description_ko": "거리 곳곳에 켜진 같은 얼굴과 걷는 선수 — 명성",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "모두가 아는 명성!!!",
+    "anchor_group_id": "face_board"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "fame",
+    "spelling_chunks": [
+      "f",
+      "fa",
+      "fame"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/fame/fame.master.svg",
+    "motionRecipePath": "motion_recipes/fame.motion.json",
+    "audioSpecPath": "assets/audio_tts/fame/fame.full.mp3",
+    "assetStatus": "generated"
+  }
+}

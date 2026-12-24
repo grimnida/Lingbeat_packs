@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.refund.core.v1",
+  "word": "refund",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "refund.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/refund.motion.json",
+    "fallback_svg_path": "assets/images/refund/refund.master.svg",
+    "artboard": "refund",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/refund/refund.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/refund/refund.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/refund/refund.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/refund/refund.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "refund.app_wordpack.json",
+      "bytes": 4921,
+      "sha256": "5cf91349d35ba5921b59264ce4f9b7ae845e9eaa6d6ef82cb23148c6b769983b"
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.curiosity.core.v1",
+  "word": "curiosity",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "호기심",
+    "accepted_meanings_ko": [
+      "호기심",
+      "궁금증",
+      "궁금함",
+      "알고 싶은 마음",
+      "탐구심"
+    ],
+    "excluded_meanings_ko": [
+      "놀람",
+      "두려움",
+      "인내심",
+      "지루함",
+      "질문"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˌkjʊriˈɑːsəti",
+    "full_audio_asset_id": "assets/audio_tts/curiosity/curiosity.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "kjʊ",
+        "cumulative_spelling": "cu",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˌkjʊriˈɑː",
+        "cumulative_spelling": "curio",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˌkjʊriˈɑːsəti",
+        "cumulative_spelling": "curiosity",
+        "audio_asset_id": "assets/audio_tts/curiosity/curiosity.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/curiosity/curiosity.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "밝은 낮 할머니 집 다락: 노랑 줄무늬 티 아이가 장난감 차를 바구니 옆에서 정리함 · 구석에 쇠 모서리 낡은 나무 상자가 잠겨 있음 → 상자에서 째깍째깍 소리 물결 → 아이가 고개를 돌려 갸웃 → 눈이 커지며 차를 내려놓음 → 네발로 기어가 상자에 귀를 바짝 댐 → 열쇠 구멍 틈에 눈을 대고 한 손을 뻗음 (화면이 아이 얼굴과 상자 틈으로 다가감) → 뚜껑은 닫힌 채 상자에 붙은 아이 → 아이 몸 초록 윤곽 + \"호기심\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg"
+        ],
+        "description_ko": "다락 벽과 장난감 바구니",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "wall"
+        ],
+        "description_ko": "잠긴 낡은 나무 상자",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "wall",
+          "box",
+          "kpeek",
+          "link"
+        ],
+        "description_ko": "상자에 바짝 붙어 들여다보는 아이",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 11950,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "궁금해 못 참는 호기심!!!",
+    "anchor_group_id": "kpeek"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "curiosity",
+    "spelling_chunks": [
+      "cu",
+      "curio",
+      "curiosity"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/curiosity/curiosity.master.svg",
+    "motionRecipePath": "motion_recipes/curiosity.motion.json",
+    "audioSpecPath": "assets/audio_tts/curiosity/curiosity.full.mp3",
+    "assetStatus": "generated"
+  }
+}

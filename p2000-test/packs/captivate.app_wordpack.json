@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.captivate.core.v1",
+  "word": "captivate",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "마음을 사로잡다",
+    "accepted_meanings_ko": [
+      "마음을 사로잡다",
+      "매혹하다",
+      "사로잡다",
+      "매료시키다",
+      "넋을 빼앗다"
+    ],
+    "excluded_meanings_ko": [
+      "끌어당기다",
+      "놀라게 하다",
+      "알아차리다",
+      "방문하다",
+      "가두다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈkæptɪveɪt",
+    "full_audio_asset_id": "assets/audio_tts/captivate/captivate.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈkæp",
+        "cumulative_spelling": "cap",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈkæptɪ",
+        "cumulative_spelling": "capti",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈkæptɪveɪt",
+        "cumulative_spelling": "captivate",
+        "audio_asset_id": "assets/audio_tts/captivate/captivate.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/captivate/captivate.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "밝은 낮 오래된 돌길, 배낭 멘 노란 셔츠 여행자가 지도를 보며 걸음 → 고개를 들자 붉은 벽돌 탑 저택의 창문 다섯에 따뜻한 빛이 켜짐 → 창문마다 가는 금빛 실이 한 가닥씩 스르르 뻗어 나와 여행자의 어깨 · 팔 · 허리를 부드럽게 감음 · 걸음이 멈추고 지도가 떨어짐 · 넋 놓은 미소 → 실이 팽팽, 저택과 여행자가 실로 이어진 한 화면 (노랑 집중선) → 끌려가지 않고 그 자리에서 바라봄 → 저택 핑크 → 곧은 초록 화살표 + \"마음을 사로잡다\" → 여행자 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "street",
+          "map"
+        ],
+        "description_ko": "오래된 돌길 거리와 떨어진 지도",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "street",
+          "map",
+          "trav"
+        ],
+        "description_ko": "넋 놓고 위를 바라보는 여행자",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "street",
+          "map",
+          "trav",
+          "mansion",
+          "threads",
+          "link"
+        ],
+        "description_ko": "창문에서 뻗은 금빛 실로 여행자를 붙든 붉은 벽돌 탑 저택",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "저택이 여행자의 마음을 사로잡다!!!",
+    "anchor_group_id": "trav"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "captivate",
+    "spelling_chunks": [
+      "cap",
+      "capti",
+      "captivate"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/captivate/captivate.master.svg",
+    "motionRecipePath": "motion_recipes/captivate.motion.json",
+    "audioSpecPath": "assets/audio_tts/captivate/captivate.full.mp3",
+    "assetStatus": "generated"
+  }
+}

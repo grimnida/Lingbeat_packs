@@ -1,0 +1,187 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.connect.core.v1",
+  "word": "connect",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "연결하다",
+    "accepted_meanings_ko": [
+      "연결하다",
+      "잇다",
+      "이어 주다",
+      "관계를 맺어 주다",
+      "하나로 묶다"
+    ],
+    "excluded_meanings_ko": [
+      "나누다",
+      "붙이다",
+      "듣다",
+      "가입하다",
+      "빌려주다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "kəˈnekt",
+    "full_audio_asset_id": "assets/audio_tts/connect/connect.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "kə",
+        "cumulative_spelling": "con",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "kəˈne",
+        "cumulative_spelling": "conne",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "kəˈnekt",
+        "cumulative_spelling": "connect",
+        "audio_asset_id": "assets/audio_tts/connect/connect.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/connect/connect.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "강을 사이에 둔 두 언덕, 왼쪽 벤치에 남색 후드 남학생 · 오른쪽 벤치에 노란 가디건 여학생, 각자 혼자 → 남학생 귀에서 음표 · 여학생은 심심하게 강을 봄 → 남학생이 이어폰 한쪽을 던지자 하얀 줄이 늘어나며 강 위로 활처럼 날아가 여학생 귀에 쏙 → 두 사람 머리 위에 같은 음표, 같은 박자로 까딱 (화면이 다가감) → 강 위 이어폰 줄 핑크 → 초록 화살표 + \"연결하다\" → 두 학생 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "hills",
+          "bench_l",
+          "bench_r"
+        ],
+        "description_ko": "강을 사이에 둔 두 언덕과 벤치",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "hills",
+          "bench_l",
+          "bench_r",
+          "boy",
+          "girl"
+        ],
+        "description_ko": "각자 혼자 앉은 두 학생",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "hills",
+          "bench_l",
+          "bench_r",
+          "boy",
+          "girl",
+          "cd0",
+          "cd1",
+          "cd2",
+          "cd3",
+          "cd4",
+          "cd5",
+          "cd6",
+          "cd7",
+          "cd8",
+          "cd9",
+          "cd10",
+          "cd11",
+          "cd12",
+          "cd13",
+          "link"
+        ],
+        "description_ko": "강 위로 이어진 이어폰 줄",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 12900,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "음악이 둘을 연결했어!!!",
+    "anchor_group_id": "cd7"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "connect",
+    "spelling_chunks": [
+      "con",
+      "conne",
+      "connect"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/connect/connect.master.svg",
+    "motionRecipePath": "motion_recipes/connect.motion.json",
+    "audioSpecPath": "assets/audio_tts/connect/connect.full.mp3",
+    "assetStatus": "generated"
+  }
+}

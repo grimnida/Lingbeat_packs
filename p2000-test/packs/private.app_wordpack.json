@@ -1,0 +1,178 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.private.core.v1",
+  "word": "private",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "adjective",
+    "core_meaning_ko": "개인의",
+    "accepted_meanings_ko": [
+      "개인의",
+      "개인적인",
+      "사적인",
+      "일대일의",
+      "나만의",
+      "전용의"
+    ],
+    "excluded_meanings_ko": [
+      "비밀의",
+      "공공의",
+      "혼자인",
+      "특별한",
+      "독점적인"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈpraɪvət",
+    "full_audio_asset_id": "assets/audio_tts/private/private.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈpraɪ",
+        "cumulative_spelling": "pri",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈpraɪvə",
+        "cumulative_spelling": "priva",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈpraɪvət",
+        "cumulative_spelling": "private",
+        "audio_asset_id": "assets/audio_tts/private/private.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/private/private.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "내 눈높이, 화면 아래 빨간 장갑 낀 내 두 손, 실내 스케이트장에서 강사 앞에 헬멧 쓴 아이들 열 명이 줄지어 서 있고 나는 맨 뒤라 시범이 가려 안 보임 → 다른 강사가 아이들 열 명을 링크 저쪽으로 데려감 → 남은 강사가 주황 고깔 넷을 내 둘레에 놓아 칸을 만듦 → 강사가 칸 안으로 와 내 앞에 무릎 굽혀 앉아 내 두 손을 잡음 (화면이 칸 안 강사와 나로 다가감, 저쪽 무리는 회색) → 내 스케이트가 한 발 미끄러짐 → 강사와 내 손 핑크 윤곽 → 강사에서 내 손까지 초록 막대 + \"개인의\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "kids",
+          "lead"
+        ],
+        "description_ko": "스케이트장 저쪽 무리",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "kids",
+          "lead",
+          "skl",
+          "skr"
+        ],
+        "description_ko": "내 둘레 고깔 칸",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "kids",
+          "lead",
+          "skl",
+          "skr",
+          "cone0",
+          "cone1",
+          "cone2",
+          "cone3",
+          "coach",
+          "gl",
+          "gr",
+          "link"
+        ],
+        "description_ko": "칸 안에서 내 두 손을 잡은 강사 — 나만의 강습",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13000,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "나 한 사람만을 위한, 개인의!!!",
+    "anchor_group_id": "coach"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "private",
+    "spelling_chunks": [
+      "pri",
+      "priva",
+      "private"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/private/private.master.svg",
+    "motionRecipePath": "motion_recipes/private.motion.json",
+    "audioSpecPath": "assets/audio_tts/private/private.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.prospect.core.v1",
+  "word": "prospect",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "(앞날의) 전망",
+    "accepted_meanings_ko": [
+      "(앞날의) 전망",
+      "전망",
+      "앞날의 전망",
+      "가망",
+      "가능성",
+      "기대",
+      "예상"
+    ],
+    "excluded_meanings_ko": [
+      "경치",
+      "기억",
+      "꿈",
+      "결과",
+      "거리"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "ˈprɑːspekt",
+    "full_audio_asset_id": "assets/audio_tts/prospect/prospect.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "ˈprɑː",
+        "cumulative_spelling": "pro",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "ˈprɑːs",
+        "cumulative_spelling": "pros",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "ˈprɑːspekt",
+        "cumulative_spelling": "prospect",
+        "audio_asset_id": "assets/audio_tts/prospect/prospect.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/prospect/prospect.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 가을 산길 갈림길: 왼쪽 · 오른쪽 두 길이 멀리 굽어 끝이 안 보임 · 화면 아래 내 두 손에 쌍안경 → 쌍안경을 눈에 대자 화면이 둥근 렌즈 → 렌즈가 왼쪽 길 끝에 머묾 (끊어진 나무다리 · 메마른 돌밭) → 렌즈가 오른쪽 길을 따라가 길 끝 (주황 감나무 · 작은 샘 · 연기 나는 작은 집) 이 렌즈를 가득 채움 (화면이 다가감) → 화면 아래 내 발이 오른쪽 길로 작게 한 걸음 → 렌즈 속 길 끝 모습 초록 윤곽 + \"(앞날의) 전망\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "fork"
+        ],
+        "description_ko": "가을 산길 갈림길",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "fork",
+          "mask"
+        ],
+        "description_ko": "쌍안경 렌즈 (둥근 화면)",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "fork",
+          "mask",
+          "good",
+          "link"
+        ],
+        "description_ko": "렌즈 속 오른쪽 길 끝 모습 — 앞에 놓인 앞날",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "길 끝에 보이는 앞날의 전망!!!",
+    "anchor_group_id": "good"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "prospect",
+    "spelling_chunks": [
+      "pro",
+      "pros",
+      "prospect"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/prospect/prospect.master.svg",
+    "motionRecipePath": "motion_recipes/prospect.motion.json",
+    "audioSpecPath": "assets/audio_tts/prospect/prospect.full.mp3",
+    "assetStatus": "generated"
+  }
+}

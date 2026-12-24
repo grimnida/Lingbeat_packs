@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.means.core.v1",
+  "word": "means",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "noun",
+    "core_meaning_ko": "수단",
+    "accepted_meanings_ko": [
+      "수단",
+      "방법",
+      "방편",
+      "수단 방법",
+      "매체"
+    ],
+    "excluded_meanings_ko": [
+      "메시지",
+      "도구",
+      "전달자",
+      "경로",
+      "신호"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "miːnz",
+    "full_audio_asset_id": "assets/audio_tts/means/means.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "m",
+        "cumulative_spelling": "m",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "miː",
+        "cumulative_spelling": "mea",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "miːnz",
+        "cumulative_spelling": "means",
+        "audio_asset_id": "assets/audio_tts/means/means.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/means/means.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "1인칭 좁은 운하: 건너편 창가에 친구 · 내가 던진 흰 종이비행기가 꺾여 물에 떨어져 젖음 → 내 손이 새 쪽지를 물 위로 내밂 → 큰 주황 물고기가 튀어 올라 쪽지를 입에 묾 → 물 위를 징검다리처럼 세 번 통통 뛰어 건너 친구가 내민 손에 쪽지를 닿게 함 (화면이 다가감 · 흰 집중선) → 쪽지를 문 물고기 초록 윤곽 + \"수단\" → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "canal",
+          "pl_wet",
+          "h_throw"
+        ],
+        "description_ko": "운하 · 물에 젖은 종이비행기 · 내 손",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "canal",
+          "pl_wet",
+          "h_throw",
+          "friend"
+        ],
+        "description_ko": "건너편 창가에서 손을 내민 친구",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "canal",
+          "pl_wet",
+          "h_throw",
+          "friend",
+          "fish",
+          "link"
+        ],
+        "description_ko": "쪽지를 물고 운하를 건너온 물고기",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 10850,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "쪽지를 건네는 수단!!!",
+    "anchor_group_id": "fish"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "means",
+    "spelling_chunks": [
+      "m",
+      "mea",
+      "means"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/means/means.master.svg",
+    "motionRecipePath": "motion_recipes/means.motion.json",
+    "audioSpecPath": "assets/audio_tts/means/means.full.mp3",
+    "assetStatus": "generated"
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "wordpack_version": "1.0.0-v8-q1",
+  "word_id": "linkling.stir.core.v1",
+  "word": "stir",
+  "template_id": "T03_REVEAL_CONTRAST",
+  "status": "integration_ready",
+  "lexical": {
+    "part_of_speech": "verb",
+    "core_meaning_ko": "자극하다",
+    "accepted_meanings_ko": [
+      "자극하다",
+      "불러일으키다",
+      "휘젓다",
+      "감동시키다",
+      "마음을 움직이다",
+      "일으키다"
+    ],
+    "excluded_meanings_ko": [
+      "끌다",
+      "섞다",
+      "놀라게 하다",
+      "상기시키다",
+      "진정시키다"
+    ],
+    "profile": {}
+  },
+  "learning_scope": {},
+  "pronunciation": {
+    "dialect": "american",
+    "ipa": "stɜːr",
+    "full_audio_asset_id": "assets/audio_tts/stir/stir.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "cumulative_ipa": "s",
+        "cumulative_spelling": "s",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 2,
+        "cumulative_ipa": "stɜː",
+        "cumulative_spelling": "sti",
+        "audio_asset_id": "",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": false
+      },
+      {
+        "order": 3,
+        "cumulative_ipa": "stɜːr",
+        "cumulative_spelling": "stir",
+        "audio_asset_id": "assets/audio_tts/stir/stir.full.mp3",
+        "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
+        "is_full_word": true
+      }
+    ],
+    "final_pass_profile_id": "PRON_FULL_CLARITY_V1"
+  },
+  "scene": {
+    "master_scene_asset_id": "assets/images/stir/stir.master.svg",
+    "render_format": "svg_motion",
+    "summary_ko": "음악실: 의자에 앉은 소년 가슴 속 반투명 찻잔 (잔잔한 물) · 왼쪽 끝에 바이올린 켜는 선생님 → 바이올린에서 소리 물결이 흘러나와 은빛 숟가락이 됨 → 숟가락이 소년 가슴 속 찻잔으로 들어가 휘휘 저음 → 물이 소용돌이치며 높이 솟고 소년 눈이 커짐 (화면이 다가감) → 소년 손이 가슴에 → 바이올린 핑크 → 초록 화살표 + \"자극하다\" → 소년과 찻잔 초록 → 멈춤",
+    "layers": [
+      {
+        "order": 1,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 1
+        },
+        "semantic_roles": [
+          "HIDDEN_OR_INITIAL"
+        ],
+        "group_ids": [
+          "bg",
+          "teacher"
+        ],
+        "description_ko": "음악실과 바이올린 켜는 선생님",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 2,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 2
+        },
+        "semantic_roles": [
+          "REVEAL"
+        ],
+        "group_ids": [
+          "bg",
+          "teacher"
+        ],
+        "description_ko": "의자에 앉은 소년",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      },
+      {
+        "order": 3,
+        "unlock_trigger": {
+          "type": "chunk_pass",
+          "chunk_order": 3
+        },
+        "semantic_roles": [
+          "CONTRAST_CONFIRMED"
+        ],
+        "group_ids": [
+          "bg",
+          "teacher",
+          "boy",
+          "cup",
+          "spoon",
+          "link"
+        ],
+        "description_ko": "가슴 속 찻잔이 소리 숟가락에 휘저어져 솟구침",
+        "persists_after_reveal": true,
+        "same_camera_frame": true,
+        "uses_chunk_color_link": false,
+        "reveal_preset_id": "LAYER_FADE_IN_LOCK_V1"
+      }
+    ]
+  },
+  "final_sequence": {
+    "order": [
+      "soften_layer_boundaries",
+      "integrate_scene",
+      "replay_full_pronunciation",
+      "play_final_animation",
+      "freeze_keyframe",
+      "show_speech_bubble",
+      "show_core_meaning_ko",
+      "show_spelling_and_grammar"
+    ],
+    "animation": {
+      "duration_ms": 13200,
+      "final_keyframe_id": "final_hold"
+    }
+  },
+  "speech_bubble": {
+    "type": "speech",
+    "text_ko": "소리가 마음을 자극했어!!!",
+    "anchor_group_id": "cup"
+  },
+  "meaning_reveal": {},
+  "spelling_and_grammar": {
+    "full_spelling": "stir",
+    "spelling_chunks": [
+      "s",
+      "sti",
+      "stir"
+    ]
+  },
+  "review_policy": {},
+  "assets": {
+    "renderBackend": "svg_motion",
+    "imageSpecPath": "assets/images/stir/stir.master.svg",
+    "motionRecipePath": "motion_recipes/stir.motion.json",
+    "audioSpecPath": "assets/audio_tts/stir/stir.full.mp3",
+    "assetStatus": "generated"
+  }
+}

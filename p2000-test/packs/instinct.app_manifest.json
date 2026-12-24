@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.instinct.core.v1",
+  "word": "instinct",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "instinct.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/instinct.motion.json",
+    "fallback_svg_path": "assets/images/instinct/instinct.master.svg",
+    "artboard": "instinct",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/instinct/instinct.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/instinct/instinct.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/instinct/instinct.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/instinct/instinct.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "instinct.app_wordpack.json",
+      "bytes": 4700,
+      "sha256": "fbb092d77c21a13dc21155ba50be6c3fed826c292db14c73029ecbe27a26bc8e"
+    }
+  ]
+}

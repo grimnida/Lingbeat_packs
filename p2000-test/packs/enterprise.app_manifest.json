@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.enterprise.core.v1",
+  "word": "enterprise",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "enterprise.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/enterprise.motion.json",
+    "fallback_svg_path": "assets/images/enterprise/enterprise.master.svg",
+    "artboard": "enterprise",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/enterprise/enterprise.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/enterprise/enterprise.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/enterprise/enterprise.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/enterprise/enterprise.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "enterprise.app_wordpack.json",
+      "bytes": 4842,
+      "sha256": "09222ef764f7662ebf600fe797bb692fa9b06792b924e1da8a3a7fa7c3c85971"
+    }
+  ]
+}

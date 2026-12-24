@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "word_id": "linkling.debt.core.v1",
+  "word": "debt",
+  "wordpack_version": "1.0.0-v8-q1",
+  "status": "preview",
+  "wordpack_path": "debt.app_wordpack.json",
+  "scene": {
+    "format": "svg_motion",
+    "availability": "ready",
+    "motion_recipe_path": "motion_recipes/debt.motion.json",
+    "fallback_svg_path": "assets/images/debt/debt.master.svg",
+    "artboard": "debt",
+    "max_layer_stage": 3
+  },
+  "audio": {
+    "full_path": "assets/audio_tts/debt/debt.full.mp3",
+    "chunks": [
+      {
+        "order": 1,
+        "path": "assets/audio_tts/debt/debt.full.mp3"
+      },
+      {
+        "order": 2,
+        "path": "assets/audio_tts/debt/debt.full.mp3"
+      },
+      {
+        "order": 3,
+        "path": "assets/audio_tts/debt/debt.full.mp3"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "debt.app_wordpack.json",
+      "bytes": 4713,
+      "sha256": "bb4735953051c07c7e6842f4c27978c38478525aae396b951d92309526a9017f"
+    }
+  ]
+}
