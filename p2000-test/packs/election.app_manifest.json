@@ -14,27 +14,42 @@
     "max_layer_stage": 3
   },
   "audio": {
-    "full_path": "assets/audio_tts/election/election.full.mp3",
+    "full_path": "assets/audio_tts/election/election.full.v4.mp3",
     "chunks": [
       {
         "order": 1,
-        "path": "assets/audio_tts/election/election.full.mp3"
+        "path": "assets/audio_tts/election/election.chunk1.v4.mp3"
       },
       {
         "order": 2,
-        "path": "assets/audio_tts/election/election.full.mp3"
+        "path": "assets/audio_tts/election/election.chunk2.v4.mp3"
       },
       {
         "order": 3,
-        "path": "assets/audio_tts/election/election.full.mp3"
+        "path": "assets/audio_tts/election/election.full.v4.mp3"
       }
     ]
   },
   "files": [
     {
       "path": "election.app_wordpack.json",
-      "bytes": 4982,
-      "sha256": "5c3f84a7e81f56683ac5179648931fb25ecc4d9a1f09e26c695c76e4068b6863"
+      "bytes": 5087,
+      "sha256": "d2b24bdf5f8b7a93f8ad6e18899ed5c443b8d232364aba705c7e8670942a616e"
+    },
+    {
+      "path": "assets/audio_tts/election/election.chunk1.v4.mp3",
+      "bytes": 2349,
+      "sha256": "c3dd61576f75987d192aaa6b756f27000b8379396d54db2ed1c58f5e0e7eeb84"
+    },
+    {
+      "path": "assets/audio_tts/election/election.chunk2.v4.mp3",
+      "bytes": 4293,
+      "sha256": "652fc909fedfe521fe6d73981efae8b14cee73acb4538a177b4f85e30a932bfa"
+    },
+    {
+      "path": "assets/audio_tts/election/election.full.v4.mp3",
+      "bytes": 8133,
+      "sha256": "87bf1b278d710c9f09853834ffaa61ffdb305babcc5ee47d62a032b5500f37d2"
     }
   ]
 }

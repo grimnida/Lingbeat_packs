@@ -14,27 +14,42 @@
     "max_layer_stage": 3
   },
   "audio": {
-    "full_path": "assets/audio_tts/confess/confess.full.mp3",
+    "full_path": "assets/audio_tts/confess/confess.full.v4.mp3",
     "chunks": [
       {
         "order": 1,
-        "path": "assets/audio_tts/confess/confess.full.mp3"
+        "path": "assets/audio_tts/confess/confess.chunk1.v4.mp3"
       },
       {
         "order": 2,
-        "path": "assets/audio_tts/confess/confess.full.mp3"
+        "path": "assets/audio_tts/confess/confess.chunk2.v4.mp3"
       },
       {
         "order": 3,
-        "path": "assets/audio_tts/confess/confess.full.mp3"
+        "path": "assets/audio_tts/confess/confess.full.v4.mp3"
       }
     ]
   },
   "files": [
     {
       "path": "confess.app_wordpack.json",
-      "bytes": 4789,
-      "sha256": "f2b1ca61c54ddc75ab648d12f16f123c1ddad78a16cdc7b0f468dc4e34b03559"
+      "bytes": 4890,
+      "sha256": "f2e8dd55168b3f5ce7707e257d07675428820dd40a52fff9d62a6dde8b0aac9f"
+    },
+    {
+      "path": "assets/audio_tts/confess/confess.chunk1.v4.mp3",
+      "bytes": 3453,
+      "sha256": "5910985d7b2d568ac0afb2937e57ca31b5e89e677fc7664f46218dfa21b19abb"
+    },
+    {
+      "path": "assets/audio_tts/confess/confess.chunk2.v4.mp3",
+      "bytes": 6021,
+      "sha256": "10825bb105c441cc865037b0a28cf2b6e574d777600c2d23a078687891a7bd6c"
+    },
+    {
+      "path": "assets/audio_tts/confess/confess.full.v4.mp3",
+      "bytes": 8589,
+      "sha256": "91ec83732af081e7c7eabe3c7f8433b316264e1643f886d6a4760e7ef39174fb"
     }
   ]
 }

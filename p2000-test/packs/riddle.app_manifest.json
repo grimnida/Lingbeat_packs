@@ -14,27 +14,42 @@
     "max_layer_stage": 3
   },
   "audio": {
-    "full_path": "assets/audio_tts/riddle/riddle.full.mp3",
+    "full_path": "assets/audio_tts/riddle/riddle.full.v4.mp3",
     "chunks": [
       {
         "order": 1,
-        "path": "assets/audio_tts/riddle/riddle.full.mp3"
+        "path": "assets/audio_tts/riddle/riddle.chunk1.v4.mp3"
       },
       {
         "order": 2,
-        "path": "assets/audio_tts/riddle/riddle.full.mp3"
+        "path": "assets/audio_tts/riddle/riddle.chunk2.v4.mp3"
       },
       {
         "order": 3,
-        "path": "assets/audio_tts/riddle/riddle.full.mp3"
+        "path": "assets/audio_tts/riddle/riddle.full.v4.mp3"
       }
     ]
   },
   "files": [
     {
       "path": "riddle.app_wordpack.json",
-      "bytes": 4824,
-      "sha256": "e8cc5b62ef34f84cfb35926fb2ec58396a067412aeb276a308dfe4b581d62167"
+      "bytes": 4921,
+      "sha256": "398e6093a72166f0411e4d76ac69e90926ae8dfa01b05de206ce4bd76a7c0a54"
+    },
+    {
+      "path": "assets/audio_tts/riddle/riddle.chunk1.v4.mp3",
+      "bytes": 3669,
+      "sha256": "213ccefd734047e412b7146557ac3f9ae7c697c8f470a68c2890362758d0ef8b"
+    },
+    {
+      "path": "assets/audio_tts/riddle/riddle.chunk2.v4.mp3",
+      "bytes": 3621,
+      "sha256": "cdc7141f14bb67704f1ab84600aa8a5468cf1a559ca2fab700ad121f1a546ffa"
+    },
+    {
+      "path": "assets/audio_tts/riddle/riddle.full.v4.mp3",
+      "bytes": 6957,
+      "sha256": "39cde164b108e33532d6559c2c8ca22ac9007c1cecdbe6a8b6a5d8dc94d27814"
     }
   ]
 }

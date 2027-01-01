@@ -14,27 +14,42 @@
     "max_layer_stage": 3
   },
   "audio": {
-    "full_path": "assets/audio_tts/timid/timid.full.mp3",
+    "full_path": "assets/audio_tts/timid/timid.full.v4.mp3",
     "chunks": [
       {
         "order": 1,
-        "path": "assets/audio_tts/timid/timid.full.mp3"
+        "path": "assets/audio_tts/timid/timid.chunk1.v4.mp3"
       },
       {
         "order": 2,
-        "path": "assets/audio_tts/timid/timid.full.mp3"
+        "path": "assets/audio_tts/timid/timid.chunk2.v4.mp3"
       },
       {
         "order": 3,
-        "path": "assets/audio_tts/timid/timid.full.mp3"
+        "path": "assets/audio_tts/timid/timid.full.v4.mp3"
       }
     ]
   },
   "files": [
     {
       "path": "timid.app_wordpack.json",
-      "bytes": 4884,
-      "sha256": "c2d61478cef4c63cda6d15314d87437a3d7c3e866dcd52a0ec3d97d55889fd1b"
+      "bytes": 4977,
+      "sha256": "8307d0aefe9457daa92b43116eafcb87dfe65ca798d78a2179ddc82748a71fe3"
+    },
+    {
+      "path": "assets/audio_tts/timid/timid.chunk1.v4.mp3",
+      "bytes": 3069,
+      "sha256": "2ac6a970115d8ed1834cfb993ce0a5d42e7e8c9d3f4f9b60be4b095714743749"
+    },
+    {
+      "path": "assets/audio_tts/timid/timid.chunk2.v4.mp3",
+      "bytes": 3645,
+      "sha256": "4cede8fdabb3aa566868424aad65efbc8a0268169cd418cccdb0f5310b9ad8f4"
+    },
+    {
+      "path": "assets/audio_tts/timid/timid.full.v4.mp3",
+      "bytes": 6621,
+      "sha256": "0c5e82c8a505ae478d03f3547284f4371d0ca449e82b1b54fd465cfa207f16cd"
     }
   ]
 }

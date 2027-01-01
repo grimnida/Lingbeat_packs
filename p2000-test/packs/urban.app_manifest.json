@@ -14,27 +14,42 @@
     "max_layer_stage": 3
   },
   "audio": {
-    "full_path": "assets/audio_tts/urban/urban.full.mp3",
+    "full_path": "assets/audio_tts/urban/urban.full.v4.mp3",
     "chunks": [
       {
         "order": 1,
-        "path": "assets/audio_tts/urban/urban.full.mp3"
+        "path": "assets/audio_tts/urban/urban.chunk1.v4.mp3"
       },
       {
         "order": 2,
-        "path": "assets/audio_tts/urban/urban.full.mp3"
+        "path": "assets/audio_tts/urban/urban.chunk2.v4.mp3"
       },
       {
         "order": 3,
-        "path": "assets/audio_tts/urban/urban.full.mp3"
+        "path": "assets/audio_tts/urban/urban.full.v4.mp3"
       }
     ]
   },
   "files": [
     {
       "path": "urban.app_wordpack.json",
-      "bytes": 4880,
-      "sha256": "bca24b7970e25c441cc66a80fbe70cbae2449f24329141469fd482d7b6e200bd"
+      "bytes": 4973,
+      "sha256": "a3069ccdd2bc4cdca2a65674b9b989fd489eaf5eadd53b3b7541af0f61248b66"
+    },
+    {
+      "path": "assets/audio_tts/urban/urban.chunk1.v4.mp3",
+      "bytes": 3669,
+      "sha256": "47d75783833a0c43d8035a5a917e43610181cc815c998b67395648eb27428f70"
+    },
+    {
+      "path": "assets/audio_tts/urban/urban.chunk2.v4.mp3",
+      "bytes": 3909,
+      "sha256": "83d02dd2fd203644d0d95852194bf950e607ade44dd353924b81b3384cdd8ce3"
+    },
+    {
+      "path": "assets/audio_tts/urban/urban.full.v4.mp3",
+      "bytes": 6669,
+      "sha256": "d434e80df9b1c9bd3a0d93b5e4d8856028dfcd507b72c0d0f2cfcd70a405b3dd"
     }
   ]
 }

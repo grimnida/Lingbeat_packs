@@ -14,27 +14,42 @@
     "max_layer_stage": 3
   },
   "audio": {
-    "full_path": "assets/audio_tts/spell/spell.full.mp3",
+    "full_path": "assets/audio_tts/spell/spell.full.v4.mp3",
     "chunks": [
       {
         "order": 1,
-        "path": "assets/audio_tts/spell/spell.full.mp3"
+        "path": "assets/audio_tts/spell/spell.chunk1.v4.mp3"
       },
       {
         "order": 2,
-        "path": "assets/audio_tts/spell/spell.full.mp3"
+        "path": "assets/audio_tts/spell/spell.chunk2.v4.mp3"
       },
       {
         "order": 3,
-        "path": "assets/audio_tts/spell/spell.full.mp3"
+        "path": "assets/audio_tts/spell/spell.full.v4.mp3"
       }
     ]
   },
   "files": [
     {
       "path": "spell.app_wordpack.json",
-      "bytes": 4885,
-      "sha256": "32b1e442eb13f8248da78d2c826a2046edbb1c128e120fb2a487178e1291c0e5"
+      "bytes": 4978,
+      "sha256": "d4c09fb966809f02ab3c05fe4f8286c759505ae7bc58638a2de47d4cb5fd0eb7"
+    },
+    {
+      "path": "assets/audio_tts/spell/spell.chunk1.v4.mp3",
+      "bytes": 2277,
+      "sha256": "381c103b4fcbedd6e93f91ab6dafe21ff01e5933c0f1377a9e671798223a8c93"
+    },
+    {
+      "path": "assets/audio_tts/spell/spell.chunk2.v4.mp3",
+      "bytes": 4677,
+      "sha256": "0396f653fc4da50d0754691ef8edb0d0f1684cb1a581e5bb3647ef9b536218af"
+    },
+    {
+      "path": "assets/audio_tts/spell/spell.full.v4.mp3",
+      "bytes": 6141,
+      "sha256": "9ab1c582188d2ae3a8f94739b47c7ae841ecfc870faa71bf9781baf8737d8e3e"
     }
   ]
 }

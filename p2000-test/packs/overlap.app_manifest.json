@@ -14,27 +14,42 @@
     "max_layer_stage": 3
   },
   "audio": {
-    "full_path": "assets/audio_tts/overlap/overlap.full.mp3",
+    "full_path": "assets/audio_tts/overlap/overlap.full.v4.mp3",
     "chunks": [
       {
         "order": 1,
-        "path": "assets/audio_tts/overlap/overlap.full.mp3"
+        "path": "assets/audio_tts/overlap/overlap.chunk1.v4.mp3"
       },
       {
         "order": 2,
-        "path": "assets/audio_tts/overlap/overlap.full.mp3"
+        "path": "assets/audio_tts/overlap/overlap.chunk2.v4.mp3"
       },
       {
         "order": 3,
-        "path": "assets/audio_tts/overlap/overlap.full.mp3"
+        "path": "assets/audio_tts/overlap/overlap.full.v4.mp3"
       }
     ]
   },
   "files": [
     {
       "path": "overlap.app_wordpack.json",
-      "bytes": 4821,
-      "sha256": "829683d302634ad4fb5bd8877f1fc19e5e6bd45213d95b4f3b75d98743e6ffe7"
+      "bytes": 4922,
+      "sha256": "616766ad8d1dde2400b1f8433eda29dfcc8b45a830ce97674475741eda3d8e81"
+    },
+    {
+      "path": "assets/audio_tts/overlap/overlap.chunk1.v4.mp3",
+      "bytes": 2805,
+      "sha256": "63c09206aada33b39493e04105f2314d103d622ef65dc19d30f6e440365fd6a9"
+    },
+    {
+      "path": "assets/audio_tts/overlap/overlap.chunk2.v4.mp3",
+      "bytes": 4173,
+      "sha256": "f8895c506ebfa39c9185ae98262000b9f9a5e9b0786cab4f7183813fbf8bf14a"
+    },
+    {
+      "path": "assets/audio_tts/overlap/overlap.full.v4.mp3",
+      "bytes": 8637,
+      "sha256": "8fa8d67738b7ad8134c18b7a62b7eee8cb83943cc3027448a9c6409faa64f01f"
     }
   ]
 }

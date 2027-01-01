@@ -14,27 +14,42 @@
     "max_layer_stage": 3
   },
   "audio": {
-    "full_path": "assets/audio_tts/tomb/tomb.full.mp3",
+    "full_path": "assets/audio_tts/tomb/tomb.full.v4.mp3",
     "chunks": [
       {
         "order": 1,
-        "path": "assets/audio_tts/tomb/tomb.full.mp3"
+        "path": "assets/audio_tts/tomb/tomb.chunk1.v4.mp3"
       },
       {
         "order": 2,
-        "path": "assets/audio_tts/tomb/tomb.full.mp3"
+        "path": "assets/audio_tts/tomb/tomb.chunk2.v4.mp3"
       },
       {
         "order": 3,
-        "path": "assets/audio_tts/tomb/tomb.full.mp3"
+        "path": "assets/audio_tts/tomb/tomb.full.v4.mp3"
       }
     ]
   },
   "files": [
     {
       "path": "tomb.app_wordpack.json",
-      "bytes": 4637,
-      "sha256": "b5ef1952d80ed022ee205edbe20b7726fa91dc1a9ba6fbded3806a98c203cae7"
+      "bytes": 4726,
+      "sha256": "24af0b5cdc063e369da229bd56bc1152def6a5023310081053abf51a1602d7d8"
+    },
+    {
+      "path": "assets/audio_tts/tomb/tomb.chunk1.v4.mp3",
+      "bytes": 2781,
+      "sha256": "0362001b854c72599c7f03ba74f598e528c612fa6db3e547970e69b1227db780"
+    },
+    {
+      "path": "assets/audio_tts/tomb/tomb.chunk2.v4.mp3",
+      "bytes": 4677,
+      "sha256": "5793ef0cdef4caae50412b9aeaca82404b098037e62f2558421d3156bb24d3fa"
+    },
+    {
+      "path": "assets/audio_tts/tomb/tomb.full.v4.mp3",
+      "bytes": 6165,
+      "sha256": "880f94cc3b5f34e342f1a8eb46a4ad7b14f556855d5cb649a5a06b9606e5ed0c"
     }
   ]
 }

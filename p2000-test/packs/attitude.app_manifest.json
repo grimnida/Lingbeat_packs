@@ -14,27 +14,42 @@
     "max_layer_stage": 3
   },
   "audio": {
-    "full_path": "assets/audio_tts/attitude/attitude.full.mp3",
+    "full_path": "assets/audio_tts/attitude/attitude.full.v4.mp3",
     "chunks": [
       {
         "order": 1,
-        "path": "assets/audio_tts/attitude/attitude.full.mp3"
+        "path": "assets/audio_tts/attitude/attitude.chunk1.v4.mp3"
       },
       {
         "order": 2,
-        "path": "assets/audio_tts/attitude/attitude.full.mp3"
+        "path": "assets/audio_tts/attitude/attitude.chunk2.v4.mp3"
       },
       {
         "order": 3,
-        "path": "assets/audio_tts/attitude/attitude.full.mp3"
+        "path": "assets/audio_tts/attitude/attitude.full.v4.mp3"
       }
     ]
   },
   "files": [
     {
       "path": "attitude.app_wordpack.json",
-      "bytes": 4723,
-      "sha256": "51d8a55181d72259278a54fad449c90ed0268c43e4b6cc658243e5c470308ead"
+      "bytes": 4828,
+      "sha256": "af9f0e2064a7c6cd3f6a05de0156c55c85e97b1dfb9cb6346672bdf2831bd116"
+    },
+    {
+      "path": "assets/audio_tts/attitude/attitude.chunk1.v4.mp3",
+      "bytes": 3021,
+      "sha256": "d738687abddf281ca9944ca7c526f9d2b09dcb5c9f57198c2e881ee07c69c65f"
+    },
+    {
+      "path": "assets/audio_tts/attitude/attitude.chunk2.v4.mp3",
+      "bytes": 4197,
+      "sha256": "5a1d22ef1c9d988a44139c9e82a304bebe34c5b1c0c5ceab7189cb100a59730b"
+    },
+    {
+      "path": "assets/audio_tts/attitude/attitude.full.v4.mp3",
+      "bytes": 8829,
+      "sha256": "51e1d270894df81c73beb266d6b15f67d953a9e431888af24555c2ca8f074dc5"
     }
   ]
 }

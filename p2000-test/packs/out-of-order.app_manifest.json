@@ -14,27 +14,42 @@
     "max_layer_stage": 3
   },
   "audio": {
-    "full_path": "assets/audio_tts/out-of-order/out-of-order.full.mp3",
+    "full_path": "assets/audio_tts/out-of-order/out-of-order.full.v4.mp3",
     "chunks": [
       {
         "order": 1,
-        "path": "assets/audio_tts/out-of-order/out-of-order.full.mp3"
+        "path": "assets/audio_tts/out-of-order/out-of-order.chunk1.v4.mp3"
       },
       {
         "order": 2,
-        "path": "assets/audio_tts/out-of-order/out-of-order.full.mp3"
+        "path": "assets/audio_tts/out-of-order/out-of-order.chunk2.v4.mp3"
       },
       {
         "order": 3,
-        "path": "assets/audio_tts/out-of-order/out-of-order.full.mp3"
+        "path": "assets/audio_tts/out-of-order/out-of-order.full.v4.mp3"
       }
     ]
   },
   "files": [
     {
       "path": "out-of-order.app_wordpack.json",
-      "bytes": 5009,
-      "sha256": "2d33db11a86ab2d4e9f8e3a2a943ec1e2e8ad1284c9ec2c831dbe44e49a6390b"
+      "bytes": 5130,
+      "sha256": "6940b3bf1d391cf92d22382c12daff73b60b598d6f1e41875927219aa46987fb"
+    },
+    {
+      "path": "assets/audio_tts/out-of-order/out-of-order.chunk1.v4.mp3",
+      "bytes": 3045,
+      "sha256": "ee7ff3cb5975be7bbeb5f2200ae07359232fba4f7b3049ef303f005891334547"
+    },
+    {
+      "path": "assets/audio_tts/out-of-order/out-of-order.chunk2.v4.mp3",
+      "bytes": 4197,
+      "sha256": "6044ebf8a28254297ce439e1c2f9bcedb4a24738f7b4fd85a86b1f4b00027bf7"
+    },
+    {
+      "path": "assets/audio_tts/out-of-order/out-of-order.full.v4.mp3",
+      "bytes": 10725,
+      "sha256": "3e03dc9e84c7f199325925736ea12b17400a13a526e2aeff6e3761bef4e2bf97"
     }
   ]
 }

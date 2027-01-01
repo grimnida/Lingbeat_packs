@@ -14,27 +14,42 @@
     "max_layer_stage": 3
   },
   "audio": {
-    "full_path": "assets/audio_tts/apology/apology.full.mp3",
+    "full_path": "assets/audio_tts/apology/apology.full.v4.mp3",
     "chunks": [
       {
         "order": 1,
-        "path": "assets/audio_tts/apology/apology.full.mp3"
+        "path": "assets/audio_tts/apology/apology.chunk1.v4.mp3"
       },
       {
         "order": 2,
-        "path": "assets/audio_tts/apology/apology.full.mp3"
+        "path": "assets/audio_tts/apology/apology.chunk2.v4.mp3"
       },
       {
         "order": 3,
-        "path": "assets/audio_tts/apology/apology.full.mp3"
+        "path": "assets/audio_tts/apology/apology.full.v4.mp3"
       }
     ]
   },
   "files": [
     {
       "path": "apology.app_wordpack.json",
-      "bytes": 4650,
-      "sha256": "96a52b067f679429134b6bf8f34f403b7f40d7cb7af7cd3bc72b10f119e1c05a"
+      "bytes": 4751,
+      "sha256": "8df3dc974c49c0d3c923adc2d61895e3a080c39dc1b6f53ad911c7eb01bf7606"
+    },
+    {
+      "path": "assets/audio_tts/apology/apology.chunk1.v4.mp3",
+      "bytes": 2469,
+      "sha256": "88d7722c77b1b865f66c12517391054b6b14deaed9a00364eccc0824b07b5746"
+    },
+    {
+      "path": "assets/audio_tts/apology/apology.chunk2.v4.mp3",
+      "bytes": 5541,
+      "sha256": "760215856ec253d1d67dc515ebbbc173b25391502b42c91edaa40767174d1887"
+    },
+    {
+      "path": "assets/audio_tts/apology/apology.full.v4.mp3",
+      "bytes": 9861,
+      "sha256": "828cf4d9081b40492f07d27a5fd7671418f231b12047784274f3990d3fef0a5c"
     }
   ]
 }

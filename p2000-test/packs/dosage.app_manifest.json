@@ -14,27 +14,42 @@
     "max_layer_stage": 3
   },
   "audio": {
-    "full_path": "assets/audio_tts/dosage/dosage.full.mp3",
+    "full_path": "assets/audio_tts/dosage/dosage.full.v4.mp3",
     "chunks": [
       {
         "order": 1,
-        "path": "assets/audio_tts/dosage/dosage.full.mp3"
+        "path": "assets/audio_tts/dosage/dosage.chunk1.v4.mp3"
       },
       {
         "order": 2,
-        "path": "assets/audio_tts/dosage/dosage.full.mp3"
+        "path": "assets/audio_tts/dosage/dosage.chunk2.v4.mp3"
       },
       {
         "order": 3,
-        "path": "assets/audio_tts/dosage/dosage.full.mp3"
+        "path": "assets/audio_tts/dosage/dosage.full.v4.mp3"
       }
     ]
   },
   "files": [
     {
       "path": "dosage.app_wordpack.json",
-      "bytes": 4647,
-      "sha256": "0589f346415dfc29978dfb083fbc002c95026b8fb214c9afa5a0f7dbfb3d6590"
+      "bytes": 4744,
+      "sha256": "a037ab5aee4e7756699e3e5aed34fdd86dc8bb0a5992685b2b6a3d625eb50059"
+    },
+    {
+      "path": "assets/audio_tts/dosage/dosage.chunk1.v4.mp3",
+      "bytes": 3909,
+      "sha256": "0dd6ab4725f07d27f0c44805bbbbcda2809f2cc7bb67daa9f375e486100a1d50"
+    },
+    {
+      "path": "assets/audio_tts/dosage/dosage.chunk2.v4.mp3",
+      "bytes": 4773,
+      "sha256": "ce38071fd5c562e6be357669294c7c52cd89c2bbb9a095e24d8334050aa85c38"
+    },
+    {
+      "path": "assets/audio_tts/dosage/dosage.full.v4.mp3",
+      "bytes": 8565,
+      "sha256": "8b3fd2a3bb862257f3c636b295b483e74793a268212f6f637e2c40809f09a9a6"
     }
   ]
 }

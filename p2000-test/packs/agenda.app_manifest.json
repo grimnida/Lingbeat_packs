@@ -14,27 +14,42 @@
     "max_layer_stage": 3
   },
   "audio": {
-    "full_path": "assets/audio_tts/agenda/agenda.full.mp3",
+    "full_path": "assets/audio_tts/agenda/agenda.full.v4.mp3",
     "chunks": [
       {
         "order": 1,
-        "path": "assets/audio_tts/agenda/agenda.full.mp3"
+        "path": "assets/audio_tts/agenda/agenda.chunk1.v4.mp3"
       },
       {
         "order": 2,
-        "path": "assets/audio_tts/agenda/agenda.full.mp3"
+        "path": "assets/audio_tts/agenda/agenda.chunk2.v4.mp3"
       },
       {
         "order": 3,
-        "path": "assets/audio_tts/agenda/agenda.full.mp3"
+        "path": "assets/audio_tts/agenda/agenda.full.v4.mp3"
       }
     ]
   },
   "files": [
     {
       "path": "agenda.app_wordpack.json",
-      "bytes": 5012,
-      "sha256": "9121e98440fa2514a47c2612132719e0fcd1eab45b09b1822ec0af5f73b0e48d"
+      "bytes": 5109,
+      "sha256": "f3a30416ea9e593d859e413704eca88266c5bc6fe78f0e0cc42e715a1277c093"
+    },
+    {
+      "path": "assets/audio_tts/agenda/agenda.chunk1.v4.mp3",
+      "bytes": 2709,
+      "sha256": "63e1544764ae55b0466e8cc719a884afa08641f49dbbed777e0a03892d998e72"
+    },
+    {
+      "path": "assets/audio_tts/agenda/agenda.chunk2.v4.mp3",
+      "bytes": 6261,
+      "sha256": "e0320a67cec66823283a7ff8367067cea02c9f2f25084a4374ffff79e558bc6b"
+    },
+    {
+      "path": "assets/audio_tts/agenda/agenda.full.v4.mp3",
+      "bytes": 9405,
+      "sha256": "f96014ce25a708c42adf8c7c4523c7b3d8d1d1d89bdc62a71d733f11c80065cf"
     }
   ]
 }

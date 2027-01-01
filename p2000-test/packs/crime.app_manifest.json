@@ -14,27 +14,42 @@
     "max_layer_stage": 3
   },
   "audio": {
-    "full_path": "assets/audio_tts/crime/crime.full.mp3",
+    "full_path": "assets/audio_tts/crime/crime.full.v4.mp3",
     "chunks": [
       {
         "order": 1,
-        "path": "assets/audio_tts/crime/crime.full.mp3"
+        "path": "assets/audio_tts/crime/crime.chunk1.v4.mp3"
       },
       {
         "order": 2,
-        "path": "assets/audio_tts/crime/crime.full.mp3"
+        "path": "assets/audio_tts/crime/crime.chunk2.v4.mp3"
       },
       {
         "order": 3,
-        "path": "assets/audio_tts/crime/crime.full.mp3"
+        "path": "assets/audio_tts/crime/crime.full.v4.mp3"
       }
     ]
   },
   "files": [
     {
       "path": "crime.app_wordpack.json",
-      "bytes": 4640,
-      "sha256": "278b3255a9342c8c8a4467b885dc36da7cc43037c1933cad363a1351eefc0d38"
+      "bytes": 4733,
+      "sha256": "b665922c011e590699d6555d33813746da407aec2e7cca8087fe7ea5efce7839"
+    },
+    {
+      "path": "assets/audio_tts/crime/crime.chunk1.v4.mp3",
+      "bytes": 1965,
+      "sha256": "deb2a4baf00fa98b1fec5be38ef7a198bf7534e39fe31bd24d9f7251ff0ca944"
+    },
+    {
+      "path": "assets/audio_tts/crime/crime.chunk2.v4.mp3",
+      "bytes": 5493,
+      "sha256": "934a999e5ef73bab334f2939abdbf3a36a7ad9c1ea8fe9ca8aa80041bbac618b"
+    },
+    {
+      "path": "assets/audio_tts/crime/crime.full.v4.mp3",
+      "bytes": 6861,
+      "sha256": "76cc89956aabc82a2b22c0fef50e06354297ba24c2a5d84afe816edc5dca4ad9"
     }
   ]
 }

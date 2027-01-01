@@ -14,27 +14,42 @@
     "max_layer_stage": 3
   },
   "audio": {
-    "full_path": "assets/audio_tts/convince/convince.full.mp3",
+    "full_path": "assets/audio_tts/convince/convince.full.v4.mp3",
     "chunks": [
       {
         "order": 1,
-        "path": "assets/audio_tts/convince/convince.full.mp3"
+        "path": "assets/audio_tts/convince/convince.chunk1.v4.mp3"
       },
       {
         "order": 2,
-        "path": "assets/audio_tts/convince/convince.full.mp3"
+        "path": "assets/audio_tts/convince/convince.chunk2.v4.mp3"
       },
       {
         "order": 3,
-        "path": "assets/audio_tts/convince/convince.full.mp3"
+        "path": "assets/audio_tts/convince/convince.full.v4.mp3"
       }
     ]
   },
   "files": [
     {
       "path": "convince.app_wordpack.json",
-      "bytes": 4938,
-      "sha256": "b0cea5a0b9451249eae8faa54f57defb1910bbf1a153d1da678d8407ebb66535"
+      "bytes": 5043,
+      "sha256": "c25de3ea6fde7aa9ae34ad5acedfff0e5d85708eb169f18698a59eab7bd4c3ab"
+    },
+    {
+      "path": "assets/audio_tts/convince/convince.chunk1.v4.mp3",
+      "bytes": 3165,
+      "sha256": "bdc0938e2d8b696b87ec690003ac82e1b35bc1321c12d09819be2be2ead107ab"
+    },
+    {
+      "path": "assets/audio_tts/convince/convince.chunk2.v4.mp3",
+      "bytes": 5997,
+      "sha256": "34c9c6c43e44fe8b4d263fa0b218b1ffd4d89ae449d8eb9564534add10f4af95"
+    },
+    {
+      "path": "assets/audio_tts/convince/convince.full.v4.mp3",
+      "bytes": 8493,
+      "sha256": "975329d984504f5ed8b746e1c542b73183cb63d15ee7b1bb9fd51328bef67592"
     }
   ]
 }

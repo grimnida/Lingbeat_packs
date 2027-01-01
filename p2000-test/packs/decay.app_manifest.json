@@ -14,27 +14,42 @@
     "max_layer_stage": 3
   },
   "audio": {
-    "full_path": "assets/audio_tts/decay/decay.full.mp3",
+    "full_path": "assets/audio_tts/decay/decay.full.v4.mp3",
     "chunks": [
       {
         "order": 1,
-        "path": "assets/audio_tts/decay/decay.full.mp3"
+        "path": "assets/audio_tts/decay/decay.chunk1.v4.mp3"
       },
       {
         "order": 2,
-        "path": "assets/audio_tts/decay/decay.full.mp3"
+        "path": "assets/audio_tts/decay/decay.chunk2.v4.mp3"
       },
       {
         "order": 3,
-        "path": "assets/audio_tts/decay/decay.full.mp3"
+        "path": "assets/audio_tts/decay/decay.full.v4.mp3"
       }
     ]
   },
   "files": [
     {
       "path": "decay.app_wordpack.json",
-      "bytes": 4727,
-      "sha256": "913f1ae38533c4201bbdf7fd25297b87eb3d1081dd664c49ec8939f8459a3788"
+      "bytes": 4820,
+      "sha256": "fa1598669ddfc11ff785ae7f453c28eb726cde765a64a8ac494ec70d1d4b4fcc"
+    },
+    {
+      "path": "assets/audio_tts/decay/decay.chunk1.v4.mp3",
+      "bytes": 2589,
+      "sha256": "87aa74a03422e6d02e2b4088013f89ffd7e7c29899dfb5f42f00a2da8009ab8d"
+    },
+    {
+      "path": "assets/audio_tts/decay/decay.chunk2.v4.mp3",
+      "bytes": 3861,
+      "sha256": "a1740a7643527170beae328d1474a24182ff3fd2ec412e3fe9f0017379c67b1e"
+    },
+    {
+      "path": "assets/audio_tts/decay/decay.full.v4.mp3",
+      "bytes": 7149,
+      "sha256": "eb6486936f53f6b5f79c4bc222ff9f7acf8d08f68fb2aa59c52a64d953c401ac"
     }
   ]
 }

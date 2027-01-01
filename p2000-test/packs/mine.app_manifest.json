@@ -14,27 +14,42 @@
     "max_layer_stage": 3
   },
   "audio": {
-    "full_path": "assets/audio_tts/mine/mine.full.mp3",
+    "full_path": "assets/audio_tts/mine/mine.full.v4.mp3",
     "chunks": [
       {
         "order": 1,
-        "path": "assets/audio_tts/mine/mine.full.mp3"
+        "path": "assets/audio_tts/mine/mine.chunk1.v4.mp3"
       },
       {
         "order": 2,
-        "path": "assets/audio_tts/mine/mine.full.mp3"
+        "path": "assets/audio_tts/mine/mine.chunk2.v4.mp3"
       },
       {
         "order": 3,
-        "path": "assets/audio_tts/mine/mine.full.mp3"
+        "path": "assets/audio_tts/mine/mine.full.v4.mp3"
       }
     ]
   },
   "files": [
     {
       "path": "mine.app_wordpack.json",
-      "bytes": 4441,
-      "sha256": "0b90b1b96438ec7a91656dd2c541fc5c1aa7bc7d93fe99a6340281cf71016956"
+      "bytes": 4530,
+      "sha256": "ea63a9a71d58f2959a0703739f9022368499cb991b8cb3234eea7246e79cfc8d"
+    },
+    {
+      "path": "assets/audio_tts/mine/mine.chunk1.v4.mp3",
+      "bytes": 2445,
+      "sha256": "be5ce1bf6680d6edce6aa949cf55e9db6bf5e33e7b866349c0e61f389310b9e0"
+    },
+    {
+      "path": "assets/audio_tts/mine/mine.chunk2.v4.mp3",
+      "bytes": 5997,
+      "sha256": "d0d159e9e3da69f671b431bff94ee66807e1b0c1e58cc21577755c586e7eb9e4"
+    },
+    {
+      "path": "assets/audio_tts/mine/mine.full.v4.mp3",
+      "bytes": 6933,
+      "sha256": "0991da14b030c3360b2142a320f7e29509f0ed55046adfc1951c9c396b42c278"
     }
   ]
 }

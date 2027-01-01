@@ -14,27 +14,42 @@
     "max_layer_stage": 3
   },
   "audio": {
-    "full_path": "assets/audio_tts/telescope/telescope.full.mp3",
+    "full_path": "assets/audio_tts/telescope/telescope.full.v4.mp3",
     "chunks": [
       {
         "order": 1,
-        "path": "assets/audio_tts/telescope/telescope.full.mp3"
+        "path": "assets/audio_tts/telescope/telescope.chunk1.v4.mp3"
       },
       {
         "order": 2,
-        "path": "assets/audio_tts/telescope/telescope.full.mp3"
+        "path": "assets/audio_tts/telescope/telescope.chunk2.v4.mp3"
       },
       {
         "order": 3,
-        "path": "assets/audio_tts/telescope/telescope.full.mp3"
+        "path": "assets/audio_tts/telescope/telescope.full.v4.mp3"
       }
     ]
   },
   "files": [
     {
       "path": "telescope.app_wordpack.json",
-      "bytes": 4716,
-      "sha256": "322772766610d06d86f4a9ee78b88c6d516db58216d61d2653f6a34d2f348a37"
+      "bytes": 4825,
+      "sha256": "5bae92f7a71eceadc0d4bc6dc215af0faaa0d206f5084349216371842357d98a"
+    },
+    {
+      "path": "assets/audio_tts/telescope/telescope.chunk1.v4.mp3",
+      "bytes": 4077,
+      "sha256": "a480a061743fccb23723dc18f15c89609d49b1ddc21d3243a034ccd15955dc2a"
+    },
+    {
+      "path": "assets/audio_tts/telescope/telescope.chunk2.v4.mp3",
+      "bytes": 5613,
+      "sha256": "a74a1cff8df90eea82f315e05f8fc750d64a9794b59c96ac8ace85247649bf89"
+    },
+    {
+      "path": "assets/audio_tts/telescope/telescope.full.v4.mp3",
+      "bytes": 10317,
+      "sha256": "790647415d20cbeeaaa5d05c618be9b0d49d395bf9d9be68b9a6f76e9eeef34a"
     }
   ]
 }

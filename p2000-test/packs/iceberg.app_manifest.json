@@ -14,27 +14,42 @@
     "max_layer_stage": 3
   },
   "audio": {
-    "full_path": "assets/audio_tts/iceberg/iceberg.full.mp3",
+    "full_path": "assets/audio_tts/iceberg/iceberg.full.v4.mp3",
     "chunks": [
       {
         "order": 1,
-        "path": "assets/audio_tts/iceberg/iceberg.full.mp3"
+        "path": "assets/audio_tts/iceberg/iceberg.chunk1.v4.mp3"
       },
       {
         "order": 2,
-        "path": "assets/audio_tts/iceberg/iceberg.full.mp3"
+        "path": "assets/audio_tts/iceberg/iceberg.chunk2.v4.mp3"
       },
       {
         "order": 3,
-        "path": "assets/audio_tts/iceberg/iceberg.full.mp3"
+        "path": "assets/audio_tts/iceberg/iceberg.full.v4.mp3"
       }
     ]
   },
   "files": [
     {
       "path": "iceberg.app_wordpack.json",
-      "bytes": 4544,
-      "sha256": "1af600f33f5482f3ddd57592eef6c4558b139d77db22454c0940da3f42f251a0"
+      "bytes": 4645,
+      "sha256": "10ebc402132af10994c513c5709999d862018593c893a44fa1ad41282b0e53a0"
+    },
+    {
+      "path": "assets/audio_tts/iceberg/iceberg.chunk1.v4.mp3",
+      "bytes": 3285,
+      "sha256": "a2cfffa1548454c27f67658c9eb7cdf229e4657889dad4f7ba8c41244bf9b4dd"
+    },
+    {
+      "path": "assets/audio_tts/iceberg/iceberg.chunk2.v4.mp3",
+      "bytes": 4173,
+      "sha256": "31b101289672706ba92d6220188f1737f1caaffa14ce233412f7fede1e6e0602"
+    },
+    {
+      "path": "assets/audio_tts/iceberg/iceberg.full.v4.mp3",
+      "bytes": 8373,
+      "sha256": "8ad3949e9fed866fd6167565657e46cf89220ebaa2dcdc6b74ce07292a38e4c5"
     }
   ]
 }

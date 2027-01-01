@@ -14,27 +14,42 @@
     "max_layer_stage": 3
   },
   "audio": {
-    "full_path": "assets/audio_tts/surgery/surgery.full.mp3",
+    "full_path": "assets/audio_tts/surgery/surgery.full.v4.mp3",
     "chunks": [
       {
         "order": 1,
-        "path": "assets/audio_tts/surgery/surgery.full.mp3"
+        "path": "assets/audio_tts/surgery/surgery.chunk1.v4.mp3"
       },
       {
         "order": 2,
-        "path": "assets/audio_tts/surgery/surgery.full.mp3"
+        "path": "assets/audio_tts/surgery/surgery.chunk2.v4.mp3"
       },
       {
         "order": 3,
-        "path": "assets/audio_tts/surgery/surgery.full.mp3"
+        "path": "assets/audio_tts/surgery/surgery.full.v4.mp3"
       }
     ]
   },
   "files": [
     {
       "path": "surgery.app_wordpack.json",
-      "bytes": 4724,
-      "sha256": "1fafde756144638b14ab9fa8106896f6fb9ff8c20605d3f1e4f698afb86ce047"
+      "bytes": 4825,
+      "sha256": "a0b31fde749a990be3673f0ecbe83422798ebdeda69b7a9e443f273cc49f52ec"
+    },
+    {
+      "path": "assets/audio_tts/surgery/surgery.chunk1.v4.mp3",
+      "bytes": 4389,
+      "sha256": "de05cca5883d9462280b2ae8e7cf63bbf7c097a7c12488d11cea0c3fb9b83b5e"
+    },
+    {
+      "path": "assets/audio_tts/surgery/surgery.chunk2.v4.mp3",
+      "bytes": 6261,
+      "sha256": "0dbe41defe059e95c7613b3ff0319f4a282ae5efcc2833da062369554bd1b6d7"
+    },
+    {
+      "path": "assets/audio_tts/surgery/surgery.full.v4.mp3",
+      "bytes": 8445,
+      "sha256": "fcc7191fc17aba814e2ee95b8132af82b2ef91cf274b8c567a17847853f13a4d"
     }
   ]
 }

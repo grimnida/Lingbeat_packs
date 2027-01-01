@@ -14,27 +14,42 @@
     "max_layer_stage": 3
   },
   "audio": {
-    "full_path": "assets/audio_tts/degrade/degrade.full.mp3",
+    "full_path": "assets/audio_tts/degrade/degrade.full.v4.mp3",
     "chunks": [
       {
         "order": 1,
-        "path": "assets/audio_tts/degrade/degrade.full.mp3"
+        "path": "assets/audio_tts/degrade/degrade.chunk1.v4.mp3"
       },
       {
         "order": 2,
-        "path": "assets/audio_tts/degrade/degrade.full.mp3"
+        "path": "assets/audio_tts/degrade/degrade.chunk2.v4.mp3"
       },
       {
         "order": 3,
-        "path": "assets/audio_tts/degrade/degrade.full.mp3"
+        "path": "assets/audio_tts/degrade/degrade.full.v4.mp3"
       }
     ]
   },
   "files": [
     {
       "path": "degrade.app_wordpack.json",
-      "bytes": 5052,
-      "sha256": "cdca4a5e54847cf6578c3752a05182559cb8c04519e3da64b4443b5300e1e2ae"
+      "bytes": 5153,
+      "sha256": "04ea2fca66171fe1ead8f79fdbbd9559bf0ab2afbc016ead6dd29a078a5414ad"
+    },
+    {
+      "path": "assets/audio_tts/degrade/degrade.chunk1.v4.mp3",
+      "bytes": 2757,
+      "sha256": "5e4805dfb94ad29c3fead884ccd54a54cca81031881f8e0348b6869114886607"
+    },
+    {
+      "path": "assets/audio_tts/degrade/degrade.chunk2.v4.mp3",
+      "bytes": 7053,
+      "sha256": "5ab28cd5ac73f1925fdaf75f3d77f531e50496a088e49b8a6b6f0529712f8130"
+    },
+    {
+      "path": "assets/audio_tts/degrade/degrade.full.v4.mp3",
+      "bytes": 9069,
+      "sha256": "f45b3184555b3b0e4584ec0ccc1ab634a398ddc384b16551d98cbcf25c1c61f0"
     }
   ]
 }

@@ -14,27 +14,42 @@
     "max_layer_stage": 3
   },
   "audio": {
-    "full_path": "assets/audio_tts/awesome/awesome.full.mp3",
+    "full_path": "assets/audio_tts/awesome/awesome.full.v4.mp3",
     "chunks": [
       {
         "order": 1,
-        "path": "assets/audio_tts/awesome/awesome.full.mp3"
+        "path": "assets/audio_tts/awesome/awesome.chunk1.v4.mp3"
       },
       {
         "order": 2,
-        "path": "assets/audio_tts/awesome/awesome.full.mp3"
+        "path": "assets/audio_tts/awesome/awesome.chunk2.v4.mp3"
       },
       {
         "order": 3,
-        "path": "assets/audio_tts/awesome/awesome.full.mp3"
+        "path": "assets/audio_tts/awesome/awesome.full.v4.mp3"
       }
     ]
   },
   "files": [
     {
       "path": "awesome.app_wordpack.json",
-      "bytes": 4780,
-      "sha256": "a3341bf76b1b16ec20ac6b09282433813399271428b7b2627c5cd7c18294db86"
+      "bytes": 4881,
+      "sha256": "0a7a70b6f7a8bef4c55ce26af8879daef05d33f24634e686395a6016b5085bdd"
+    },
+    {
+      "path": "assets/audio_tts/awesome/awesome.chunk1.v4.mp3",
+      "bytes": 3141,
+      "sha256": "0180a4101c24103b16229581d68e874faaa74fd46716d0f620c1eff258f77886"
+    },
+    {
+      "path": "assets/audio_tts/awesome/awesome.chunk2.v4.mp3",
+      "bytes": 3765,
+      "sha256": "5cbe8540239a217e7836147920092af55d706a48308dd669ba4e58edd39a6282"
+    },
+    {
+      "path": "assets/audio_tts/awesome/awesome.full.v4.mp3",
+      "bytes": 7005,
+      "sha256": "f556ceb79d33995eeb9d4eb8438e51dbea54ed359ee0a9b9b306009d306f1ba1"
     }
   ]
 }

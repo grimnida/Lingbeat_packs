@@ -14,27 +14,42 @@
     "max_layer_stage": 3
   },
   "audio": {
-    "full_path": "assets/audio_tts/paralyze/paralyze.full.mp3",
+    "full_path": "assets/audio_tts/paralyze/paralyze.full.v4.mp3",
     "chunks": [
       {
         "order": 1,
-        "path": "assets/audio_tts/paralyze/paralyze.full.mp3"
+        "path": "assets/audio_tts/paralyze/paralyze.chunk1.v4.mp3"
       },
       {
         "order": 2,
-        "path": "assets/audio_tts/paralyze/paralyze.full.mp3"
+        "path": "assets/audio_tts/paralyze/paralyze.chunk2.v4.mp3"
       },
       {
         "order": 3,
-        "path": "assets/audio_tts/paralyze/paralyze.full.mp3"
+        "path": "assets/audio_tts/paralyze/paralyze.full.v4.mp3"
       }
     ]
   },
   "files": [
     {
       "path": "paralyze.app_wordpack.json",
-      "bytes": 5008,
-      "sha256": "ecb82fb428559aa3f69d876f0cd734d882564cbdfff849796d1aac1ea04fa609"
+      "bytes": 5113,
+      "sha256": "f1c8ffbebf62ab98a67cf3b2fb1c724d1c41a28c187c64a739bbfcdc4c808ac7"
+    },
+    {
+      "path": "assets/audio_tts/paralyze/paralyze.chunk1.v4.mp3",
+      "bytes": 3405,
+      "sha256": "e73a14eefd05ea13deae6c9169728c534b0e0a8747be7daebfe8939540c893fe"
+    },
+    {
+      "path": "assets/audio_tts/paralyze/paralyze.chunk2.v4.mp3",
+      "bytes": 4629,
+      "sha256": "943d24c3a53901740a2c4b634fb7f6b5e63056c47ef66e72ec4547497bb0ffbb"
+    },
+    {
+      "path": "assets/audio_tts/paralyze/paralyze.full.v4.mp3",
+      "bytes": 9549,
+      "sha256": "299bbc1e84ca7f5797e6e25e91a7682c15230e21b4000bcc2c25795e323625d9"
     }
   ]
 }

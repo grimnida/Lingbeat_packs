@@ -14,27 +14,42 @@
     "max_layer_stage": 3
   },
   "audio": {
-    "full_path": "assets/audio_tts/grocery/grocery.full.mp3",
+    "full_path": "assets/audio_tts/grocery/grocery.full.v4.mp3",
     "chunks": [
       {
         "order": 1,
-        "path": "assets/audio_tts/grocery/grocery.full.mp3"
+        "path": "assets/audio_tts/grocery/grocery.chunk1.v4.mp3"
       },
       {
         "order": 2,
-        "path": "assets/audio_tts/grocery/grocery.full.mp3"
+        "path": "assets/audio_tts/grocery/grocery.chunk2.v4.mp3"
       },
       {
         "order": 3,
-        "path": "assets/audio_tts/grocery/grocery.full.mp3"
+        "path": "assets/audio_tts/grocery/grocery.full.v4.mp3"
       }
     ]
   },
   "files": [
     {
       "path": "grocery.app_wordpack.json",
-      "bytes": 4771,
-      "sha256": "b5256240ebccc7dd8affa3459b21c285b818abc29509f8e1b94fef6925ec2373"
+      "bytes": 4872,
+      "sha256": "b97b7e386698cd4a07d95d721855599c17ba7b3e82f56281b97b31fb3741118e"
+    },
+    {
+      "path": "assets/audio_tts/grocery/grocery.chunk1.v4.mp3",
+      "bytes": 4005,
+      "sha256": "513e6358fda4a34fb1cd9dc1314f5694bbff6b6c44252be27a9120b5cf992de3"
+    },
+    {
+      "path": "assets/audio_tts/grocery/grocery.chunk2.v4.mp3",
+      "bytes": 6309,
+      "sha256": "9c0372e0bea8620cb0e96128ba014271ca6af49e1c0b60703cd1fcd7de9f2699"
+    },
+    {
+      "path": "assets/audio_tts/grocery/grocery.full.v4.mp3",
+      "bytes": 8469,
+      "sha256": "1a07b073fb30aa125fd10c3184832b408d902e0e05a3ea7c3c0ee8a584dd7572"
     }
   ]
 }

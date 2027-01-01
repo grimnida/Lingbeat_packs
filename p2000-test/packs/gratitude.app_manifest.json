@@ -14,27 +14,42 @@
     "max_layer_stage": 3
   },
   "audio": {
-    "full_path": "assets/audio_tts/gratitude/gratitude.full.mp3",
+    "full_path": "assets/audio_tts/gratitude/gratitude.full.v4.mp3",
     "chunks": [
       {
         "order": 1,
-        "path": "assets/audio_tts/gratitude/gratitude.full.mp3"
+        "path": "assets/audio_tts/gratitude/gratitude.chunk1.v4.mp3"
       },
       {
         "order": 2,
-        "path": "assets/audio_tts/gratitude/gratitude.full.mp3"
+        "path": "assets/audio_tts/gratitude/gratitude.chunk2.v4.mp3"
       },
       {
         "order": 3,
-        "path": "assets/audio_tts/gratitude/gratitude.full.mp3"
+        "path": "assets/audio_tts/gratitude/gratitude.full.v4.mp3"
       }
     ]
   },
   "files": [
     {
       "path": "gratitude.app_wordpack.json",
-      "bytes": 5499,
-      "sha256": "3bcb65a3046b6f75693a891271beb5661d325491d1e7003178699ba785ac6dd0"
+      "bytes": 5608,
+      "sha256": "4e121d3243d8abe43478e725bdef1dabeb199148c33f7e633aa0c52e0d2dbf98"
+    },
+    {
+      "path": "assets/audio_tts/gratitude/gratitude.chunk1.v4.mp3",
+      "bytes": 4389,
+      "sha256": "ecd6dba6afbaac2d63535cc89f505402580b39cbc97f57b8e426cd6dad8dc790"
+    },
+    {
+      "path": "assets/audio_tts/gratitude/gratitude.chunk2.v4.mp3",
+      "bytes": 4893,
+      "sha256": "ee8c8b6b777ce6dc617138e9cb73bf7eb285e7c33d2607dc028c4f682abf5819"
+    },
+    {
+      "path": "assets/audio_tts/gratitude/gratitude.full.v4.mp3",
+      "bytes": 10317,
+      "sha256": "51d849357149bdb969b485bb8415182e5ccb064f892e566b9305547b38029b63"
     }
   ]
 }

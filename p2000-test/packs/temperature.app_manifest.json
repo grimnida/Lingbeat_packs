@@ -14,27 +14,42 @@
     "max_layer_stage": 3
   },
   "audio": {
-    "full_path": "assets/audio_tts/temperature/temperature.full.mp3",
+    "full_path": "assets/audio_tts/temperature/temperature.full.v4.mp3",
     "chunks": [
       {
         "order": 1,
-        "path": "assets/audio_tts/temperature/temperature.full.mp3"
+        "path": "assets/audio_tts/temperature/temperature.chunk1.v4.mp3"
       },
       {
         "order": 2,
-        "path": "assets/audio_tts/temperature/temperature.full.mp3"
+        "path": "assets/audio_tts/temperature/temperature.chunk2.v4.mp3"
       },
       {
         "order": 3,
-        "path": "assets/audio_tts/temperature/temperature.full.mp3"
+        "path": "assets/audio_tts/temperature/temperature.full.v4.mp3"
       }
     ]
   },
   "files": [
     {
       "path": "temperature.app_wordpack.json",
-      "bytes": 4811,
-      "sha256": "385949a7aa17f26b361a5e6af55425928903ade0ca712053b4bdfdf2591a91f4"
+      "bytes": 4928,
+      "sha256": "47edc096eaa4717485fe3e7585da0161e6b72998cb60583debeee72ea2e67b19"
+    },
+    {
+      "path": "assets/audio_tts/temperature/temperature.chunk1.v4.mp3",
+      "bytes": 3933,
+      "sha256": "81c616cba8278ad318bc018746c223a7f8594666f6bde3ae0c3b86c57cc80eb1"
+    },
+    {
+      "path": "assets/audio_tts/temperature/temperature.chunk2.v4.mp3",
+      "bytes": 5661,
+      "sha256": "5256f4be515c5a34649e6047a3fdc6ab8bbc65d139ec8ab0b033ca0c5fdd9855"
+    },
+    {
+      "path": "assets/audio_tts/temperature/temperature.full.v4.mp3",
+      "bytes": 10389,
+      "sha256": "cf01052c2651aa7f940b90f4e464a4430552b126268515c7dc3951955c1a1492"
     }
   ]
 }

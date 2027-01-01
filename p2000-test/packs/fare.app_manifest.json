@@ -14,27 +14,42 @@
     "max_layer_stage": 3
   },
   "audio": {
-    "full_path": "assets/audio_tts/fare/fare.full.mp3",
+    "full_path": "assets/audio_tts/fare/fare.full.v4.mp3",
     "chunks": [
       {
         "order": 1,
-        "path": "assets/audio_tts/fare/fare.full.mp3"
+        "path": "assets/audio_tts/fare/fare.chunk1.v4.mp3"
       },
       {
         "order": 2,
-        "path": "assets/audio_tts/fare/fare.full.mp3"
+        "path": "assets/audio_tts/fare/fare.chunk2.v4.mp3"
       },
       {
         "order": 3,
-        "path": "assets/audio_tts/fare/fare.full.mp3"
+        "path": "assets/audio_tts/fare/fare.full.v4.mp3"
       }
     ]
   },
   "files": [
     {
       "path": "fare.app_wordpack.json",
-      "bytes": 4737,
-      "sha256": "a9ff45e338234d885b44383600c4070a0b32d22a8c88c300d9de5b90d841ced3"
+      "bytes": 4826,
+      "sha256": "0ebf00e8af1e756ca8f1337061b2d9d03e3d6888dd925a7bb938ec75f3ae3c49"
+    },
+    {
+      "path": "assets/audio_tts/fare/fare.chunk1.v4.mp3",
+      "bytes": 2277,
+      "sha256": "869cff3b1a244a7d1f469d1450826ccd4f0f5a0e570a2e66f3896b1329c6efef"
+    },
+    {
+      "path": "assets/audio_tts/fare/fare.chunk2.v4.mp3",
+      "bytes": 4509,
+      "sha256": "ae4a63556bd13212b3436aa3692adb9888392c23daf3dad8c7bf4b03ec5cafa3"
+    },
+    {
+      "path": "assets/audio_tts/fare/fare.full.v4.mp3",
+      "bytes": 5757,
+      "sha256": "3c0004ef0556509eda42a50b485865f7b0bdae6f6ee1939816e4580e0dff5ccc"
     }
   ]
 }

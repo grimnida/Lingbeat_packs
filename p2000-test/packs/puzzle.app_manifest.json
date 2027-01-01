@@ -14,27 +14,42 @@
     "max_layer_stage": 3
   },
   "audio": {
-    "full_path": "assets/audio_tts/puzzle/puzzle.full.mp3",
+    "full_path": "assets/audio_tts/puzzle/puzzle.full.v4.mp3",
     "chunks": [
       {
         "order": 1,
-        "path": "assets/audio_tts/puzzle/puzzle.full.mp3"
+        "path": "assets/audio_tts/puzzle/puzzle.chunk1.v4.mp3"
       },
       {
         "order": 2,
-        "path": "assets/audio_tts/puzzle/puzzle.full.mp3"
+        "path": "assets/audio_tts/puzzle/puzzle.chunk2.v4.mp3"
       },
       {
         "order": 3,
-        "path": "assets/audio_tts/puzzle/puzzle.full.mp3"
+        "path": "assets/audio_tts/puzzle/puzzle.full.v4.mp3"
       }
     ]
   },
   "files": [
     {
       "path": "puzzle.app_wordpack.json",
-      "bytes": 4509,
-      "sha256": "2e1c1c508475e2346b2da35b403868eed32639dfb918072107b5d9d24d0e3448"
+      "bytes": 4606,
+      "sha256": "029cdea36644843bda3a9eb83e07d3a078e12acadeb62ef76c1b5e716b0265d9"
+    },
+    {
+      "path": "assets/audio_tts/puzzle/puzzle.chunk1.v4.mp3",
+      "bytes": 3501,
+      "sha256": "eb0700bc109ab6720bd31f14f2baa734381165890bc5c6d61618e01878b095a5"
+    },
+    {
+      "path": "assets/audio_tts/puzzle/puzzle.chunk2.v4.mp3",
+      "bytes": 4221,
+      "sha256": "0c7c1a9a18971ecef50198f18e965909994e213f3ff58f39ea1156274088e530"
+    },
+    {
+      "path": "assets/audio_tts/puzzle/puzzle.full.v4.mp3",
+      "bytes": 7005,
+      "sha256": "64915545b35930b577f09033bf3c2bd991a65edfbdac64b71789ac5de0db51cd"
     }
   ]
 }

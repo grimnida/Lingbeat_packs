@@ -14,27 +14,42 @@
     "max_layer_stage": 3
   },
   "audio": {
-    "full_path": "assets/audio_tts/exclaim/exclaim.full.mp3",
+    "full_path": "assets/audio_tts/exclaim/exclaim.full.v4.mp3",
     "chunks": [
       {
         "order": 1,
-        "path": "assets/audio_tts/exclaim/exclaim.full.mp3"
+        "path": "assets/audio_tts/exclaim/exclaim.chunk1.v4.mp3"
       },
       {
         "order": 2,
-        "path": "assets/audio_tts/exclaim/exclaim.full.mp3"
+        "path": "assets/audio_tts/exclaim/exclaim.chunk2.v4.mp3"
       },
       {
         "order": 3,
-        "path": "assets/audio_tts/exclaim/exclaim.full.mp3"
+        "path": "assets/audio_tts/exclaim/exclaim.full.v4.mp3"
       }
     ]
   },
   "files": [
     {
       "path": "exclaim.app_wordpack.json",
-      "bytes": 4881,
-      "sha256": "05651d69fedc77a6ba8ca6c07a38c8ebdda9ce66a302598aafc774620f5edf32"
+      "bytes": 4982,
+      "sha256": "6fb57f01948cda5a31d056ff6afff5243e70717bf48341549082952c59e3a6e5"
+    },
+    {
+      "path": "assets/audio_tts/exclaim/exclaim.chunk1.v4.mp3",
+      "bytes": 2661,
+      "sha256": "b5684025171880890ff1889e153ac15888f234526e4fbcada39d651956f6f5a5"
+    },
+    {
+      "path": "assets/audio_tts/exclaim/exclaim.chunk2.v4.mp3",
+      "bytes": 8493,
+      "sha256": "7a5dc2f93416774aa920fca521530b5b00ec52ac6daad1fc983a9cb05731db71"
+    },
+    {
+      "path": "assets/audio_tts/exclaim/exclaim.full.v4.mp3",
+      "bytes": 9861,
+      "sha256": "45e7fe4a6f27a2ecb6a241215989e3d269c26692cb7b6ebcc0e0e0cf0c748a94"
     }
   ]
 }

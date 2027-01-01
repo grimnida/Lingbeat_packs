@@ -14,27 +14,42 @@
     "max_layer_stage": 3
   },
   "audio": {
-    "full_path": "assets/audio_tts/poison/poison.full.mp3",
+    "full_path": "assets/audio_tts/poison/poison.full.v4.mp3",
     "chunks": [
       {
         "order": 1,
-        "path": "assets/audio_tts/poison/poison.full.mp3"
+        "path": "assets/audio_tts/poison/poison.chunk1.v4.mp3"
       },
       {
         "order": 2,
-        "path": "assets/audio_tts/poison/poison.full.mp3"
+        "path": "assets/audio_tts/poison/poison.chunk2.v4.mp3"
       },
       {
         "order": 3,
-        "path": "assets/audio_tts/poison/poison.full.mp3"
+        "path": "assets/audio_tts/poison/poison.full.v4.mp3"
       }
     ]
   },
   "files": [
     {
       "path": "poison.app_wordpack.json",
-      "bytes": 4773,
-      "sha256": "2817b0e241a40038cf3974256363ba39ca708b8adf81a22ca4fa7dccdcdb0fcd"
+      "bytes": 4870,
+      "sha256": "c3936fe52d02128e804b0e86b471f9a3b5d177ae38bd9944c633f0406303631f"
+    },
+    {
+      "path": "assets/audio_tts/poison/poison.chunk1.v4.mp3",
+      "bytes": 4077,
+      "sha256": "2e3b7a007de853cf5bb77c6378c25042937ade26875615bdc0e3306f2dcd087a"
+    },
+    {
+      "path": "assets/audio_tts/poison/poison.chunk2.v4.mp3",
+      "bytes": 4941,
+      "sha256": "f52dfebd67a0e928168fa4a1850d48fb48e55848e67fa36a26d3b5953cc45773"
+    },
+    {
+      "path": "assets/audio_tts/poison/poison.full.v4.mp3",
+      "bytes": 7845,
+      "sha256": "91698e9d0b8e82b75ba33881a7765a0b1f6fbd5410fcaca18e43310c59b31c69"
     }
   ]
 }

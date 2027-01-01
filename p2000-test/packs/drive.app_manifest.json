@@ -14,27 +14,42 @@
     "max_layer_stage": 3
   },
   "audio": {
-    "full_path": "assets/audio_tts/drive/drive.full.mp3",
+    "full_path": "assets/audio_tts/drive/drive.full.v4.mp3",
     "chunks": [
       {
         "order": 1,
-        "path": "assets/audio_tts/drive/drive.full.mp3"
+        "path": "assets/audio_tts/drive/drive.chunk1.v4.mp3"
       },
       {
         "order": 2,
-        "path": "assets/audio_tts/drive/drive.full.mp3"
+        "path": "assets/audio_tts/drive/drive.chunk2.v4.mp3"
       },
       {
         "order": 3,
-        "path": "assets/audio_tts/drive/drive.full.mp3"
+        "path": "assets/audio_tts/drive/drive.full.v4.mp3"
       }
     ]
   },
   "files": [
     {
       "path": "drive.app_wordpack.json",
-      "bytes": 4838,
-      "sha256": "a7ea1d1c3d50733705873af8009863342c1426ebdb19ee6004bcaeb5a8172c31"
+      "bytes": 4931,
+      "sha256": "06dd64e2da45d7036ddeacb081ffcafb85bd1b0cb6d2619110124d0f1800ed7d"
+    },
+    {
+      "path": "assets/audio_tts/drive/drive.chunk1.v4.mp3",
+      "bytes": 3141,
+      "sha256": "0357b9bdc9eeafba5d0696942ffed77b031bc7da23f496de6e12c5f220518542"
+    },
+    {
+      "path": "assets/audio_tts/drive/drive.chunk2.v4.mp3",
+      "bytes": 5805,
+      "sha256": "c5ec4df6f95cd953731442b53f6770d76ca8ec0af696d07a745134a8305ccc2c"
+    },
+    {
+      "path": "assets/audio_tts/drive/drive.full.v4.mp3",
+      "bytes": 7485,
+      "sha256": "6070c0ab37684338922fa60e29b9b1545b7a8f0a07f5c6f033bf694baab7109a"
     }
   ]
 }

@@ -14,27 +14,42 @@
     "max_layer_stage": 3
   },
   "audio": {
-    "full_path": "assets/audio_tts/prosecution/prosecution.full.mp3",
+    "full_path": "assets/audio_tts/prosecution/prosecution.full.v4.mp3",
     "chunks": [
       {
         "order": 1,
-        "path": "assets/audio_tts/prosecution/prosecution.full.mp3"
+        "path": "assets/audio_tts/prosecution/prosecution.chunk1.v4.mp3"
       },
       {
         "order": 2,
-        "path": "assets/audio_tts/prosecution/prosecution.full.mp3"
+        "path": "assets/audio_tts/prosecution/prosecution.chunk2.v4.mp3"
       },
       {
         "order": 3,
-        "path": "assets/audio_tts/prosecution/prosecution.full.mp3"
+        "path": "assets/audio_tts/prosecution/prosecution.full.v4.mp3"
       }
     ]
   },
   "files": [
     {
       "path": "prosecution.app_wordpack.json",
-      "bytes": 5016,
-      "sha256": "5b4387ef5df59276c67929b732924b34ea08342ca81bc4b87f95493c44185753"
+      "bytes": 5133,
+      "sha256": "c41703aae6bcbaf0de6dbebb9eb80359c131667ee89ad332a4bd2744ec0862c8"
+    },
+    {
+      "path": "assets/audio_tts/prosecution/prosecution.chunk1.v4.mp3",
+      "bytes": 3741,
+      "sha256": "31aeeea923296e16b9d33293692dfb332ca7feca810940b0c1d06691f6da6c76"
+    },
+    {
+      "path": "assets/audio_tts/prosecution/prosecution.chunk2.v4.mp3",
+      "bytes": 5157,
+      "sha256": "78087a7fe9fd299ba84a44cbf7b2c0b5e2ef58f8fd98f9a395148c585bdd6c04"
+    },
+    {
+      "path": "assets/audio_tts/prosecution/prosecution.full.v4.mp3",
+      "bytes": 11469,
+      "sha256": "09f45830b0b01c300611dc4d552f565a1a0b46e08ec2dd19bc3c55ab1a871571"
     }
   ]
 }

@@ -14,27 +14,42 @@
     "max_layer_stage": 3
   },
   "audio": {
-    "full_path": "assets/audio_tts/philosophy/philosophy.full.mp3",
+    "full_path": "assets/audio_tts/philosophy/philosophy.full.v4.mp3",
     "chunks": [
       {
         "order": 1,
-        "path": "assets/audio_tts/philosophy/philosophy.full.mp3"
+        "path": "assets/audio_tts/philosophy/philosophy.chunk1.v4.mp3"
       },
       {
         "order": 2,
-        "path": "assets/audio_tts/philosophy/philosophy.full.mp3"
+        "path": "assets/audio_tts/philosophy/philosophy.chunk2.v4.mp3"
       },
       {
         "order": 3,
-        "path": "assets/audio_tts/philosophy/philosophy.full.mp3"
+        "path": "assets/audio_tts/philosophy/philosophy.full.v4.mp3"
       }
     ]
   },
   "files": [
     {
       "path": "philosophy.app_wordpack.json",
-      "bytes": 4885,
-      "sha256": "96c8684cdcf3c57eb47dd0285d0c4768002ad4b0713d7ae11abffe3f8e8f9b3c"
+      "bytes": 4998,
+      "sha256": "a6ecc618fa039f77cffd750404f7566c83971c8b2776bebeec1da5e04213effd"
+    },
+    {
+      "path": "assets/audio_tts/philosophy/philosophy.chunk1.v4.mp3",
+      "bytes": 2973,
+      "sha256": "38b02e8860f2ec16dc43458f18119ca6f54c6dac39f1f85ada7bef09f9056978"
+    },
+    {
+      "path": "assets/audio_tts/philosophy/philosophy.chunk2.v4.mp3",
+      "bytes": 5469,
+      "sha256": "6be338aee58f3b2ec8d1d226d631a44f32069b7382e3bc498cfc234f9121ba8e"
+    },
+    {
+      "path": "assets/audio_tts/philosophy/philosophy.full.v4.mp3",
+      "bytes": 10461,
+      "sha256": "03140403096550d82bde3de8742ecf8d441330fe9a6f24d569227a0d3cd053e9"
     }
   ]
 }

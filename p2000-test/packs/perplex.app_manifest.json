@@ -14,27 +14,42 @@
     "max_layer_stage": 3
   },
   "audio": {
-    "full_path": "assets/audio_tts/perplex/perplex.full.mp3",
+    "full_path": "assets/audio_tts/perplex/perplex.full.v4.mp3",
     "chunks": [
       {
         "order": 1,
-        "path": "assets/audio_tts/perplex/perplex.full.mp3"
+        "path": "assets/audio_tts/perplex/perplex.chunk1.v4.mp3"
       },
       {
         "order": 2,
-        "path": "assets/audio_tts/perplex/perplex.full.mp3"
+        "path": "assets/audio_tts/perplex/perplex.chunk2.v4.mp3"
       },
       {
         "order": 3,
-        "path": "assets/audio_tts/perplex/perplex.full.mp3"
+        "path": "assets/audio_tts/perplex/perplex.full.v4.mp3"
       }
     ]
   },
   "files": [
     {
       "path": "perplex.app_wordpack.json",
-      "bytes": 4813,
-      "sha256": "e27d2eb6c3496506f08df20dfec4c2d9f2c605018841365c6a73128000639d88"
+      "bytes": 4914,
+      "sha256": "8ed4bf9478f8fe23a25f8d74876fffe5f1e4091c5731b997c1e195c749d3c984"
+    },
+    {
+      "path": "assets/audio_tts/perplex/perplex.chunk1.v4.mp3",
+      "bytes": 4173,
+      "sha256": "555b7148f47dcee85844a103c2bf98b69a0dad03b96b4ac1dab4af6487f68bcb"
+    },
+    {
+      "path": "assets/audio_tts/perplex/perplex.chunk2.v4.mp3",
+      "bytes": 6669,
+      "sha256": "89d66d9573c2b8b2de698e79a91c76b6f1dc6764f2bd4ed72d4e4cac29a00a85"
+    },
+    {
+      "path": "assets/audio_tts/perplex/perplex.full.v4.mp3",
+      "bytes": 9909,
+      "sha256": "d76242214c2fa6e6a703fba74ab1ab85771ff185d100a7c2b885d75c365ac251"
     }
   ]
 }

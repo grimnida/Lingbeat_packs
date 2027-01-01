@@ -14,27 +14,42 @@
     "max_layer_stage": 3
   },
   "audio": {
-    "full_path": "assets/audio_tts/claim/claim.full.mp3",
+    "full_path": "assets/audio_tts/claim/claim.full.v4.mp3",
     "chunks": [
       {
         "order": 1,
-        "path": "assets/audio_tts/claim/claim.full.mp3"
+        "path": "assets/audio_tts/claim/claim.chunk1.v4.mp3"
       },
       {
         "order": 2,
-        "path": "assets/audio_tts/claim/claim.full.mp3"
+        "path": "assets/audio_tts/claim/claim.chunk2.v4.mp3"
       },
       {
         "order": 3,
-        "path": "assets/audio_tts/claim/claim.full.mp3"
+        "path": "assets/audio_tts/claim/claim.full.v4.mp3"
       }
     ]
   },
   "files": [
     {
       "path": "claim.app_wordpack.json",
-      "bytes": 4917,
-      "sha256": "a42e9ce3094c3d7dcfd91421b686cb6525766a7ec8c75950ece08a835d957185"
+      "bytes": 5010,
+      "sha256": "79c5f49aabc43716bd9a4e203e76f3eaaf3a525eec8c677899e928bfd3e9521d"
+    },
+    {
+      "path": "assets/audio_tts/claim/claim.chunk1.v4.mp3",
+      "bytes": 1893,
+      "sha256": "b6db97cf8434ca5210bff6d35bebc8fab4c2edc3e4620824e94c00fc842c54a6"
+    },
+    {
+      "path": "assets/audio_tts/claim/claim.chunk2.v4.mp3",
+      "bytes": 5109,
+      "sha256": "dc8c2c5cbbe53df8b94bcd88e9f7d26c9f10fafc2f4f9254e7ae2bc46ae192ba"
+    },
+    {
+      "path": "assets/audio_tts/claim/claim.full.v4.mp3",
+      "bytes": 6429,
+      "sha256": "b8a8fe8d9e2204fc38b51cc16c4cce642b0ebc0dd3812068aa51afa9284a7919"
     }
   ]
 }

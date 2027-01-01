@@ -14,27 +14,42 @@
     "max_layer_stage": 3
   },
   "audio": {
-    "full_path": "assets/audio_tts/toxic/toxic.full.mp3",
+    "full_path": "assets/audio_tts/toxic/toxic.full.v4.mp3",
     "chunks": [
       {
         "order": 1,
-        "path": "assets/audio_tts/toxic/toxic.full.mp3"
+        "path": "assets/audio_tts/toxic/toxic.chunk1.v4.mp3"
       },
       {
         "order": 2,
-        "path": "assets/audio_tts/toxic/toxic.full.mp3"
+        "path": "assets/audio_tts/toxic/toxic.chunk2.v4.mp3"
       },
       {
         "order": 3,
-        "path": "assets/audio_tts/toxic/toxic.full.mp3"
+        "path": "assets/audio_tts/toxic/toxic.full.v4.mp3"
       }
     ]
   },
   "files": [
     {
       "path": "toxic.app_wordpack.json",
-      "bytes": 5247,
-      "sha256": "06f3b4bb2e16e0af812cecac01397ae80c393622c2911ebfaec09378f6d2e5ff"
+      "bytes": 5340,
+      "sha256": "a17c0dda78d2cc98f787688024fc1b3ff12fe301c67d39e2148b3fcb8f98da12"
+    },
+    {
+      "path": "assets/audio_tts/toxic/toxic.chunk1.v4.mp3",
+      "bytes": 3933,
+      "sha256": "60447e867e8bec1a7e684e352af6eb4bbe2305bde9aa2034820a0c39cd9eee41"
+    },
+    {
+      "path": "assets/audio_tts/toxic/toxic.chunk2.v4.mp3",
+      "bytes": 5757,
+      "sha256": "1de2684f794b75c551926e580afa9295e9c46b8b02f09bb474275306efbd6154"
+    },
+    {
+      "path": "assets/audio_tts/toxic/toxic.full.v4.mp3",
+      "bytes": 9213,
+      "sha256": "48dd9a5dc8874671879ef1f867a33c953e6f9ae6e979153b04df22290a130b63"
     }
   ]
 }

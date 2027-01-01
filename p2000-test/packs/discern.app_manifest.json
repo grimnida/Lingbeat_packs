@@ -14,27 +14,42 @@
     "max_layer_stage": 3
   },
   "audio": {
-    "full_path": "assets/audio_tts/discern/discern.full.mp3",
+    "full_path": "assets/audio_tts/discern/discern.full.v4.mp3",
     "chunks": [
       {
         "order": 1,
-        "path": "assets/audio_tts/discern/discern.full.mp3"
+        "path": "assets/audio_tts/discern/discern.chunk1.v4.mp3"
       },
       {
         "order": 2,
-        "path": "assets/audio_tts/discern/discern.full.mp3"
+        "path": "assets/audio_tts/discern/discern.chunk2.v4.mp3"
       },
       {
         "order": 3,
-        "path": "assets/audio_tts/discern/discern.full.mp3"
+        "path": "assets/audio_tts/discern/discern.full.v4.mp3"
       }
     ]
   },
   "files": [
     {
       "path": "discern.app_wordpack.json",
-      "bytes": 5530,
-      "sha256": "6080d7dd157d8a139391dd744d20687fd4f642e2ac6dd70bc33c28aa2eb8218b"
+      "bytes": 5631,
+      "sha256": "6e3a1164b060c09083d9638f6ed36cdee72fd0c9c26cee00ebbc391009bd09a1"
+    },
+    {
+      "path": "assets/audio_tts/discern/discern.chunk1.v4.mp3",
+      "bytes": 3693,
+      "sha256": "6cfa42805509db82961fc29ba8319d5ebae26fe5bd5b0ede62ac8153ffc3b0ff"
+    },
+    {
+      "path": "assets/audio_tts/discern/discern.chunk2.v4.mp3",
+      "bytes": 6717,
+      "sha256": "6d2c1985c30003043ec1506399d3837ed6e6d2547720352c8258369797029524"
+    },
+    {
+      "path": "assets/audio_tts/discern/discern.full.v4.mp3",
+      "bytes": 7941,
+      "sha256": "d7b5fe49a67439b4f4797265d7f23e96fde75edbb927b3023b82311df39914d4"
     }
   ]
 }

@@ -14,27 +14,42 @@
     "max_layer_stage": 3
   },
   "audio": {
-    "full_path": "assets/audio_tts/dense/dense.full.mp3",
+    "full_path": "assets/audio_tts/dense/dense.full.v4.mp3",
     "chunks": [
       {
         "order": 1,
-        "path": "assets/audio_tts/dense/dense.full.mp3"
+        "path": "assets/audio_tts/dense/dense.chunk1.v4.mp3"
       },
       {
         "order": 2,
-        "path": "assets/audio_tts/dense/dense.full.mp3"
+        "path": "assets/audio_tts/dense/dense.chunk2.v4.mp3"
       },
       {
         "order": 3,
-        "path": "assets/audio_tts/dense/dense.full.mp3"
+        "path": "assets/audio_tts/dense/dense.full.v4.mp3"
       }
     ]
   },
   "files": [
     {
       "path": "dense.app_wordpack.json",
-      "bytes": 4913,
-      "sha256": "1e3053f3c42fec32498348b5f0afa736ab527611ffb85bfff2ce560a9f541a4e"
+      "bytes": 5006,
+      "sha256": "e51a6a3f6c06be0cecdcfae0c566902d4478df8ce6edff910a8dc4adc12efe03"
+    },
+    {
+      "path": "assets/audio_tts/dense/dense.chunk1.v4.mp3",
+      "bytes": 3693,
+      "sha256": "1ed885d6ad92c7077757a7ce266e2352784a8de74b1df355dafb58e2a001da52"
+    },
+    {
+      "path": "assets/audio_tts/dense/dense.chunk2.v4.mp3",
+      "bytes": 4869,
+      "sha256": "cd6a9916abe96a84dfc2ac557f244551b6b70dc048675dc3f90b1c99b97e66c2"
+    },
+    {
+      "path": "assets/audio_tts/dense/dense.full.v4.mp3",
+      "bytes": 6669,
+      "sha256": "69c5c167861679fc52b15d7c137e816f4749c5f0d20d18ee4bc3628b23525b6e"
     }
   ]
 }

@@ -14,27 +14,42 @@
     "max_layer_stage": 3
   },
   "audio": {
-    "full_path": "assets/audio_tts/shield/shield.full.mp3",
+    "full_path": "assets/audio_tts/shield/shield.full.v4.mp3",
     "chunks": [
       {
         "order": 1,
-        "path": "assets/audio_tts/shield/shield.full.mp3"
+        "path": "assets/audio_tts/shield/shield.chunk1.v4.mp3"
       },
       {
         "order": 2,
-        "path": "assets/audio_tts/shield/shield.full.mp3"
+        "path": "assets/audio_tts/shield/shield.chunk2.v4.mp3"
       },
       {
         "order": 3,
-        "path": "assets/audio_tts/shield/shield.full.mp3"
+        "path": "assets/audio_tts/shield/shield.full.v4.mp3"
       }
     ]
   },
   "files": [
     {
       "path": "shield.app_wordpack.json",
-      "bytes": 4852,
-      "sha256": "46801dd7288842c16da73fecd14f151180b8d9b1a60cdc0f16891aacf5dbf952"
+      "bytes": 4949,
+      "sha256": "887a9657e0459b8b84e1cfdbb5090775239d79e327023ed9572ac88b10dacd06"
+    },
+    {
+      "path": "assets/audio_tts/shield/shield.chunk1.v4.mp3",
+      "bytes": 2445,
+      "sha256": "39b769b7f535f4128be02c083b62d3ca2620de16366e86ea51469411ccc8e149"
+    },
+    {
+      "path": "assets/audio_tts/shield/shield.chunk2.v4.mp3",
+      "bytes": 4629,
+      "sha256": "15f12cc1b9aec2cd0ba09f630cc2f4b1e2a6d4e89b4babc34c466d87cf26743d"
+    },
+    {
+      "path": "assets/audio_tts/shield/shield.full.v4.mp3",
+      "bytes": 6717,
+      "sha256": "c40e15164e115a16a4d5ffdaa102ec4f8c13116efd5824c08bebb0bb8b6b8de1"
     }
   ]
 }

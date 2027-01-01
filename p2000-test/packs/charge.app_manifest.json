@@ -14,27 +14,42 @@
     "max_layer_stage": 3
   },
   "audio": {
-    "full_path": "assets/audio_tts/charge/charge.full.mp3",
+    "full_path": "assets/audio_tts/charge/charge.full.v4.mp3",
     "chunks": [
       {
         "order": 1,
-        "path": "assets/audio_tts/charge/charge.full.mp3"
+        "path": "assets/audio_tts/charge/charge.chunk1.v4.mp3"
       },
       {
         "order": 2,
-        "path": "assets/audio_tts/charge/charge.full.mp3"
+        "path": "assets/audio_tts/charge/charge.chunk2.v4.mp3"
       },
       {
         "order": 3,
-        "path": "assets/audio_tts/charge/charge.full.mp3"
+        "path": "assets/audio_tts/charge/charge.full.v4.mp3"
       }
     ]
   },
   "files": [
     {
       "path": "charge.app_wordpack.json",
-      "bytes": 4944,
-      "sha256": "063431879d60acccf6a0988647cbbb1b0da6c4aa497d5f6da3720fe29e7d5182"
+      "bytes": 5041,
+      "sha256": "c98fa80f2a360c214caec88630d2950a16def896781555d16d46cc4636605113"
+    },
+    {
+      "path": "assets/audio_tts/charge/charge.chunk1.v4.mp3",
+      "bytes": 2685,
+      "sha256": "0bdac10786562059ad21ee37c44ca2701990f7ed98b6512a2e431407c828f852"
+    },
+    {
+      "path": "assets/audio_tts/charge/charge.chunk2.v4.mp3",
+      "bytes": 6069,
+      "sha256": "671ba0fef79d47be237183dc02a41205ee51468dc12aa71a04a4c08ff517db53"
+    },
+    {
+      "path": "assets/audio_tts/charge/charge.full.v4.mp3",
+      "bytes": 8229,
+      "sha256": "fe9860196ac35c05df9b38a19aeec166b05e1fc04cce55cfcf99b8f10f9c9a4c"
     }
   ]
 }

@@ -14,27 +14,42 @@
     "max_layer_stage": 3
   },
   "audio": {
-    "full_path": "assets/audio_tts/repair/repair.full.mp3",
+    "full_path": "assets/audio_tts/repair/repair.full.v4.mp3",
     "chunks": [
       {
         "order": 1,
-        "path": "assets/audio_tts/repair/repair.full.mp3"
+        "path": "assets/audio_tts/repair/repair.chunk1.v4.mp3"
       },
       {
         "order": 2,
-        "path": "assets/audio_tts/repair/repair.full.mp3"
+        "path": "assets/audio_tts/repair/repair.chunk2.v4.mp3"
       },
       {
         "order": 3,
-        "path": "assets/audio_tts/repair/repair.full.mp3"
+        "path": "assets/audio_tts/repair/repair.full.v4.mp3"
       }
     ]
   },
   "files": [
     {
       "path": "repair.app_wordpack.json",
-      "bytes": 4739,
-      "sha256": "5a71592b18193b4a2ee7bd6e5f34eb2326169f48f60a7230f0ea40b01d011cfc"
+      "bytes": 4836,
+      "sha256": "0c27e37cbc6b15d45178586fa9e334f23cf44e66d15aa6c49c68313ddcdeb2ac"
+    },
+    {
+      "path": "assets/audio_tts/repair/repair.chunk1.v4.mp3",
+      "bytes": 3045,
+      "sha256": "670d3623cf00b8aad065265d7b458e040e8d2989f9d439afba1cb858364385d6"
+    },
+    {
+      "path": "assets/audio_tts/repair/repair.chunk2.v4.mp3",
+      "bytes": 6381,
+      "sha256": "78bb2f5101f11b686fb3f873666bdded62561919732759a02fd87b53dbde4737"
+    },
+    {
+      "path": "assets/audio_tts/repair/repair.full.v4.mp3",
+      "bytes": 7965,
+      "sha256": "ca2296a004c840530f47adc6b0b0e6089e9d8d52e5d338419704b7552156497d"
     }
   ]
 }

@@ -14,27 +14,42 @@
     "max_layer_stage": 3
   },
   "audio": {
-    "full_path": "assets/audio_tts/gossip/gossip.full.mp3",
+    "full_path": "assets/audio_tts/gossip/gossip.full.v4.mp3",
     "chunks": [
       {
         "order": 1,
-        "path": "assets/audio_tts/gossip/gossip.full.mp3"
+        "path": "assets/audio_tts/gossip/gossip.chunk1.v4.mp3"
       },
       {
         "order": 2,
-        "path": "assets/audio_tts/gossip/gossip.full.mp3"
+        "path": "assets/audio_tts/gossip/gossip.chunk2.v4.mp3"
       },
       {
         "order": 3,
-        "path": "assets/audio_tts/gossip/gossip.full.mp3"
+        "path": "assets/audio_tts/gossip/gossip.full.v4.mp3"
       }
     ]
   },
   "files": [
     {
       "path": "gossip.app_wordpack.json",
-      "bytes": 4891,
-      "sha256": "a12efa914c68505795d2a0f4f1da9312f9585d49e2c98e283186a14854bc1deb"
+      "bytes": 4988,
+      "sha256": "80d0693044929a7d7420a3912ed8b6323183ccce69c7bf0634c023c4a040572c"
+    },
+    {
+      "path": "assets/audio_tts/gossip/gossip.chunk1.v4.mp3",
+      "bytes": 3933,
+      "sha256": "f304a21482eb80728584df97edf3e3855e39dd3a7f58c70004c1947dcc4b1368"
+    },
+    {
+      "path": "assets/audio_tts/gossip/gossip.chunk2.v4.mp3",
+      "bytes": 4749,
+      "sha256": "a62cc6ffadbf1cf23f51123bfc3da1dac8d6b258066f5897fd5bdbff9254520e"
+    },
+    {
+      "path": "assets/audio_tts/gossip/gossip.full.v4.mp3",
+      "bytes": 7653,
+      "sha256": "e029c17d5d78ae8058717ffb0854d401cf7013118a234f2c2a8862439ba81dff"
     }
   ]
 }

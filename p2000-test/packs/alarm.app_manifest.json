@@ -14,27 +14,42 @@
     "max_layer_stage": 3
   },
   "audio": {
-    "full_path": "assets/audio_tts/alarm/alarm.full.mp3",
+    "full_path": "assets/audio_tts/alarm/alarm.full.v4.mp3",
     "chunks": [
       {
         "order": 1,
-        "path": "assets/audio_tts/alarm/alarm.full.mp3"
+        "path": "assets/audio_tts/alarm/alarm.chunk1.v4.mp3"
       },
       {
         "order": 2,
-        "path": "assets/audio_tts/alarm/alarm.full.mp3"
+        "path": "assets/audio_tts/alarm/alarm.chunk2.v4.mp3"
       },
       {
         "order": 3,
-        "path": "assets/audio_tts/alarm/alarm.full.mp3"
+        "path": "assets/audio_tts/alarm/alarm.full.v4.mp3"
       }
     ]
   },
   "files": [
     {
       "path": "alarm.app_wordpack.json",
-      "bytes": 4784,
-      "sha256": "dc0349e94724993774b07930c16db1cff98afb46b5299cf58fbe83f1b35232b1"
+      "bytes": 4877,
+      "sha256": "5c008347377a2005d4156a2bd3ddec68b2a1fc62598a288c7e7baf2953612709"
+    },
+    {
+      "path": "assets/audio_tts/alarm/alarm.chunk1.v4.mp3",
+      "bytes": 2445,
+      "sha256": "3435ef14945103ecd1f1c9743cfe87a6f2e666445108b78cd1beaf4cb8e633b4"
+    },
+    {
+      "path": "assets/audio_tts/alarm/alarm.chunk2.v4.mp3",
+      "bytes": 6093,
+      "sha256": "e1be6c58dfd47aa37c9de86c62502437602cc88e9075f3392ac7e098e848dc29"
+    },
+    {
+      "path": "assets/audio_tts/alarm/alarm.full.v4.mp3",
+      "bytes": 7125,
+      "sha256": "ad8f2a422a86f45ce06d8bf64c06b61f7580712d590e6b1bbdbeb37bfa8a72ff"
     }
   ]
 }

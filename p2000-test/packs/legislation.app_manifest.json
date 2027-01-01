@@ -14,27 +14,42 @@
     "max_layer_stage": 3
   },
   "audio": {
-    "full_path": "assets/audio_tts/legislation/legislation.full.mp3",
+    "full_path": "assets/audio_tts/legislation/legislation.full.v4.mp3",
     "chunks": [
       {
         "order": 1,
-        "path": "assets/audio_tts/legislation/legislation.full.mp3"
+        "path": "assets/audio_tts/legislation/legislation.chunk1.v4.mp3"
       },
       {
         "order": 2,
-        "path": "assets/audio_tts/legislation/legislation.full.mp3"
+        "path": "assets/audio_tts/legislation/legislation.chunk2.v4.mp3"
       },
       {
         "order": 3,
-        "path": "assets/audio_tts/legislation/legislation.full.mp3"
+        "path": "assets/audio_tts/legislation/legislation.full.v4.mp3"
       }
     ]
   },
   "files": [
     {
       "path": "legislation.app_wordpack.json",
-      "bytes": 5073,
-      "sha256": "626ac4126555449289d272680e7cd7b43b8dd81c4876ee86829227667ecbe669"
+      "bytes": 5190,
+      "sha256": "1009cd09cf9825fe3163180b9885635390995696aaeff32c2a9795e2f2a7f78e"
+    },
+    {
+      "path": "assets/audio_tts/legislation/legislation.chunk1.v4.mp3",
+      "bytes": 3501,
+      "sha256": "a8457c3eb17991d2edcd6efa9bc1ab3db4f551e1c47d52fce41af565ea6ec658"
+    },
+    {
+      "path": "assets/audio_tts/legislation/legislation.chunk2.v4.mp3",
+      "bytes": 6237,
+      "sha256": "081c9e0d18f851cb06e760a0c5901caac8199b69f1f6e245a1b74229f13174b3"
+    },
+    {
+      "path": "assets/audio_tts/legislation/legislation.full.v4.mp3",
+      "bytes": 12213,
+      "sha256": "21aef2c76b91f49ece2680da88aba91b015edcf3a8f42c737c96c773ce32cf7b"
     }
   ]
 }

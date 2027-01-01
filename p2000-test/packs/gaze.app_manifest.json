@@ -14,27 +14,42 @@
     "max_layer_stage": 3
   },
   "audio": {
-    "full_path": "assets/audio_tts/gaze/gaze.full.mp3",
+    "full_path": "assets/audio_tts/gaze/gaze.full.v4.mp3",
     "chunks": [
       {
         "order": 1,
-        "path": "assets/audio_tts/gaze/gaze.full.mp3"
+        "path": "assets/audio_tts/gaze/gaze.chunk1.v4.mp3"
       },
       {
         "order": 2,
-        "path": "assets/audio_tts/gaze/gaze.full.mp3"
+        "path": "assets/audio_tts/gaze/gaze.chunk2.v4.mp3"
       },
       {
         "order": 3,
-        "path": "assets/audio_tts/gaze/gaze.full.mp3"
+        "path": "assets/audio_tts/gaze/gaze.full.v4.mp3"
       }
     ]
   },
   "files": [
     {
       "path": "gaze.app_wordpack.json",
-      "bytes": 4804,
-      "sha256": "36012e22cd97e161c5ee6201826d4cdd8fa1c77e74bb72d93809b118e89b32ac"
+      "bytes": 4893,
+      "sha256": "43a9ad94ef5698f303ff663693a9f9c75cf49da97dd0b02c980319a895896f33"
+    },
+    {
+      "path": "assets/audio_tts/gaze/gaze.chunk1.v4.mp3",
+      "bytes": 2397,
+      "sha256": "10b870d22b46a2bfc60f86368c95b188bdfa2ab4ed08903267881ec2b6096789"
+    },
+    {
+      "path": "assets/audio_tts/gaze/gaze.chunk2.v4.mp3",
+      "bytes": 5349,
+      "sha256": "7f897efebdf90ab9f343a9dfdb1feabc092bab576270aab8298f594356e182cc"
+    },
+    {
+      "path": "assets/audio_tts/gaze/gaze.full.v4.mp3",
+      "bytes": 7149,
+      "sha256": "df11de3a2f42356b10e7e72b866a387dc1b74ad9b22d354a1db2df6fb345354e"
     }
   ]
 }

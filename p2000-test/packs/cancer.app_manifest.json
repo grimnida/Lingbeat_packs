@@ -14,27 +14,42 @@
     "max_layer_stage": 3
   },
   "audio": {
-    "full_path": "assets/audio_tts/cancer/cancer.full.mp3",
+    "full_path": "assets/audio_tts/cancer/cancer.full.v4.mp3",
     "chunks": [
       {
         "order": 1,
-        "path": "assets/audio_tts/cancer/cancer.full.mp3"
+        "path": "assets/audio_tts/cancer/cancer.chunk1.v4.mp3"
       },
       {
         "order": 2,
-        "path": "assets/audio_tts/cancer/cancer.full.mp3"
+        "path": "assets/audio_tts/cancer/cancer.chunk2.v4.mp3"
       },
       {
         "order": 3,
-        "path": "assets/audio_tts/cancer/cancer.full.mp3"
+        "path": "assets/audio_tts/cancer/cancer.full.v4.mp3"
       }
     ]
   },
   "files": [
     {
       "path": "cancer.app_wordpack.json",
-      "bytes": 9393,
-      "sha256": "2ecff0497e341b954c6cf38537077a1bbf774f3ced399839777b9195380d3b31"
+      "bytes": 9490,
+      "sha256": "250caad958ca4b56ed62ac14c571a5c6c9d0df008c8f18eb6179c700ff71f03e"
+    },
+    {
+      "path": "assets/audio_tts/cancer/cancer.chunk1.v4.mp3",
+      "bytes": 4221,
+      "sha256": "11d7d6b042dd9554e589b9747f39ff1bdca0f49c6bc0dd200d7afb5e40698e60"
+    },
+    {
+      "path": "assets/audio_tts/cancer/cancer.chunk2.v4.mp3",
+      "bytes": 5757,
+      "sha256": "6782be9ecc3f165cef8b30c1aa3867b5adb3c1d2b8604ed4d44bb8f2d14fbf26"
+    },
+    {
+      "path": "assets/audio_tts/cancer/cancer.full.v4.mp3",
+      "bytes": 8229,
+      "sha256": "3f1f7d084805e17e0510f60d436dfc9dc654dc8788c136b213dd834aa65fe62f"
     }
   ]
 }

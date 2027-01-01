@@ -14,27 +14,42 @@
     "max_layer_stage": 3
   },
   "audio": {
-    "full_path": "assets/audio_tts/lung/lung.full.mp3",
+    "full_path": "assets/audio_tts/lung/lung.full.v4.mp3",
     "chunks": [
       {
         "order": 1,
-        "path": "assets/audio_tts/lung/lung.full.mp3"
+        "path": "assets/audio_tts/lung/lung.chunk1.v4.mp3"
       },
       {
         "order": 2,
-        "path": "assets/audio_tts/lung/lung.full.mp3"
+        "path": "assets/audio_tts/lung/lung.chunk2.v4.mp3"
       },
       {
         "order": 3,
-        "path": "assets/audio_tts/lung/lung.full.mp3"
+        "path": "assets/audio_tts/lung/lung.full.v4.mp3"
       }
     ]
   },
   "files": [
     {
       "path": "lung.app_wordpack.json",
-      "bytes": 4700,
-      "sha256": "b4ae2f58b8e1680075ac3f4cf9e05009a9e7ea85f5826a9369ec29d390a3cfd0"
+      "bytes": 4789,
+      "sha256": "3bfe652ca91e07a421d7db18b0406d03d353d68f41cb6172df65de20e80ea045"
+    },
+    {
+      "path": "assets/audio_tts/lung/lung.chunk1.v4.mp3",
+      "bytes": 2493,
+      "sha256": "f1933ab3ecd3ea45a522a596f8f235a922d238672025eefc8ff08b5370248d0a"
+    },
+    {
+      "path": "assets/audio_tts/lung/lung.chunk2.v4.mp3",
+      "bytes": 3597,
+      "sha256": "95b4690a4e670cd138d06a59911b24d1f0b43fadf96553107eea1c353195e03c"
+    },
+    {
+      "path": "assets/audio_tts/lung/lung.full.v4.mp3",
+      "bytes": 5829,
+      "sha256": "39a29d35fb4ad5bdf76c05dc756f8c8953ac1af3f3b6efeb531321db64795070"
     }
   ]
 }

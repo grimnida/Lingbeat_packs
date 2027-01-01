@@ -14,27 +14,42 @@
     "max_layer_stage": 3
   },
   "audio": {
-    "full_path": "assets/audio_tts/glacier/glacier.full.mp3",
+    "full_path": "assets/audio_tts/glacier/glacier.full.v4.mp3",
     "chunks": [
       {
         "order": 1,
-        "path": "assets/audio_tts/glacier/glacier.full.mp3"
+        "path": "assets/audio_tts/glacier/glacier.chunk1.v4.mp3"
       },
       {
         "order": 2,
-        "path": "assets/audio_tts/glacier/glacier.full.mp3"
+        "path": "assets/audio_tts/glacier/glacier.chunk2.v4.mp3"
       },
       {
         "order": 3,
-        "path": "assets/audio_tts/glacier/glacier.full.mp3"
+        "path": "assets/audio_tts/glacier/glacier.full.v4.mp3"
       }
     ]
   },
   "files": [
     {
       "path": "glacier.app_wordpack.json",
-      "bytes": 4783,
-      "sha256": "83b20d7264a28a754a5ffb6f0d45b3b82c4d32fee989a34815836503cc9589c0"
+      "bytes": 4884,
+      "sha256": "605b8df9f6fe7d944dec44331b3ea3c48ddcbb60adbdaa5d94802dedce20c35d"
+    },
+    {
+      "path": "assets/audio_tts/glacier/glacier.chunk1.v4.mp3",
+      "bytes": 4293,
+      "sha256": "8c35cec17ac2c1f2c5f48051a374967be4b6598fd0d246ffe6c11ecbad280861"
+    },
+    {
+      "path": "assets/audio_tts/glacier/glacier.chunk2.v4.mp3",
+      "bytes": 5253,
+      "sha256": "ffaf23db8a9ddfb195e9ca65d5273a3a92167672041f78a817a5fca6e26e1423"
+    },
+    {
+      "path": "assets/audio_tts/glacier/glacier.full.v4.mp3",
+      "bytes": 8013,
+      "sha256": "d964a42ff1184b8c73019aa1772209ce4d56af48f056e0a917d4318ffefed5bf"
     }
   ]
 }

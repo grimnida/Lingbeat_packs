@@ -14,27 +14,42 @@
     "max_layer_stage": 3
   },
   "audio": {
-    "full_path": "assets/audio_tts/legal/legal.full.mp3",
+    "full_path": "assets/audio_tts/legal/legal.full.v4.mp3",
     "chunks": [
       {
         "order": 1,
-        "path": "assets/audio_tts/legal/legal.full.mp3"
+        "path": "assets/audio_tts/legal/legal.chunk1.v4.mp3"
       },
       {
         "order": 2,
-        "path": "assets/audio_tts/legal/legal.full.mp3"
+        "path": "assets/audio_tts/legal/legal.chunk2.v4.mp3"
       },
       {
         "order": 3,
-        "path": "assets/audio_tts/legal/legal.full.mp3"
+        "path": "assets/audio_tts/legal/legal.full.v4.mp3"
       }
     ]
   },
   "files": [
     {
       "path": "legal.app_wordpack.json",
-      "bytes": 4965,
-      "sha256": "a3210e630b8f1d0d8455d997ffabd4339ece0a349137d09ea6541406b25d9e83"
+      "bytes": 5058,
+      "sha256": "cd2e3f1e936a0f4d543646c403837b5bbeb44b7250e53b3a31cb3db02302c6f0"
+    },
+    {
+      "path": "assets/audio_tts/legal/legal.chunk1.v4.mp3",
+      "bytes": 4293,
+      "sha256": "86c19fbc5f7a7b0cfcdf5954474ddc8c4c9643d23b1d4da392b39de06ab04344"
+    },
+    {
+      "path": "assets/audio_tts/legal/legal.chunk2.v4.mp3",
+      "bytes": 4533,
+      "sha256": "6e776d05d60904f781eab82ed9efa387cc5b1a12bb60335ef8fa61a996cade82"
+    },
+    {
+      "path": "assets/audio_tts/legal/legal.full.v4.mp3",
+      "bytes": 7413,
+      "sha256": "82f15f5a9dab3d7b0ce9dae6363209d99ef799c6d6cb285552c9cd3573e1bc56"
     }
   ]
 }

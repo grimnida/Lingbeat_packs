@@ -14,27 +14,42 @@
     "max_layer_stage": 3
   },
   "audio": {
-    "full_path": "assets/audio_tts/diagnose/diagnose.full.mp3",
+    "full_path": "assets/audio_tts/diagnose/diagnose.full.v4.mp3",
     "chunks": [
       {
         "order": 1,
-        "path": "assets/audio_tts/diagnose/diagnose.full.mp3"
+        "path": "assets/audio_tts/diagnose/diagnose.chunk1.v4.mp3"
       },
       {
         "order": 2,
-        "path": "assets/audio_tts/diagnose/diagnose.full.mp3"
+        "path": "assets/audio_tts/diagnose/diagnose.chunk2.v4.mp3"
       },
       {
         "order": 3,
-        "path": "assets/audio_tts/diagnose/diagnose.full.mp3"
+        "path": "assets/audio_tts/diagnose/diagnose.full.v4.mp3"
       }
     ]
   },
   "files": [
     {
       "path": "diagnose.app_wordpack.json",
-      "bytes": 4718,
-      "sha256": "329e1b8e0a7be6b9ba8aab04f6936878d59673f5663b10d883c1dfa6dbc5a64e"
+      "bytes": 4823,
+      "sha256": "331f55d4a648bba074a7cae9d64879089b12f029c87641254b52158112049de0"
+    },
+    {
+      "path": "assets/audio_tts/diagnose/diagnose.chunk1.v4.mp3",
+      "bytes": 4005,
+      "sha256": "a64d748f8791a44bee594998e67f416c4e1affc07e6e193ff44553096bd84062"
+    },
+    {
+      "path": "assets/audio_tts/diagnose/diagnose.chunk2.v4.mp3",
+      "bytes": 5253,
+      "sha256": "72d9b5c3d15f2fd44f4df9977477e1b51cbfd3047cc0b776e5cd143719a42292"
+    },
+    {
+      "path": "assets/audio_tts/diagnose/diagnose.full.v4.mp3",
+      "bytes": 11829,
+      "sha256": "a8adef35933796fe6aa280161ef1ff611448d12fed729b142b6b320e5ad8e894"
     }
   ]
 }

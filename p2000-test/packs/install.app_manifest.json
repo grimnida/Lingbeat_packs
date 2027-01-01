@@ -14,27 +14,42 @@
     "max_layer_stage": 3
   },
   "audio": {
-    "full_path": "assets/audio_tts/install/install.full.mp3",
+    "full_path": "assets/audio_tts/install/install.full.v4.mp3",
     "chunks": [
       {
         "order": 1,
-        "path": "assets/audio_tts/install/install.full.mp3"
+        "path": "assets/audio_tts/install/install.chunk1.v4.mp3"
       },
       {
         "order": 2,
-        "path": "assets/audio_tts/install/install.full.mp3"
+        "path": "assets/audio_tts/install/install.chunk2.v4.mp3"
       },
       {
         "order": 3,
-        "path": "assets/audio_tts/install/install.full.mp3"
+        "path": "assets/audio_tts/install/install.full.v4.mp3"
       }
     ]
   },
   "files": [
     {
       "path": "install.app_wordpack.json",
-      "bytes": 4785,
-      "sha256": "ea5b2fa13597cad792b6d9e01ce3585f75b1596452dabc9a1f696d63b1e19d1b"
+      "bytes": 4886,
+      "sha256": "2f9f3c6ee20a21ca6f7bc88e061c871a6b3a57e84990e000faf343adc97fb822"
+    },
+    {
+      "path": "assets/audio_tts/install/install.chunk1.v4.mp3",
+      "bytes": 3021,
+      "sha256": "bf5d596a5088717cb58325e7457d11dbd07777b677bb555b83cfe56667058b3a"
+    },
+    {
+      "path": "assets/audio_tts/install/install.chunk2.v4.mp3",
+      "bytes": 7125,
+      "sha256": "4faef2e80c48b54509871e81be39bcb66a5fb5c2ef01d4ceb0159a8b185a2ba2"
+    },
+    {
+      "path": "assets/audio_tts/install/install.full.v4.mp3",
+      "bytes": 8661,
+      "sha256": "36258524c72d0e824a32c59cf17d4e17dbd03cea3f54b912aaefc5057a45de87"
     }
   ]
 }

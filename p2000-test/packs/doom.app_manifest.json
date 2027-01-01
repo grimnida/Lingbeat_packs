@@ -14,27 +14,42 @@
     "max_layer_stage": 3
   },
   "audio": {
-    "full_path": "assets/audio_tts/doom/doom.full.mp3",
+    "full_path": "assets/audio_tts/doom/doom.full.v4.mp3",
     "chunks": [
       {
         "order": 1,
-        "path": "assets/audio_tts/doom/doom.full.mp3"
+        "path": "assets/audio_tts/doom/doom.chunk1.v4.mp3"
       },
       {
         "order": 2,
-        "path": "assets/audio_tts/doom/doom.full.mp3"
+        "path": "assets/audio_tts/doom/doom.chunk2.v4.mp3"
       },
       {
         "order": 3,
-        "path": "assets/audio_tts/doom/doom.full.mp3"
+        "path": "assets/audio_tts/doom/doom.full.v4.mp3"
       }
     ]
   },
   "files": [
     {
       "path": "doom.app_wordpack.json",
-      "bytes": 4766,
-      "sha256": "a09fd583fdf16814d3383edd94ba6b1cbc225fe451fdbb093e73f0b882f3ba2b"
+      "bytes": 4855,
+      "sha256": "3ca96f0d90962af2f548a9cefd390f9baf9756c5af61ad6175b5c8ad8d0344aa"
+    },
+    {
+      "path": "assets/audio_tts/doom/doom.chunk1.v4.mp3",
+      "bytes": 2037,
+      "sha256": "d8a63b262e085a2353b4020e056bb3ebe213840766252c9d448571d776711e89"
+    },
+    {
+      "path": "assets/audio_tts/doom/doom.chunk2.v4.mp3",
+      "bytes": 4389,
+      "sha256": "64ff7c980688162fd4ef5d9c8a1fe25c0775c08df2dadcb010ed9e63a86627be"
+    },
+    {
+      "path": "assets/audio_tts/doom/doom.full.v4.mp3",
+      "bytes": 5949,
+      "sha256": "5e64e49afb3bb419d09e3c9dcb8f5bdbf6110ef14e381d9c4250047ec9f50f1c"
     }
   ]
 }
