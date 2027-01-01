@@ -29,13 +29,13 @@
   "pronunciation": {
     "dialect": "american",
     "ipa": "ˈtræfɪk",
-    "full_audio_asset_id": "assets/audio_tts/traffic/traffic.full.mp3",
+    "full_audio_asset_id": "assets/audio_tts/traffic/traffic.full.v4.mp3",
     "chunks": [
       {
         "order": 1,
         "cumulative_ipa": "ˈtræ",
         "cumulative_spelling": "tra",
-        "audio_asset_id": "",
+        "audio_asset_id": "assets/audio_tts/traffic/traffic.chunk1.v4.mp3",
         "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
         "is_full_word": false
       },
@@ -43,7 +43,7 @@
         "order": 2,
         "cumulative_ipa": "ˈtræf",
         "cumulative_spelling": "traf",
-        "audio_asset_id": "",
+        "audio_asset_id": "assets/audio_tts/traffic/traffic.chunk2.v4.mp3",
         "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
         "is_full_word": false
       },
@@ -51,7 +51,7 @@
         "order": 3,
         "cumulative_ipa": "ˈtræfɪk",
         "cumulative_spelling": "traffic",
-        "audio_asset_id": "assets/audio_tts/traffic/traffic.full.mp3",
+        "audio_asset_id": "assets/audio_tts/traffic/traffic.full.v4.mp3",
         "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
         "is_full_word": true
       }
@@ -171,7 +171,7 @@
     "renderBackend": "svg_motion",
     "imageSpecPath": "assets/images/traffic/traffic.master.svg",
     "motionRecipePath": "motion_recipes/traffic.motion.json",
-    "audioSpecPath": "assets/audio_tts/traffic/traffic.full.mp3",
+    "audioSpecPath": "assets/audio_tts/traffic/traffic.full.v4.mp3",
     "assetStatus": "generated"
   }
 }

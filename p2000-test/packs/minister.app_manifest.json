@@ -14,27 +14,42 @@
     "max_layer_stage": 3
   },
   "audio": {
-    "full_path": "assets/audio_tts/minister/minister.full.mp3",
+    "full_path": "assets/audio_tts/minister/minister.full.v4.mp3",
     "chunks": [
       {
         "order": 1,
-        "path": "assets/audio_tts/minister/minister.full.mp3"
+        "path": "assets/audio_tts/minister/minister.chunk1.v4.mp3"
       },
       {
         "order": 2,
-        "path": "assets/audio_tts/minister/minister.full.mp3"
+        "path": "assets/audio_tts/minister/minister.chunk2.v4.mp3"
       },
       {
         "order": 3,
-        "path": "assets/audio_tts/minister/minister.full.mp3"
+        "path": "assets/audio_tts/minister/minister.full.v4.mp3"
       }
     ]
   },
   "files": [
     {
       "path": "minister.app_wordpack.json",
-      "bytes": 4886,
-      "sha256": "36e91cabfebe40d53587cc631033316240f62e29371b0ec06f6bcc2f0db58080"
+      "bytes": 4991,
+      "sha256": "f788e317a27553dbbe82e0c7f4f979110621a912f39505110a72953985f745ca"
+    },
+    {
+      "path": "assets/audio_tts/minister/minister.chunk1.v4.mp3",
+      "bytes": 3525,
+      "sha256": "1fa747bcca49aad269d07162de391ab364a9ba5ed3eadcbadc8f477d906b2a7f"
+    },
+    {
+      "path": "assets/audio_tts/minister/minister.chunk2.v4.mp3",
+      "bytes": 5493,
+      "sha256": "32cf0d19618bc9bc48b5c9f66e7e776effa8063cdca43d68e1aae3e5699a423b"
+    },
+    {
+      "path": "assets/audio_tts/minister/minister.full.v4.mp3",
+      "bytes": 8829,
+      "sha256": "b10c45d249ed13fe2813cabf6cc67d33ebc36da143067220a4d4097c555cc618"
     }
   ]
 }

@@ -14,27 +14,42 @@
     "max_layer_stage": 3
   },
   "audio": {
-    "full_path": "assets/audio_tts/harbor/harbor.full.mp3",
+    "full_path": "assets/audio_tts/harbor/harbor.full.v4.mp3",
     "chunks": [
       {
         "order": 1,
-        "path": "assets/audio_tts/harbor/harbor.full.mp3"
+        "path": "assets/audio_tts/harbor/harbor.chunk1.v4.mp3"
       },
       {
         "order": 2,
-        "path": "assets/audio_tts/harbor/harbor.full.mp3"
+        "path": "assets/audio_tts/harbor/harbor.chunk2.v4.mp3"
       },
       {
         "order": 3,
-        "path": "assets/audio_tts/harbor/harbor.full.mp3"
+        "path": "assets/audio_tts/harbor/harbor.full.v4.mp3"
       }
     ]
   },
   "files": [
     {
       "path": "harbor.app_wordpack.json",
-      "bytes": 4962,
-      "sha256": "1ae6f415c68f2dbac631612fa82711bd37f79ce00e8708abdf1bccd603e8e2f4"
+      "bytes": 5059,
+      "sha256": "8ef606b72a5fb85038a17902ed27002a7a3e7973a57fe1397e43f810c4cbe0aa"
+    },
+    {
+      "path": "assets/audio_tts/harbor/harbor.chunk1.v4.mp3",
+      "bytes": 3861,
+      "sha256": "2d54ddfd74c8887067ab832240584a8f0562687e35967e8f12ffd653030a6855"
+    },
+    {
+      "path": "assets/audio_tts/harbor/harbor.chunk2.v4.mp3",
+      "bytes": 4197,
+      "sha256": "fed41dedf3ab01f6b0b2b9eee3cbe3534836bdf51bd60098c57ff26dfd54228b"
+    },
+    {
+      "path": "assets/audio_tts/harbor/harbor.full.v4.mp3",
+      "bytes": 7461,
+      "sha256": "afa002211d29a84fd639e96d69da10fdb3c9ffe25299670409a57b0fecc8f630"
     }
   ]
 }

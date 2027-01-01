@@ -14,27 +14,42 @@
     "max_layer_stage": 3
   },
   "audio": {
-    "full_path": "assets/audio_tts/voyage/voyage.full.mp3",
+    "full_path": "assets/audio_tts/voyage/voyage.full.v4.mp3",
     "chunks": [
       {
         "order": 1,
-        "path": "assets/audio_tts/voyage/voyage.full.mp3"
+        "path": "assets/audio_tts/voyage/voyage.chunk1.v4.mp3"
       },
       {
         "order": 2,
-        "path": "assets/audio_tts/voyage/voyage.full.mp3"
+        "path": "assets/audio_tts/voyage/voyage.chunk2.v4.mp3"
       },
       {
         "order": 3,
-        "path": "assets/audio_tts/voyage/voyage.full.mp3"
+        "path": "assets/audio_tts/voyage/voyage.full.v4.mp3"
       }
     ]
   },
   "files": [
     {
       "path": "voyage.app_wordpack.json",
-      "bytes": 4705,
-      "sha256": "16fdd58974987a321da782aefba833d37c586482e6771b46ef152c72b217d68c"
+      "bytes": 4802,
+      "sha256": "27665b5381a08b0de27f8567585478d1a4e4c38381bdc90cb071475393230111"
+    },
+    {
+      "path": "assets/audio_tts/voyage/voyage.chunk1.v4.mp3",
+      "bytes": 4749,
+      "sha256": "35f7f1a7bbe748486db343a9c4ba45c38ad57e6ccae188ae958d7cc1505ff91e"
+    },
+    {
+      "path": "assets/audio_tts/voyage/voyage.chunk2.v4.mp3",
+      "bytes": 5637,
+      "sha256": "ff0d2c92ddb0537999fde54dcd3047629fe554f45619ebb23b72137972724a18"
+    },
+    {
+      "path": "assets/audio_tts/voyage/voyage.full.v4.mp3",
+      "bytes": 8061,
+      "sha256": "cb7bcef9cb5b28fd759ca1122432ec31b9edf4aa13a83e00501a53f4c3b4351c"
     }
   ]
 }

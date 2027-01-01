@@ -14,27 +14,42 @@
     "max_layer_stage": 3
   },
   "audio": {
-    "full_path": "assets/audio_tts/thermometer/thermometer.full.mp3",
+    "full_path": "assets/audio_tts/thermometer/thermometer.full.v4.mp3",
     "chunks": [
       {
         "order": 1,
-        "path": "assets/audio_tts/thermometer/thermometer.full.mp3"
+        "path": "assets/audio_tts/thermometer/thermometer.chunk1.v4.mp3"
       },
       {
         "order": 2,
-        "path": "assets/audio_tts/thermometer/thermometer.full.mp3"
+        "path": "assets/audio_tts/thermometer/thermometer.chunk2.v4.mp3"
       },
       {
         "order": 3,
-        "path": "assets/audio_tts/thermometer/thermometer.full.mp3"
+        "path": "assets/audio_tts/thermometer/thermometer.full.v4.mp3"
       }
     ]
   },
   "files": [
     {
       "path": "thermometer.app_wordpack.json",
-      "bytes": 4890,
-      "sha256": "770fc3e8a8b1cf9d5e9a6c675ef2b5cca177e9275d7b14e00d13b47e325fd97a"
+      "bytes": 5007,
+      "sha256": "d519cf0ab133625333fc4836690860db9068cefdb2779a7e89497f0477521370"
+    },
+    {
+      "path": "assets/audio_tts/thermometer/thermometer.chunk1.v4.mp3",
+      "bytes": 3981,
+      "sha256": "b42d9ae718de2572e3c2a20b01fdb42a67536543f8930189fc626b3b771ad8ac"
+    },
+    {
+      "path": "assets/audio_tts/thermometer/thermometer.chunk2.v4.mp3",
+      "bytes": 6381,
+      "sha256": "e38dac195d50cf618c7bfe5e52d535e3623192f3b01c566ab000d0d3502c9c33"
+    },
+    {
+      "path": "assets/audio_tts/thermometer/thermometer.full.v4.mp3",
+      "bytes": 9837,
+      "sha256": "393df5426a17273ca48f966e96db57a88054d98c3a396d56744c1cbf47408019"
     }
   ]
 }

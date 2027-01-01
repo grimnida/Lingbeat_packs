@@ -14,27 +14,42 @@
     "max_layer_stage": 3
   },
   "audio": {
-    "full_path": "assets/audio_tts/vulnerable/vulnerable.full.mp3",
+    "full_path": "assets/audio_tts/vulnerable/vulnerable.full.v4.mp3",
     "chunks": [
       {
         "order": 1,
-        "path": "assets/audio_tts/vulnerable/vulnerable.full.mp3"
+        "path": "assets/audio_tts/vulnerable/vulnerable.chunk1.v4.mp3"
       },
       {
         "order": 2,
-        "path": "assets/audio_tts/vulnerable/vulnerable.full.mp3"
+        "path": "assets/audio_tts/vulnerable/vulnerable.chunk2.v4.mp3"
       },
       {
         "order": 3,
-        "path": "assets/audio_tts/vulnerable/vulnerable.full.mp3"
+        "path": "assets/audio_tts/vulnerable/vulnerable.full.v4.mp3"
       }
     ]
   },
   "files": [
     {
       "path": "vulnerable.app_wordpack.json",
-      "bytes": 5210,
-      "sha256": "d99a747be749ee33f9d92c3558087498c74a858d161a0001db7827ace3da1401"
+      "bytes": 5323,
+      "sha256": "613dd3eee4977ddcee313d86ab48bdf7b437159c1ba332b254cfb6b359bd12ec"
+    },
+    {
+      "path": "assets/audio_tts/vulnerable/vulnerable.chunk1.v4.mp3",
+      "bytes": 4149,
+      "sha256": "65674566d8c3ac9430e3a927e05631734c7d1411549cc1798f5f367931c77ab6"
+    },
+    {
+      "path": "assets/audio_tts/vulnerable/vulnerable.chunk2.v4.mp3",
+      "bytes": 6981,
+      "sha256": "7e90bf173fef2eb3b78abc564f1649646ffe8c1f9e6880d688e3bafc028fd059"
+    },
+    {
+      "path": "assets/audio_tts/vulnerable/vulnerable.full.v4.mp3",
+      "bytes": 11205,
+      "sha256": "38de245cee6b2d4b5f8b994310fdb19f1324e92e222a9554a527b67da9de48c5"
     }
   ]
 }

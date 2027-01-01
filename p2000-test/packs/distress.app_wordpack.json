@@ -29,13 +29,13 @@
   "pronunciation": {
     "dialect": "american",
     "ipa": "dɪˈstres",
-    "full_audio_asset_id": "assets/audio_tts/distress/distress.full.mp3",
+    "full_audio_asset_id": "assets/audio_tts/distress/distress.full.v4.mp3",
     "chunks": [
       {
         "order": 1,
         "cumulative_ipa": "dɪ",
         "cumulative_spelling": "dis",
-        "audio_asset_id": "",
+        "audio_asset_id": "assets/audio_tts/distress/distress.chunk1.v4.mp3",
         "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
         "is_full_word": false
       },
@@ -43,7 +43,7 @@
         "order": 2,
         "cumulative_ipa": "dɪˈstr",
         "cumulative_spelling": "distr",
-        "audio_asset_id": "",
+        "audio_asset_id": "assets/audio_tts/distress/distress.chunk2.v4.mp3",
         "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
         "is_full_word": false
       },
@@ -51,7 +51,7 @@
         "order": 3,
         "cumulative_ipa": "dɪˈstres",
         "cumulative_spelling": "distress",
-        "audio_asset_id": "assets/audio_tts/distress/distress.full.mp3",
+        "audio_asset_id": "assets/audio_tts/distress/distress.full.v4.mp3",
         "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
         "is_full_word": true
       }
@@ -162,7 +162,7 @@
     "renderBackend": "svg_motion",
     "imageSpecPath": "assets/images/distress/distress.master.svg",
     "motionRecipePath": "motion_recipes/distress.motion.json",
-    "audioSpecPath": "assets/audio_tts/distress/distress.full.mp3",
+    "audioSpecPath": "assets/audio_tts/distress/distress.full.v4.mp3",
     "assetStatus": "generated"
   }
 }

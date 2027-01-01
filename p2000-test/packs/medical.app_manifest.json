@@ -14,27 +14,42 @@
     "max_layer_stage": 3
   },
   "audio": {
-    "full_path": "assets/audio_tts/medical/medical.full.mp3",
+    "full_path": "assets/audio_tts/medical/medical.full.v4.mp3",
     "chunks": [
       {
         "order": 1,
-        "path": "assets/audio_tts/medical/medical.full.mp3"
+        "path": "assets/audio_tts/medical/medical.chunk1.v4.mp3"
       },
       {
         "order": 2,
-        "path": "assets/audio_tts/medical/medical.full.mp3"
+        "path": "assets/audio_tts/medical/medical.chunk2.v4.mp3"
       },
       {
         "order": 3,
-        "path": "assets/audio_tts/medical/medical.full.mp3"
+        "path": "assets/audio_tts/medical/medical.full.v4.mp3"
       }
     ]
   },
   "files": [
     {
       "path": "medical.app_wordpack.json",
-      "bytes": 4788,
-      "sha256": "3680d6f24c9defbe7daee4ac7903b37b6f8212196cf216376c4ec19b0d35d12a"
+      "bytes": 4889,
+      "sha256": "c940bcb95f358b9047f45028e2b5aa836485a8e633b534a370f505fa45ba875f"
+    },
+    {
+      "path": "assets/audio_tts/medical/medical.chunk1.v4.mp3",
+      "bytes": 4029,
+      "sha256": "f5e98f09aa5974d9f5d70da4ca3ba3f2ef9a96d74cd8dbb5362e47110577ef4e"
+    },
+    {
+      "path": "assets/audio_tts/medical/medical.chunk2.v4.mp3",
+      "bytes": 5301,
+      "sha256": "717934ff435ab74e0f1ef13a2962d6d37cfa5e23414904e0d026377e01306c49"
+    },
+    {
+      "path": "assets/audio_tts/medical/medical.full.v4.mp3",
+      "bytes": 9357,
+      "sha256": "7cbb2940c4195f36c663f5acd4e1edc19b14b39177fb46609c96de77e82ee8f2"
     }
   ]
 }

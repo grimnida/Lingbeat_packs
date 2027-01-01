@@ -14,27 +14,42 @@
     "max_layer_stage": 3
   },
   "audio": {
-    "full_path": "assets/audio_tts/pharmacy/pharmacy.full.mp3",
+    "full_path": "assets/audio_tts/pharmacy/pharmacy.full.v4.mp3",
     "chunks": [
       {
         "order": 1,
-        "path": "assets/audio_tts/pharmacy/pharmacy.full.mp3"
+        "path": "assets/audio_tts/pharmacy/pharmacy.chunk1.v4.mp3"
       },
       {
         "order": 2,
-        "path": "assets/audio_tts/pharmacy/pharmacy.full.mp3"
+        "path": "assets/audio_tts/pharmacy/pharmacy.chunk2.v4.mp3"
       },
       {
         "order": 3,
-        "path": "assets/audio_tts/pharmacy/pharmacy.full.mp3"
+        "path": "assets/audio_tts/pharmacy/pharmacy.full.v4.mp3"
       }
     ]
   },
   "files": [
     {
       "path": "pharmacy.app_wordpack.json",
-      "bytes": 4911,
-      "sha256": "82d9bebbc0f96c5aa08a701b93cafea8b7852bf81fbdcb6595aa112232a7781b"
+      "bytes": 5016,
+      "sha256": "7d96182fa96474a23eba5471f304a42654ab25356007d4e005bacc4d5621ad3c"
+    },
+    {
+      "path": "assets/audio_tts/pharmacy/pharmacy.chunk1.v4.mp3",
+      "bytes": 4245,
+      "sha256": "02986f2634e0ec468b28cec04ec070864611110455e59530554381e67c0d48f9"
+    },
+    {
+      "path": "assets/audio_tts/pharmacy/pharmacy.chunk2.v4.mp3",
+      "bytes": 5613,
+      "sha256": "7369d61a5b6f9177a515c2b949da53307eec11221f3fb8abfe9533ca8442bcb4"
+    },
+    {
+      "path": "assets/audio_tts/pharmacy/pharmacy.full.v4.mp3",
+      "bytes": 9453,
+      "sha256": "c0da8a7247da870a2e19edeefeae2a418610e29cd407d21134e5b4c3107c4ce4"
     }
   ]
 }

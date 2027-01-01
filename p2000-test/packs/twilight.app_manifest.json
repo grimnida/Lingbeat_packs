@@ -14,27 +14,33 @@
     "max_layer_stage": 3
   },
   "audio": {
-    "full_path": "assets/audio_tts/twilight/twilight.full.mp3",
+    "full_path": "assets/audio_tts/twilight/twilight.full.v4.mp3",
     "chunks": [
       {
         "order": 1,
-        "path": "assets/audio_tts/twilight/twilight.full.mp3"
+        "path": "assets/audio_tts/twilight/twilight.chunk1.v4.mp3"
       },
       {
         "order": 2,
-        "path": "assets/audio_tts/twilight/twilight.full.mp3"
-      },
-      {
-        "order": 3,
-        "path": "assets/audio_tts/twilight/twilight.full.mp3"
+        "path": "assets/audio_tts/twilight/twilight.full.v4.mp3"
       }
     ]
   },
   "files": [
     {
       "path": "twilight.app_wordpack.json",
-      "bytes": 4670,
-      "sha256": "b9030ef7774305a16477e3e304975c2b6f3e454fc3233c64065e80824ec4ce61"
+      "bytes": 4727,
+      "sha256": "7a86cd2cdfaa620755b33c258b00b7c99b6810d9947cddbeb2a47c015ac0d589"
+    },
+    {
+      "path": "assets/audio_tts/twilight/twilight.chunk1.v4.mp3",
+      "bytes": 4581,
+      "sha256": "35fc71e4153c9668d432e8ad92aa7b676bf1dd222de1527a152cadfb9680d849"
+    },
+    {
+      "path": "assets/audio_tts/twilight/twilight.full.v4.mp3",
+      "bytes": 8949,
+      "sha256": "8fa79d84ffa2899c7916afe62be1f79f40cf0d86d26e8fab700f5d9b616adb35"
     }
   ]
 }

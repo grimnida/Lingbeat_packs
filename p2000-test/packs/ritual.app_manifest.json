@@ -14,27 +14,42 @@
     "max_layer_stage": 3
   },
   "audio": {
-    "full_path": "assets/audio_tts/ritual/ritual.full.mp3",
+    "full_path": "assets/audio_tts/ritual/ritual.full.v4.mp3",
     "chunks": [
       {
         "order": 1,
-        "path": "assets/audio_tts/ritual/ritual.full.mp3"
+        "path": "assets/audio_tts/ritual/ritual.chunk1.v4.mp3"
       },
       {
         "order": 2,
-        "path": "assets/audio_tts/ritual/ritual.full.mp3"
+        "path": "assets/audio_tts/ritual/ritual.chunk2.v4.mp3"
       },
       {
         "order": 3,
-        "path": "assets/audio_tts/ritual/ritual.full.mp3"
+        "path": "assets/audio_tts/ritual/ritual.full.v4.mp3"
       }
     ]
   },
   "files": [
     {
       "path": "ritual.app_wordpack.json",
-      "bytes": 4937,
-      "sha256": "89efe66768d37e33addcd5dae4c718180b1d4b99105ab3258d72581c0b3f2e09"
+      "bytes": 5034,
+      "sha256": "ed0d1cf7d55931b2a4e182439e4d22f1ced9c379e2bf6ee55f7023c116333fff"
+    },
+    {
+      "path": "assets/audio_tts/ritual/ritual.chunk1.v4.mp3",
+      "bytes": 3453,
+      "sha256": "1b84b63afda1031e338212699b78f006a132101b38432f876560d608c83fbc0e"
+    },
+    {
+      "path": "assets/audio_tts/ritual/ritual.chunk2.v4.mp3",
+      "bytes": 6573,
+      "sha256": "aa88b2258f1f0d39c06a43ce3d6a6fbf71a9f6012eec304e9290de041a595370"
+    },
+    {
+      "path": "assets/audio_tts/ritual/ritual.full.v4.mp3",
+      "bytes": 8997,
+      "sha256": "e6027fd96f133c3c82482c4f366640ff8e3f88e764d0e51efa219780c8d030ab"
     }
   ]
 }

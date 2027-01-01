@@ -14,27 +14,42 @@
     "max_layer_stage": 3
   },
   "audio": {
-    "full_path": "assets/audio_tts/tuition/tuition.full.mp3",
+    "full_path": "assets/audio_tts/tuition/tuition.full.v4.mp3",
     "chunks": [
       {
         "order": 1,
-        "path": "assets/audio_tts/tuition/tuition.full.mp3"
+        "path": "assets/audio_tts/tuition/tuition.chunk1.v4.mp3"
       },
       {
         "order": 2,
-        "path": "assets/audio_tts/tuition/tuition.full.mp3"
+        "path": "assets/audio_tts/tuition/tuition.chunk2.v4.mp3"
       },
       {
         "order": 3,
-        "path": "assets/audio_tts/tuition/tuition.full.mp3"
+        "path": "assets/audio_tts/tuition/tuition.full.v4.mp3"
       }
     ]
   },
   "files": [
     {
       "path": "tuition.app_wordpack.json",
-      "bytes": 4779,
-      "sha256": "9863c476100921fc88c3d8bb073c926df48a7fed3abc47846624834138f4a635"
+      "bytes": 4880,
+      "sha256": "ac9d73207ce3b89694528460a0846bcc6f71f196ef37bcd4d4bf0e005739fe50"
+    },
+    {
+      "path": "assets/audio_tts/tuition/tuition.chunk1.v4.mp3",
+      "bytes": 4053,
+      "sha256": "a94b08f8a76ce361a6b69fb6d642b1af1b24a3390d3679eb700f3160f76e836b"
+    },
+    {
+      "path": "assets/audio_tts/tuition/tuition.chunk2.v4.mp3",
+      "bytes": 5229,
+      "sha256": "a52f9172c468ca5276ed0df60bc09255115e6fee54f5aaa526ca6d3d3e06f228"
+    },
+    {
+      "path": "assets/audio_tts/tuition/tuition.full.v4.mp3",
+      "bytes": 8853,
+      "sha256": "a849779757004ef3549b72a142fa85dc74f6d73a0d04193fa7337bbba0125098"
     }
   ]
 }

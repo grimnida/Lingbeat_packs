@@ -14,27 +14,42 @@
     "max_layer_stage": 3
   },
   "audio": {
-    "full_path": "assets/audio_tts/prescription/prescription.full.mp3",
+    "full_path": "assets/audio_tts/prescription/prescription.full.v4.mp3",
     "chunks": [
       {
         "order": 1,
-        "path": "assets/audio_tts/prescription/prescription.full.mp3"
+        "path": "assets/audio_tts/prescription/prescription.chunk1.v4.mp3"
       },
       {
         "order": 2,
-        "path": "assets/audio_tts/prescription/prescription.full.mp3"
+        "path": "assets/audio_tts/prescription/prescription.chunk2.v4.mp3"
       },
       {
         "order": 3,
-        "path": "assets/audio_tts/prescription/prescription.full.mp3"
+        "path": "assets/audio_tts/prescription/prescription.full.v4.mp3"
       }
     ]
   },
   "files": [
     {
       "path": "prescription.app_wordpack.json",
-      "bytes": 4952,
-      "sha256": "83ebe9a2793d0356f8719c7679e845dd085138874054ac5dc3dac28f578fbe85"
+      "bytes": 5073,
+      "sha256": "1ada05ac59a6d40b492648275c4118b8d9f0ec3bc644e96c1ec8c256e19fc081"
+    },
+    {
+      "path": "assets/audio_tts/prescription/prescription.chunk1.v4.mp3",
+      "bytes": 2997,
+      "sha256": "4dd3658751e92e88ede76f57f0309e4f7f86c0a7daee9d5590c4ee9f42ae5f7a"
+    },
+    {
+      "path": "assets/audio_tts/prescription/prescription.chunk2.v4.mp3",
+      "bytes": 6309,
+      "sha256": "83e322b7e01daaf53122bd439348dde4b7382ded21d88322eae7821054b953f2"
+    },
+    {
+      "path": "assets/audio_tts/prescription/prescription.full.v4.mp3",
+      "bytes": 10653,
+      "sha256": "9147cce09751d8cc5bacab5c31713e9bafb6beabcb6fa55fd9d3118b1d9e717a"
     }
   ]
 }

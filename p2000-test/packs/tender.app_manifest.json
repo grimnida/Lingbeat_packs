@@ -14,27 +14,42 @@
     "max_layer_stage": 3
   },
   "audio": {
-    "full_path": "assets/audio_tts/tender/tender.full.mp3",
+    "full_path": "assets/audio_tts/tender/tender.full.v4.mp3",
     "chunks": [
       {
         "order": 1,
-        "path": "assets/audio_tts/tender/tender.full.mp3"
+        "path": "assets/audio_tts/tender/tender.chunk1.v4.mp3"
       },
       {
         "order": 2,
-        "path": "assets/audio_tts/tender/tender.full.mp3"
+        "path": "assets/audio_tts/tender/tender.chunk2.v4.mp3"
       },
       {
         "order": 3,
-        "path": "assets/audio_tts/tender/tender.full.mp3"
+        "path": "assets/audio_tts/tender/tender.full.v4.mp3"
       }
     ]
   },
   "files": [
     {
       "path": "tender.app_wordpack.json",
-      "bytes": 4763,
-      "sha256": "d98b1a81a40d8c38c86a6e24403f95569e3c68e510d8fc73bebd3ae4ff216843"
+      "bytes": 4860,
+      "sha256": "bec23eff2fa4df4885342cfaae5c4cb44a84bcac6c30020544e6ab9afa806149"
+    },
+    {
+      "path": "assets/audio_tts/tender/tender.chunk1.v4.mp3",
+      "bytes": 4101,
+      "sha256": "27bc3778e51fe2d26e8d697c062fd6a6de3daf2746b0271b2991a57abce2302d"
+    },
+    {
+      "path": "assets/audio_tts/tender/tender.chunk2.v4.mp3",
+      "bytes": 5061,
+      "sha256": "a6c95563ac66895c2d49d9f6e7edd8b1eefb381a22346cdc133b256e859e7089"
+    },
+    {
+      "path": "assets/audio_tts/tender/tender.full.v4.mp3",
+      "bytes": 7989,
+      "sha256": "1cf87549dda86397e2587197899ccb624564012f3862602a49ee078372ba15bd"
     }
   ]
 }

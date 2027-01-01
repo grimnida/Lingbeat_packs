@@ -14,27 +14,42 @@
     "max_layer_stage": 3
   },
   "audio": {
-    "full_path": "assets/audio_tts/debate/debate.full.mp3",
+    "full_path": "assets/audio_tts/debate/debate.full.v4.mp3",
     "chunks": [
       {
         "order": 1,
-        "path": "assets/audio_tts/debate/debate.full.mp3"
+        "path": "assets/audio_tts/debate/debate.chunk1.v4.mp3"
       },
       {
         "order": 2,
-        "path": "assets/audio_tts/debate/debate.full.mp3"
+        "path": "assets/audio_tts/debate/debate.chunk2.v4.mp3"
       },
       {
         "order": 3,
-        "path": "assets/audio_tts/debate/debate.full.mp3"
+        "path": "assets/audio_tts/debate/debate.full.v4.mp3"
       }
     ]
   },
   "files": [
     {
       "path": "debate.app_wordpack.json",
-      "bytes": 5082,
-      "sha256": "9691f85cae781cf5b4142e7fbe9e10113fe3b0e65f3602fac13cda77bc0ceee2"
+      "bytes": 5179,
+      "sha256": "878a91def2b32846a24b2a9751976dcd8f8c79d6bbd7751c8983ae0d3559d60c"
+    },
+    {
+      "path": "assets/audio_tts/debate/debate.chunk1.v4.mp3",
+      "bytes": 2853,
+      "sha256": "04f3f91f70842a754044d98196ebedbfd0a4e758ca7879d7087247aa1af77433"
+    },
+    {
+      "path": "assets/audio_tts/debate/debate.chunk2.v4.mp3",
+      "bytes": 5565,
+      "sha256": "237694319a0b2e098b19de67edd3a4fdd5592ef4515dca74b36bcc55f043b2db"
+    },
+    {
+      "path": "assets/audio_tts/debate/debate.full.v4.mp3",
+      "bytes": 8325,
+      "sha256": "bde0c33703b1007f0f3468937eefb348068696e392cb63ef32c72804635f1cf2"
     }
   ]
 }

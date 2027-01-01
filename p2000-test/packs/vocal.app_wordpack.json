@@ -28,13 +28,13 @@
   "pronunciation": {
     "dialect": "american",
     "ipa": "ˈvoʊkəl",
-    "full_audio_asset_id": "assets/audio_tts/vocal/vocal.full.mp3",
+    "full_audio_asset_id": "assets/audio_tts/vocal/vocal.full.v4.mp3",
     "chunks": [
       {
         "order": 1,
         "cumulative_ipa": "ˈvoʊ",
         "cumulative_spelling": "vo",
-        "audio_asset_id": "",
+        "audio_asset_id": "assets/audio_tts/vocal/vocal.chunk1.v4.mp3",
         "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
         "is_full_word": false
       },
@@ -42,7 +42,7 @@
         "order": 2,
         "cumulative_ipa": "ˈvoʊk",
         "cumulative_spelling": "voc",
-        "audio_asset_id": "",
+        "audio_asset_id": "assets/audio_tts/vocal/vocal.chunk2.v4.mp3",
         "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
         "is_full_word": false
       },
@@ -50,7 +50,7 @@
         "order": 3,
         "cumulative_ipa": "ˈvoʊkəl",
         "cumulative_spelling": "vocal",
-        "audio_asset_id": "assets/audio_tts/vocal/vocal.full.mp3",
+        "audio_asset_id": "assets/audio_tts/vocal/vocal.full.v4.mp3",
         "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
         "is_full_word": true
       }
@@ -182,7 +182,7 @@
     "renderBackend": "svg_motion",
     "imageSpecPath": "assets/images/vocal/vocal.master.svg",
     "motionRecipePath": "motion_recipes/vocal.motion.json",
-    "audioSpecPath": "assets/audio_tts/vocal/vocal.full.mp3",
+    "audioSpecPath": "assets/audio_tts/vocal/vocal.full.v4.mp3",
     "assetStatus": "generated"
   }
 }

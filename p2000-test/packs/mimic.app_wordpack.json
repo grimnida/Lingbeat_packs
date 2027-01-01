@@ -28,13 +28,13 @@
   "pronunciation": {
     "dialect": "american",
     "ipa": "ˈmɪmɪk",
-    "full_audio_asset_id": "assets/audio_tts/mimic/mimic.full.mp3",
+    "full_audio_asset_id": "assets/audio_tts/mimic/mimic.full.v4.mp3",
     "chunks": [
       {
         "order": 1,
         "cumulative_ipa": "ˈmɪ",
         "cumulative_spelling": "mi",
-        "audio_asset_id": "",
+        "audio_asset_id": "assets/audio_tts/mimic/mimic.chunk1.v4.mp3",
         "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
         "is_full_word": false
       },
@@ -42,7 +42,7 @@
         "order": 2,
         "cumulative_ipa": "ˈmɪmɪ",
         "cumulative_spelling": "mimi",
-        "audio_asset_id": "",
+        "audio_asset_id": "assets/audio_tts/mimic/mimic.chunk2.v4.mp3",
         "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
         "is_full_word": false
       },
@@ -50,7 +50,7 @@
         "order": 3,
         "cumulative_ipa": "ˈmɪmɪk",
         "cumulative_spelling": "mimic",
-        "audio_asset_id": "assets/audio_tts/mimic/mimic.full.mp3",
+        "audio_asset_id": "assets/audio_tts/mimic/mimic.full.v4.mp3",
         "pass_profile_id": "PRON_CHUNK_LOOSE_V1",
         "is_full_word": true
       }
@@ -156,7 +156,7 @@
     "renderBackend": "svg_motion",
     "imageSpecPath": "assets/images/mimic/mimic.master.svg",
     "motionRecipePath": "motion_recipes/mimic.motion.json",
-    "audioSpecPath": "assets/audio_tts/mimic/mimic.full.mp3",
+    "audioSpecPath": "assets/audio_tts/mimic/mimic.full.v4.mp3",
     "assetStatus": "generated"
   }
 }

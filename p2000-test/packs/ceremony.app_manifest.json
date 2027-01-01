@@ -14,27 +14,42 @@
     "max_layer_stage": 3
   },
   "audio": {
-    "full_path": "assets/audio_tts/ceremony/ceremony.full.mp3",
+    "full_path": "assets/audio_tts/ceremony/ceremony.full.v4.mp3",
     "chunks": [
       {
         "order": 1,
-        "path": "assets/audio_tts/ceremony/ceremony.full.mp3"
+        "path": "assets/audio_tts/ceremony/ceremony.chunk1.v4.mp3"
       },
       {
         "order": 2,
-        "path": "assets/audio_tts/ceremony/ceremony.full.mp3"
+        "path": "assets/audio_tts/ceremony/ceremony.chunk2.v4.mp3"
       },
       {
         "order": 3,
-        "path": "assets/audio_tts/ceremony/ceremony.full.mp3"
+        "path": "assets/audio_tts/ceremony/ceremony.full.v4.mp3"
       }
     ]
   },
   "files": [
     {
       "path": "ceremony.app_wordpack.json",
-      "bytes": 4992,
-      "sha256": "d87079684b333d03a47ea83e9b457498ab05e3fcf278054812a47626f3fe9699"
+      "bytes": 5097,
+      "sha256": "7f0217f2e6efd628e381154c982b6d05b082fe9395b0fc953d5cd60e1e136f74"
+    },
+    {
+      "path": "assets/audio_tts/ceremony/ceremony.chunk1.v4.mp3",
+      "bytes": 3909,
+      "sha256": "62af505db574a03edca1b83e291f90c2d87f73270047b3b4abd875d7454c5985"
+    },
+    {
+      "path": "assets/audio_tts/ceremony/ceremony.chunk2.v4.mp3",
+      "bytes": 5133,
+      "sha256": "c88470c6080e9fbd09f9b877c5e5633756c320e02be68c91bc1e85bcaf0b5906"
+    },
+    {
+      "path": "assets/audio_tts/ceremony/ceremony.full.v4.mp3",
+      "bytes": 8589,
+      "sha256": "57bfe7aa95604c7610c81cf7c1c9455fb013cf5ab547a5745b930af4b1c35067"
     }
   ]
 }

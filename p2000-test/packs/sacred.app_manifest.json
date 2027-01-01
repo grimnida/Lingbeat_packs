@@ -14,27 +14,42 @@
     "max_layer_stage": 3
   },
   "audio": {
-    "full_path": "assets/audio_tts/sacred/sacred.full.mp3",
+    "full_path": "assets/audio_tts/sacred/sacred.full.v4.mp3",
     "chunks": [
       {
         "order": 1,
-        "path": "assets/audio_tts/sacred/sacred.full.mp3"
+        "path": "assets/audio_tts/sacred/sacred.chunk1.v4.mp3"
       },
       {
         "order": 2,
-        "path": "assets/audio_tts/sacred/sacred.full.mp3"
+        "path": "assets/audio_tts/sacred/sacred.chunk2.v4.mp3"
       },
       {
         "order": 3,
-        "path": "assets/audio_tts/sacred/sacred.full.mp3"
+        "path": "assets/audio_tts/sacred/sacred.full.v4.mp3"
       }
     ]
   },
   "files": [
     {
       "path": "sacred.app_wordpack.json",
-      "bytes": 4900,
-      "sha256": "747e6089db8704d88f1b7f8e6cacb5432fe24db6f84bef252ed42a1704480160"
+      "bytes": 4997,
+      "sha256": "8d5311a4d3a6411794062b012bab16dc653821a2861fbc8d0788b12d9e3cb529"
+    },
+    {
+      "path": "assets/audio_tts/sacred/sacred.chunk1.v4.mp3",
+      "bytes": 3789,
+      "sha256": "f6ae79614cc5f4581f0be555b8c4251e679d19c9d619b1f61f042e9f790b895d"
+    },
+    {
+      "path": "assets/audio_tts/sacred/sacred.chunk2.v4.mp3",
+      "bytes": 4749,
+      "sha256": "b4f4ccb1b010893c5a34795b1d757685659db2d8feed8e41aaa38b5071b0621a"
+    },
+    {
+      "path": "assets/audio_tts/sacred/sacred.full.v4.mp3",
+      "bytes": 8661,
+      "sha256": "f53f74ed8e92af4288cae214068a1519aee555562ed57b92966eb0132ed78899"
     }
   ]
 }

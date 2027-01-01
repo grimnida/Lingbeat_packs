@@ -14,27 +14,42 @@
     "max_layer_stage": 3
   },
   "audio": {
-    "full_path": "assets/audio_tts/threat/threat.full.mp3",
+    "full_path": "assets/audio_tts/threat/threat.full.v4.mp3",
     "chunks": [
       {
         "order": 1,
-        "path": "assets/audio_tts/threat/threat.full.mp3"
+        "path": "assets/audio_tts/threat/threat.chunk1.v4.mp3"
       },
       {
         "order": 2,
-        "path": "assets/audio_tts/threat/threat.full.mp3"
+        "path": "assets/audio_tts/threat/threat.chunk2.v4.mp3"
       },
       {
         "order": 3,
-        "path": "assets/audio_tts/threat/threat.full.mp3"
+        "path": "assets/audio_tts/threat/threat.full.v4.mp3"
       }
     ]
   },
   "files": [
     {
       "path": "threat.app_wordpack.json",
-      "bytes": 5069,
-      "sha256": "6629011029c8352e7e4fa5db999676b9d769407ce546fb9d6940f94dca9349a4"
+      "bytes": 5166,
+      "sha256": "f594e312e0d07c3047c9d18020450a1b3f90b9cb95a6dd2554119e8f5b07c116"
+    },
+    {
+      "path": "assets/audio_tts/threat/threat.chunk1.v4.mp3",
+      "bytes": 2013,
+      "sha256": "753dff7b5256d3ff6973fa103c925c3e5dacbb0f4a8942a12e11f08af3d5bd68"
+    },
+    {
+      "path": "assets/audio_tts/threat/threat.chunk2.v4.mp3",
+      "bytes": 5085,
+      "sha256": "5b4fc4ef433487c0516a55403889dc69d887004ec8219cdd4b853e6faaefc969"
+    },
+    {
+      "path": "assets/audio_tts/threat/threat.full.v4.mp3",
+      "bytes": 7317,
+      "sha256": "46c65776aea7855c1c4a268df371bc1da73a0a1f422b9882febddc2df9ae016a"
     }
   ]
 }

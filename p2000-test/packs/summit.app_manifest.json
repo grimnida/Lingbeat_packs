@@ -14,27 +14,33 @@
     "max_layer_stage": 3
   },
   "audio": {
-    "full_path": "assets/audio_tts/summit/summit.full.mp3",
+    "full_path": "assets/audio_tts/summit/summit.full.v4.mp3",
     "chunks": [
       {
         "order": 1,
-        "path": "assets/audio_tts/summit/summit.full.mp3"
+        "path": "assets/audio_tts/summit/summit.chunk1.v4.mp3"
       },
       {
         "order": 2,
-        "path": "assets/audio_tts/summit/summit.full.mp3"
-      },
-      {
-        "order": 3,
-        "path": "assets/audio_tts/summit/summit.full.mp3"
+        "path": "assets/audio_tts/summit/summit.full.v4.mp3"
       }
     ]
   },
   "files": [
     {
       "path": "summit.app_wordpack.json",
-      "bytes": 4418,
-      "sha256": "79d5f465f0f01bc74e686011990f42e88f1ae8fae0218f77b8990bf1a5f480cc"
+      "bytes": 4471,
+      "sha256": "3c0004abe79c4532a7473b476805adcc761674e473b0510050ed797b8b9f0efa"
+    },
+    {
+      "path": "assets/audio_tts/summit/summit.chunk1.v4.mp3",
+      "bytes": 4317,
+      "sha256": "a7e1c8562539dba60d0d615d44a302d2d2dd76ecdd68436a7cd53357c3cc3b08"
+    },
+    {
+      "path": "assets/audio_tts/summit/summit.full.v4.mp3",
+      "bytes": 7245,
+      "sha256": "2732aaa42a25b7d082c935ecb163a118509b2b736dfd8d5626ae0d759487b7b2"
     }
   ]
 }

@@ -14,27 +14,42 @@
     "max_layer_stage": 3
   },
   "audio": {
-    "full_path": "assets/audio_tts/trivial/trivial.full.mp3",
+    "full_path": "assets/audio_tts/trivial/trivial.full.v4.mp3",
     "chunks": [
       {
         "order": 1,
-        "path": "assets/audio_tts/trivial/trivial.full.mp3"
+        "path": "assets/audio_tts/trivial/trivial.chunk1.v4.mp3"
       },
       {
         "order": 2,
-        "path": "assets/audio_tts/trivial/trivial.full.mp3"
+        "path": "assets/audio_tts/trivial/trivial.chunk2.v4.mp3"
       },
       {
         "order": 3,
-        "path": "assets/audio_tts/trivial/trivial.full.mp3"
+        "path": "assets/audio_tts/trivial/trivial.full.v4.mp3"
       }
     ]
   },
   "files": [
     {
       "path": "trivial.app_wordpack.json",
-      "bytes": 4762,
-      "sha256": "c00d00c266c6f379d6be479626a06e102c7298f24559dc3cd5e70bd28b5758c8"
+      "bytes": 4863,
+      "sha256": "c9afb7803128e270726b4d57a539df90f519a15583bea3f694a311f49583fce4"
+    },
+    {
+      "path": "assets/audio_tts/trivial/trivial.chunk1.v4.mp3",
+      "bytes": 3837,
+      "sha256": "679e9073b97c8345eb7703e960bd363c58b9c54e897a10f7c1053af3d385684b"
+    },
+    {
+      "path": "assets/audio_tts/trivial/trivial.chunk2.v4.mp3",
+      "bytes": 5733,
+      "sha256": "ea83594ab4c5391dfa3612636475d823f979d47f03c2670f038f366c7dd2f19c"
+    },
+    {
+      "path": "assets/audio_tts/trivial/trivial.full.v4.mp3",
+      "bytes": 8037,
+      "sha256": "24a7816a3db0c2b6ef6d01c2461bf190363582aecdf7d4cca1a6e0704ade8d97"
     }
   ]
 }

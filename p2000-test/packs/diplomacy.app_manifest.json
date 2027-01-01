@@ -14,27 +14,42 @@
     "max_layer_stage": 3
   },
   "audio": {
-    "full_path": "assets/audio_tts/diplomacy/diplomacy.full.mp3",
+    "full_path": "assets/audio_tts/diplomacy/diplomacy.full.v4.mp3",
     "chunks": [
       {
         "order": 1,
-        "path": "assets/audio_tts/diplomacy/diplomacy.full.mp3"
+        "path": "assets/audio_tts/diplomacy/diplomacy.chunk1.v4.mp3"
       },
       {
         "order": 2,
-        "path": "assets/audio_tts/diplomacy/diplomacy.full.mp3"
+        "path": "assets/audio_tts/diplomacy/diplomacy.chunk2.v4.mp3"
       },
       {
         "order": 3,
-        "path": "assets/audio_tts/diplomacy/diplomacy.full.mp3"
+        "path": "assets/audio_tts/diplomacy/diplomacy.full.v4.mp3"
       }
     ]
   },
   "files": [
     {
       "path": "diplomacy.app_wordpack.json",
-      "bytes": 5005,
-      "sha256": "361acd32c7fe70127b7055e0322d213a29571de3085bfd833eaa9d0466e31975"
+      "bytes": 5114,
+      "sha256": "ee134ca7c255854c7b84577a59f6e83d444cdd1d075b793e3da770e730c0078e"
+    },
+    {
+      "path": "assets/audio_tts/diplomacy/diplomacy.chunk1.v4.mp3",
+      "bytes": 2589,
+      "sha256": "bc446de1b39b64da5f91c0256583be90e07357f05a75af78aec303b1d728f0f0"
+    },
+    {
+      "path": "assets/audio_tts/diplomacy/diplomacy.chunk2.v4.mp3",
+      "bytes": 5229,
+      "sha256": "0642f214dd01509dd08612c1a875c330063835f822a564d2f3d9266bc92f68d7"
+    },
+    {
+      "path": "assets/audio_tts/diplomacy/diplomacy.full.v4.mp3",
+      "bytes": 10797,
+      "sha256": "c84ce5f2fed33e3f803382d20fc68a844d9b6e113b502a5362c549acdb252ba5"
     }
   ]
 }

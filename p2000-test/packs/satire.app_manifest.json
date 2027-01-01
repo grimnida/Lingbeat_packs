@@ -14,27 +14,33 @@
     "max_layer_stage": 3
   },
   "audio": {
-    "full_path": "assets/audio_tts/satire/satire.full.mp3",
+    "full_path": "assets/audio_tts/satire/satire.full.v4.mp3",
     "chunks": [
       {
         "order": 1,
-        "path": "assets/audio_tts/satire/satire.full.mp3"
+        "path": "assets/audio_tts/satire/satire.chunk1.v4.mp3"
       },
       {
         "order": 2,
-        "path": "assets/audio_tts/satire/satire.full.mp3"
-      },
-      {
-        "order": 3,
-        "path": "assets/audio_tts/satire/satire.full.mp3"
+        "path": "assets/audio_tts/satire/satire.full.v4.mp3"
       }
     ]
   },
   "files": [
     {
       "path": "satire.app_wordpack.json",
-      "bytes": 4591,
-      "sha256": "ece1f5334a0898c9d6bba3652c84fc8f03aaddee9f4f983ab3b344cfbb8c3521"
+      "bytes": 4644,
+      "sha256": "b733cb4074bb5c20295c6864e7e1b4203bd35082ad180cccc406f488a3dada78"
+    },
+    {
+      "path": "assets/audio_tts/satire/satire.chunk1.v4.mp3",
+      "bytes": 4245,
+      "sha256": "afdf7b8b1d43d5d79ceb98b939257e8b027d4b121e53931ce1f408c9c7bf39e9"
+    },
+    {
+      "path": "assets/audio_tts/satire/satire.full.v4.mp3",
+      "bytes": 7197,
+      "sha256": "3b8b46adab7375936c5d809852355eb9dca8e7cd70dba22641865cbc064d3024"
     }
   ]
 }

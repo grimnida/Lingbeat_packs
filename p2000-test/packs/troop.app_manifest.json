@@ -14,27 +14,33 @@
     "max_layer_stage": 3
   },
   "audio": {
-    "full_path": "assets/audio_tts/troop/troop.full.mp3",
+    "full_path": "assets/audio_tts/troop/troop.full.v4.mp3",
     "chunks": [
       {
         "order": 1,
-        "path": "assets/audio_tts/troop/troop.full.mp3"
+        "path": "assets/audio_tts/troop/troop.chunk1.v4.mp3"
       },
       {
         "order": 2,
-        "path": "assets/audio_tts/troop/troop.full.mp3"
-      },
-      {
-        "order": 3,
-        "path": "assets/audio_tts/troop/troop.full.mp3"
+        "path": "assets/audio_tts/troop/troop.full.v4.mp3"
       }
     ]
   },
   "files": [
     {
       "path": "troop.app_wordpack.json",
-      "bytes": 5130,
-      "sha256": "7a33e6a1ce5d7ae653c0fe92e9ffe0a440c6317df46efbcbc2d27c4cfb6702d0"
+      "bytes": 5181,
+      "sha256": "51111e4e9c6c8863edc8598ec8362a285b628e2691c5f4575f0dd07828269f33"
+    },
+    {
+      "path": "assets/audio_tts/troop/troop.chunk1.v4.mp3",
+      "bytes": 5229,
+      "sha256": "f53fd478039972af8929fa88cc485cb7befbed3e376c6317f1e65ce9132c6b89"
+    },
+    {
+      "path": "assets/audio_tts/troop/troop.full.v4.mp3",
+      "bytes": 6645,
+      "sha256": "33a56840054ec3766ded088fbffe598c6ff994ae0da64d7d886148bf4b3d960e"
     }
   ]
 }

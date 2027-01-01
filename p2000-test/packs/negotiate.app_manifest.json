@@ -14,27 +14,42 @@
     "max_layer_stage": 3
   },
   "audio": {
-    "full_path": "assets/audio_tts/negotiate/negotiate.full.mp3",
+    "full_path": "assets/audio_tts/negotiate/negotiate.full.v4.mp3",
     "chunks": [
       {
         "order": 1,
-        "path": "assets/audio_tts/negotiate/negotiate.full.mp3"
+        "path": "assets/audio_tts/negotiate/negotiate.chunk1.v4.mp3"
       },
       {
         "order": 2,
-        "path": "assets/audio_tts/negotiate/negotiate.full.mp3"
+        "path": "assets/audio_tts/negotiate/negotiate.chunk2.v4.mp3"
       },
       {
         "order": 3,
-        "path": "assets/audio_tts/negotiate/negotiate.full.mp3"
+        "path": "assets/audio_tts/negotiate/negotiate.full.v4.mp3"
       }
     ]
   },
   "files": [
     {
       "path": "negotiate.app_wordpack.json",
-      "bytes": 5084,
-      "sha256": "dce638dce4a076cef490e2fa6e86ee1d6fce5d18cf23b2f81cd4ed41fe41f1a4"
+      "bytes": 5193,
+      "sha256": "f6fed33df45234a51d4579a5a1e78c417116aebefca01447098f74ced67129d1"
+    },
+    {
+      "path": "assets/audio_tts/negotiate/negotiate.chunk1.v4.mp3",
+      "bytes": 3477,
+      "sha256": "4a4b1d0c634af1b54a49a56b4945c3a0e79b2fcdcd715e41629327a22773b65f"
+    },
+    {
+      "path": "assets/audio_tts/negotiate/negotiate.chunk2.v4.mp3",
+      "bytes": 5781,
+      "sha256": "3847aa184d8ef95dd3a582f71c82823edbb73ff57af0a8a723f7659fc8f160b1"
+    },
+    {
+      "path": "assets/audio_tts/negotiate/negotiate.full.v4.mp3",
+      "bytes": 11085,
+      "sha256": "a9a0bf52fbfe24ba5a92dcf90cb0007b23172746c2335f28a5f8928543d33a85"
     }
   ]
 }

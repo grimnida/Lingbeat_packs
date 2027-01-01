@@ -14,27 +14,42 @@
     "max_layer_stage": 3
   },
   "audio": {
-    "full_path": "assets/audio_tts/pity/pity.full.mp3",
+    "full_path": "assets/audio_tts/pity/pity.full.v4.mp3",
     "chunks": [
       {
         "order": 1,
-        "path": "assets/audio_tts/pity/pity.full.mp3"
+        "path": "assets/audio_tts/pity/pity.chunk1.v4.mp3"
       },
       {
         "order": 2,
-        "path": "assets/audio_tts/pity/pity.full.mp3"
+        "path": "assets/audio_tts/pity/pity.chunk2.v4.mp3"
       },
       {
         "order": 3,
-        "path": "assets/audio_tts/pity/pity.full.mp3"
+        "path": "assets/audio_tts/pity/pity.full.v4.mp3"
       }
     ]
   },
   "files": [
     {
       "path": "pity.app_wordpack.json",
-      "bytes": 4732,
-      "sha256": "2758a760d0f74d2e167033092176e69d877f9cd6abda5b8f409bcd824d840ceb"
+      "bytes": 4821,
+      "sha256": "929fa912dc9232a9261a5c9c110d15e40fe51e25dad17c241d5127ef83acc3aa"
+    },
+    {
+      "path": "assets/audio_tts/pity/pity.chunk1.v4.mp3",
+      "bytes": 1941,
+      "sha256": "28ff92d962e2500f89e9cf0de6d3b96617741de000842492f39c8d0d683707b1"
+    },
+    {
+      "path": "assets/audio_tts/pity/pity.chunk2.v4.mp3",
+      "bytes": 3333,
+      "sha256": "91ab426ce8d4b5a0246c78aee12b07a17bd7ed8a40bf724eb157e49fdd533336"
+    },
+    {
+      "path": "assets/audio_tts/pity/pity.full.v4.mp3",
+      "bytes": 6525,
+      "sha256": "a37a0f98861bf5a73612f4a66cc1ee36f7292cdeb3092d965c0d46ff5151a2be"
     }
   ]
 }

@@ -14,27 +14,42 @@
     "max_layer_stage": 3
   },
   "audio": {
-    "full_path": "assets/audio_tts/bribe/bribe.full.mp3",
+    "full_path": "assets/audio_tts/bribe/bribe.full.v4.mp3",
     "chunks": [
       {
         "order": 1,
-        "path": "assets/audio_tts/bribe/bribe.full.mp3"
+        "path": "assets/audio_tts/bribe/bribe.chunk1.v4.mp3"
       },
       {
         "order": 2,
-        "path": "assets/audio_tts/bribe/bribe.full.mp3"
+        "path": "assets/audio_tts/bribe/bribe.chunk2.v4.mp3"
       },
       {
         "order": 3,
-        "path": "assets/audio_tts/bribe/bribe.full.mp3"
+        "path": "assets/audio_tts/bribe/bribe.full.v4.mp3"
       }
     ]
   },
   "files": [
     {
       "path": "bribe.app_wordpack.json",
-      "bytes": 4668,
-      "sha256": "2821f72d23425ec3ba458281044289fb90f9c03422385f1a800d013216ee7db3"
+      "bytes": 4761,
+      "sha256": "f1a6467a578669dfdbf0a7a1087816a3b7d047900c3074450f00873e170538b0"
+    },
+    {
+      "path": "assets/audio_tts/bribe/bribe.chunk1.v4.mp3",
+      "bytes": 2253,
+      "sha256": "41f4f622f57b2364d5c2284470614acfa4423e669efae7f9e7d26f1b22acb3fc"
+    },
+    {
+      "path": "assets/audio_tts/bribe/bribe.chunk2.v4.mp3",
+      "bytes": 5565,
+      "sha256": "1d845970116328e9f34be9b0319871bb68fa9d5dafb31f2aabbea52d7602f2ae"
+    },
+    {
+      "path": "assets/audio_tts/bribe/bribe.full.v4.mp3",
+      "bytes": 6909,
+      "sha256": "f115f8b514532e77a6b84805ea8a747fac59a1905b4c2fd52aed9bb2bf067a2c"
     }
   ]
 }

@@ -14,27 +14,42 @@
     "max_layer_stage": 3
   },
   "audio": {
-    "full_path": "assets/audio_tts/harm/harm.full.mp3",
+    "full_path": "assets/audio_tts/harm/harm.full.v4.mp3",
     "chunks": [
       {
         "order": 1,
-        "path": "assets/audio_tts/harm/harm.full.mp3"
+        "path": "assets/audio_tts/harm/harm.chunk1.v4.mp3"
       },
       {
         "order": 2,
-        "path": "assets/audio_tts/harm/harm.full.mp3"
+        "path": "assets/audio_tts/harm/harm.chunk2.v4.mp3"
       },
       {
         "order": 3,
-        "path": "assets/audio_tts/harm/harm.full.mp3"
+        "path": "assets/audio_tts/harm/harm.full.v4.mp3"
       }
     ]
   },
   "files": [
     {
       "path": "harm.app_wordpack.json",
-      "bytes": 4926,
-      "sha256": "fe7f83f5804e13b1437984a397178bc1514abd2168a380aaf9f72f9c731a3514"
+      "bytes": 5015,
+      "sha256": "66670ab14e7774430762bff6fdbfd61a80f7d646f16605f7ece34635cb28ea1d"
+    },
+    {
+      "path": "assets/audio_tts/harm/harm.chunk1.v4.mp3",
+      "bytes": 2277,
+      "sha256": "fd86be09894e73c3554ae3e3feb06e56dbb31f99a29848de6bc8a9adaa1544d4"
+    },
+    {
+      "path": "assets/audio_tts/harm/harm.chunk2.v4.mp3",
+      "bytes": 5541,
+      "sha256": "654cbc1cc36c480297f0256cd24e552f4c64cb0aa6423472aaf0001f5aa6186a"
+    },
+    {
+      "path": "assets/audio_tts/harm/harm.full.v4.mp3",
+      "bytes": 6789,
+      "sha256": "16ce440c945c48d7ebfadfe118cd1413789055d53419aef94b37352f5d38890c"
     }
   ]
 }

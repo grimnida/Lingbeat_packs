@@ -14,27 +14,42 @@
     "max_layer_stage": 3
   },
   "audio": {
-    "full_path": "assets/audio_tts/chemical/chemical.full.mp3",
+    "full_path": "assets/audio_tts/chemical/chemical.full.v4.mp3",
     "chunks": [
       {
         "order": 1,
-        "path": "assets/audio_tts/chemical/chemical.full.mp3"
+        "path": "assets/audio_tts/chemical/chemical.chunk1.v4.mp3"
       },
       {
         "order": 2,
-        "path": "assets/audio_tts/chemical/chemical.full.mp3"
+        "path": "assets/audio_tts/chemical/chemical.chunk2.v4.mp3"
       },
       {
         "order": 3,
-        "path": "assets/audio_tts/chemical/chemical.full.mp3"
+        "path": "assets/audio_tts/chemical/chemical.full.v4.mp3"
       }
     ]
   },
   "files": [
     {
       "path": "chemical.app_wordpack.json",
-      "bytes": 4830,
-      "sha256": "37d2423293198dd5ae25c815ed46e9a65e217bb9491292d0d4b0c356d3ee3354"
+      "bytes": 4935,
+      "sha256": "8c171f8654a095aefdedc29cd7b9934a8a6219641a66dadf7a0ce62888ac270b"
+    },
+    {
+      "path": "assets/audio_tts/chemical/chemical.chunk1.v4.mp3",
+      "bytes": 3477,
+      "sha256": "eab23648d4af32cf70093521c464e3303af76245c9658f7543b640f56cb0469a"
+    },
+    {
+      "path": "assets/audio_tts/chemical/chemical.chunk2.v4.mp3",
+      "bytes": 4749,
+      "sha256": "d541e77e0c5d71084926d8435970886090da42fc47da2c86061721617c39a097"
+    },
+    {
+      "path": "assets/audio_tts/chemical/chemical.full.v4.mp3",
+      "bytes": 8421,
+      "sha256": "78fd3662c6ff0b92a41d02b39889eda8a072f5fa8c29ed261037e1a11cdf4d93"
     }
   ]
 }

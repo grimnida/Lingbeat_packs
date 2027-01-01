@@ -14,27 +14,42 @@
     "max_layer_stage": 3
   },
   "audio": {
-    "full_path": "assets/audio_tts/celebrity/celebrity.full.mp3",
+    "full_path": "assets/audio_tts/celebrity/celebrity.full.v4.mp3",
     "chunks": [
       {
         "order": 1,
-        "path": "assets/audio_tts/celebrity/celebrity.full.mp3"
+        "path": "assets/audio_tts/celebrity/celebrity.chunk1.v4.mp3"
       },
       {
         "order": 2,
-        "path": "assets/audio_tts/celebrity/celebrity.full.mp3"
+        "path": "assets/audio_tts/celebrity/celebrity.chunk2.v4.mp3"
       },
       {
         "order": 3,
-        "path": "assets/audio_tts/celebrity/celebrity.full.mp3"
+        "path": "assets/audio_tts/celebrity/celebrity.full.v4.mp3"
       }
     ]
   },
   "files": [
     {
       "path": "celebrity.app_wordpack.json",
-      "bytes": 4910,
-      "sha256": "f32094526a6d655864a6c90b772a96441119e7a7d949d05ae3c988de35e9d17f"
+      "bytes": 5019,
+      "sha256": "40612370eb0bc40e45d81e9ea15decf50810b71c083b9a80f2d091d2d33ee116"
+    },
+    {
+      "path": "assets/audio_tts/celebrity/celebrity.chunk1.v4.mp3",
+      "bytes": 3069,
+      "sha256": "de0156ef183e2d5595450cf59ec5c2d99752d4708e3317103d6c864cd7380ee5"
+    },
+    {
+      "path": "assets/audio_tts/celebrity/celebrity.chunk2.v4.mp3",
+      "bytes": 5637,
+      "sha256": "d4a189cc19bcf72339eba1f885a0bf09a43312a4a3b2710c693aa3b26eb6fdb8"
+    },
+    {
+      "path": "assets/audio_tts/celebrity/celebrity.full.v4.mp3",
+      "bytes": 9597,
+      "sha256": "8a6308be2f6a2b91b142753a475b76eb236aaa6c2c02f9c88a9870b92514fbc0"
     }
   ]
 }
